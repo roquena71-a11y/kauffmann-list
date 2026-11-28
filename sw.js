@@ -12,7 +12,7 @@ const SHELL = ['./','index.html',
   // index.html pide estos archivos con ?v=37: así una página nueva nunca se mezcla con archivos viejos de la caché.
   'style.css?v=37','style3d.css?v=37','mapui.css?v=37','app3d.js?v=37','people.js?v=37','columns.js?v=37','imagery.js?v=37','source-links.js?v=37','dedupe.js?v=37','counter.js?v=37','mapui.js?v=37','plaquetext.js?v=37',
   'manifest.webmanifest',
-  'kauffmann-list.jsonld','robots.txt','sitemap.xml','data/bio/manifest.json','data/v38/overview.json',
+  'kauffmann-list.jsonld','robots.txt','sitemap.xml','data/bio/manifest.json','data/v38/lite.json',
   'proyecto/','proyecto/index.html','proyecto/proyecto.css','proyecto/proyecto.js',
   'proyecto/blatt-de.html','proyecto/blatt-en.html',
   'proyecto/kauffmann-liste-kurz-de.pdf','proyecto/kauffmann-liste-kurz-en.pdf',
@@ -34,8 +34,8 @@ self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c 
 self.addEventListener('activate', e => {
   const done = (async () => {
     const keys = await caches.keys();
-    const old = keys.filter(k => k !== VERSION && k.startsWith('kauffmann-'));
-    await Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k)));
+    const old = keys.filter(k => k !== VERSION && k !== OFFLINE && k.startsWith('kauffmann-') && !k.startsWith('kauffmann-offline-'));
+    await Promise.all(keys.filter(k => k !== VERSION && k !== OFFLINE).map(k => caches.delete(k)));
     await self.clients.claim();
     return old.length > 0;
   })();
@@ -48,6 +48,9 @@ self.addEventListener('activate', e => {
     await Promise.all(wins.map(w => w.navigate(w.url).catch(() => null)));
   }).catch(() => {});
 });
+// v38: caché de «Guardar el mapa para usarlo sin conexión» (la llena la página solo si la persona lo pide). Se conserva mientras dure esta
+// versión; al llegar una versión nueva se borra con las demás (las teselas cambian con los datos).
+const OFFLINE = 'kauffmann-offline-' + (VERSION.match(/v\d+/) || ['v0'])[0];
 const isFresh = (url, req) => req.mode === 'navigate' || /\.html$|\/$/.test(url.pathname) ||
   url.pathname.includes('/data/') || url.pathname.includes('/api/') || /\.(json|jsonld|txt|xml|webmanifest)$/.test(url.pathname);
 // Clave de caché: las páginas se guardan sin «?q=…»/«#…» (una sola copia por página, no una por búsqueda).
@@ -55,17 +58,22 @@ const keyFor = (req, url) => req.mode === 'navigate' ? new Request(url.origin + 
 const SLOW_MS = 1800;   // red lenta: pasado este tiempo, si hay copia guardada se muestra la copia (y la red la renueva por detrás)
 // Tope de copias en tiempo de ejecución: como mucho MAX_RT respuestas de /data/ y otras tantas de /api/; se borran las más antiguas.
 const MAX_RT = 40;
+const MAX_TILES = 300;   // v38: teselas visitadas (data/v38/tiles/), aparte del tope general
 async function trim(c, url) {
-  const part = url.pathname.includes('/api/') ? '/api/' : url.pathname.includes('/data/') ? '/data/' : null;
+  const tiles = url.pathname.includes('/data/v38/tiles/');
+  const part = url.pathname.includes('/api/') ? '/api/' : tiles ? '/data/v38/tiles/' : url.pathname.includes('/data/') ? '/data/' : null;
   if (!part) return;
   const keep = new Set(SHELL.map(u => new URL(u, self.location.href).href));
-  const core = p => /\/data\/(stones\.json|v38\/overview\.json|bio\/manifest\.json|[^/]+-added-\d+\.json)$/.test(p);   // las placas, listas municipales y el índice de biografías no se borran nunca
-  const ks = (await c.keys()).filter(k => { const p = new URL(k.url).pathname; return p.includes(part) && !keep.has(k.url) && !core(p); });
-  for (const k of ks.slice(0, Math.max(0, ks.length - MAX_RT))) await c.delete(k);
+  // las placas, listas municipales, el resumen v38 (lite/points/search/ids) y el índice de biografías no se borran nunca
+  const core = p => /\/data\/(stones\.json|v38\/(lite|points|search)\.json|v38\/ids\/\d+\.json|bio\/manifest\.json|[^/]+-added-\d+\.json)$/.test(p);
+  const ks = (await c.keys()).filter(k => { const p = new URL(k.url).pathname; return p.includes(part) && !keep.has(k.url) && !core(p) && (tiles || !p.includes('/data/v38/tiles/')); });
+  const max = tiles ? MAX_TILES : MAX_RT;
+  for (const k of ks.slice(0, Math.max(0, ks.length - max))) await c.delete(k);
 }
 async function networkFirst(e, req, url) {
   const c = await caches.open(VERSION), key = keyFor(req, url);
-  const cached = c.match(key).then(h => h || (req.mode === 'navigate' ? c.match('index.html') : undefined));
+  // v38: también la caché «sin conexión» (caches.match busca en todas las de este origen)
+  const cached = c.match(key).then(h => h || (req.mode === 'navigate' ? c.match('index.html') : caches.match(key)));
   const net = fetch(req, { cache: 'no-cache' }).then(async r => {   // pregunta siempre al servidor (ETag → 304 si no cambió)
     if (r.ok && r.type === 'basic') {
       const old = await c.match(key);

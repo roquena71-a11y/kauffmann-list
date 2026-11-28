@@ -305,6 +305,7 @@
     map.on('movestart', e => { if (e && e.originalEvent) userMoved = true; });
     if (!deep() && !introOpen()) map.jumpTo(homeCamera());
   }
+  document.addEventListener('kl:points', () => { try { if (window.map && map.getStyle() && map.getStyle().layers) addClusters(); } catch (e) { console.warn('clusters', e); } });
   document.addEventListener('kl:data', () => {
     try { if (window.map && map.getStyle() && map.getStyle().layers) addClusters(); } catch (e) { console.warn('clusters', e); }
     buildCountries();
@@ -334,7 +335,8 @@
   }
   function addClusters(){
     if (!window.map || !((VISIBLE && VISIBLE.length) || window.KL_OV) || map.getSource('kl-clu')) return;
-    // v38: en modo por teselas los cuadros salen de los puntos del resumen (sin id: se abre la ficha al acercarse y cargar la tesela)
+    if (window.KL_OV && !window.KL_OV.ptsReady) return;   // v38: los cuadros esperan a data/v38/points.json (evento kl:points)
+    // v38: en modo por teselas los cuadros salen de los puntos del resumen, en el mismo orden (mismo agrupado); sin id: openAt() baja la tesela
     if (!CLU_FC) CLU_FC = window.KL_OV ? {type: 'FeatureCollection', features: POINTS_FC.features} : {type: 'FeatureCollection', features: VISIBLE.map(s => ({type: 'Feature', properties: {id: s.id}, geometry: {type: 'Point', coordinates: [s.lo, s.la]}}))};
     addImages();
     map.addSource('kl-clu', {type: 'geojson', data: CLU_FC, cluster: true, clusterRadius: 56, clusterMaxZoom: 13.5, maxzoom: 14});
@@ -364,7 +366,7 @@
       let z = 0; try { z = await src.getClusterExpansionZoom(f.properties.cluster_id); } catch (_) { z = map.getZoom() + 2; }
       map.easeTo({center: f.geometry.coordinates, zoom: Math.min(Math.max(z + 0.3, map.getZoom() + 1.2), 16.2), duration: reduceMotion ? 0 : 900, essential: true});
     }
-    map.on('click', 'kl-one', e => { const f = e.features && e.features[0]; if (!f) return; if (f.properties.id == null) { map.easeTo({center: f.geometry.coordinates, zoom: Math.max(map.getZoom() + 1.5, 16.2), duration: reduceMotion ? 0 : 900, essential: true}); return; } openStone(f.properties.id); });
+    map.on('click', 'kl-one', e => { const f = e.features && e.features[0]; if (!f) return; if (f.properties.id == null) { openAt(f.geometry.coordinates[0], f.geometry.coordinates[1]); return; } openStone(f.properties.id); });
     // Tolerancia de toque: una placa suelta o un grupo a menos de 14 px del dedo también se abre (zona ≥ 28 px; WCAG 2.5.8).
     map.on('click', e => {
       const L = ['kl-one', 'kl-clu'].filter(id => map.getLayer(id)); if (!L.length) return;
@@ -373,7 +375,7 @@
       if (!fs.length) return;
       const d = f => { const p = map.project(f.geometry.coordinates); return Math.hypot(p.x - e.point.x, p.y - e.point.y); };
       const f = fs.sort((a, b) => d(a) - d(b))[0];
-      if (f.properties.cluster_id != null) expand(f); else if (f.properties.id == null) map.easeTo({center: f.geometry.coordinates, zoom: Math.max(map.getZoom() + 1.5, 16.2), duration: reduceMotion ? 0 : 900, essential: true}); else openStone(f.properties.id);
+      if (f.properties.cluster_id != null) expand(f); else if (f.properties.id == null) openAt(f.geometry.coordinates[0], f.geometry.coordinates[1]); else openStone(f.properties.id);
     });
     for (const id of ['kl-clu', 'kl-one']){
       map.on('mouseenter', id, () => { map.getCanvas().style.cursor = 'pointer'; });

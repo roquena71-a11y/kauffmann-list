@@ -59,12 +59,13 @@
     var seen = false;
     try { seen = localStorage.getItem('kauffmann.introSeen') === '1'; } catch (e) {}
     if ((seen && !force) || skip) document.documentElement.classList.add('intro-skip');
-    // v38 (prototipo): por defecto solo el resumen ligero; la carga completa (data/stones.json) queda para enlaces a una placa, ?q=, ?vigil=1 y ?tiles=0.
-    var tiled = !(q.get('tiles') === '0' || location.hash.indexOf('#s=') === 0 || q.get('vigil') || q.get('q'));
+    // v38: por defecto la carga rápida (data/v38/lite.json primero; las placas llegan por zonas al acercarse). La carga completa de siempre
+    // (data/stones.json) solo con ?tiles=0 o ?vigil=1 («Recordar a todos» recorre todas las placas).
+    var tiled = !(q.get('tiles') === '0' || q.get('vigil'));
     window.__klTiled = tiled;
     if (typeof fetch === 'function') {
       window.__klPre = tiled
-        ? { 'data/v38/overview.json': fetch('data/v38/overview.json').then(function (r) { if (!r.ok) throw new Error('overview ' + r.status); return r.json(); }) }
+        ? { 'data/v38/lite.json': fetch('data/v38/lite.json').then(function (r) { if (!r.ok) throw new Error('lite ' + r.status); return r.json(); }) }
         : { 'data/stones.json': fetch('data/stones.json').then(function (r) { if (!r.ok) throw new Error('data/stones.json ' + r.status); return r.json(); }) };
     }
   })();
@@ -164,7 +165,9 @@
   <div class="actions">
     <button type="button" id="dlGeo" data-i18n="dlGeo">Descargar GeoJSON</button>
     <button type="button" id="dlKml" data-i18n="dlKml">Descargar KML</button>
+    <button type="button" id="offSave" hidden>Guardar el mapa para usarlo sin conexión</button>
   </div>
+  <p id="offStatus" class="off-status" role="status" aria-live="polite"></p>
   <form method="dialog"><button data-i18n="close">Cerrar</button></form>
 </dialog>
 <dialog id="contribDlg" class="about"><p id="contribNote"></p><form method="dialog"><button data-i18n="close">Cerrar</button></form></dialog>
