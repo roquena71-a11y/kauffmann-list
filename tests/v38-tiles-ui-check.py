@@ -176,6 +176,7 @@ async def main():
         except Exception: fails.append('sin conexión (sin guardar): no avisa de la zona no guardada')
         # auditoría C: con la hoja recogida el aviso sigue visible (tostada encima de la hoja, mismo texto y aria-live)
         await U.evaluate("KLUI.setSheet('collapsed')")
+        await U.wait_for_timeout(400)   # la hoja tarda 0,22 s en recogerse
         try:
             vis = await U.evaluate("""() => {
               const t = document.getElementById('offToast'), st = document.getElementById('status');
