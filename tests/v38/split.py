@@ -86,8 +86,10 @@ def build_tiles(items, align):
         a, b = bisect.bisect_left(las, so - BUF_LA), bisect.bisect_right(las, n + BUF_LA)
         sel = sorted(i for i in order[a:b] if so - BUF_LA <= P[i][0] < n + BUF_LA and w - BUF_LO <= P[i][1] < e + BUF_LO)
         base_i = [i for i in sel if not items[i][1]]; add_i = [i for i in sel if items[i][1]]
-        al = [g for g in align['g'] if w <= g[1] / S < e and so <= g[0] / S < n]
-        placed += len(al)
+        # entradas de data/align-v24.json que tocan alguna placa de la tesela (núcleo o búfer); el cliente las aplica solo si tiene el grupo entero
+        ids_here = {str(items[i][0]['id']) for i in sel}
+        al = [g for g in align['g'] if any(str(x) in ids_here for x in g[4:])]
+        placed += sum(1 for g in al if w <= g[1] / S < e and so <= g[0] / S < n)
         files['t%04d.json' % t] = dumps({'ix': base_i + add_i, 'stones': [items[i][0] for i in base_i],
                                          'added': [items[i][0] for i in add_i], 'align': al})
         index.append([w, so, e, n, len(core), len(sel)])
