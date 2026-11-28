@@ -938,7 +938,18 @@ const TILE_P = new Map(), IDSHARD_P = new Map();
 function stoneRow(id){ return byId.get(id) || (TILEMODE && SIDX_MAP ? SIDX_MAP.get(id) : undefined); }
 function ensureFull(){ if (!TILEMODE) return Promise.resolve(); if (!FULL_P) FULL_P = loadFull(); return FULL_P; }
 const v38Json = u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); });
-function v38Offline(){ $('#status').textContent = T('offlineArea'); }
+function v38Offline(){ $('#status').textContent = T('offlineArea'); paintOffToast(); }
+function paintOffToast(){
+  const el = $('#offToast'), st = $('#status'); if (!el || !st) return;
+  const show = st.textContent === T('offlineArea') && !st.offsetParent;
+  if (show){ el.textContent = T('offlineArea'); el.hidden = false; }
+  else { el.hidden = true; el.textContent = ''; }
+}
+(function bindOffToast(){
+  const st = $('#status'), side = $('#side');
+  if (st) new MutationObserver(paintOffToast).observe(st, {childList:true, characterData:true, subtree:true});
+  if (side) new MutationObserver(paintOffToast).observe(side, {attributes:true, attributeFilter:['data-sheet','class']});
+})();
 async function load(){
   if (window.__klTiled !== true || typeof fetch !== 'function') return loadFull();
   try { await loadTiled(); } catch (err) { console.warn('v38', err); if (!DATA.length && !FULL_P) { TILEMODE = false; FULL_P = loadFull(); return FULL_P; } }

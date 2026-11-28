@@ -174,6 +174,22 @@ async def main():
         await U.evaluate("void map.jumpTo({center:[11.5755, 48.1374], zoom:15, pitch:0})")
         try: await U.wait_for_function("document.getElementById('status').textContent === T('offlineArea')", timeout=60000)
         except Exception: fails.append('sin conexión (sin guardar): no avisa de la zona no guardada')
+        # auditoría C: con la hoja recogida el aviso sigue visible (tostada encima de la hoja, mismo texto y aria-live)
+        await U.evaluate("KLUI.setSheet('collapsed')")
+        try:
+            vis = await U.evaluate("""() => {
+              const t = document.getElementById('offToast'), st = document.getElementById('status');
+              const r = t && t.getBoundingClientRect();
+              const sheet = document.getElementById('side').getBoundingClientRect();
+              return {txt: t && t.textContent, hidden: !t || t.hidden, live: t && t.getAttribute('aria-live'),
+                      same: t && st && t.textContent === st.textContent && t.textContent === T('offlineArea'),
+                      above: r && r.height > 0 && r.bottom <= sheet.top + 1 && r.top >= 0,
+                      w: r && Math.round(r.width), h: r && Math.round(r.height)};
+            }""")
+            if not vis.get('same') or vis.get('hidden') or vis.get('live') != 'polite' or not vis.get('above'):
+                fails.append('sin conexión (sin guardar): el aviso no se ve con la hoja recogida ' + json.dumps(vis))
+        except Exception as ex:
+            fails.append('sin conexión (sin guardar): el aviso no se ve con la hoja recogida ' + str(ex)[:80])
         print('5b sin conexión sin guardar: aviso', await U.evaluate("document.getElementById('status').textContent"))
         await cU.close(); await b.close()
         if eS or eU: fails.append(f'errores de página (sin conexión): {(eS + eU)[:3]}')

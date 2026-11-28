@@ -15,6 +15,11 @@ SCOPE = ("La API de personas (api/v1) excluye a las personas posiblemente vivas 
          "contiene nombre tal como figura en la placa, dirección, coordenadas y año; data/stones.json es la base de placas "
          "completa (OpenStreetMap + Wikidata) con la inscripción y las etiquetas y enlaces que esas placas tienen en "
          "OSM/Wikidata. Las placas añadidas de listas municipales abiertas están en data/*-added-*.json (Berlín CC BY; Köln, Mönchengladbach, Krefeld, Viersen, Moers GDI-DE, Xanten, Erkrath y Dormagen bajo dl-de/zero-2-0; Dresden bajo dl-de/by-2-0; Den Haag, Memmingen y Firenze bajo CC BY 4.0; Monza e Brianza y Grevenbroich bajo CC0 1.0), fuera de stones.json y de data/search/ (estos dos siguen siendo solo ODbL); el mapa las carga aparte. La API las publica por familia de licencia en api/v1/ (cc-by, cc-by-4, dl-de-zero, dl-de-by, cc0-opendata); la regla de posiblemente vivas se aplica igual (sin indicio de muerte y nacidas hace menos de 110 años, o sin año, no hay ficha). Para datos de personas usa api/v1.")
+V38_LOAD = ("Carga rápida (v38). `data/v38/` (`lite.json`, `points.json`, `search.json` y las teselas en `tiles/`) "
+            "es un formato de carga del mapa: un mismo archivo puede mezclar placas de varias familias. Cada placa "
+            "conserva su campo `src` y la licencia de su familia (ODbL 1.0 para las de OpenStreetMap; las listas "
+            "municipales conservan CC BY, CC BY 4.0, dl-de/zero-2-0, dl-de/by-2-0 o CC0 1.0, como ya está listado). "
+            "`data/stones.json` y `data/search/` siguen siendo solo ODbL.")
 DOC_LICENSE = {"name": "CC0-1.0", "url": "https://creativecommons.org/publicdomain/zero/1.0/"}
 
 USAGE_RULES = [
@@ -426,6 +431,8 @@ def llms_txt(fam_indexes, families, generated, sources=None):
     a("- Documentation and catalogues: CC0 1.0. Each data file states its licence in `meta.license`.")
     a("- [Complete ODbL plaque database](%s): transcription of public street memorials from OSM + Wikidata, not person records, and not mixed with the municipal additions." % FULL_DOWNLOAD)
     a("")
+    a(V38_LOAD)
+    a("")
     a("## Scope and care")
     a("")
     a(SCOPE)
@@ -545,6 +552,8 @@ def llms_full_txt(fam_indexes, families, generated):
     a("## 8. Scope")
     a("")
     a(SCOPE)
+    a("")
+    a(V38_LOAD)
     a("")
     a("## 9. Corrections and removal")
     a("")

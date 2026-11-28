@@ -340,6 +340,9 @@ async def check_load_budget():
             t_ov = round((time.perf_counter() - t0) * 1000)
             await pg.wait_for_function("((window.KL_OV && KL_OV.ptsReady) || (typeof VISIBLE !== 'undefined' && VISIBLE.length > 74000))", timeout=120000)
             t_vis = round((time.perf_counter() - t0) * 1000)
+            # v38 (auditoría B): t_vis mide la luz dorada (ptsReady / VISIBLE con los puntos). Se afirma que se midió;
+            # los topes de 8.500 ms (overview) y 11.500 ms (overlays) no cambian ni se aplican a t_vis.
+            n_pts = await pg.evaluate("POINTS_FC && POINTS_FC.features ? POINTS_FC.features.length : 0")
             paints = await pg.evaluate("Object.fromEntries(performance.getEntriesByType('paint').map(x => [x.name, Math.round(x.startTime)]))")
             sz = await pg.evaluate("""() => new Promise(resolve => {
                 const t0 = performance.now();
@@ -365,6 +368,7 @@ async def check_load_budget():
         assert t_dcl <= 2500, f"DCL {t_dcl}ms exceeded 2500ms budget"
         assert t_pts <= 8500, f"overview pts {t_pts}ms exceeded 8500ms 4G-2xCPU budget"
         assert t_ov <= 11500, f"overlays {t_ov}ms exceeded 11500ms 4G-2xCPU budget (v22 baseline ~18800ms)"
+        assert t_vis > 0 and n_pts > 70000, f"golden light (ptsReady) not measured: t_vis={t_vis}ms pts={n_pts}"
         assert sz['count'] > 0 and sz['sync_ms'] <= 250 and sz['painted_ms'] <= 2500, f"street zoom budget exceeded: {sz}"
         print(f"OK v23 load & zoom budget (412x915 gzip 4G 20Mbps 2xCPU): fcp={fcp}ms dcl={t_dcl}ms overview={t_pts}ms overlays={t_ov}ms vis={t_vis}ms street_zoom={sz['sync_ms']}ms/{sz['painted_ms']}ms")
     finally:
