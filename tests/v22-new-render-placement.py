@@ -156,7 +156,7 @@ async def main():
     near_dir = resolve_near_dir()
     expect_new = expected_new_count()
     assert expect_new > 0, "no Batch-1 data files found"
-    url = sys.argv[1].rstrip("/") + "/index.html?intro=0&lang=es"
+    url = sys.argv[1].rstrip("/") + "/index.html?tiles=0&intro=0&lang=es"
     rows = await dump(url, 73950 + expect_new)
     vis_new = [r for r in rows if r.get("src") in V22_SRCS and not r.get("alias") and r.get("_dla") is not None]
     vis_old = [r for r in rows if r.get("src") not in V22_SRCS and not r.get("alias") and r.get("_dla") is not None]

@@ -41,7 +41,7 @@ async def dump(base, off):
             if any(x in u for x in BLOCK): blocked.append(u); await route.abort(); return
             hosts.add(h); await route.continue_()
         await pg.route('**/*', rh)
-        await pg.goto(base.rstrip('/') + '/index.html?intro=0&lang=es' + ('&alignoff=1' if off else ''), wait_until='load', timeout=120000)
+        await pg.goto(base.rstrip('/') + '/index.html?tiles=0&intro=0&lang=es' + ('&alignoff=1' if off else ''), wait_until='load', timeout=120000)
         await pg.wait_for_function("typeof DATA!=='undefined' && DATA.length>75000 && window.KLGroups && window.KLAlign && KLAlign.ready && DATA.every(s=>s._dla!==undefined || s._aliasOf)", timeout=600000)
         d = await pg.evaluate("""() => ({
           n: DATA.length, vis: VISIBLE.length, meta_count: META.count,

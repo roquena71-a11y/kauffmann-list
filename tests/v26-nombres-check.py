@@ -21,7 +21,7 @@ async def boot(ctx, base, lang='es'):
     pg.on('request', lambda r: reqs.append(r.url))
     async def rh(r): blocked.append(r.request.url); await r.abort()
     await pg.route('**/*.workers.dev/**', rh); await pg.route('**/*kl-contador*', rh)
-    await pg.goto(BASE + f'index.html?intro=0&lang={lang}&base={base}', wait_until='domcontentloaded', timeout=180000)
+    await pg.goto(BASE + f'index.html?tiles=0&intro=0&lang={lang}&base={base}', wait_until='domcontentloaded', timeout=180000)
     await pg.wait_for_function("typeof VISIBLE!=='undefined' && VISIBLE.length>70000 && window.map && map.loaded && map.loaded() && (!window.KLAlign || KLAlign.ready)", timeout=300000)
     if await pg.evaluate("typeof KLUI!=='undefined' && KLUI.setSheet"):
         await pg.evaluate("KLUI.setSheet('collapsed')")
@@ -209,7 +209,7 @@ async def main():
         async def rh2(r): blocked4.append(r.request.url); await r.abort()
         await ps.route('**/*.workers.dev/**', rh2); await ps.route('**/*kl-contador*', rh2)
         await ps.route('**/plaquetext.js*', rh2)
-        await ps.goto(BASE + 'index.html?intro=0&lang=es&base=day', wait_until='domcontentloaded', timeout=180000)
+        await ps.goto(BASE + 'index.html?tiles=0&intro=0&lang=es&base=day', wait_until='domcontentloaded', timeout=180000)
         await ps.wait_for_function("typeof VISIBLE!=='undefined' && VISIBLE.length>70000 && window.map && map.loaded && map.loaded() && (!window.KLAlign || KLAlign.ready)", timeout=300000)
         if await ps.evaluate("typeof KLUI!=='undefined' && KLUI.setSheet"):
             await ps.evaluate("KLUI.setSheet('collapsed')")

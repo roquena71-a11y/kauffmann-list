@@ -207,8 +207,8 @@ async def main():
     if len(sys.argv) < 3:
         print('uso: v21-v20-render-compare.py <url_v21> <url_v20>', file=sys.stderr)
         sys.exit(2)
-    url_v21 = sys.argv[1].rstrip('/') + '/index.html?intro=0&lang=es'
-    url_v20 = sys.argv[2].rstrip('/') + '/index.html?intro=0&lang=es'
+    url_v21 = sys.argv[1].rstrip('/') + '/index.html?tiles=0&intro=0&lang=es'
+    url_v20 = sys.argv[2].rstrip('/') + '/index.html?tiles=0&intro=0&lang=es'
     print('START v20', url_v20, flush=True)
     v20, b20, e20 = await dump(url_v20, V20_N, 'v20')
     print('START v21', url_v21, flush=True)

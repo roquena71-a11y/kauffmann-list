@@ -67,6 +67,12 @@ jobs:
       - name: Comprobar la versión de la app
         run: node tests/version-test.cjs
 
+      # v38: carga rápida. El resumen data/v38 (lite, points, search, índice de ids y teselas) debe corresponder a los datos de origen
+      # (sha256 de data/stones.json, listas municipales y data/align-v24.json) y las teselas se regeneran idénticas byte a byte.
+      # Si se cambiaron los datos sin regenerar (tests/v38/dump_reference.py + tests/v38/split.py build), no se publica.
+      - name: Comprobar el resumen de la carga rápida (v38)
+        run: python3 tests/v38/split.py check
+
       - name: Montar el sitio
         run: |
           mkdir _site

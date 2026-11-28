@@ -395,7 +395,7 @@ async def main():
         errs, blocked = [], []
         pg.on('pageerror', lambda e: errs.append(str(e)))
         await block_counters(pg, blocked)
-        await pg.goto(base + 'index.html?intro=0&lang=es&base=day', wait_until='domcontentloaded', timeout=180000)
+        await pg.goto(base + 'index.html?tiles=0&intro=0&lang=es&base=day', wait_until='domcontentloaded', timeout=180000)
         await wait_data(pg)
         info0 = await jump_group(pg, WESTEND, 19.5, 58)
         assert info0.get('ok') and info0['n'] == 4, info0
@@ -430,7 +430,7 @@ async def main():
         pg = await ctx.new_page()
         pg.on('pageerror', lambda e: errs.append(str(e)))
         await block_counters(pg, blocked)
-        await pg.goto(base + 'index.html?intro=0&lang=es&base=night', wait_until='domcontentloaded', timeout=180000)
+        await pg.goto(base + 'index.html?tiles=0&intro=0&lang=es&base=night', wait_until='domcontentloaded', timeout=180000)
         await wait_data(pg)
         infoN = await jump_group(pg, WESTEND, 19.5, 58)
         assert infoN.get('ok'), infoN
@@ -461,7 +461,7 @@ async def main():
         pg = await ctx.new_page()
         pg.on('pageerror', lambda e: errs.append(str(e)))
         await block_counters(pg, blocked)
-        await pg.goto(base + 'index.html?intro=0&lang=es&base=day', wait_until='domcontentloaded', timeout=180000)
+        await pg.goto(base + 'index.html?tiles=0&intro=0&lang=es&base=day', wait_until='domcontentloaded', timeout=180000)
         await wait_data(pg)
         await pg.wait_for_timeout(300)
         sz = await measure_zoom(pg, [13.388, 52.517], 16.5, 45, ['stones'])

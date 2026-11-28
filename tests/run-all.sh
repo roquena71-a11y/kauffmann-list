@@ -21,6 +21,9 @@ node tests/v25-plaque-text-unit.cjs
 node tests/counter-sw-test.cjs
 node tests/update-flow-test.cjs
 node tests/version-test.cjs
+# v38: carga rápida — el resumen data/v38 (lite, points, search, ids, teselas) coincide con los datos de origen (sha256) y se regenera
+# idéntico byte a byte (teselas e índice de ids desde data/stones.json + listas + align); sin Chrome. También en publicar.yml.
+"$PYTHON" tests/v38/split.py check
 # Pipeline y puerta para IA (find/, OpenAPI, llms.txt, robots, JSON-LD). Si fallan, el script falla.
 "$PYTHON" -m unittest discover -s pipeline/tests -t . > /tmp/kl-unittest.log 2>&1 || { tail -40 /tmp/kl-unittest.log; exit 1; }
 tail -3 /tmp/kl-unittest.log
@@ -101,6 +104,14 @@ if [ -x "$CHROME" ] && "$PYTHON" -c "import playwright" 2>/dev/null; then
   tail -1 /tmp/kl-attr.log
   "$PYTHON" tests/v23-ux-and-perf-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-v23ux.log 2>&1 || { tail -20 /tmp/kl-v23ux.log; kill $SRV; exit 1; }
   tail -3 /tmp/kl-v23ux.log
+  # v38: carga rápida. Resumen al día (la carga completa vuelve a dar data/v38 idéntico), paridad de TODA la base tesela a tesela contra la
+  # carga completa (?tiles=0, la de v37) y la interfaz en modo rápido (vista inicial, búsquedas, fichas, columnas, sin conexión).
+  "$PYTHON" tests/v38-regen-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-v38regen.log 2>&1 || { tail -30 /tmp/kl-v38regen.log; kill $SRV; exit 1; }
+  tail -1 /tmp/kl-v38regen.log
+  "$PYTHON" tests/v38-parity-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-v38parity.log 2>&1 || { tail -30 /tmp/kl-v38parity.log; kill $SRV; exit 1; }
+  tail -1 /tmp/kl-v38parity.log
+  "$PYTHON" tests/v38-tiles-ui-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-v38ui.log 2>&1 || { tail -30 /tmp/kl-v38ui.log; kill $SRV; exit 1; }
+  tail -1 /tmp/kl-v38ui.log
   "$PYTHON" tests/v24-plaque-contrast-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-v24plaque.log 2>&1 || { tail -30 /tmp/kl-v24plaque.log; kill $SRV; exit 1; }
   tail -3 /tmp/kl-v24plaque.log
   # v25: remates — esquinas redondas, marco uniforme, surcos sobre la cara (geometría real del cliente, cuantización simulada)

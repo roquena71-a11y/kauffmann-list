@@ -48,7 +48,7 @@ async def main():
         async def rh(r): blocked.append(r.request.url); await r.abort()
         pg = await ctx.new_page(); pg.on('pageerror', lambda e: errs.append(str(e)))
         await pg.route('**/*.workers.dev/**', rh); await pg.route('**/*kl-contador*', rh)
-        await pg.goto(BASE + 'index.html?intro=0&lang=es&base=day', wait_until='domcontentloaded', timeout=180000)
+        await pg.goto(BASE + 'index.html?tiles=0&intro=0&lang=es&base=day', wait_until='domcontentloaded', timeout=180000)
         await pg.wait_for_function("typeof VISIBLE!=='undefined' && VISIBLE.length>70000 && window.map && map.loaded && map.loaded()", timeout=300000)
         r3 = await pg.evaluate(r"""async (ids) => {
           const BAD = /<\/?[a-z][a-z0-9]*(?:\s[^<>]*)?\/?>|'''|\[\[|\]\]|&(#x?[0-9a-f]+|[a-z]+);/i;

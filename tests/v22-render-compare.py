@@ -172,8 +172,8 @@ async def main():
         sys.exit(2)
     new_n = expected_new_count()
     assert new_n > 0, "no Batch-1 data files found"
-    url_v22 = sys.argv[1].rstrip("/") + "/index.html?intro=0&lang=es"
-    url_v21 = sys.argv[2].rstrip("/") + "/index.html?intro=0&lang=es"
+    url_v22 = sys.argv[1].rstrip("/") + "/index.html?tiles=0&intro=0&lang=es"
+    url_v21 = sys.argv[2].rstrip("/") + "/index.html?tiles=0&intro=0&lang=es"
     v21, e21 = await dump(url_v21, V21_N, "v21")
     v22, e22 = await dump(url_v22, V21_N + new_n, "v22")
 

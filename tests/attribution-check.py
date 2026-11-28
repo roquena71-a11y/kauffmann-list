@@ -24,7 +24,7 @@ async def main():
             ctx = await b.new_context(viewport={'width': w, 'height': h}, is_mobile=True, has_touch=True, service_workers='block', locale='es-ES')
             pg = await ctx.new_page(); errs = []; pg.on('pageerror', lambda e: errs.append(str(e)))
             await pg.goto(BASE + 'index.html?intro=0&lang=es', wait_until='load')
-            await pg.wait_for_function("typeof DATA!=='undefined' && DATA.length>60000 && document.querySelector('#countries button') && document.querySelector('.maplibregl-ctrl-attrib-button')", timeout=180000)
+            await pg.wait_for_function("(window.KL_OV || (typeof DATA!=='undefined' && DATA.length>60000)) && document.querySelector('#countries button') && document.querySelector('.maplibregl-ctrl-attrib-button')", timeout=180000)
             await pg.wait_for_timeout(2500)
             for state in ('cerrada', 'abierta'):
                 if state == 'abierta':

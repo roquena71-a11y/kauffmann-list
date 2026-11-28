@@ -485,7 +485,7 @@ async def main():
         if not args.url_v21:
             print("uso: v21-new-render-placement.py <url_v21> | --from-files", file=sys.stderr)
             sys.exit(2)
-        url = args.url_v21.rstrip("/") + "/index.html?intro=0&lang=es"
+        url = args.url_v21.rstrip("/") + "/index.html?tiles=0&intro=0&lang=es"
         print("START v21", url, flush=True)
         all_rows = await dump(url, 72110, "v21")
         new_rows = [r for r in all_rows if is_added(r)]
@@ -498,7 +498,7 @@ async def main():
         v20_rows = [r for r in all_rows if not is_added(r) and not r.get("alias") and r.get("_dla") is not None]
         print(f"v20 dibujadas en este cliente (con alineación): {len(v20_rows)} visibles", flush=True)
     elif args.v20_url and not Path(args.v20_json).exists():
-        url = args.v20_url.rstrip("/") + "/index.html?intro=0&lang=es"
+        url = args.v20_url.rstrip("/") + "/index.html?tiles=0&intro=0&lang=es"
         print("START v20", url, flush=True)
         v20_rows = await dump(url, 72110, "v20")
     elif Path(args.v20_json).exists():

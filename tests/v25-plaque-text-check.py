@@ -31,7 +31,7 @@ async def main():
         pg.on('request', lambda r: reqs.append(r.url))
         async def rh(r): blocked.append(r.request.url); await r.abort()
         await pg.route('**/*.workers.dev/**', rh); await pg.route('**/*kl-contador*', rh)
-        await pg.goto(BASE + 'index.html?intro=0&lang=es&base=day', wait_until='domcontentloaded', timeout=180000)
+        await pg.goto(BASE + 'index.html?tiles=0&intro=0&lang=es&base=day', wait_until='domcontentloaded', timeout=180000)
         await pg.wait_for_function("typeof VISIBLE!=='undefined' && VISIBLE.length>70000 && window.map && map.loaded && map.loaded() && (!window.KLAlign || KLAlign.ready)", timeout=300000)
         await pg.wait_for_timeout(1500)
         pt = lambda: [u for u in reqs if 'plaquetext.js' in u]

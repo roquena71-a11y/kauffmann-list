@@ -13,11 +13,17 @@ async def main():
     bad = []; R = {}
     async with async_playwright() as p:
         b = await p.chromium.launch(executable_path='/usr/bin/google-chrome', headless=True, args=['--use-gl=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'])
+        # v38: la página va en carga rápida (por defecto); las placas de referencia de cada país salen una vez de la carga completa (?tiles=0)
+        ctx = await b.new_context(viewport={'width': 1280, 'height': 800}, service_workers='block', locale='es-ES'); pg = await ctx.new_page()
+        await pg.goto(BASE + 'index.html?tiles=0&intro=0&lang=es', wait_until='load')
+        await pg.wait_for_function("typeof DATA!=='undefined' && DATA.length>60000 && document.querySelector('#countries button')", timeout=180000)
+        FULLREF = await pg.evaluate("(() => { const o = {}; for (const s of DATA){ if (s._aliasOf || s.cc === 'DE' || !s.cc) continue; (o[s.cc] = o[s.cc] || []).push([s.n, [s.lo, s.la]]); } return o; })()")
+        await ctx.close()
         for name, w, h, mob in SIZES:
             ctx = await b.new_context(viewport={'width': w, 'height': h}, is_mobile=mob, has_touch=mob, device_scale_factor=1, service_workers='block', locale='es-ES')
             pg = await ctx.new_page(); errs = []; pg.on('pageerror', lambda e: errs.append(str(e)))
             await pg.goto(BASE + 'index.html?intro=0&lang=es', wait_until='load')
-            await pg.wait_for_function("typeof DATA!=='undefined' && DATA.length>60000 && document.querySelector('#countries button')", timeout=120000)
+            await pg.wait_for_function("(window.KL_OV || (typeof DATA!=='undefined' && DATA.length>60000)) && document.querySelector('#countries button')", timeout=120000)
             await pg.wait_for_timeout(2500)
             R[name] = {}
             allcc = await pg.evaluate("[...document.querySelectorAll('#countries button[data-cc]')].map(b=>b.dataset.cc)")
@@ -29,7 +35,7 @@ async def main():
                     if await more.get_attribute('aria-expanded') != 'true': await more.click(); await pg.wait_for_timeout(250)
                 await pg.evaluate("(c)=>document.querySelector(`#countries button[data-cc=${c}]`).scrollIntoView({block:'nearest'})", cc)
                 await pg.click(f'#countries button[data-cc={cc}]'); await pg.wait_for_timeout(5500 if cc in OLD + ['DE'] else 3300)
-                if cc != 'DE': REF[cc] = [(s['n'], [s['lo'], s['la']]) for s in await pg.evaluate("DATA.filter(s=>s.cc==='%s' && !s._aliasOf).map(s=>({n:s.n,lo:s.lo,la:s.la}))" % cc)]   # v19: todas las placas del país (posición de dibujo)
+                if cc != 'DE': REF[cc] = [(n_, ll) for n_, ll in FULLREF.get(cc, [])]   # v19: todas las placas del país (posición de dibujo, carga completa)
                 res = await pg.evaluate("""(refs) => refs.map(([n, ll]) => { const p = map.project(ll), cr = map.getContainer().getBoundingClientRect();
                     const onCanvas = (x, y) => { const el = document.elementFromPoint(cr.left + x, cr.top + y); return !!el && (el.tagName === 'CANVAS' || !!el.closest('.maplibregl-canvas-container')); };
                     const inMap = (x, y) => x > 0 && y > 0 && x < cr.width && y < cr.height && cr.left + x < innerWidth && cr.top + y < innerHeight;

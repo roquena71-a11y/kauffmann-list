@@ -81,6 +81,8 @@ async def block_counters(pg, seen_blocked):
     await pg.route('**/*.workers.dev/**', abort_h)
 
 
+# v38: por defecto la carga rápida (data/v38/lite.json + points.json + teselas); «listo» = resumen y puntos cargados.
+# En la carga completa (?tiles=0) sigue siendo VISIBLE con las 74.979 placas. El presupuesto (11.500 ms) no cambia.
 async def check_ux(base_url: str):
     chrome = os.environ.get('CHROME_BIN', '/usr/bin/google-chrome')
     async with async_playwright() as p:
@@ -105,7 +107,7 @@ async def check_ux(base_url: str):
         await block_counters(pg, blocked)
         await pg.goto(base_url + 'index.html?intro=0&lang=es', wait_until='domcontentloaded', timeout=120000)
         await pg.wait_for_function(
-            "typeof VISIBLE !== 'undefined' && VISIBLE.length > 74000 && window.map && map.getSource('pts') && map.getSource('kl-clu')",
+            "((window.KL_OV && KL_OV.ptsReady) || (typeof VISIBLE !== 'undefined' && VISIBLE.length > 74000)) && window.map && map.getSource('pts') && map.getSource('kl-clu')",
             timeout=120000,
         )
         await pg.wait_for_timeout(1000)
@@ -279,7 +281,7 @@ async def check_ux(base_url: str):
             pg = await ctx.new_page()
             await block_counters(pg, blocked)
             await pg.goto(base_url + 'index.html?intro=0&lang=es', wait_until='domcontentloaded', timeout=120000)
-            await pg.wait_for_function("typeof VISIBLE !== 'undefined' && VISIBLE.length > 74000 && window.map", timeout=120000)
+            await pg.wait_for_function("((window.KL_OV && KL_OV.ptsReady) || (typeof VISIBLE !== 'undefined' && VISIBLE.length > 74000)) && window.map", timeout=120000)
             await pg.wait_for_timeout(800)
             v = await pg.evaluate("""() => {
                 const b = map.getBounds();
@@ -336,7 +338,7 @@ async def check_load_budget():
             t_pts = round((time.perf_counter() - t0) * 1000)
             await pg.wait_for_function("window.map && map.getSource('pts') && map.getSource('kl-clu')", timeout=120000)
             t_ov = round((time.perf_counter() - t0) * 1000)
-            await pg.wait_for_function("typeof VISIBLE !== 'undefined' && VISIBLE.length > 74000", timeout=120000)
+            await pg.wait_for_function("((window.KL_OV && KL_OV.ptsReady) || (typeof VISIBLE !== 'undefined' && VISIBLE.length > 74000))", timeout=120000)
             t_vis = round((time.perf_counter() - t0) * 1000)
             paints = await pg.evaluate("Object.fromEntries(performance.getEntriesByType('paint').map(x => [x.name, Math.round(x.startTime)]))")
             sz = await pg.evaluate("""() => new Promise(resolve => {

@@ -34,7 +34,7 @@ async def main():
         ctx = await b.new_context(viewport={'width': 1280, 'height': 800}, service_workers='block', locale='es-ES')
         pg = await ctx.new_page(); pg.on('pageerror', lambda e: errs.append(str(e))); pg.on('request', lambda r: reqs.append(r.url))
         await pg.route('**/*.workers.dev/**', rh); await pg.route('**/*kl-contador*', rh)
-        await pg.goto(BASE + 'index.html?intro=0&lang=es&base=day', wait_until='domcontentloaded', timeout=180000)
+        await pg.goto(BASE + 'index.html?tiles=0&intro=0&lang=es&base=day', wait_until='domcontentloaded', timeout=180000)
         await pg.wait_for_function("typeof VISIBLE!=='undefined' && VISIBLE.length>70000 && window.map && map.loaded && map.loaded()", timeout=300000)
         await pg.wait_for_function("typeof SIDECARS_READY!=='undefined' && SIDECARS_READY", timeout=60000)
         ok(not [u for u in reqs if 'photo-credits' in u], 'créditos pedidos sin abrir ninguna ficha')
@@ -124,7 +124,7 @@ async def main():
         if SHOTS:
             ph = await (await b.new_context(viewport={'width': 390, 'height': 844}, is_mobile=True, has_touch=True, device_scale_factor=2, service_workers='block', locale='es-ES')).new_page()
             await ph.route('**/*.workers.dev/**', rh); await ph.route('**/*kl-contador*', rh)
-            await ph.goto(BASE + 'index.html?intro=0&lang=es&base=day', wait_until='domcontentloaded', timeout=180000)
+            await ph.goto(BASE + 'index.html?tiles=0&intro=0&lang=es&base=day', wait_until='domcontentloaded', timeout=180000)
             await ph.wait_for_function("typeof VISIBLE!=='undefined' && VISIBLE.length>70000 && window.map && map.loaded && map.loaded()", timeout=300000)
             for sid, name in [(ANNA, 'fecha-anna-mayer'), (WARNED, 'aviso-carla-moses')]:
                 await open_detail(ph, sid)
