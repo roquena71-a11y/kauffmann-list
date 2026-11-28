@@ -1,42 +1,41 @@
-# ESTADO v38-carga — PROTOTIPO (solo plan + vista previa; nada publicado, sin push)
+# ESTADO v38-carga — carga rápida COMPLETA (sin publicar, sin push)
 
-Rama `v38-carga` desde `d86a3a11` (v37 en vivo). Worktree `/workspace/kl-v38-carga`. Encargo: ítem A4 de la auditoría (`data/stones.json`, 26,6 MB, se baja entero al abrir). Carlos (28-11-2026): «se tarda en el teléfono, en el ordenador es bastante rápido».
-Reglas respetadas: sin push/publicar/`publicar.yml`; contador bloqueado (bwrap + `/workspace/v21-data/publish-hosts-block`; nunca se pidió `*.workers.dev`); `data/stones.json` y listas municipales solo se LEEN (sin cambios; `git status` solo muestra app3d.js, index.html, mapui.js, sw.js + tools-v38/ + este archivo); nada borrado fuera del worktree nuevo.
+Rama `v38-carga` desde `d86a3a11` (v37). Worktree `/workspace/kl-v38-carga`. Ítem A4: `data/stones.json` (26,6 MB) se bajaba entero al abrir; en el teléfono tardaba (Carlos, 28-11-2026). Carlos aprobó terminarla y pasarla por las auditorías.
+Reglas: sin push / publicar / `publicar.yml` (solo editado, nunca ejecutado); contador bloqueado (bwrap + `/workspace/v21-data/publish-hosts-block`, y las pruebas abortan kl-contador/workers.dev); `data/stones.json`, listas `*-added-*.json` y `data/align-v24.json` sin cambios (solo se leen; `split.py check` lo comprueba por sha256); nada borrado fuera del worktree; presupuesto de overlays 11.500 ms sin tocar.
 
-## 1 · Qué cuesta hoy (v37) — medido
-Chrome emulando móvil (390×844, x2), CPU ×4, caché desactivada, servidor local con gzip (como GitHub Pages), mediana de 3 ejecuciones. «Primeros puntos» = las columnas a0 ya dibujadas (`queryRenderedFeatures`).
-- Transferido por la red: `stones.json` **5,59 MB gzip** (26,6 MB al descomprimir) + 15 listas municipales ~0,8 MB → **6,4 MB de datos** (+0,5 MB de app, ~0,9 MB de teselas del mapa base).
-- Slow 4G (1,6 Mbit/s, 150 ms): primeros puntos a los **62,5 s**; datos listos a los 51 s; hilo principal bloqueado 15,4 s (tarea más larga 7,1 s).
-- 4G típico (9 Mbit/s, 60 ms): primeros puntos a los **21,7 s**; datos a los 10,6 s; hilo bloqueado 14,9 s.
-- Causa en 4G: ya no es la descarga sino la CPU del móvil: `JSON.parse` de 26 MB + fusión de duplicados/diseño de columnas/índice de búsqueda sobre 75.122 placas (perfil: dedupe.js `fold`/`nameInInscription`, `norm`, `addrKey`, `buildStones`, `ensureSearchIndex` ≈ 5–6 s de los 12 s de CPU en x4). En el ordenador esto dura <1 s: por eso allí «es rápido».
+## Qué hace
+1. **Resumen** `data/v38/lite.json` (102 KB, 38 KB gzip): META, países (cuenta + encuadre), ciudades, columnas a0, índice de teselas, sha256 de las fuentes. Primeras columnas doradas enseguida.
+2. **Puntos** `data/v38/points.json` (718 KB gzip): luz dorada de las 74.979 visibles en el orden de `VISIBLE` (deltas ×1e7; las 59 inexactas van exactas en `px`), luces de casa (1 cm), cuadros agrupados idénticos.
+3. **Teselas** `data/v38/tiles/` (788; ≤2.500 placas de núcleo + búfer ~350 m; cada una con TODAS las entradas de align que tocan sus ids) e índice `data/v38/ids/NN.json` (64 trozos FNV-1a, id → tesela). Con zoom ≥ 12 se bajan las de la pantalla (+25 %) y el diseño se rehace con las MISMAS funciones de v37 (`buildStones` + `applyAlign`).
+4. **Búsqueda sin bajar todo** `data/v38/search.json` (1,26 MB gzip; se baja al escribir): mismos resultados y estado que la carga completa, personas de Wikidata incluidas (columna `p` para excluir las que ya tienen placa). Enlaces `#s=<id>` y tocar una placa suelta del resumen → su tesela.
+5. **Sin conexión**: botón opcional «Guardar el mapa para usarlo sin conexión (unos N MB)» en «Acerca de» (caché `kauffmann-offline-v38`, se conserva mientras dure la versión); sin guardar, las teselas visitadas quedan en caché (tope 300) y una zona no guardada avisa «Sin conexión: esta zona todavía no está guardada…». Sin red el mapa base no carga (igual que v37): búsqueda, fichas y lista sí. Textos es/de/en, `role=status aria-live`.
+6. **Carga completa** (la de v37) solo para `?tiles=0` (vuelta atrás), `?vigil=1`/«Recordar a todos» y descargas GeoJSON/KML.
+7. Versión **38** (`?v=38`, SW `kauffmann-v38-pages`; `lite.json` en el SHELL, resumen/índices protegidos del recorte).
 
-## 2 · Diseño
-1. **Resumen ligero** `data/v38/overview.json` (≈0,73 MB gzip): puntos de dibujo de las 74.979 placas visibles (mismo orden que `VISIBLE`, enteros ×1e7 en deltas), luces de casa (28.929 grupos), países con cuenta y encuadre, ciudades con cuenta, META y el índice de teselas. Con él se pintan luz dorada, columnas a0–a3 y cuadros agrupados SIN bajar ninguna ficha. Se generaliza de lo que el cliente v37 calcula hoy (`tools-v38/dump_reference.py`), así que la vista inicial es idéntica (comprobado en captura).
-2. **Teselas por zona** `data/v38/tiles/tNNNN.json` (788; cuadrícula de a0 subdividida hasta ≤2.500 placas; mediana 1,5 KB gzip, máx. 318 KB): las MISMAS placas (objetos sin tocar) + `ix` (posición original, para conservar el orden), `added` (las de listas municipales) y las entradas de `align-v24.json` de esa zona. Cada tesela lleva un búfer de ~350 m (el cliente descarta ids repetidos): +20 % de placas duplicadas en total.
-3. **Cliente**: con zoom ≥ 12 baja las teselas que tocan la pantalla (+25 %), las más cercanas primero (máx. 40 por vez), y rehace el diseño con las mismas funciones de hoy (`buildStones` + `applyAlign`) sobre copias limpias del conjunto cargado. Capas, columnas cuadradas doradas, fichas y 2D no cambian.
-4. **Carga completa** (la de hoy, `stones.json`) solo cuando hace falta: búsqueda, «Recordar a todos», descargas GeoJSON/KML, enlaces `#s=`, `?q=`, `?vigil=1`, `?tiles=0` (también sirve de vuelta atrás).
-5. **SW/offline**: `overview.json` en el SHELL y protegido del recorte; las teselas visitadas se guardan con el tope actual (40). Pendiente: botón opcional «guardar sin conexión».
-6. Presupuesto de overlays 11.500 ms: sin cambios (el prototipo no lo sube, ver §3).
+## Comprobaciones (todas en run-all)
+- `tests/v38/split.py check` (sin Chrome; también como paso de `publicar.yml`): fuentes sin cambios (sha256 de 17 archivos), 788 teselas + 64 ids regenerados idénticos byte a byte, puntos/búsqueda coherentes.
+- `tests/v38-regen-check.py`: la carga completa vuelve a producir data/v38 idéntico (855 archivos).
+- `tests/v38-parity-check.py`: TODA la base, tesela a tesela sola: 75.122 placas, 0 faltan, 0 sobran, 0 distintas (todos los campos salvo _t/_c/_gi, sin tolerancia) + 60 pantallas multitesela (112.075 comprobaciones, 0 distintas).
+- Además (fuera de run-all): carga completa v38 (`?tiles=0`) vs v37 en vivo (worktree v37): las 75.122 placas con todos sus campos idénticas (sha256 24a8717c…) y volcado de referencia idéntico byte a byte.
+- `tests/v38-tiles-ui-check.py`: vista inicial (a0–a3, puntos, cuadros, luces, países, ciudades, META, estado) igual; 14 búsquedas y 8 fichas con HTML idéntico; tocar placa suelta; columnas a zoom de calle (píxeles); sin conexión con y sin mapa guardado.
+- Pruebas de toda la base pasan a `?tiles=0` (sidewalk, v21/v22 render y colocación, align, contraste, esquinas, texto, marcado, fotos/fechas, nombres). `v23-ux-and-perf`, atribución, fila/botones de países y ficha discrepante corren en modo rápido.
 
-## 3 · Prototipo — medido (misma emulación, mediana de 3)
-| | v37 hoy | prototipo | 
+## Móvil (390×844 ×2, CPU ×4, gzip, mediana de 3) — v37 → v38
+| | v37 | v38 |
 |---|---|---|
-| Datos al abrir | 6,4 MB | **0,73 MB** |
-| Slow 4G: primeros puntos | 62,5 s | **22,1 s** (14,7 s con resumen ordenado; ver nota) |
-| 4G típico: primeros puntos | 21,7 s | **3,9 s** |
-| Hilo bloqueado al abrir (4G) | 14,9 s | **3,9 s** |
-| Acercarse a Colonia (z14,5): datos extra | 0 (ya bajados) | **0,29 MB**, 1,75 s en 4G / 5,3 s en Slow 4G |
-| Presupuesto overlays (`v23` adaptado, 4G-20Mbps, CPU×2, sin carga de la máquina) | 10.509 ms (run-all v37) | **2.423–2.476 ms** |
-| Zoom de calle en Berlín (z16,5) | — | pinta en 0,9 s incluida la tesela |
-Nota: ordenar los puntos del resumen por zona lo deja en 0,53 MB y 14,7 s, pero MapLibre agrupa los cuadros según el orden y salían cuadros distintos a los de hoy; se mantiene el orden original (+0,2 MB). Mejora prevista (no hecha): un resumen mini (solo a0 + países, ~60 KB) para pintar lo primero en ~8–10 s en Slow 4G (estimación, no medida).
-Paridad con la carga completa: en 4 sitios (Berlín, Colonia, Dublín, un pueblo; 711 placas en pantalla) **0 diferencias** en posición de dibujo, rumbo y fusión de duplicados frente al volcado de referencia (`tools-v38/parity_check.py`). Falta la comprobación de TODA la base.
-Coste de rehacer el diseño con ~10.000 placas cargadas (Berlín z12): ~1 s en móvil x4 (bloquea el hilo); memoria JS ~90–110 MB.
+| Datos al abrir | 6,43 MB | **0,76 MB** |
+| Slow 4G: primeras columnas doradas | 61,9 s | **3,8 s** |
+| Slow 4G: luz dorada (puntos) | 59,1 s | **26,1 s** |
+| 4G: primeras columnas | 21,6 s | **1,7 s** |
+| 4G: luz dorada | 18,8 s | **3,7 s** |
+| Hilo bloqueado (4G) | 14,7 s | **3,6 s** (tarea máx. 1,4 s) |
+| Acercarse a Colonia z14,5 | 0,8 s (ya bajado) | 1,8 s 4G / 5,3 s Slow 4G (+0,29 MB) |
+Resultados: `/workspace/v24-data/preview-v38-carga/final/` (m-*.json, capturas v37/v38).
 
-## 4 · Lo que el prototipo NO hace todavía
-- Búsqueda/permalink/«Recordar a todos»/descargas siguen bajando todo (como v37) la primera vez que se usan.
-- Un cuadro suelto del mapa (placa sola) no trae id: al tocarlo acerca el zoom y la ficha se abre al tocar la columna.
-- Sin botón de uso sin conexión; sin versión nueva de ?v=; tests de run-all sin adaptar (`v23-ux-and-perf-check.py` espera `VISIBLE>74000`: el prototipo usa una copia `tools-v38/v38-budget-check.py`).
-- `data/v38/` (36 MB) es generado y NO está en git en este commit; se regenera con `tools-v38/dump_reference.py` + `build_split.py`.
-
-## 5 · Cómo reproducir
-`python3 tools-v38/serve.py <dir> <puerto>` (gzip como Pages) · `dump_reference.py BASE out.json` (volcado de lo que calcula v37) · `build_split.py out.json` · `measure.py BASE slow4g|4g RUNS out.json` · `shots.py BASE etiqueta outdir` · `parity_check.py BASE` · `ingest_cost.py`. Todo dentro de `bwrap … --ro-bind publish-hosts-block /etc/hosts`. Resultados y capturas: `/workspace/v24-data/preview-v38-carga/` (`results-*.json`, `measures.log`, `round2.log`, `parity.log`, `budget-proto.log`, `ref-dump.json`).
+## Riesgos que quedan
+- +36,7 MB de archivos generados en el repo (teselas); cualquier cambio de datos exige regenerar (split check/regen lo bloquean).
+- La regeneración y su comprobación completa necesitan Chrome (`dump_reference.py`); en CI solo corre `split.py check`.
+- «Recordar a todos», descargas y `?vigil=1` siguen bajando todo (como v37). El mapa 2D sigue cargando todo.
+- Rehacer el diseño con ~10.000 placas cargadas cuesta ~1 s en móvil; memoria crece con lo visitado (no se descargan teselas).
+- Sin conexión solo cubre lo visitado salvo que se guarde el mapa (~N MB indicado en el botón); primera visita sin conexión no tiene puntos (igual que v37 con stones.json).
+- Encuadre al abrir y luz dorada en Slow 4G compiten con las teselas del mapa base.

@@ -11,7 +11,8 @@ INIT = """
   if(!window.__m.a0 && m && m.getSource && m.getSource('a0') && m.getLayer('a0') && m.queryRenderedFeatures({layers:['a0']}).length>0) window.__m.a0=n;
   if(!window.__m.data && ((typeof DATA!=='undefined' && DATA.length>60000) || window.KL_OV)) window.__m.data=n;
   if(!window.__m.vis && typeof VISIBLE!=='undefined' && VISIBLE.length>60000) window.__m.vis=n;
-  if(window.__m.a0 && window.__m.data) clearInterval(t);
+  if(!window.__m.pts && ((window.KL_OV && KL_OV.ptsReady) || (typeof VISIBLE!=='undefined' && VISIBLE.length>60000)) && m && m.getSource && m.getSource('pts')) window.__m.pts=n;
+  if(window.__m.a0 && window.__m.data && window.__m.pts) clearInterval(t);
  }catch(e){} },100); })();
 """
 async def run_once(b):
@@ -26,7 +27,7 @@ async def run_once(b):
     cdp.on('Network.loadingFinished', lambda e: sizes.__setitem__(e['requestId'], e['encodedDataLength']))
     errs = []; pg.on('pageerror', lambda e: errs.append(str(e)))
     await pg.goto(BASE+'index.html?intro=0&lang=es', wait_until='commit')
-    await pg.wait_for_function("window.__m && window.__m.a0 && window.__m.data", timeout=240000)
+    await pg.wait_for_function("window.__m && window.__m.a0 && window.__m.data && window.__m.pts", timeout=240000)
     await pg.wait_for_timeout(1500)
     m = await pg.evaluate("window.__m")
     b1 = {'data': 0, 'app': 0, 'ext': 0}
@@ -52,7 +53,7 @@ async def run_once(b):
         else: city_b['ext'] += sz
     stones = sum(s for i, s in sizes.items() if reqs.get(i,'').startswith(BASE) and re.search(r'/data/(stones|overview|tiles|chunks)', reqs.get(i,'')))
     await ctx.close()
-    return {'a0_s': m['a0']/1000, 'data_s': m['data']/1000, 'longtask_s': m['lt']/1000, 'longtask_max_s': m['ltmax']/1000,
+    return {'a0_s': m['a0']/1000, 'data_s': m['data']/1000, 'pts_s': m['pts']/1000, 'longtask_s': m['lt']/1000, 'longtask_max_s': m['ltmax']/1000,
             'city_s': (t1-t0)/1000, 'MB_data_city_extra': (city_b['data']-b1['data'])/1e6, 'MB_data_first': b1['data']/1e6, 'MB_app_first': b1['app']/1e6, 'MB_ext_first': b1['ext']/1e6, 'MB_data': tot['data']/1e6, 'MB_app': tot['app']/1e6, 'MB_ext_tiles': tot['ext']/1e6, 'MB_stones_files': stones/1e6, 'errs': errs[:3]}
 async def main():
     async with async_playwright() as p:
