@@ -59,8 +59,13 @@
     var seen = false;
     try { seen = localStorage.getItem('kauffmann.introSeen') === '1'; } catch (e) {}
     if ((seen && !force) || skip) document.documentElement.classList.add('intro-skip');
+    // v38 (prototipo): por defecto solo el resumen ligero; la carga completa (data/stones.json) queda para enlaces a una placa, ?q=, ?vigil=1 y ?tiles=0.
+    var tiled = !(q.get('tiles') === '0' || location.hash.indexOf('#s=') === 0 || q.get('vigil') || q.get('q'));
+    window.__klTiled = tiled;
     if (typeof fetch === 'function') {
-      window.__klPre = { 'data/stones.json': fetch('data/stones.json').then(function (r) { if (!r.ok) throw new Error('data/stones.json ' + r.status); return r.json(); }) };
+      window.__klPre = tiled
+        ? { 'data/v38/overview.json': fetch('data/v38/overview.json').then(function (r) { if (!r.ok) throw new Error('overview ' + r.status); return r.json(); }) }
+        : { 'data/stones.json': fetch('data/stones.json').then(function (r) { if (!r.ok) throw new Error('data/stones.json ' + r.status); return r.json(); }) };
     }
   })();
 </script>

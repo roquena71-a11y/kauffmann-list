@@ -12,7 +12,7 @@ const SHELL = ['./','index.html',
   // index.html pide estos archivos con ?v=37: así una página nueva nunca se mezcla con archivos viejos de la caché.
   'style.css?v=37','style3d.css?v=37','mapui.css?v=37','app3d.js?v=37','people.js?v=37','columns.js?v=37','imagery.js?v=37','source-links.js?v=37','dedupe.js?v=37','counter.js?v=37','mapui.js?v=37','plaquetext.js?v=37',
   'manifest.webmanifest',
-  'kauffmann-list.jsonld','robots.txt','sitemap.xml','data/bio/manifest.json',
+  'kauffmann-list.jsonld','robots.txt','sitemap.xml','data/bio/manifest.json','data/v38/overview.json',
   'proyecto/','proyecto/index.html','proyecto/proyecto.css','proyecto/proyecto.js',
   'proyecto/blatt-de.html','proyecto/blatt-en.html',
   'proyecto/kauffmann-liste-kurz-de.pdf','proyecto/kauffmann-liste-kurz-en.pdf',
@@ -59,7 +59,7 @@ async function trim(c, url) {
   const part = url.pathname.includes('/api/') ? '/api/' : url.pathname.includes('/data/') ? '/data/' : null;
   if (!part) return;
   const keep = new Set(SHELL.map(u => new URL(u, self.location.href).href));
-  const core = p => /\/data\/(stones\.json|bio\/manifest\.json|[^/]+-added-\d+\.json)$/.test(p);   // las placas, listas municipales y el índice de biografías no se borran nunca
+  const core = p => /\/data\/(stones\.json|v38\/overview\.json|bio\/manifest\.json|[^/]+-added-\d+\.json)$/.test(p);   // las placas, listas municipales y el índice de biografías no se borran nunca
   const ks = (await c.keys()).filter(k => { const p = new URL(k.url).pathname; return p.includes(part) && !keep.has(k.url) && !core(p); });
   for (const k of ks.slice(0, Math.max(0, ks.length - MAX_RT))) await c.delete(k);
 }

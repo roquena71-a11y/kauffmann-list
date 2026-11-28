@@ -201,10 +201,14 @@
   function buildCountries(){
     // Número por país = registros de data/stones.json (la misma cuenta que «N placas en el mapa»); el encuadre, con las columnas visibles.
     const m = new Map(), get = s => { const cc = (s.cc || 'DE').toUpperCase(); let c = m.get(cc); if (!c) m.set(cc, c = {cc, n: 0, w: 180, s: 90, e: -180, nn: -90}); return c; };
+    if (window.KL_OV){   // v38: modo por teselas: cuentas y encuadres ya calculados (data/v38/overview.json), iguales a los de la carga completa
+      for (const [cc, n, w, so, e, nn] of window.KL_OV.countries) m.set(cc, {cc, n, w, s: so, e, nn});
+    } else {
     for (const s of DATA) get(s).n++;
     for (const s of VISIBLE){
       const c = get(s);
       if (s.lo < c.w) c.w = s.lo; if (s.lo > c.e) c.e = s.lo; if (s.la < c.s) c.s = s.la; if (s.la > c.nn) c.nn = s.la;
+    }
     }
     COUNTRIES = [...m.values()].sort((a, b) => b.n - a.n);
     paintCountries();
@@ -329,8 +333,9 @@
     }
   }
   function addClusters(){
-    if (!window.map || !VISIBLE || !VISIBLE.length || map.getSource('kl-clu')) return;
-    if (!CLU_FC) CLU_FC = {type: 'FeatureCollection', features: VISIBLE.map(s => ({type: 'Feature', properties: {id: s.id}, geometry: {type: 'Point', coordinates: [s.lo, s.la]}}))};
+    if (!window.map || !((VISIBLE && VISIBLE.length) || window.KL_OV) || map.getSource('kl-clu')) return;
+    // v38: en modo por teselas los cuadros salen de los puntos del resumen (sin id: se abre la ficha al acercarse y cargar la tesela)
+    if (!CLU_FC) CLU_FC = window.KL_OV ? {type: 'FeatureCollection', features: POINTS_FC.features} : {type: 'FeatureCollection', features: VISIBLE.map(s => ({type: 'Feature', properties: {id: s.id}, geometry: {type: 'Point', coordinates: [s.lo, s.la]}}))};
     addImages();
     map.addSource('kl-clu', {type: 'geojson', data: CLU_FC, cluster: true, clusterRadius: 56, clusterMaxZoom: 13.5, maxzoom: 14});
     const big = ['coalesce', ['get', 'point_count'], 1];
@@ -352,14 +357,14 @@
   }
   (function wire(){
     if (!window.map){ setTimeout(wire, 200); return; }
-    if (map.isStyleLoaded() && VISIBLE && VISIBLE.length) addClusters();
+    if (map.isStyleLoaded() && ((VISIBLE && VISIBLE.length) || window.KL_OV)) addClusters();
     map.on('click', 'kl-clu', e => { const f = e.features && e.features[0]; if (f) expand(f); });
     async function expand(f){
       const src = map.getSource('kl-clu');
       let z = 0; try { z = await src.getClusterExpansionZoom(f.properties.cluster_id); } catch (_) { z = map.getZoom() + 2; }
       map.easeTo({center: f.geometry.coordinates, zoom: Math.min(Math.max(z + 0.3, map.getZoom() + 1.2), 16.2), duration: reduceMotion ? 0 : 900, essential: true});
     }
-    map.on('click', 'kl-one', e => { const f = e.features && e.features[0]; if (f) openStone(f.properties.id); });
+    map.on('click', 'kl-one', e => { const f = e.features && e.features[0]; if (!f) return; if (f.properties.id == null) { map.easeTo({center: f.geometry.coordinates, zoom: Math.max(map.getZoom() + 1.5, 16.2), duration: reduceMotion ? 0 : 900, essential: true}); return; } openStone(f.properties.id); });
     // Tolerancia de toque: una placa suelta o un grupo a menos de 14 px del dedo también se abre (zona ≥ 28 px; WCAG 2.5.8).
     map.on('click', e => {
       const L = ['kl-one', 'kl-clu'].filter(id => map.getLayer(id)); if (!L.length) return;
@@ -368,7 +373,7 @@
       if (!fs.length) return;
       const d = f => { const p = map.project(f.geometry.coordinates); return Math.hypot(p.x - e.point.x, p.y - e.point.y); };
       const f = fs.sort((a, b) => d(a) - d(b))[0];
-      if (f.properties.cluster_id != null) expand(f); else openStone(f.properties.id);
+      if (f.properties.cluster_id != null) expand(f); else if (f.properties.id == null) map.easeTo({center: f.geometry.coordinates, zoom: Math.max(map.getZoom() + 1.5, 16.2), duration: reduceMotion ? 0 : 900, essential: true}); else openStone(f.properties.id);
     });
     for (const id of ['kl-clu', 'kl-one']){
       map.on('mouseenter', id, () => { map.getCanvas().style.cursor = 'pointer'; });
@@ -435,5 +440,5 @@
   new MutationObserver(() => { if (!introOpen()) setTimeout(() => setSheet(sheet, {quiet: true}), 60); }).observe(root, {attributes: true, attributeFilter: ['class']});
   applyI18n();
   layout();
-  if (VISIBLE && VISIBLE.length) buildCountries();
+  if ((VISIBLE && VISIBLE.length) || window.KL_OV) buildCountries();
 })();

@@ -631,8 +631,8 @@ const LEVELS = [
   {id:'a2', dLa:0.015, dLo:0.024,  min:9.5,  max:11.8, k:320,  half:110},
   {id:'a3', dLa:0.004, dLo:0.0064, min:11.8, max:14.6, k:70,   half:28},
 ];
-function buildAgg(levels){
-  const rows = (VISIBLE && VISIBLE.length) ? VISIBLE : DATA;
+function buildAgg(levels, rowsArg){
+  const rows = rowsArg || ((VISIBLE && VISIBLE.length) ? VISIBLE : DATA);
   AGG = (levels || LEVELS).map(L=>{
     const cells = new Map();
     for (const s of rows){
@@ -784,7 +784,8 @@ function ensureVectorStyle(done){
   map.setStyle(styleFor('night'), {diff:false});
   map.once('style.load', () => { addOverlays(); done(); });
 }
-function ensureAllAgg(){ if (AGG && AGG.length === 1 && DATA && DATA.length){ const a0 = AGG[0]; buildAgg(LEVELS.slice(1)); AGG = [a0, ...AGG]; } }
+function ensureAllAgg(){ if (AGG && AGG.length === 1 && TILEMODE && OVROWS){ const a0 = AGG[0]; buildAgg(LEVELS.slice(1), OVROWS); AGG = [a0, ...AGG]; return; }
+  if (AGG && AGG.length === 1 && DATA && DATA.length){ const a0 = AGG[0]; buildAgg(LEVELS.slice(1)); AGG = [a0, ...AGG]; } }
 function setBase(b){ ensureAllAgg();
   if (b==='hoy') {
     base = 'hoy'; localStorage.setItem('base', base); paintBaseButtons();
@@ -907,6 +908,8 @@ function initMap(){
 }
 
 let searchIndexed = false, citiesBuilt = false;
+// v38 (prototipo): carga por teselas
+var TILEMODE = false, OVROWS = null, OV = null; const RAW = new Map(), ALIGN_E = new Map(), TILE_STATE = new Map(); const TILE_Z = 12;
 function ensureSearchIndex(){
   if (!searchIndexed && DATA && DATA.length){
     searchIndexed = true;
@@ -926,7 +929,109 @@ function ensureSearchIndex(){
   }
 }
 
+/* ---------- v38 (prototipo): carga por teselas ---------- */
+// Al abrir solo se baja data/v38/overview.json (puntos, luces, países, ciudades e índice de teselas). Las placas, con su ficha, llegan en
+// teselas por zona al acercarse (zoom >= TILE_Z). Búsqueda, «Recordar a todos», descargas y enlaces #s=/?q= usan la carga completa de siempre.
+let FULL_P = null;
+function ensureFull(){ if (!TILEMODE) return Promise.resolve(); if (!FULL_P) FULL_P = loadFull(); return FULL_P; }
 async function load(){
+  if (window.__klTiled !== true || typeof fetch !== 'function') return loadFull();
+  try { await loadTiled(); } catch (err) { console.warn('v38 teselas', err); if (!DATA.length) return loadFull(); }
+}
+async function loadTiled(){
+  $('#status').textContent = T('loading');
+  const pre = (typeof window !== 'undefined' && window.__klPre) || {};
+  const ov = await (pre['data/v38/overview.json'] ? Promise.resolve(pre['data/v38/overview.json']).catch(() => null) : null) ||
+    await fetch('data/v38/overview.json').then(r => { if (!r.ok) throw new Error('overview ' + r.status); return r.json(); });
+  OV = ov; window.KL_OV = ov; META = ov.meta; TILEMODE = true;
+  const Q = ov.q, P = ov.pts, n = P.length / 2;
+  OVROWS = new Array(n); POINTS_FC = {type:'FeatureCollection', features:new Array(n)};
+  let la = 0, lo = 0;
+  for (let i = 0; i < n; i++){
+    la += P[2*i]; lo += P[2*i+1];
+    const a = la / Q, o = lo / Q;
+    OVROWS[i] = {la:a, lo:o};
+    POINTS_FC.features[i] = {type:'Feature', properties:{}, geometry:{type:'Point', coordinates:[o, a]}};
+  }
+  const L = ov.lights, g = [];
+  for (let i = 0; i < L.length; i += 3) g.push({type:'Feature', properties:{n:L[i+2]}, geometry:{type:'Point', coordinates:[L[i+1]/Q, L[i]/Q]}});
+  LIGHTS_FC = {type:'FeatureCollection', features:g};
+  STONES_FC = window.KLCols ? null : {type:'FeatureCollection', features:[]};
+  CITY_STATS = ov.cities.map(([c, k]) => [c, {n:k, ids:[]}]); citiesBuilt = true;
+  $('#cities').innerHTML = [...ov.cities].sort((a,b)=>a[0].localeCompare(b[0],'de')).map(([c,k])=>`<option value="${esc(c)}">${esc(c)} (${k})</option>`).join('');
+  buildAgg([LEVELS[0]], OVROWS);
+  tryAddOverlays();
+  if (!map.getSource('pts')) { map.once('style.load', tryAddOverlays); requestAnimationFrame(tryAddOverlays); }
+  $('#status').textContent = T('ready')(fmtNum(ov.ndata));
+  document.dispatchEvent(new CustomEvent('kl:data'));
+  const mountRestAgg = () => {
+    ensureAllAgg();
+    if (!map || !map.getStyle() || !AGG || AGG.length < 2) return;
+    for (const {L, fc} of AGG) if (!map.getSource(L.id)) {
+      map.addSource(L.id, {type:'geojson', data:fc});
+      map.addLayer({id:L.id, type:'fill-extrusion', source:L.id, minzoom:L.min, maxzoom:L.max,
+        paint:{'fill-extrusion-color':GOLD, 'fill-extrusion-height':['get','h'], 'fill-extrusion-opacity':0.92, 'fill-extrusion-vertical-gradient':true}});
+    }
+  };
+  KLAlign.ready = false;
+  const wantText = () => { const z0 = narrowScreen ? 19.0 : 19.5; if (map.getZoom() >= z0 && !window.KLPlaqueText && !document.getElementById('kl-plaquetext')) loadPlaqueText(); };
+  map.on('zoomend', wantText); map.on('moveend', wantText);
+  map.on('zoom', () => { if (map.getZoom() >= 6.5) mountRestAgg(); });
+  map.on('moveend', tileTick);
+  setTimeout(mountRestAgg, 350);
+  tileTick();
+}
+let tileTimer = 0;
+function tileTick(){
+  if (!TILEMODE || !map) return;
+  clearTimeout(tileTimer); tileTimer = setTimeout(tileLoad, 120);
+}
+async function tileLoad(){
+  if (!TILEMODE || !map || map.getZoom() < TILE_Z) return;
+  const b = map.getBounds(), c = map.getCenter();
+  const dw = (b.getEast() - b.getWest()) * 0.25, dh = (b.getNorth() - b.getSouth()) * 0.25;
+  const w = b.getWest() - dw, e = b.getEast() + dw, so = b.getSouth() - dh, no = b.getNorth() + dh;
+  const need = OV.tiles.filter(t => !TILE_STATE.has(t[0]) && t[3] >= w && t[1] <= e && t[4] >= so && t[2] <= no)
+    .sort((x, y) => Math.hypot((x[1]+x[3])/2 - c.lng, (x[2]+x[4])/2 - c.lat) - Math.hypot((y[1]+y[3])/2 - c.lng, (y[2]+y[4])/2 - c.lat)).slice(0, 40);
+  if (!need.length) return;
+  need.forEach(t => TILE_STATE.set(t[0], 'busy'));
+  const got = [];
+  await Promise.all(need.map(t => fetch('data/v38/tiles/' + t[0]).then(r => { if (!r.ok) throw new Error(t[0] + ' ' + r.status); return r.json(); })
+    .then(j => { got.push(j); TILE_STATE.set(t[0], 'done'); }).catch(err => { TILE_STATE.delete(t[0]); console.warn('tesela', err); })));
+  if (!TILEMODE || !got.length) return;
+  ingestTiles(got);
+  tileTick();
+}
+function ingestTiles(list){
+  let fresh = 0;
+  for (const t of list){
+    const k = t.stones.length;
+    t.stones.forEach((s, i) => { const ix = t.ix[i]; if (!RAW.has(ix)){ RAW.set(ix, {s, a:0}); fresh++; } });
+    t.added.forEach((s, i) => { const ix = t.ix[k + i]; if (!RAW.has(ix)){ RAW.set(ix, {s, a:1}); fresh++; } });
+    for (const g of t.align) ALIGN_E.set(g[4], g);
+  }
+  if (!fresh) return;
+  // Se rehace el diseño con las placas cargadas: mismas funciones que la carga completa (buildStones + data/align-v24.json), sobre copias limpias en el mismo orden.
+  DATA = [...RAW.keys()].sort((a, b) => a - b).map(k => { const r = RAW.get(k), s = structuredClone(r.s); if (r.a) s._added = true; return s; });
+  byId = new Map();
+  for (const s of DATA){
+    if (s.dla != null && s.dlo != null){ s.sla = s.la; s.slo = s.lo; s.la = s.dla; s.lo = s.dlo; }
+    byId.set(s.id, s);
+  }
+  const keepP = POINTS_FC, keepL = LIGHTS_FC;
+  buildStones();
+  POINTS_FC = keepP; LIGHTS_FC = keepL;
+  sidecarsStart();
+  if (SIDECARS_READY) applyAddedPhotos();
+  applyAlign({step:OV.align_step, g:[...ALIGN_E.values()]});
+  if (window.KLCols) KLCols.add(undefined, map.getZoom() >= 12.5);
+  if (window.KLImagery) KLImagery.onData();
+  KLAlign.ready = true; document.dispatchEvent(new CustomEvent('kl:align'));
+}
+
+async function loadFull(){
+  // v38: si veníamos del modo por teselas, se pasa a la carga completa (búsqueda, «Recordar a todos», descargas, enlaces a una placa)
+  TILEMODE = false; window.KL_OV = null; RAW.clear(); searchIndexed = false; citiesBuilt = false;
   $('#status').textContent = T('loading');
   // v21+v22: listas municipales abiertas en archivos y licencias aparte (no se mezclan en stones.json / ODbL).
   const addedFiles = [
@@ -1134,6 +1239,7 @@ function startAlign(){
 }
 
 function search(){
+  if (TILEMODE){ ensureFull().then(search); return; }   // v38: la búsqueda necesita todas las placas
   if (!SIDECARS_READY){ sidecarsStart().then(search); return; }   // v34: año de la inscripción como principal también en la lista
   ensureSearchIndex();
   const q = norm($('#q').value), cq = norm($('#city').value), list = $('#results');
@@ -1428,6 +1534,7 @@ function route(){
 let vigil = {on:false, paused:false, stop:0, timers:[], names:[], ni:0};
 function vclear(){ vigil.timers.forEach(clearTimeout); vigil.timers=[]; clearInterval(vigil.nameTimer); map.stop(); }
 function startVigil(){
+  if (TILEMODE){ ensureFull().then(startVigil); return; }
   if (!DATA.length) return;
   ensureSearchIndex();
   closeDetail(true);
@@ -1500,13 +1607,15 @@ function downloadText(name, mime, text){
   a.download = name; a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 2500);
 }
-$('#dlGeo').onclick = () => {
+$('#dlGeo').onclick = function dlGeoClick(){
+  if (TILEMODE){ ensureFull().then(dlGeoClick); return; }
   if (!DATA.length) return;
   const fc = {type:'FeatureCollection', name:'stolpersteine_germany', license: META.license,
     features: DATA.map(s => ({type:'Feature', geometry:{type:'Point', coordinates:[s.slo ?? s.lo, s.sla ?? s.la]}, properties:stoneProps(s)}))};
   downloadText('stolpersteine_germany.geojson', 'application/geo+json', JSON.stringify(fc));
 };
-$('#dlKml').onclick = () => {
+$('#dlKml').onclick = function dlKmlClick(){
+  if (TILEMODE){ ensureFull().then(dlKmlClick); return; }
   if (!DATA.length) return;
   const xe = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const parts = ['<?xml version="1.0" encoding="UTF-8"?>','<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Stolpersteine in Europa (Deutschland, Niederlande, Frankreich, Österreich, Norwegen, Tschechien, Italien, Spanien, Belgien, Luxemburg, Ungarn, Litauen, Schweiz, Polen, Slowakei, Jersey, Kroatien, Dänemark, Guernsey, Finnland, Andorra, Irland, Schweden, Lettland, Rumänien, Vereinigtes Königreich und Liechtenstein)</name>'];
