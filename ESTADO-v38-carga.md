@@ -39,3 +39,6 @@ Resultados: `/workspace/v24-data/preview-v38-carga/final/` (m-*.json, capturas v
 - Rehacer el diseño con ~10.000 placas cargadas cuesta ~1 s en móvil; memoria crece con lo visitado (no se descargan teselas).
 - Sin conexión solo cubre lo visitado salvo que se guarde el mapa (~N MB indicado en el botón); primera visita sin conexión no tiene puntos (igual que v37 con stones.json).
 - Encuadre al abrir y luz dorada en Slow 4G compiten con las teselas del mapa base.
+
+## run-all oficial (REQUIRE_OAV=1, sin omisiones, contador bloqueado, caja en reposo)
+`/workspace/v24-data/run-all-v38.log` (17:52–18:27 CET, sobre HEAD fce8fd85): `run-all: OK`, RUN_ALL_EXIT:0, 0 «omitido». Presupuesto overlays **2.113 ms** (límite 11.500, sin cambiar; v37: 10.509 ms). Paridad y regeneración incluidas (855 archivos idénticos; 75.122 placas idénticas).
