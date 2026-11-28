@@ -15,7 +15,7 @@ JS = r"""()=>{
  const countries=[...m.values()].sort((a,b)=>b.n-a.n);
  const a0=AGG.find(x=>x.L.id==='a0').fc.features.map(f=>[f.properties.n,f.properties.la,f.properties.lo]);
  const v=x=>x==null?'':x;
- const search=VISIBLE.map(s=>[String(s.id),v(s.n),v(s.a),v(s.sub),cityOf(s),v(s.cc),v(s.b)]);
+ const search=VISIBLE.map(s=>[String(s.id),v(s.n),v(s.a),v(s.sub),cityOf(s),v(s.cc),v(s.b),v(s.p)]);
  return {meta:META, pts, lights, countries, a0, cities:CITY_STATS.map(([c,o])=>[c,o.n]), search, nvis:VISIBLE.length, ndata:DATA.length,
          align:{applied:KLAlign.applied,entries:KLAlign.entries,skipped:KLAlign.skipped}};
 }"""

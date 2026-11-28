@@ -310,9 +310,10 @@
   const _search = search;
   search = function(){
     _search();
+    if (typeof TILEMODE !== 'undefined' && TILEMODE && !SIDX) return;   // v38: el índice de búsqueda aún llega; search() se vuelve a llamar
     const q = $('#q').value;
     if (!q.trim()) { $('#results').querySelectorAll('.wd-sep,.wd-hit').forEach(el => el.remove()); return; }
-    const hits = [...$('#results').querySelectorAll('button[data-id]')].map(b => byId.get(b.dataset.id)).filter(Boolean);
+    const hits = [...$('#results').querySelectorAll('button[data-id]')].map(b => (typeof stoneRow === 'function' ? stoneRow(b.dataset.id) : byId.get(b.dataset.id))).filter(Boolean);   // v38: también filas del índice
     KLPeople.append(q, $('#city').value, hits);
   };
 })();

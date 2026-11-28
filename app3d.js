@@ -932,8 +932,10 @@ function ensureSearchIndex(){
 // con las placas completas: el diseño de columnas se rehace con las MISMAS funciones de la carga completa (buildStones + applyAlign).
 // Búsqueda: data/v38/search.json (al escribir). Enlace #s=<id>: data/v38/ids/NN.json → su tesela. «Recordar a todos» y las descargas
 // GeoJSON/KML usan la carga completa de siempre (data/stones.json); ?tiles=0 fuerza la carga completa.
-let FULL_P = null, SIDX = null, SIDX_P = null, POINTS_P = null;
+let FULL_P = null, SIDX = null, SIDX_MAP = null, SIDX_P = null, POINTS_P = null;
 const TILE_P = new Map(), IDSHARD_P = new Map();
+// placa por id para la lista de resultados (people.js): la cargada o, en modo teselas, su fila del índice de búsqueda
+function stoneRow(id){ return byId.get(id) || (TILEMODE && SIDX_MAP ? SIDX_MAP.get(id) : undefined); }
 function ensureFull(){ if (!TILEMODE) return Promise.resolve(); if (!FULL_P) FULL_P = loadFull(); return FULL_P; }
 const v38Json = u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); });
 function v38Offline(){ $('#status').textContent = T('offlineArea'); }
@@ -1063,10 +1065,10 @@ function loadSearchIndex(){
   if (!SIDX_P) SIDX_P = v38Json('data/v38/search.json').then(j => {
     const rows = new Array(j.id.length);
     for (let i = 0; i < rows.length; i++){
-      const r = {id:j.id[i], n:j.n[i], a:j.a[i], sub:j.sub[i], c:j.c[i], cc:j.cc[i], b:j.b[i], _tile:j.t[i]};
+      const r = {id:j.id[i], n:j.n[i], a:j.a[i], sub:j.sub[i], c:j.c[i], cc:j.cc[i], b:j.b[i], p:j.p[i], _tile:j.t[i]};
       searchTokens(r); rows[i] = r;
     }
-    SIDX = rows; return rows;
+    SIDX = rows; SIDX_MAP = new Map(rows.map(r => [r.id, r])); return rows;
   }).catch(err => { SIDX_P = null; throw err; });
   return SIDX_P;
 }
@@ -1093,9 +1095,10 @@ function ingestTiles(list){
   sidecarsStart();
   if (SIDECARS_READY) applyAddedPhotos();
   applyAlign({step:OV.align_step, g:[...ALIGN_E.values()]});
-  if (window.KLCols) KLCols.add(undefined, map.getZoom() >= 12.5);
-  if (window.KLImagery) KLImagery.onData();
-  if (selected && byId.has(selected)) refreshSel();
+  // sin conexión el mapa base no carga (como en v37) y MapLibre no deja añadir capas: los datos siguen (búsqueda, fichas, lista)
+  try { if (window.KLCols) KLCols.add(undefined, map.getZoom() >= 12.5); } catch (err) { console.warn('v38 columnas', err && err.message); }
+  try { if (window.KLImagery) KLImagery.onData(); } catch (err) { console.warn('v38 imagery', err && err.message); }
+  try { if (selected && byId.has(selected)) refreshSel(); } catch (err) { console.warn('v38 sel', err && err.message); }
   KLAlign.ready = true; document.dispatchEvent(new CustomEvent('kl:align'));
 }
 

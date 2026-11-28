@@ -129,7 +129,7 @@ def build_ref_parts(ref, items, align, index, core_tile, src):
     sr = ref['search']
     assert len(sr) == ref['nvis'] == len(ref['pts'])
     col = lambda k: [r[k] for r in sr]
-    search = {'v': 38, 'id': col(0), 'n': col(1), 'a': col(2), 'sub': col(3), 'c': col(4), 'cc': col(5), 'b': col(6),
+    search = {'v': 38, 'id': col(0), 'n': col(1), 'a': col(2), 'sub': col(3), 'c': col(4), 'cc': col(5), 'b': col(6), 'p': col(7),
               't': [tile_of[r[0]] for r in sr]}
     lite = {'v': 38, 'meta': ref['meta'], 'n': ref['nvis'], 'ndata': ref['ndata'], 'q': S,
             'countries': [[c['cc'], c['n'], c['w'], c['s'], c['e'], c['nn']] for c in ref['countries']],
