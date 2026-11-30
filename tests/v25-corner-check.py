@@ -77,7 +77,15 @@ async def main():
               const st = map.getStyle(), src = st.sources, lay = Object.fromEntries(st.layers.map(l => [l.id, l]));
               const dataOf = id => { const s = map.getSource(id); const d = s && s._data; return (d && d.geojson) || d || null; };
               const featOf = (id, sid) => { const d = dataOf(id); if (!d || !d.features) return null; const f = d.features.find(f => f.properties && f.properties.id === sid); return f ? f.geometry.coordinates : null; };
-              const num = e => Array.isArray(e) ? (typeof e[1] === 'number' ? e[1] : null) : e;
+              const num = e => {
+                if (typeof e === 'number' || e == null) return e;
+                if (!Array.isArray(e)) return null;
+                // grow(v) era ['*', v, t]; con el alza: ['+', ['*', v, t], ['*', liftExpr, t]].
+                // liftExpr es por placa (0 si no está elegida). Se compara la altura plantada v.
+                if (e[0] === '*' && typeof e[1] === 'number') return e[1];
+                if (e[0] === '+' && Array.isArray(e[1]) && e[1][0] === '*' && typeof e[1][1] === 'number') return e[1][1];
+                return (typeof e[1] === 'number') ? e[1] : null;
+              };
               return {
                 maxz: {shaft: (src[lay['stones'].source]||{}).maxzoom, rim: (src['col-0.51-0.1']||{}).maxzoom, face: (src['col-0.43-0.08']||{}).maxzoom, grooves: (src['col-placa-grooves']||{}).maxzoom},
                 faceTop: num(lay['stones-2'] && lay['stones-2'].paint['fill-extrusion-height']),

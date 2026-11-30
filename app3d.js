@@ -1715,8 +1715,12 @@ function closeDetail(restore){
   const wasOpen = $('#detail') && !$('#detail').hidden;
   $('#detail').hidden = true; $('#results').hidden = false;
   selected = null; if (map) refreshSel();
-  if (window.KLCols && typeof KLCols.hideTip === 'function') KLCols.hideTip();
-  else { const tip = $('#stoneTip'); if (tip) tip.hidden = true; }
+  const hideStoneTip = () => {
+    if (window.KLCols && typeof KLCols.hideTip === 'function') KLCols.hideTip();
+    else { const tip = $('#stoneTip'); if (tip) tip.hidden = true; }
+  };
+  hideStoneTip();
+  requestAnimationFrame(() => { if (!selected) hideStoneTip(); });
   if (restore) history.replaceState(null,'',location.pathname+location.search);
   if (wasOpen && window.KLUI && typeof KLUI.setPanel === 'function') KLUI.setPanel(false);
   if (wasOpen && window.KLUI && typeof KLUI.focusAfterClose === 'function') KLUI.focusAfterClose();

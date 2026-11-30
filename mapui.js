@@ -84,6 +84,7 @@
     handle.setAttribute('aria-expanded', (st === 'collapsed' || st === 'peek') ? 'false' : 'true');
     const lab = st === 'collapsed' ? `${T('sheetCollapsed')} — ${T('sheetOpen')}` : T('sheetClose');
     handle.setAttribute('aria-label', lab); handle.title = lab;
+    syncSideInert();
     if (!(opts && opts.quiet) && window.map) setTimeout(() => map.resize(), 0);
   }
   const tab = $('#panelTab');
@@ -107,10 +108,26 @@
     const id = setInterval(() => { run(); if (++n >= 8) clearInterval(id); }, 40);
     setTimeout(run, 320);
   }
+  
+  function syncSideInert(){
+    if (!side) return;
+    if (isDesktopPanel()){
+      side.inert = !panelOpen;
+      for (const el of side.children) el.inert = false;
+      return;
+    }
+    side.inert = false;
+    const hide = (sheet === 'collapsed');
+    for (const el of side.children){
+      if (el === handle || el.id === 'sheetHandle'){ el.inert = false; continue; }
+      el.inert = hide;
+    }
+  }
   function setPanel(open, opts){
     if (!isDesktopPanel()){
       if (!open) setSheet('collapsed', opts);
       else if (sheet === 'collapsed') setSheet(!$('#detail').hidden || ($('#q').value && $('#results').children.length) ? 'half' : 'peek', opts);
+      syncSideInert();
       relabelTab();
       return;
     }
@@ -118,6 +135,7 @@
     root.classList.toggle('panel-collapsed', !panelOpen);
     side.classList.toggle('panel-collapsed', !panelOpen);
     if (side) side.setAttribute('aria-hidden', panelOpen ? 'false' : 'true');
+    syncSideInert();
     relabelTab();
     if (!(opts && opts.quiet)) scheduleResize();
     else if (window.map) map.resize();
@@ -509,6 +527,7 @@
       root.classList.remove('panel-collapsed');
       side.classList.remove('panel-collapsed');
       side.removeAttribute('aria-hidden');
+      side.inert = false;
       if (tab) tab.hidden = true;
       setSheet(side.dataset.sheet || 'peek', {quiet: true});
     }

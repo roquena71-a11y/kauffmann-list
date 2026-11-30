@@ -62,9 +62,11 @@ PROBE = r"""() => {
       w: Math.round(hr.width), h: Math.round(hr.height),
       visible: hr.width>0 && hr.height>0 && getComputedStyle(handle).display!=='none'
     } : null,
+    tip: (() => { const t = document.getElementById('stoneTip'); return t ? {hidden: !!t.hidden, text: t.hidden ? null : (t.textContent||'').trim()} : {hidden: true, text: null}; })(),
     side: side ? {w: Math.round(sr.width), h: Math.round(sr.height), left: Math.round(sr.left), right: Math.round(sr.right),
                   collapsed: document.documentElement.classList.contains('panel-collapsed') || side.classList.contains('panel-collapsed'),
-                  ariaHidden: side.getAttribute('aria-hidden')} : null,
+                  ariaHidden: side.getAttribute('aria-hidden'),
+                  inert: !!side.inert} : null,
     mapW: mr ? Math.round(mr.width) : null,
     canvasW: map.getCanvas() ? map.getCanvas().clientWidth : null,
     sheet: side ? (side.dataset.sheet || null) : null,
@@ -99,7 +101,15 @@ LIFT_JS = r"""() => {
   const top = (window.KLCols && KLCols.topOf && selected) ? KLCols.topOf(selected) : null;
   const lift = (typeof SEL_LIFT === 'number') ? SEL_LIFT : (window.KLCols && KLCols.SEL_LIFT);
   const gold = map.getLayer('sel') ? map.getPaintProperty('sel', 'fill-extrusion-color') : null;
-  return {hs, top, lift, gold, sel: selected, zoom: map.getZoom()};
+  const baseExpr = map.getLayer('stones') ? map.getPaintProperty('stones', 'fill-extrusion-base') : null;
+  const heightExpr = map.getLayer('stones') ? map.getPaintProperty('stones', 'fill-extrusion-height') : null;
+  const baseStr = JSON.stringify(baseExpr);
+  const heightStr = JSON.stringify(heightExpr);
+  const selTok = selected ? JSON.stringify(String(selected)) : null;
+  return {hs, top, lift, gold, sel: selected, zoom: map.getZoom(),
+          shaftBaseHasSel: !!(selTok && baseStr && baseStr.includes(selTok)),
+          shaftHeightHasSel: !!(selTok && heightStr && heightStr.includes(selTok)),
+          shaftBase: baseExpr};
 }"""
 
 GESTURE_SETUP = r"""() => {
@@ -129,6 +139,11 @@ async def check_lift(pg, name, fails):
     col = st.get('gold')
     if col and 'fff3c4' in str(col).lower():
         fails.append(f"{name}: selected column color is pale: {col}")
+    if st.get('shaftBaseHasSel'):
+        fails.append(f"{name}: lift was added to the shaft base (column would float): {st.get('shaftBase')}")
+    if selected_ok := st.get('sel'):
+        if not st.get('shaftHeightHasSel'):
+            fails.append(f"{name}: selected shaft height is missing the +1 m lift")
 
 
 async def check_gestures(pg, name, mobile, fails):
@@ -218,11 +233,155 @@ async def check_gestures(pg, name, mobile, fails):
         fails.append(f"{name}: Safari gesturechange rotation was not applied: {g['safari']}")
 
 
+
+def tip_showing(st):
+    tip = (st or {}).get('tip') if isinstance(st, dict) and 'tip' in (st or {}) else st
+    return bool(tip) and not tip.get('hidden') and bool(tip.get('text'))
+
+
+async def tip_state(pg):
+    return await pg.evaluate("""() => {
+      const t = document.getElementById('stoneTip');
+      return t ? {hidden: !!t.hidden, text: t.hidden ? null : (t.textContent||'').trim()} : {hidden: true, text: null};
+    }""")
+
+
+async def real_empty_map_click(pg):
+    pos = await pg.evaluate("""() => {
+      const quiet = new Set(['glow','house-lights','sel-glow','bldg3d']);
+      const canvas = map.getCanvas();
+      const r = canvas.getBoundingClientRect();
+      const w = canvas.clientWidth, h = canvas.clientHeight;
+      const side = document.getElementById('side');
+      const sr = side ? side.getBoundingClientRect() : null;
+      const pts = [];
+      for (const x of [0.35, 0.5, 0.65, 0.78, 0.22])
+        for (const y of [0.28, 0.42, 0.18, 0.55])
+          pts.push({x: Math.round(w * x), y: Math.round(h * y)});
+      for (const p of pts){
+        const cx = r.left + p.x, cy = r.top + p.y;
+        if (sr && cx >= sr.left && cx <= sr.right && cy >= sr.top && cy <= sr.bottom) continue;
+        const el = document.elementFromPoint(cx, cy);
+        if (!el || !el.closest('#map, .maplibregl-canvas-container, .maplibregl-canvas')) continue;
+        if (el.closest('button, a, .maplibregl-ctrl, .basemaps, #panelTab, #sheetHandle, .side')) continue;
+        let hit = [];
+        try {
+          const box = [[p.x-16, p.y-16],[p.x+16, p.y+16]];
+          hit = map.queryRenderedFeatures(box).filter(f => f.layer && !quiet.has(f.layer.id) && f.layer.source !== 'openmaptiles' && f.layer.source !== 'eox');
+        } catch (e) { continue; }
+        if (hit.length) continue;
+        return {x: cx, y: cy};
+      }
+      return null;
+    }""")
+    if not pos:
+        return None
+    await pg.mouse.click(pos['x'], pos['y'])
+    return pos
+
+
+async def real_click_selected_stone(pg):
+    # Put the selected column in view, then click a pixel that really belongs to it.
+    await pg.evaluate("""() => {
+      const s = byId.get(selected); if (!s || !map) return;
+      if (window.KLCols && KLCols.finish) KLCols.finish();
+      map.stop();
+      // Vista de arriba: las columnas del mismo grupo no se tapan unas a otras.
+      map.jumpTo({center:[s._dlo, s._dla], zoom: 18.4, pitch: 0, bearing: 0});
+    }""")
+    await pg.wait_for_timeout(300)
+    pos = await pg.evaluate("""() => {
+      const id = selected; const s = byId.get(id); if (!s || !map) return null;
+      const layers = ['stones','stones-1','stones-2','stones-3','stones-4','stones-grooves'].filter(l => map.getLayer(l));
+      const c = map.getCanvas().getBoundingClientRect();
+      const p = map.project([s._dlo, s._dla]);
+      const mpp = 156543.03392 * Math.cos(s._dla * Math.PI/180) / Math.pow(2, map.getZoom());
+      const h = (typeof COL_H === 'number' ? COL_H : 16) + ((typeof SEL_LIFT === 'number' ? SEL_LIFT : 1) * 0.45);
+      const dy = (h / mpp) * Math.sin(map.getPitch() * Math.PI/180);
+      const seeds = [];
+      for (const k of [0.25, 0.4, 0.55, 0.15, 0.7, 0])
+        seeds.push({x: p.x, y: p.y - dy * k});
+      for (const dx of [-6, 0, 6, -12, 12])
+        for (const oy of [-8, 0, 8, -16, 16, -24])
+          seeds.push({x: p.x + dx, y: p.y - dy * 0.4 + oy});
+      const seen = new Set();
+      for (const q of seeds){
+        const key = Math.round(q.x)+','+Math.round(q.y);
+        if (seen.has(key)) continue; seen.add(key);
+        if (q.x < 8 || q.y < 8 || q.x > c.width-8 || q.y > c.height-8) continue;
+        let feats = [];
+        try { feats = map.queryRenderedFeatures([q.x, q.y], {layers}); } catch (e) { continue; }
+        if (!feats.length || !feats[0].properties || feats[0].properties.id !== id) continue;
+        const cx = c.left + q.x, cy = c.top + q.y;
+        const el = document.elementFromPoint(cx, cy);
+        if (el && el.closest('button, a, .maplibregl-ctrl, .side, #panelTab, #sheetHandle')) continue;
+        return {x: cx, y: cy, id, canvas:[q.x, q.y]};
+      }
+      return null;
+    }""")
+    if not pos:
+        return None
+    await pg.mouse.click(pos['x'], pos['y'])
+    return pos
+
+
+async def move_mouse_off_map(pg):
+    box = await pg.locator('.maplibregl-canvas').first.bounding_box()
+    if box:
+        await pg.mouse.move(max(2, box['x'] - 8), max(2, box['y'] - 8))
+    else:
+        await pg.mouse.move(2, 2)
+
+
+async def check_tab_order(pg, name, mobile, fails):
+    if mobile:
+        handle = pg.locator('#sheetHandle')
+        if not await handle.count():
+            return
+        await handle.focus()
+        await pg.keyboard.press('Tab')
+        info = await pg.evaluate("""() => {
+          const a = document.activeElement;
+          const hide = ['.search', '#results', '#detail'].map(s => document.querySelector(s)).filter(Boolean);
+          const inside = hide.some(el => el.contains(a));
+          const kids = [...document.getElementById('side').children].map(el => ({id: el.id, cls: el.className, inert: !!el.inert}));
+          return {id: a && a.id, tag: a && a.tagName, inside, kids, handleInert: !!(document.getElementById('sheetHandle') && document.getElementById('sheetHandle').inert)};
+        }""")
+        if info.get('handleInert'):
+            fails.append(f"{name}: collapsed sheet handle is inert (strip must stay usable): {info}")
+        if info.get('inside'):
+            fails.append(f"{name}: Tab from the sheet handle focused a hidden control in #side: {info}")
+        return
+    tab = pg.locator('#panelTab')
+    await tab.focus()
+    inert = await pg.evaluate("() => !!(document.getElementById('side') && document.getElementById('side').inert)")
+    if not inert:
+        fails.append(f"{name}: #side.inert is not true when the desktop panel is collapsed")
+    await pg.keyboard.press('Tab')
+    info = await pg.evaluate("""() => {
+      const a = document.activeElement;
+      const side = document.getElementById('side');
+      return {id: a && a.id, tag: a && a.tagName, inside: !!(side && a && side.contains(a)), inert: !!(side && side.inert)};
+    }""")
+    if info.get('inside'):
+        fails.append(f"{name}: Tab from the gold tab focused a control inside #side: {info}")
+
+
 async def open_ficha(pg, sid=SID):
     await pg.goto(BASE + 'index.html?intro=0&lang=es#s=' + sid, wait_until='load', timeout=120000)
+    # Wait for the map/data first: after a long suite the hash route can lag behind TILEMODE.
     await pg.wait_for_function(
-        "(id) => typeof selected!=='undefined' && selected && document.querySelector('#detail') && !document.querySelector('#detail').hidden",
-        arg=sid, timeout=180000)
+        """() => !!(window.map && map.loaded && map.loaded() && typeof openStone==='function'
+           && typeof TILEMODE!=='undefined' && (TILEMODE || (typeof VISIBLE!=='undefined' && VISIBLE.length>0)))""",
+        timeout=180000)
+    opened = await pg.evaluate(
+        "(id) => !!(typeof selected!=='undefined' && selected===id && document.querySelector('#detail') && !document.querySelector('#detail').hidden)",
+        sid)
+    if not opened:
+        await pg.evaluate("(id) => openStone(id, true)", sid)
+    await pg.wait_for_function(
+        "(id) => typeof selected!=='undefined' && selected===id && document.querySelector('#detail') && !document.querySelector('#detail').hidden",
+        arg=sid, timeout=120000)
     await pg.wait_for_timeout(300)
 
 async def reopen(pg, sid=SID):
@@ -303,10 +462,18 @@ async def check_view(b, name, vp, mobile, fails):
         # X button closes the card and collapses the panel
         await pg.click('#back')
         await pg.wait_for_timeout(400)
+        await move_mouse_off_map(pg)
+        await pg.wait_for_timeout(100)
         st2 = await pg.evaluate(PROBE)
         assert_collapsed(name, st2, mobile, fails, 'after X', vw=vp['width'])
         if st2.get('hasFrame'):
             fails.append(f"{name}: gold frame still present after X: {st2}")
+        if tip_showing(st2):
+            fails.append(f"{name}: #stoneTip still visible after clicking X: {st2.get('tip')}")
+        if not mobile:
+            if not (st2.get('side') or {}).get('inert'):
+                fails.append(f"{name}: #side.inert is not true after X (collapsed): {st2.get('side')}")
+        await check_tab_order(pg, name, mobile, fails)
         if OUT:
             await pg.screenshot(path=os.path.join(OUT, f'after-{name}-closed.png'), full_page=False)
             if name in ('desktop-1280x800', 'phone-412x915'):
@@ -326,6 +493,8 @@ async def check_view(b, name, vp, mobile, fails):
         else:
             if stR.get('side', {}).get('collapsed') or not stR.get('panelOpen'):
                 fails.append(f"{name}: tab did not reopen the panel: {stR.get('side')} open={stR.get('panelOpen')}")
+            if (stR.get('side') or {}).get('inert'):
+                fails.append(f"{name}: #side.inert stayed true after reopening the panel")
             if stR.get('tab', {}).get('aria') != 'Cerrar panel' or stR.get('tab', {}).get('expanded') != 'true':
                 fails.append(f"{name}: tab aria after reopen {stR.get('tab')}")
             if map_open and stR.get('mapW') and abs(stR['mapW'] - map_open) > 80:
@@ -338,14 +507,18 @@ async def check_view(b, name, vp, mobile, fails):
         st3 = await pg.evaluate(PROBE)
         assert_collapsed(name, st3, mobile, fails, 'after Escape', vw=vp['width'])
 
-        # empty map click closes + collapses
+        # empty map click closes + collapses (real mouse, not map.fire)
         await reopen(pg)
-        pt = await pg.evaluate(FIRE_EMPTY)
-        await pg.wait_for_timeout(300)
+        pt = await real_empty_map_click(pg)
+        await pg.wait_for_timeout(400)
+        await move_mouse_off_map(pg)
+        await pg.wait_for_timeout(100)
         st4 = await pg.evaluate(PROBE)
         if not st4['detailHidden'] or st4['selected'] is not None:
             fails.append(f"{name}: empty map click did not close (pt={pt}): {st4}")
         assert_collapsed(name, st4, mobile, fails, 'after empty-map', vw=vp['width'])
+        if tip_showing(st4):
+            fails.append(f"{name}: #stoneTip still visible after empty-map mouse click: {st4.get('tip')}")
 
         # right-button / ctrl click must NOT close (rotation gestures)
         await reopen(pg)
@@ -360,11 +533,17 @@ async def check_view(b, name, vp, mobile, fails):
         if stRot['detailHidden'] or stRot['selected'] != SID:
             fails.append(f"{name}: right/ctrl click closed the ficha (would break rotation): {stRot}")
 
-        # re-click same stone toggles closed + collapses; other id stays open / switches
-        await pg.evaluate("(id) => clickStone(id)", SID)
-        await pg.wait_for_timeout(300)
+        # re-click same stone with a real mouse click; tip must hide
+        clicked = await real_click_selected_stone(pg)
+        if not clicked:
+            await pg.evaluate("(id) => clickStone(id)", SID)
+        await pg.wait_for_timeout(400)
+        await move_mouse_off_map(pg)
+        await pg.wait_for_timeout(100)
         st5 = await pg.evaluate(PROBE)
         assert_collapsed(name, st5, mobile, fails, 'after re-click', vw=vp['width'])
+        if tip_showing(st5):
+            fails.append(f"{name}: #stoneTip still visible after re-clicking the column: {st5.get('tip')} click={clicked}")
         await reopen(pg)
         other = await pg.evaluate("""(id) => {
           const s = byId.get(id); if (!s) return null;
@@ -422,7 +601,7 @@ async def main():
         for f in fails:
             print(' -', f)
         return 1
-    print('OK v40 panel: close X, panel collapse, Escape, empty-map, re-click, rotate clicks ignored, column lift +1 m, two-finger twist, Shift+wheel rotate, left-drag pans, in 1280x800 / 1920x1080 / 412x915')
+    print('OK v40 panel: close X, panel collapse, inert/Tab, Escape, empty-map, re-click, tip hide, rotate clicks ignored, planted shaft 0-17 m, lift +1 m, two-finger twist, Shift+wheel rotate, left-drag pans, in 1280x800 / 1920x1080 / 412x915')
     return 0
 
 if __name__ == '__main__':

@@ -198,11 +198,13 @@
     return {type:'FeatureCollection', features: feats};
   }
   // altura animada: cada columna sube con su propio retraso.
-  // v40: la columna elegida suma SEL_LIFT m (misma escala de la animación).
+  // v40: la columna elegida suma SEL_LIFT m a la altura, no a la base del fuste (sigue plantado en 0).
   const liftExpr = () => ['case', ['==', ['to-string', ['get','id']], (typeof selected !== 'undefined' && selected) ? String(selected) : ''], (typeof SEL_LIFT === 'number' ? SEL_LIFT : 1), 0];
-  const grow = (v, ring) => {
+  const grow = (v) => {
     const t = ['max', 0, ['min', 1, ['*', ['-', T, ['*', ['get','r'], 0.7]], 3.3]]];
-    return ['+', ['*', v, t], ['*', liftExpr(), t]];
+    const scaled = ['*', v, t];
+    if (!(v > 0)) return scaled;   // base 0 del fuste: no levantar (quedaría un hueco de 1 m)
+    return ['+', scaled, ['*', liftExpr(), t]];
   };
 
   function remove(){
@@ -233,7 +235,7 @@
       const id = i === 0 ? 'stones' : 'stones-' + i;          // la capa 'stones' recibe los clics
       map.addLayer({id, type:'fill-extrusion', source:sid, minzoom: isPlaca ? PLACA_MINZOOM : 14.6, paint:{
         'fill-extrusion-color': p.color === 'GOLD' ? GOLD : p.color,
-        'fill-extrusion-base': grow(p.base), 'fill-extrusion-height': grow(p.top, p.ring),
+        'fill-extrusion-base': grow(p.base), 'fill-extrusion-height': grow(p.top),
         'fill-extrusion-opacity': p.op, 'fill-extrusion-vertical-gradient': true}}, before);
       layerIds.push(id);
     });
@@ -250,7 +252,7 @@
   function setT(t){
     T = t;
     partsOf(current).forEach((p, i) => { const id = i === 0 ? 'stones' : 'stones-' + i;
-      if (map.getLayer(id)){ map.setPaintProperty(id, 'fill-extrusion-base', grow(p.base)); map.setPaintProperty(id, 'fill-extrusion-height', grow(p.top, p.ring)); } });
+      if (map.getLayer(id)){ map.setPaintProperty(id, 'fill-extrusion-base', grow(p.base)); map.setPaintProperty(id, 'fill-extrusion-height', grow(p.top)); } });
     if (map.getLayer('stones-grooves')){
       map.setPaintProperty('stones-grooves', 'fill-extrusion-base', grow(GROOVE_BASE));
       map.setPaintProperty('stones-grooves', 'fill-extrusion-height', grow(GROOVE_TOP));
@@ -358,7 +360,8 @@
     if (selected && map.getZoom() >= 14.6){
       const s = byId.get(selected); if (s){ tipPinned = true; showTip(s); return; }
     }
-    if (!tipHover) { tipPinned = false; hideTip(); }
+    tipPinned = false;
+    if (!tipHover) hideTip();
   }
   function setModel(n){
     if (!MODELS[n]) return; current = n;
@@ -474,8 +477,11 @@
       hideTip();
     });
     map.on('click', 'stones', e => {
+      // Si el clic general ya cerró la ficha (selected=null), no volver a fijar el nombre
+      // (a veces el clic pilla también una columna vecina).
+      if (!selected) return;
       const s = byId.get(e.features[0].properties.id);
-      if (s){ tipPinned = true; tipHover = false; showTip(s); }
+      if (s && s.id === selected){ tipPinned = true; tipHover = false; showTip(s); }
     });
     map.on('move', () => { if (tip && !tip.hidden && tipId){ const s = byId.get(tipId); if (s) showTip(s); } });
     map.on('zoomend', () => { if (tip && !tip.hidden && map.getZoom() < 14.6){ tipPinned = false; tipHover = false; hideTip(); } });
