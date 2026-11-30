@@ -106,6 +106,8 @@ if [ -x "$CHROME" ] && "$PYTHON" -c "import playwright" 2>/dev/null; then
   tail -3 /tmp/kl-v23ux.log
   "$PYTHON" tests/v40-panel-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-v40panel.log 2>&1 || { tail -20 /tmp/kl-v40panel.log; kill $SRV; exit 1; }
   tail -1 /tmp/kl-v40panel.log
+  "$PYTHON" tests/v41-giro-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-v41giro.log 2>&1 || { tail -20 /tmp/kl-v41giro.log; kill $SRV; exit 1; }
+  tail -1 /tmp/kl-v41giro.log
   # v38: carga rápida. Resumen al día (la carga completa vuelve a dar data/v38 idéntico), paridad de TODA la base tesela a tesela contra la
   # carga completa (?tiles=0, la de v37) y la interfaz en modo rápido (vista inicial, búsquedas, fichas, columnas, sin conexión).
   "$PYTHON" tests/v38-regen-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-v38regen.log 2>&1 || { tail -30 /tmp/kl-v38regen.log; kill $SRV; exit 1; }

@@ -1670,16 +1670,20 @@ function bindMapRotateGestures(){
     }, {passive:false});
   }
 
-  // Chrome y otros: el trackpad no manda un giro. Mayús + desliz horizontal (rueda deltaX, sin Ctrl) gira.
-  // El pellizco sigue siendo rueda+Ctrl (MapLibre). El arrastre con el botón izquierdo sigue desplazando.
+  // Chrome / Linux / Windows: el trackpad no manda un giro nativo. Un desliz horizontal de dos
+  // dedos (rueda con |deltaX| dominante, deltaMode píxel, sin Ctrl) gira el rumbo; no hace falta Mayús.
+  // Un desliz vertical sigue como hasta ahora (MapLibre). El pellizco sigue siendo rueda+Ctrl.
+  // Si el desliz horizontal desplazaba el mapa, ahora gira. La rueda vertical del ratón no se toca.
+  const YAW_PER_PX = 0.3;
   el.addEventListener('wheel', e => {
-    if (!e.shiftKey || e.ctrlKey || e.metaKey) return;
-    const dx = e.deltaX;
-    if (Math.abs(dx) < 0.5 || Math.abs(dx) < Math.abs(e.deltaY) * 0.5) return;
+    if (e.ctrlKey || e.metaKey) return;
+    if (e.deltaMode !== 0) return;
+    const dx = e.deltaX, dy = e.deltaY;
+    if (!(Math.abs(dx) > Math.abs(dy)) || Math.abs(dx) < 0.5) return;
     e.preventDefault();
-    const factor = e.deltaMode === 1 ? 4 : (e.deltaMode === 2 ? 20 : 0.18);
-    map.setBearing(map.getBearing() - dx * factor);
-  }, {passive:false});
+    e.stopImmediatePropagation();
+    map.setBearing(map.getBearing() - dx * YAW_PER_PX);
+  }, {passive:false, capture:true});
 }
 
 function isRotateClick(e){

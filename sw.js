@@ -7,10 +7,10 @@
    · Archivos de la app → con ?v=N en index.html y en SHELL; nueva versión = URL nueva, nunca mezcla de versiones.
    · Al activarse una versión nueva sobre una anterior, las pestañas abiertas se recargan una vez (también las de una versión
      antigua, que no saben escuchar 'controllerchange'). */
-const VERSION = 'kauffmann-v40-pages';
+const VERSION = 'kauffmann-v41-pages';
 const SHELL = ['./','index.html',
-  // index.html pide estos archivos con ?v=40: así una página nueva nunca se mezcla con archivos viejos de la caché.
-  'style.css?v=40','style3d.css?v=40','mapui.css?v=40','app3d.js?v=40','people.js?v=40','columns.js?v=40','imagery.js?v=40','source-links.js?v=40','dedupe.js?v=40','counter.js?v=40','mapui.js?v=40','plaquetext.js?v=40',
+  // index.html pide estos archivos con ?v=41: así una página nueva nunca se mezcla con archivos viejos de la caché.
+  'style.css?v=41','style3d.css?v=41','mapui.css?v=41','app3d.js?v=41','people.js?v=41','columns.js?v=41','imagery.js?v=41','source-links.js?v=41','dedupe.js?v=41','counter.js?v=41','mapui.js?v=41','plaquetext.js?v=41',
   'manifest.webmanifest',
   'kauffmann-list.jsonld','robots.txt','sitemap.xml','data/bio/manifest.json','data/v38/lite.json',
   'proyecto/','proyecto/index.html','proyecto/proyecto.css','proyecto/proyecto.js',
@@ -27,7 +27,7 @@ const SHELL = ['./','index.html',
   'fonts/NGS6v5_NC0k9P9H4TbFzsQ.woff2',
   'geo/de-states.json',
   'vendor/maplibre/maplibre-gl.js','vendor/maplibre/maplibre-gl.css',
-  '2d/','2d/index.html','2d/app.js?v=40','2d/style.css?v=40',
+  '2d/','2d/index.html','2d/app.js?v=41','2d/style.css?v=41',
   'vendor/leaflet/leaflet.js','vendor/leaflet/leaflet.css','vendor/leaflet.markercluster/leaflet.markercluster.js','vendor/leaflet.markercluster/MarkerCluster.css','vendor/leaflet.markercluster/MarkerCluster.Default.css',
   'icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())); });

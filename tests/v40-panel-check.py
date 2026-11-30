@@ -198,12 +198,30 @@ async def check_gestures(pg, name, mobile, fails):
     b2e = await pg.evaluate("() => map.getBearing()")
     g['shiftWheel'] = {'start': b2, 'end': b2e, 'd': b2e - b2}
 
-    b3, z3 = await pg.evaluate("() => [map.getBearing(), map.getZoom()]")
+    b3, z3, c3 = await pg.evaluate("() => [map.getBearing(), map.getZoom(), [map.getCenter().lng, map.getCenter().lat]]")
     await pg.evaluate("""([cx,cy]) => {
       map.getCanvasContainer().dispatchEvent(new WheelEvent('wheel', {bubbles:true, cancelable:true, deltaX:80, deltaY:0, deltaMode:0, shiftKey:false, ctrlKey:false, clientX:cx, clientY:cy}));
     }""", [cx, cy])
-    b3e, z3e = await pg.evaluate("() => [map.getBearing(), map.getZoom()]")
-    g['plainWheel'] = {'start': b3, 'end': b3e, 'd': b3e - b3, 'z0': z3, 'z1': z3e}
+    b3e, z3e, c3e = await pg.evaluate("() => [map.getBearing(), map.getZoom(), [map.getCenter().lng, map.getCenter().lat]]")
+    g['plainWheel'] = {'start': b3, 'end': b3e, 'd': b3e - b3, 'z0': z3, 'z1': z3e, 'c0': c3, 'c1': c3e}
+
+    bV, zV = await pg.evaluate("() => [map.getBearing(), map.getZoom()]")
+    await pg.evaluate("""([cx,cy]) => {
+      map.getCanvasContainer().dispatchEvent(new WheelEvent('wheel', {bubbles:true, cancelable:true, deltaX:0, deltaY:80, deltaMode:0, shiftKey:false, ctrlKey:false, clientX:cx, clientY:cy}));
+    }""", [cx, cy])
+    bVe, zVe = await pg.evaluate("() => [map.getBearing(), map.getZoom()]")
+    g['vertWheel'] = {'start': bV, 'end': bVe, 'd': bVe - bV, 'z0': zV, 'z1': zVe}
+
+    zC, bC = await pg.evaluate("() => [map.getZoom(), map.getBearing()]")
+    canvas = pg.locator('.maplibregl-canvas').first
+    cbox = await canvas.bounding_box()
+    await pg.mouse.move(cbox['x'] + cbox['width'] * 0.5, cbox['y'] + cbox['height'] * 0.5)
+    await pg.keyboard.down('Control')
+    await pg.mouse.wheel(0, -120)
+    await pg.keyboard.up('Control')
+    await pg.wait_for_timeout(200)
+    zCe, bCe = await pg.evaluate("() => [map.getZoom(), map.getBearing()]")
+    g['ctrlWheel'] = {'z0': zC, 'z1': zCe, 'dz': zCe - zC, 'b0': bC, 'b1': bCe}
 
     b4 = await pg.evaluate("() => map.getBearing()")
     safari = await pg.evaluate("""() => {
@@ -226,8 +244,16 @@ async def check_gestures(pg, name, mobile, fails):
         fails.append(f"{name}: pinch also twisted the bearing: {g['pinch']}")
     if abs(g['shiftWheel']['d']) < 5:
         fails.append(f"{name}: Shift+horizontal wheel did not rotate: {g['shiftWheel']}")
-    if abs(g['plainWheel']['d']) > 0.8:
-        fails.append(f"{name}: wheel without Shift rotated the map: {g['plainWheel']}")
+    if abs(g['plainWheel']['d']) < 5:
+        fails.append(f"{name}: unshifted horizontal trackpad wheel did not rotate: {g['plainWheel']}")
+    if abs(g['plainWheel']['c1'][0] - g['plainWheel']['c0'][0]) > 1e-5 or abs(g['plainWheel']['c1'][1] - g['plainWheel']['c0'][1]) > 1e-5:
+        fails.append(f"{name}: horizontal trackpad wheel panned the map (should only rotate): {g['plainWheel']}")
+    if abs(g['vertWheel']['d']) > 0.8:
+        fails.append(f"{name}: vertical wheel rotated the map: {g['vertWheel']}")
+    if abs(g['ctrlWheel']['z1'] - g['ctrlWheel']['z0']) < 0.05:
+        fails.append(f"{name}: ctrl+wheel did not zoom: {g['ctrlWheel']}")
+    if abs(g['ctrlWheel']['b1'] - g['ctrlWheel']['b0']) > 8:
+        fails.append(f"{name}: ctrl+wheel also rotated the bearing: {g['ctrlWheel']}")
     # Safari gesture handler is desktop-only (fine pointer). Headless Chrome is treated as desktop.
     if (not mobile) and abs(g['safari']['d']) < 10 and g['safari'].get('desktop'):
         fails.append(f"{name}: Safari gesturechange rotation was not applied: {g['safari']}")
@@ -601,7 +627,7 @@ async def main():
         for f in fails:
             print(' -', f)
         return 1
-    print('OK v40 panel: close X, panel collapse, inert/Tab, Escape, empty-map, re-click, tip hide, rotate clicks ignored, planted shaft 0-17 m, lift +1 m, two-finger twist, Shift+wheel rotate, left-drag pans, in 1280x800 / 1920x1080 / 412x915')
+    print('OK v40 panel: close X, panel collapse, inert/Tab, Escape, empty-map, re-click, tip hide, rotate clicks ignored, planted shaft 0-17 m, lift +1 m, two-finger twist, unshifted horizontal wheel rotate, vertical wheel does not rotate, ctrl+wheel zoom, left-drag pans, in 1280x800 / 1920x1080 / 412x915')
     return 0
 
 if __name__ == '__main__':
