@@ -90,6 +90,134 @@ FIRE_EMPTY = r"""() => {
   return null;
 }"""
 
+
+LIFT_JS = r"""() => {
+  if (window.KLCols && KLCols.finish) KLCols.finish();
+  const src = map.getSource('sel');
+  const data = (src && src.serialize && src.serialize().data) || (src && src._data) || {features:[]};
+  const hs = (data.features || []).map(f => f.properties && f.properties.h).filter(h => h != null);
+  const top = (window.KLCols && KLCols.topOf && selected) ? KLCols.topOf(selected) : null;
+  const lift = (typeof SEL_LIFT === 'number') ? SEL_LIFT : (window.KLCols && KLCols.SEL_LIFT);
+  const gold = map.getLayer('sel') ? map.getPaintProperty('sel', 'fill-extrusion-color') : null;
+  return {hs, top, lift, gold, sel: selected, zoom: map.getZoom()};
+}"""
+
+GESTURE_SETUP = r"""() => {
+  const canvas = map.getCanvas();
+  const r = canvas.getBoundingClientRect();
+  return {cx: r.left + r.width * 0.62, cy: r.top + r.height * 0.55, w: r.width, h: r.height};
+}"""
+
+FIRE_TOUCH = r"""([type, pts]) => {
+  const el = map.getCanvasContainer();
+  const canvas = map.getCanvas();
+  const touches = pts.map(([id,x,y]) => new Touch({identifier:id, target:canvas, clientX:x, clientY:y, pageX:x, pageY:y, screenX:x, screenY:y, force:1}));
+  el.dispatchEvent(new TouchEvent(type, {bubbles:true, cancelable:true, touches, targetTouches:touches, changedTouches:touches, view:window}));
+}"""
+
+async def check_lift(pg, name, fails):
+    await pg.evaluate("() => { if (window.KLCols && KLCols.finish) KLCols.finish(); }")
+    await pg.wait_for_timeout(200)
+    st = await pg.evaluate(LIFT_JS)
+    if st.get('lift') != 1:
+        fails.append(f"{name}: SEL_LIFT was {st.get('lift')}, expected 1")
+    hs = st.get('hs') or []
+    if not hs or abs(max(hs) - 17.5) > 0.05:
+        fails.append(f"{name}: selected frame height {hs} (expected 17.5)")
+    if st.get('top') is not None and abs(st['top'] - 17.42) > 0.2:
+        fails.append(f"{name}: selected plaque top {st.get('top')} (expected ~17.42)")
+    col = st.get('gold')
+    if col and 'fff3c4' in str(col).lower():
+        fails.append(f"{name}: selected column color is pale: {col}")
+
+
+async def check_gestures(pg, name, mobile, fails):
+    # settle the camera so synthetic events hit the map, not a flying animation
+    await pg.evaluate("""() => {
+      if (window.KLCols && KLCols.finish) KLCols.finish();
+      map.stop();
+    }""")
+    await pg.wait_for_timeout(200)
+    # left-drag pans, does not rotate (desktop mouse)
+    if not mobile:
+        b0, c0 = await pg.evaluate("() => [map.getBearing(), [map.getCenter().lng, map.getCenter().lat]]")
+        canvas = pg.locator('.maplibregl-canvas').first
+        box = await canvas.bounding_box()
+        x = box['x'] + box['width'] * 0.65
+        y = box['y'] + box['height'] * 0.60
+        await pg.mouse.move(x, y)
+        await pg.mouse.down()
+        await pg.mouse.move(x + 90, y, steps=8)
+        await pg.mouse.up()
+        await pg.wait_for_timeout(200)
+        b1, c1 = await pg.evaluate("() => [map.getBearing(), [map.getCenter().lng, map.getCenter().lat]]")
+        if abs(b1 - b0) > 0.8:
+            fails.append(f"{name}: left-drag changed bearing {b0} -> {b1} (should pan only)")
+        if abs(c1[0] - c0[0]) < 1e-7 and abs(c1[1] - c0[1]) < 1e-7:
+            fails.append(f"{name}: left-drag did not pan the map (center stayed {c0})")
+
+    pos = await pg.evaluate(GESTURE_SETUP)
+    cx, cy = pos['cx'], pos['cy']
+    g = {}
+
+    b0 = await pg.evaluate("() => map.getBearing()")
+    await pg.evaluate(FIRE_TOUCH, ['touchstart', [[1, cx-40, cy], [2, cx+40, cy]]])
+    await pg.evaluate(FIRE_TOUCH, ['touchmove', [[1, cx, cy-40], [2, cx, cy+40]]])
+    await pg.evaluate(FIRE_TOUCH, ['touchend', []])
+    await pg.wait_for_timeout(80)
+    b1 = await pg.evaluate("() => map.getBearing()")
+    g['twist'] = {'start': b0, 'end': b1, 'd': b1 - b0}
+
+    z0, bp0 = await pg.evaluate("() => [map.getZoom(), map.getBearing()]")
+    await pg.evaluate(FIRE_TOUCH, ['touchstart', [[3, cx-30, cy], [4, cx+30, cy]]])
+    await pg.evaluate(FIRE_TOUCH, ['touchmove', [[3, cx-90, cy], [4, cx+90, cy]]])
+    await pg.wait_for_timeout(400)
+    z1, bp1 = await pg.evaluate("() => [map.getZoom(), map.getBearing()]")
+    await pg.evaluate(FIRE_TOUCH, ['touchend', []])
+    g['pinch'] = {'z0': z0, 'z1': z1, 'b0': bp0, 'b1': bp1, 'canvas': [pos.get('w'), pos.get('h')]}
+
+    b2 = await pg.evaluate("() => map.getBearing()")
+    await pg.evaluate("""([cx,cy]) => {
+      map.getCanvasContainer().dispatchEvent(new WheelEvent('wheel', {bubbles:true, cancelable:true, deltaX:80, deltaY:0, deltaMode:0, shiftKey:true, ctrlKey:false, clientX:cx, clientY:cy}));
+    }""", [cx, cy])
+    b2e = await pg.evaluate("() => map.getBearing()")
+    g['shiftWheel'] = {'start': b2, 'end': b2e, 'd': b2e - b2}
+
+    b3, z3 = await pg.evaluate("() => [map.getBearing(), map.getZoom()]")
+    await pg.evaluate("""([cx,cy]) => {
+      map.getCanvasContainer().dispatchEvent(new WheelEvent('wheel', {bubbles:true, cancelable:true, deltaX:80, deltaY:0, deltaMode:0, shiftKey:false, ctrlKey:false, clientX:cx, clientY:cy}));
+    }""", [cx, cy])
+    b3e, z3e = await pg.evaluate("() => [map.getBearing(), map.getZoom()]")
+    g['plainWheel'] = {'start': b3, 'end': b3e, 'd': b3e - b3, 'z0': z3, 'z1': z3e}
+
+    b4 = await pg.evaluate("() => map.getBearing()")
+    safari = await pg.evaluate("""() => {
+      const el = map.getCanvasContainer();
+      const start = map.getBearing();
+      el.dispatchEvent(new Event('gesturestart', {bubbles:true, cancelable:true}));
+      const ev2 = new Event('gesturechange', {bubbles:true, cancelable:true});
+      ev2.rotation = 20; ev2.scale = 1;
+      el.dispatchEvent(ev2);
+      return {start, end: map.getBearing(), d: map.getBearing()-start,
+              desktop: !window.matchMedia || matchMedia('(hover: hover) and (pointer: fine)').matches};
+    }""")
+    g['safari'] = safari
+
+    if abs(g['twist']['d']) < 20:
+        fails.append(f"{name}: two-finger twist did not rotate enough: {g['twist']}")
+    if g['pinch']['z1'] <= g['pinch']['z0'] + 0.05:
+        fails.append(f"{name}: two-finger pinch did not zoom: {g['pinch']}")
+    if abs(g['pinch']['b1'] - g['pinch']['b0']) > 8:
+        fails.append(f"{name}: pinch also twisted the bearing: {g['pinch']}")
+    if abs(g['shiftWheel']['d']) < 5:
+        fails.append(f"{name}: Shift+horizontal wheel did not rotate: {g['shiftWheel']}")
+    if abs(g['plainWheel']['d']) > 0.8:
+        fails.append(f"{name}: wheel without Shift rotated the map: {g['plainWheel']}")
+    # Safari gesture handler is desktop-only (fine pointer). Headless Chrome is treated as desktop.
+    if (not mobile) and abs(g['safari']['d']) < 10 and g['safari'].get('desktop'):
+        fails.append(f"{name}: Safari gesturechange rotation was not applied: {g['safari']}")
+
+
 async def open_ficha(pg, sid=SID):
     await pg.goto(BASE + 'index.html?intro=0&lang=es#s=' + sid, wait_until='load', timeout=120000)
     await pg.wait_for_function(
@@ -157,6 +285,12 @@ async def check_view(b, name, vp, mobile, fails):
         if not (btn and btn.get('w') >= 44 and btn.get('h') >= 44 and btn.get('visible')):
             fails.append(f"{name}: close button smaller than 44x44 or hidden: {btn}")
         assert_open_panel(name, st, mobile, fails, 'after open', vw=vp['width'])
+        await check_lift(pg, name, fails)
+        await check_gestures(pg, name, mobile, fails)
+        # the drag/twist must not leave the ficha closed for the rest of the checks
+        await pg.evaluate("(id) => { if (!selected || document.querySelector('#detail').hidden) openStone(id, true); if (window.KLUI && KLUI.setPanel) KLUI.setPanel(true); }", SID)
+        await pg.wait_for_function("id => selected===id && document.querySelector('#detail') && !document.querySelector('#detail').hidden", arg=SID, timeout=60000)
+        st = await pg.evaluate(PROBE)
         if OUT:
             os.makedirs(OUT, exist_ok=True)
             await pg.screenshot(path=os.path.join(OUT, f'after-{name}-open.png'), full_page=False)
@@ -288,7 +422,7 @@ async def main():
         for f in fails:
             print(' -', f)
         return 1
-    print('OK v40 panel: close X, panel collapse (desktop tab / phone sheet), Escape, empty-map, re-click, rotate clicks ignored, in 1280x800 / 1920x1080 / 412x915')
+    print('OK v40 panel: close X, panel collapse, Escape, empty-map, re-click, rotate clicks ignored, column lift +1 m, two-finger twist, Shift+wheel rotate, left-drag pans, in 1280x800 / 1920x1080 / 412x915')
     return 0
 
 if __name__ == '__main__':

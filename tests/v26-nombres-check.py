@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """v35 (C1–C3): visibilidad de nombres en la placa.
   C1: al seleccionar, se queda la columna de oro con placa y texto; no hay fuste pálido #fff3c4 de 34/400 m;
-      el resalte es un marco de oro (~16,5 m) + resplandor; a z<14,6 un halo (que pulsa).
+      el resalte es un marco de oro (~17,5 m, columna +1 m) + resplandor; a z<14,6 un halo (que pulsa).
   C2: en teléfono 412×915, inclinación 42°, los nombres salen hacia z20,2 (cara ≈ 31 px).
   C3: en el mismo viewport, z21,6 a 42° (cámara ~0,7 m sobre la cara) el texto se ve; no solo surcos.
 Uso: python3 tests/v26-nombres-check.py BASE_URL   (V26_SHOTS=dir guarda capturas pequeñas JPEG)"""
@@ -115,14 +115,14 @@ async def main():
         ok(r['n'] == 4, f'Sonabend no encontrado ({r["n"]})')
         ok('n12825380212' in (r['st'].get('ids') or []), f'C1: Simon seleccionado sin texto: {r["st"]}')
         ok(r['st'].get('drawn', 0) >= 3, f'C1: solo {r["st"].get("drawn")} placas escritas')
-        ok(r['hs'] and max(r['hs']) <= 17 and min(r['hs']) >= 15, f'C1: altura del resalte {r["hs"]} (se esperaba ~16,5 m, no 34/400)')
+        ok(r['hs'] and max(r['hs']) <= 18.5 and min(r['hs']) >= 16, f'C1: altura del resalte {r["hs"]} (se esperaba ~17,5 m, no 34/400)')
         col = r['paint'] if isinstance(r['paint'], str) else (r['paint'][-1] if isinstance(r['paint'], list) else r['paint'])
         ok(col and 'fff3c4' not in str(col).lower() and 'fff3c4' not in str(r['paint']).lower(), f'C1: color pálido aún presente: {r["paint"]}')
         ok(r['hidden'] in (None, False) or r['hidden'] == [], f'C1: la placa sigue filtrada: {r["hidden"]}')
         await shot(pg, 'despues-sonabend-z208-sel-1280x800.jpg')
-        # z18 seleccionado: columna real, marco ≤17 m (no palo de 34 m)
+        # z18 seleccionado: columna real, marco ≤18,5 m (no palo de 34 m)
         r18 = await go(pg, SONABEND, 18, 50, 0, 'n12825380212')
-        ok((not r18['hs']) or max(r18['hs']) <= 17, f'C1 z18: fuste alto {r18["hs"]}')
+        ok((not r18['hs']) or max(r18['hs']) <= 18.5, f'C1 z18: fuste alto {r18["hs"]}')
         await shot(pg, 'despues-sonabend-z18-sel-1280x800.jpg')
         # zoom bajo: halo, sin fuste de 400 m
         r13 = await go(pg, SONABEND, 13, 0, 0, 'n12825380212', fly=False)
@@ -134,10 +134,10 @@ async def main():
         await shot(pg, 'despues-sonabend-z212-full-1280x800.jpg')
         # Masaccio + Palmero: seleccionado con texto, sin fuste alto
         rm = await go(pg, MASACCIO, 20.8, 0, 0, 'fi-324267_4')
-        ok('fi-324267_4' in (rm['st'].get('ids') or []) and (not rm['hs'] or max(rm['hs']) <= 17), f'Masaccio: {rm["st"]} h={rm["hs"]}')
+        ok('fi-324267_4' in (rm['st'].get('ids') or []) and (not rm['hs'] or max(rm['hs']) <= 18.5), f'Masaccio: {rm["st"]} h={rm["hs"]}')
         await shot(pg, 'despues-masaccio-z208-sel-1280x800.jpg')
         rp = await go(pg, [PALMERO], 20.8, 0, 0, PALMERO)
-        ok(PALMERO in (rp['st'].get('ids') or []) and (not rp['hs'] or max(rp['hs']) <= 17), f'Palmero: {rp["st"]} h={rp["hs"]}')
+        ok(PALMERO in (rp['st'].get('ids') or []) and (not rp['hs'] or max(rp['hs']) <= 18.5), f'Palmero: {rp["st"]} h={rp["hs"]}')
         await shot(pg, 'despues-palmero-z208-sel-1280x800.jpg')
         # C3 escritorio z21,6 cenital: cámara a la altura de las placas → nada
         cb = await go(pg, SONABEND, 21.6, 0, 0, None)
@@ -157,7 +157,7 @@ async def main():
         # C1 + C2: seleccionado a z20,8 p42 con nombre
         c1p = await go(pp, SONABEND, 20.8, 42, 0, 'n12825380212', lift=True)
         ok('n12825380212' in (c1p['st'].get('ids') or []), f'C1 teléfono: Simon sin texto {c1p["st"]}')
-        ok((not c1p['hs']) or max(c1p['hs']) <= 17, f'C1 teléfono: fuste alto {c1p["hs"]}')
+        ok((not c1p['hs']) or max(c1p['hs']) <= 18.5, f'C1 teléfono: fuste alto {c1p["hs"]}')
         await shot(pp, 'despues-sonabend-z208-sel-412x915.jpg')
         # C3: z21,6 p42 — texto visible (antes CAM_CLEAR 1 m lo apagaba a 0,68 m)
         c3 = await go(pp, SONABEND, 21.6, 42, 0, 'n12825380212', lift=True)
@@ -174,7 +174,7 @@ async def main():
         blocked += b3; errs += e3; reqs += r3
         rs = await go(pn, [SARA], 21.2, 0, 0, SARA)
         ok(SARA in (rs['st'].get('ids') or []), f'Sara noche seleccionada sin texto: {rs["st"]}')
-        ok((not rs['hs']) or max(rs['hs']) <= 17, f'Sara noche: fuste alto {rs["hs"]}')
+        ok((not rs['hs']) or max(rs['hs']) <= 18.5, f'Sara noche: fuste alto {rs["hs"]}')
         await shot(pn, 'despues-sara-noche-z212-sel-412x915.jpg')
         await ctxn.close()
 
@@ -235,7 +235,7 @@ async def main():
         await b.close()
     if fails:
         print('FAIL v26-nombres:'); [print('  -', f) for f in fails]; sys.exit(1)
-    print('OK v26-nombres: C1 seleccionado con texto y marco de oro ~16,5 m (0 fustes 34/400 m, color no #fff3c4) en Sonabend, Masaccio y Palmero; '
+    print('OK v26-nombres: C1 seleccionado con texto y marco de oro ~17,5 m (0 fustes 34/400 m, color no #fff3c4) en Sonabend, Masaccio y Palmero; '
           'halo a z13; C2 teléfono 412×915 p42 z20,2 modo nombre; C3 z21,6 p42 texto visible; Sara noche seleccionada con nombre; C5 HTML y script-fail: etiquetas sobre la cara y dentro del lienzo; '
           f'contador bloqueado ({len(blocked)})')
 

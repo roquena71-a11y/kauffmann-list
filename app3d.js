@@ -244,6 +244,7 @@ function projectPlaque(lng, lat, elev){
 // Individual columns: stones of the same house are laid out as a neat grid around the true point
 // (same size everywhere: 1.20 m wide, 16 m tall). The detail panel and directions still use the recorded coordinates.
 const COL_HALF = 0.60, COL_STEP = 1.85, COL_H = 16, COL_GAP_MIN = 1.55;
+const SEL_LIFT = 1;   // v40: la columna elegida sube 1 m (el marco anterior solo sobresalía 0,50 m sobre los 16 m)
 const DE_COLLATOR = typeof Intl !== 'undefined' ? new Intl.Collator('de') : null;
 const _foldAddr = t => (t||'').toLowerCase().replace(/ß/g,'ss').replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue');
 function addrKey(s){
@@ -720,7 +721,7 @@ function addOverlays(){
   refreshSel && setTimeout(refreshSel,0);
   map.addLayer({id:'sel-glow', type:'circle', source:'sel', filter:['==',['geometry-type'],'Point'],
     paint:{'circle-radius':['interpolate',['linear'],['zoom'],8,16,14.6,28,18,44], 'circle-color':'#ffd56b', 'circle-opacity':0.45, 'circle-blur':1, 'circle-pitch-alignment':'map'}});
-  // v35 C1: marco de oro alrededor de la columna real (hueco: la cara de la placa queda libre). Ya no hay fuste pálido de 34/400 m.
+  // v35 C1 / v40: marco de oro alrededor de la columna (hueco: la cara queda libre). Altura 16,50+SEL_LIFT m. Sin fuste pálido de 34/400 m.
   map.addLayer({id:'sel', type:'fill-extrusion', source:'sel', filter:['==',['geometry-type'],'Polygon'],
     paint:{'fill-extrusion-color':'#f0c44a', 'fill-extrusion-height':['get','h'], 'fill-extrusion-base':0, 'fill-extrusion-opacity':0.92, 'fill-extrusion-vertical-gradient':true}});
   // columnas individuales (modelos en columns.js); si no carga, la columna simple de antes
@@ -745,7 +746,7 @@ function selFC(){
     // marco fino de oro por fuera del rim (0,51 m): la placa y el texto se siguen viendo
     const outer = square(s._dlo, s._dla, 0.62, s._ang)[0];
     const inner = square(s._dlo, s._dla, 0.535, s._ang)[0].slice().reverse();
-    feats.push({type:'Feature', properties:{kind:'frame', h:16.50}, geometry:{type:'Polygon', coordinates:[outer, inner]}});
+    feats.push({type:'Feature', properties:{kind:'frame', h:16.50 + SEL_LIFT}, geometry:{type:'Polygon', coordinates:[outer, inner]}});
   }
   return {type:'FeatureCollection', features:feats};
 }
@@ -770,7 +771,11 @@ function tickSelPulse(){
 function refreshSel(){
   const src = map.getSource('sel'); if (src) src.setData(selFC());
   if (window.KLCols) KLCols.filterSel();
-  else if (map.getLayer('stones')) map.setFilter('stones', null);
+  else if (map.getLayer('stones')){
+    map.setFilter('stones', null);
+    map.setPaintProperty('stones', 'fill-extrusion-height',
+      ['+', COL_H, ['case', ['==', ['to-string', ['get','id']], selected ? String(selected) : ''], SEL_LIFT, 0]]);
+  }
   if (selected && map && map.getZoom() < 14.6){ if (!selPulseId) tickSelPulse(); }
   else stopSelPulse();
 }
@@ -913,6 +918,7 @@ function initMap(){
   map.on('mouseenter','stones',()=>map.getCanvas().style.cursor='pointer');
   map.on('mouseleave','stones',()=>map.getCanvas().style.cursor='');
   map.on('zoomend', refreshSel);
+  bindMapRotateGestures();
 }
 
 let searchIndexed = false, citiesBuilt = false;
@@ -1612,6 +1618,70 @@ function openStone(id, fromMap){
   paintPhotoCredit(s);
   if (window.KLUI && typeof KLUI.setPanel === 'function') KLUI.setPanel(true);
 }
+
+function bindMapRotateGestures(){
+  if (!map) return;
+  // Pellizco: lo sigue haciendo MapLibre. El giro con dos dedos lo hacemos aquí
+  // (MapLibre ya lo trae, pero lo apagamos para no girar dos veces).
+  if (map.touchZoomRotate){
+    map.touchZoomRotate.enable();
+    if (typeof map.touchZoomRotate.disableRotation === 'function') map.touchZoomRotate.disableRotation();
+    // El pellizco y el giro los hacemos nosotros (un solo gesto de dos dedos). Si MapLibre también
+    // aplicara el zoom, en un teléfono se duplicaría; por eso se apaga solo el zoom táctil suyo.
+    if (map.touchZoomRotate._touchZoom && typeof map.touchZoomRotate._touchZoom.disable === 'function') map.touchZoomRotate._touchZoom.disable();
+  }
+  const el = map.getCanvasContainer();
+  const ang = (a, b) => Math.atan2(b.y - a.y, b.x - a.x);
+  const dist = (a, b) => Math.hypot(b.x - a.x, b.y - a.y);
+  const pts = e => Array.from(e.touches || []).map(t => ({id:t.identifier, x:t.clientX, y:t.clientY}));
+  let twist = null;
+  el.addEventListener('touchstart', e => {
+    const ts = pts(e);
+    if (ts.length === 2) twist = {a:ts[0], b:ts[1], bearing:map.getBearing(), ang:ang(ts[0], ts[1]), zoom:map.getZoom(), dist:dist(ts[0], ts[1]) || 1};
+    else twist = null;
+  }, {passive:true});
+  el.addEventListener('touchmove', e => {
+    if (!twist || (e.touches && e.touches.length !== 2)) return;
+    const ts = pts(e);
+    const a = ts.find(t => t.id === twist.a.id) || ts[0];
+    const b = ts.find(t => t.id === twist.b.id) || ts[1];
+    const d = dist(a, b);
+    const next = {bearing: twist.bearing + (ang(a, b) - twist.ang) * 180 / Math.PI};
+    if (d > 0 && twist.dist > 0) next.zoom = twist.zoom + Math.log2(d / twist.dist);
+    map.jumpTo(next);
+  }, {passive:true});
+  el.addEventListener('touchend', e => { if (!e.touches || e.touches.length !== 2) twist = null; }, {passive:true});
+  el.addEventListener('touchcancel', () => { twist = null; }, {passive:true});
+
+  // Safari / macOS: el trackpad manda gesturestart/gesturechange (rotación y escala).
+  // En iOS esas mismas señas llegan junto al toque; no las usamos ahí para no girar dos veces.
+  const desktop = !window.matchMedia || matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (desktop){
+    let gBear = 0, gZoom = 0;
+    el.addEventListener('gesturestart', e => {
+      e.preventDefault();
+      gBear = map.getBearing(); gZoom = map.getZoom();
+    }, {passive:false});
+    el.addEventListener('gesturechange', e => {
+      e.preventDefault();
+      const next = {bearing: gBear + (typeof e.rotation === 'number' ? e.rotation : 0)};
+      if (typeof e.scale === 'number' && e.scale > 0) next.zoom = gZoom + Math.log2(e.scale);
+      map.jumpTo(next);
+    }, {passive:false});
+  }
+
+  // Chrome y otros: el trackpad no manda un giro. Mayús + desliz horizontal (rueda deltaX, sin Ctrl) gira.
+  // El pellizco sigue siendo rueda+Ctrl (MapLibre). El arrastre con el botón izquierdo sigue desplazando.
+  el.addEventListener('wheel', e => {
+    if (!e.shiftKey || e.ctrlKey || e.metaKey) return;
+    const dx = e.deltaX;
+    if (Math.abs(dx) < 0.5 || Math.abs(dx) < Math.abs(e.deltaY) * 0.5) return;
+    e.preventDefault();
+    const factor = e.deltaMode === 1 ? 4 : (e.deltaMode === 2 ? 20 : 0.18);
+    map.setBearing(map.getBearing() - dx * factor);
+  }, {passive:false});
+}
+
 function isRotateClick(e){
   const o = e && e.originalEvent;
   if (!o) return false;

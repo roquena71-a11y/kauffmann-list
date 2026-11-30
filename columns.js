@@ -197,8 +197,13 @@
     }
     return {type:'FeatureCollection', features: feats};
   }
-  // altura animada: cada columna sube con su propio retraso
-  const grow = (v, ring) => ['*', v, ['max', 0, ['min', 1, ['*', ['-', T, ['*', ['get','r'], 0.7]], ring ? 3.3 : 3.3]]]];
+  // altura animada: cada columna sube con su propio retraso.
+  // v40: la columna elegida suma SEL_LIFT m (misma escala de la animación).
+  const liftExpr = () => ['case', ['==', ['to-string', ['get','id']], (typeof selected !== 'undefined' && selected) ? String(selected) : ''], (typeof SEL_LIFT === 'number' ? SEL_LIFT : 1), 0];
+  const grow = (v, ring) => {
+    const t = ['max', 0, ['min', 1, ['*', ['-', T, ['*', ['get','r'], 0.7]], 3.3]]];
+    return ['+', ['*', v, t], ['*', liftExpr(), t]];
+  };
 
   function remove(){
     for (const id of layerIds) if (map.getLayer(id)) map.removeLayer(id);
@@ -341,12 +346,15 @@
     ensureIndex(rows);
     const i = indexById.get(id); if (i === undefined) return null;
     const r = ((i * 2654435761) >>> 0) % 1000 / 1000;
-    return PLACA_PARTS[1].top * Math.max(0, Math.min(1, (T - r * 0.7) * 3.3));
+    const grown = PLACA_PARTS[1].top * Math.max(0, Math.min(1, (T - r * 0.7) * 3.3));
+    const lift = (typeof selected !== 'undefined' && selected === id && typeof SEL_LIFT === 'number') ? SEL_LIFT : 0;
+    return grown + lift * Math.max(0, Math.min(1, (T - r * 0.7) * 3.3));
   }
   function filterSel(){
     if (pendingAdd && selected && map && map.getZoom() >= 12.5) add(undefined, true);
     // v35 C1: la columna seleccionada se queda (placa, surcos y texto); el resalte es el marco de oro, no un fuste pálido
     for (const id of layerIds) if (map.getLayer(id)) map.setFilter(id, id === 'stones-grooves' ? grooveFilter(null) : null);
+    if (map) setT(T);   // v40: aplicar o quitar el levantamiento de la columna elegida
     if (selected && map.getZoom() >= 14.6){
       const s = byId.get(selected); if (s){ tipPinned = true; showTip(s); return; }
     }
@@ -442,7 +450,7 @@
     const el = tipEl();
     const name = ((s._n||s.n) && String(s._n||s.n).trim()) || '—';
     if (tipId !== s.id){ el.textContent = name; tipId = s.id; }
-    const p = topPx(s._dlo, s._dla, COL_H);
+    const hTip = topOf(s.id); const p = topPx(s._dlo, s._dla, hTip == null ? COL_H : hTip);
     const W = map.getContainer().clientWidth, Hmap = map.getContainer().clientHeight;
     el.hidden = false;
     const tw = el.offsetWidth || 160, th = el.offsetHeight || 28;
@@ -474,7 +482,7 @@
   }
 
   window.KLCols = { add, filterSel, relayout, setModel, rise, finish(){ animating=false; setT(1); }, hideTip(){ tipPinned=false; tipHover=false; if (tip){ tip.hidden=true; tipId=null; } }, MODELS, relabel, PLACA_MINZOOM, GROOVE_MINZOOM, BRASS_RIM, BRASS_FACE, BRASS_GROOVE,
-    topOf, setTextIds, state(){ return {T, animating, model: current, faceHalf: FACE_HALF, faceTop: PLACA_PARTS[1].top, grooveTop: GROOVE_TOP, plaqueLayers: layerIds.includes('stones-2'), textIds: textIds.slice()}; } };
+    topOf, setTextIds, SEL_LIFT: (typeof SEL_LIFT === 'number' ? SEL_LIFT : 1), state(){ return {T, animating, model: current, faceHalf: FACE_HALF, faceTop: PLACA_PARTS[1].top, grooveTop: GROOVE_TOP, plaqueLayers: layerIds.includes('stones-2'), textIds: textIds.slice(), selLift: (typeof SEL_LIFT === 'number' ? SEL_LIFT : 1)}; } };
   const boot = () => { if (!window.map || !map.on) return setTimeout(boot, 200);
     map.on('zoom', ensureCols); map.on('moveend', ensureCols);
     map.on('zoomend', watchZoom); rotateButtons(); picker(); bindTip(); };
