@@ -83,12 +83,21 @@
     handle.setAttribute('aria-label', lab); handle.title = lab;
     if (!(opts && opts.quiet) && window.map) setTimeout(() => map.resize(), 0);
   }
+  function focusAfterClose(){
+    const id = lastStone;
+    setTimeout(() => {
+      const b = id && document.querySelector(`#results button[data-id="${CSS.escape(id)}"]`);
+      const target = (b && b.offsetParent ? b : $('#q'));
+      if (target) target.focus();
+    }, 0);
+  }
   window.KLUI = {
     // Desplazamiento del vuelo a una placa: en el teléfono, la placa queda en la parte visible del mapa (sobre la hoja).
     offset(){ if (!isMobile()) return [0, 60];
       if (isLand()) return [Math.round(side.getBoundingClientRect().width / 2), Math.round(topH() / 2)]; const sh = Math.max(heightFor('half'), side.getBoundingClientRect().height); return [0, Math.round((topH() - sh) / 2 + 30)]; },
     home(){ return homeCamera(); },
-    setSheet, get sheet(){ return sheet; }
+    setSheet, get sheet(){ return sheet; },
+    focusAfterClose
   };
 
   /* ---------- hoja inferior (teléfono) ---------- */
@@ -101,7 +110,7 @@
   handle.addEventListener('keydown', e => {
     if (e.key === 'ArrowUp'){ e.preventDefault(); setSheet(sheet === 'collapsed' ? 'peek' : sheet === 'peek' ? 'half' : 'full'); }
     else if (e.key === 'ArrowDown'){ e.preventDefault(); setSheet(sheet === 'full' ? 'half' : sheet === 'half' ? 'peek' : 'collapsed'); }
-    else if (e.key === 'Escape' && sheet !== 'collapsed'){ e.preventDefault(); setSheet('collapsed'); }
+    else if (e.key === 'Escape' && sheet !== 'collapsed'){ if ($('#detail') && !$('#detail').hidden) return; e.preventDefault(); setSheet('collapsed'); }
   });
   // Arrastrar la hoja (asa o cabecera de búsqueda, sin contar el campo de texto). También se puede con el botón (WCAG 2.5.7).
   let drag = null, dragMoved = false;
@@ -366,7 +375,7 @@
       let z = 0; try { z = await src.getClusterExpansionZoom(f.properties.cluster_id); } catch (_) { z = map.getZoom() + 2; }
       map.easeTo({center: f.geometry.coordinates, zoom: Math.min(Math.max(z + 0.3, map.getZoom() + 1.2), 16.2), duration: reduceMotion ? 0 : 900, essential: true});
     }
-    map.on('click', 'kl-one', e => { const f = e.features && e.features[0]; if (!f) return; if (f.properties.id == null) { openAt(f.geometry.coordinates[0], f.geometry.coordinates[1]); return; } openStone(f.properties.id); });
+    map.on('click', 'kl-one', e => { const f = e.features && e.features[0]; if (!f) return; if (f.properties.id == null) { openAt(f.geometry.coordinates[0], f.geometry.coordinates[1]); return; } (typeof clickStone === 'function' ? clickStone : openStone)(f.properties.id); });
     // Tolerancia de toque: una placa suelta o un grupo a menos de 14 px del dedo también se abre (zona ≥ 28 px; WCAG 2.5.8).
     map.on('click', e => {
       const L = ['kl-one', 'kl-clu'].filter(id => map.getLayer(id)); if (!L.length) return;
@@ -375,19 +384,31 @@
       if (!fs.length) return;
       const d = f => { const p = map.project(f.geometry.coordinates); return Math.hypot(p.x - e.point.x, p.y - e.point.y); };
       const f = fs.sort((a, b) => d(a) - d(b))[0];
-      if (f.properties.cluster_id != null) expand(f); else if (f.properties.id == null) openAt(f.geometry.coordinates[0], f.geometry.coordinates[1]); else openStone(f.properties.id);
+      if (f.properties.cluster_id != null) expand(f); else if (f.properties.id == null) openAt(f.geometry.coordinates[0], f.geometry.coordinates[1]); else (typeof clickStone === 'function' ? clickStone : openStone)(f.properties.id);
     });
     for (const id of ['kl-clu', 'kl-one']){
       map.on('mouseenter', id, () => { map.getCanvas().style.cursor = 'pointer'; });
       map.on('mouseleave', id, () => { map.getCanvas().style.cursor = ''; });
     }
-    // Tocar el mapa vacío en el teléfono baja la hoja y cierra los menús.
-    const quiet = new Set(['glow', 'house-lights', 'stone-dots', 'sel-glow', 'bldg3d']);
+    // Clic en el mapa vacío: cierra la ficha (escritorio y teléfono). En el teléfono, si no hay ficha, baja la hoja.
+    // Se ignora el botón derecho y Ctrl/Meta+clic para no cerrar al girar el mapa.
+    const quiet = new Set(['glow', 'house-lights', 'sel-glow', 'bldg3d']);
     map.on('click', e => {
-      if (!isMobile()) return;
+      if (typeof isRotateClick === 'function' && isRotateClick(e)) return;
+      const r = 14;
       let hit = [];
-      try { hit = map.queryRenderedFeatures(e.point).filter(f => f.layer && !quiet.has(f.layer.id) && f.layer.source !== 'openmaptiles' && f.layer.source !== 'eox'); } catch (_) {}
-      if (!hit.length && (sheet === 'half' || sheet === 'full') && $('#detail').hidden) setSheet('peek');
+      try {
+        const box = [[e.point.x - r, e.point.y - r], [e.point.x + r, e.point.y + r]];
+        hit = map.queryRenderedFeatures(box).filter(f => f.layer && !quiet.has(f.layer.id) && f.layer.source !== 'openmaptiles' && f.layer.source !== 'eox');
+      } catch (_) {}
+      if (hit.length) return;
+      if ($('#detail') && !$('#detail').hidden){
+        closeDetail(true);
+        if (isMobile() && (sheet === 'half' || sheet === 'full')) setSheet('peek');
+        return;
+      }
+      if (!isMobile()) return;
+      if ((sheet === 'half' || sheet === 'full') && $('#detail').hidden) setSheet('peek');
     });
     map.on('dragstart', () => { if (isMobile() && sheet === 'full') setSheet('half'); });
   })();
@@ -408,6 +429,15 @@
   }
   document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setTimeout(relabel, 0)));
   if (window.map) map.once('idle', relabel);
+
+  /* ---------- Escape: cierra la ficha (después de un diálogo o menú abierto) ---------- */
+  document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape' || e.defaultPrevented) return;
+    if (document.querySelector('dialog[open]')) return;
+    if (top.classList.contains('menu-open')){ e.preventDefault(); setMenu(false, true); return; }
+    if (layers.classList.contains('open') && isMobile()){ e.preventDefault(); setLayers(false, true); return; }
+    if ($('#detail') && !$('#detail').hidden){ e.preventDefault(); closeDetail(true); }
+  });
 
   /* ---------- foco: volver de la ficha y cerrar diálogos (WCAG 2.4.3) ---------- */
   let lastStone = null;

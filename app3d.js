@@ -896,7 +896,15 @@ function initMap(){
     tryAddOverlays();
     if (!intro && base === 'hoy' && window.KLImagery) KLImagery.setHoy(true);
   });
-  map.on('click','stones', e => { const f=e.features && e.features[0]; if (f) openStone(f.properties.id, true); });
+  // Clic en la columna, la placa o el nombre (capas stones*): abrir; si ya está abierta, cerrar.
+  // Se ignora el botón derecho y Ctrl/Meta+clic para no interferir con el giro del mapa (arrastre derecho o Ctrl+arrastre).
+  map.on('click', e => {
+    if (isRotateClick(e)) return;
+    const layers = stoneClickLayers(); if (!layers.length) return;
+    const fs = map.queryRenderedFeatures(e.point, {layers});
+    const id = fs[0] && fs[0].properties && fs[0].properties.id;
+    if (id != null) clickStone(id);
+  });
   for (const L of LEVELS){
     map.on('click', L.id, e => { const p=e.features[0].properties; map.flyTo({center:[p.lo,p.la], zoom:Math.min(L.max+0.6,17.2), pitch:Math.max(map.getPitch(),55), duration:2200, essential:true}); });
     map.on('mouseenter', L.id, ()=>map.getCanvas().style.cursor='pointer');
@@ -1577,7 +1585,7 @@ function openStone(id, fromMap){
   }
   const photo = photoHtml(s);
   const d = $('#detail');
-  d.innerHTML = `<button class="back" id="back">${T('back')}</button>
+  d.innerHTML = `${detailCloseHtml()}
     <h2>${esc(s._n||s.n||'—')}</h2><p class="place">${esc([plainTxt(s.a), s.a&&s.a.includes(cityOf(s))?'':cityOf(s), countryLabel(s)].filter(Boolean).join(', '))}</p>
     ${discHtml(s)}
     <p class="dates" id="inscDates" hidden></p>
@@ -1603,10 +1611,43 @@ function openStone(id, fromMap){
   loadStory(s);
   paintPhotoCredit(s);
 }
+function isRotateClick(e){
+  const o = e && e.originalEvent;
+  if (!o) return false;
+  if (typeof o.button === 'number' && o.button !== 0) return true;   // botón derecho/medio: giro o menú, no abrir/cerrar
+  if (o.ctrlKey || o.metaKey) return true;                         // Ctrl+arrastre gira el mapa en el escritorio
+  return false;
+}
+function stoneClickLayers(){
+  const ids = ['stones', 'stone-dots', 'stones-grooves'];
+  for (let i = 1; i <= 8; i++) ids.push('stones-' + i);
+  return ids.filter(id => map.getLayer(id));
+}
+function canonicalStoneId(id){
+  let s = byId.get(id); if (!s) return id;
+  if (s._aliasOf) s = byId.get(s._aliasOf) || s;
+  return s.id;
+}
+function clickStone(id){
+  if (id == null) return;
+  if (selected && canonicalStoneId(id) === selected && $('#detail') && !$('#detail').hidden){
+    closeDetail(true);
+    return;
+  }
+  openStone(id, true);
+}
+function detailCloseHtml(){
+  const lab = esc(T('close'));
+  return `<div class="detail-head"><button type="button" class="detail-close" id="back" aria-label="${lab}" title="${lab}"><span aria-hidden="true">×</span></button></div>`;
+}
 function closeDetail(restore){
+  const wasOpen = $('#detail') && !$('#detail').hidden;
   $('#detail').hidden = true; $('#results').hidden = false;
   selected = null; if (map) refreshSel();
+  if (window.KLCols && typeof KLCols.hideTip === 'function') KLCols.hideTip();
+  else { const tip = $('#stoneTip'); if (tip) tip.hidden = true; }
   if (restore) history.replaceState(null,'',location.pathname+location.search);
+  if (wasOpen && window.KLUI && typeof KLUI.focusAfterClose === 'function') KLUI.focusAfterClose();
 }
 function route(){
   const m = /#s=([^&]+)/.exec(location.hash);

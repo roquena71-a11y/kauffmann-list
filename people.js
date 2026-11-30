@@ -151,7 +151,7 @@
     const note = linked.length
       ? `${esc(T('wdStone'))} ${linked.map(s => `<a href="#" data-stone="${esc(s.id)}">${esc([s.a, s.a && s.a.includes(cityOf(s)) ? "" : cityOf(s)].filter(Boolean).join(", ") || s.n)}</a>`).join(', ')}`
       : esc(T('wdNote'));
-    d.innerHTML = `<button class="back" id="back">${T('back')}</button>
+    d.innerHTML = `${detailCloseHtml()}
       <h2>${esc(p.name||'—')}</h2>
       <p class="note">${note}</p>
       <dl class="facts">${facts}</dl>
@@ -256,7 +256,7 @@
     } else {
       if (document.body.classList.contains('vigil-on')) stopVigil();
       selected = null; refreshSel();
-      d.innerHTML = `<button class="back" id="back">${T('back')}</button>
+      d.innerHTML = `${detailCloseHtml()}
         <h2>${esc(props.label)}</h2>
         <p class="place">${esc(T('deathTitle')(fmtNum(props.n)))}</p>
         <p class="note">${esc(T('deathNote'))}</p>
@@ -294,7 +294,7 @@
       if (!fs.length) return;
       if (document.body.classList.contains('vigil-on')) stopVigil();
       const d = $('#detail');
-      d.innerHTML = `<button class="back" id="back">${T('back')}</button><h2>${esc(T('deathBtn'))}</h2>
+      d.innerHTML = `${detailCloseHtml()}<h2>${esc(T('deathBtn'))}</h2>
         <p class="note">${esc(T('deathNote'))}</p>
         <ul class="results">${fs.map((p, i) => `<li><button data-place="${i}"><div class="nm">${esc(p.label)}</div>
           <div class="meta">${fmtNum(p.n)}</div></button></li>`).join('')}</ul>`;
