@@ -1610,6 +1610,7 @@ function openStone(id, fromMap){
   renderSourceSearch(s, null);
   loadStory(s);
   paintPhotoCredit(s);
+  if (window.KLUI && typeof KLUI.setPanel === 'function') KLUI.setPanel(true);
 }
 function isRotateClick(e){
   const o = e && e.originalEvent;
@@ -1647,6 +1648,7 @@ function closeDetail(restore){
   if (window.KLCols && typeof KLCols.hideTip === 'function') KLCols.hideTip();
   else { const tip = $('#stoneTip'); if (tip) tip.hidden = true; }
   if (restore) history.replaceState(null,'',location.pathname+location.search);
+  if (wasOpen && window.KLUI && typeof KLUI.setPanel === 'function') KLUI.setPanel(false);
   if (wasOpen && window.KLUI && typeof KLUI.focusAfterClose === 'function') KLUI.focusAfterClose();
 }
 function route(){

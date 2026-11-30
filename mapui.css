@@ -79,6 +79,7 @@ body.dark .countries .n{color:#e0bc62}
     border:0;border-top:1px solid #3a4e6b;border-radius:14px 14px 0 0;box-shadow:0 -8px 24px rgba(0,0,0,.45);overflow:hidden;
     transition:height .22s ease;padding-bottom:env(safe-area-inset-bottom)}
   html.js .side.dragging{transition:none}
+  html.js .panel-tab{display:none!important}
   html.js .sheet-handle{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;width:100%;height:28px;flex:none;border:0;background:transparent;color:#d6d0c4;cursor:grab;padding:0;touch-action:none}
   html.js .sheet-handle .sheet-bar{width:44px;height:5px;border-radius:3px;background:#8d99ab}
   html.js .sheet-handle .sheet-lbl{display:none;font:600 .8rem/1 var(--sans, Heebo, sans-serif);letter-spacing:.02em;color:#f0d48a}

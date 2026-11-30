@@ -13,6 +13,7 @@
              'AttributionControl.ToggleAttribution':'Mostrar u ocultar créditos del mapa','Map.Title':'Mapa'},
          menu:'Menú', layers:'Capas del mapa', countries:'Países', countriesT:'Placas por país', countriesMore:'Más países ({n})', countriesLess:'Menos países',
          sheetOpen:'Mostrar la lista', sheetClose:'Ocultar la lista', sheetFull:'Ampliar la lista',
+         panelOpen:'Abrir panel', panelClose:'Cerrar panel',
          cluTip:n=>`${n} placas aquí. Toque para acercar.`},
     de: {mapLabel:'3D-Karte', basemapsLabel:'Grundkarte', searchPhShort:'Vorname, Nachname oder Straße…',
          ml:{'NavigationControl.ZoomIn':'Vergrößern','NavigationControl.ZoomOut':'Verkleinern','NavigationControl.ResetBearing':'Ziehen zum Drehen der Karte; klicken, um nach Norden auszurichten',
@@ -20,6 +21,7 @@
              'AttributionControl.ToggleAttribution':'Kartennachweise ein- oder ausblenden','Map.Title':'Karte'},
          menu:'Menü', layers:'Kartenebenen', countries:'Länder', countriesT:'Steine nach Land', countriesMore:'Weitere Länder ({n})', countriesLess:'Weniger Länder',
          sheetOpen:'Liste zeigen', sheetClose:'Liste ausblenden', sheetFull:'Liste vergrößern',
+         panelOpen:'Seitenleiste öffnen', panelClose:'Seitenleiste schließen',
          cluTip:n=>`${n} Steine hier. Tippen zum Hineinzoomen.`},
     en: {mapLabel:'3D map', basemapsLabel:'Base map', searchPhShort:'First name, surname or street…',
          ml:{'NavigationControl.ZoomIn':'Zoom in','NavigationControl.ZoomOut':'Zoom out','NavigationControl.ResetBearing':'Drag to rotate the map; click to reset north',
@@ -27,6 +29,7 @@
              'AttributionControl.ToggleAttribution':'Show or hide map credits','Map.Title':'Map'},
          menu:'Menu', layers:'Map layers', countries:'Countries', countriesT:'Stones by country', countriesMore:'More countries ({n})', countriesLess:'Fewer countries',
          sheetOpen:'Show the list', sheetClose:'Hide the list', sheetFull:'Expand the list',
+         panelOpen:'Open panel', panelClose:'Close panel',
          cluTip:n=>`${n} stones here. Tap to zoom in.`}
   };
   for (const k of Object.keys(TXT)) if (I18N[k]) Object.assign(I18N[k], TXT[k]);
@@ -83,9 +86,48 @@
     handle.setAttribute('aria-label', lab); handle.title = lab;
     if (!(opts && opts.quiet) && window.map) setTimeout(() => map.resize(), 0);
   }
+  const tab = $('#panelTab');
+  let panelOpen = true;
+  function isDesktopPanel(){ return !isMobile(); }
+  function reduceMotion(){ return !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches); }
+  function relabelTab(){
+    if (!tab) return;
+    const open = isDesktopPanel() ? panelOpen : (sheet !== 'collapsed');
+    const lab = T(open ? 'panelClose' : 'panelOpen');
+    tab.setAttribute('aria-label', lab);
+    tab.title = lab;
+    tab.setAttribute('aria-expanded', open ? 'true' : 'false');
+    tab.hidden = !isDesktopPanel();
+  }
+  function scheduleResize(){
+    const run = () => { if (window.map) map.resize(); };
+    if (reduceMotion()){ run(); return; }
+    run();
+    let n = 0;
+    const id = setInterval(() => { run(); if (++n >= 8) clearInterval(id); }, 40);
+    setTimeout(run, 320);
+  }
+  function setPanel(open, opts){
+    if (!isDesktopPanel()){
+      if (!open) setSheet('collapsed', opts);
+      else if (sheet === 'collapsed') setSheet(!$('#detail').hidden || ($('#q').value && $('#results').children.length) ? 'half' : 'peek', opts);
+      relabelTab();
+      return;
+    }
+    panelOpen = !!open;
+    root.classList.toggle('panel-collapsed', !panelOpen);
+    side.classList.toggle('panel-collapsed', !panelOpen);
+    if (side) side.setAttribute('aria-hidden', panelOpen ? 'false' : 'true');
+    relabelTab();
+    if (!(opts && opts.quiet)) scheduleResize();
+    else if (window.map) map.resize();
+  }
   function focusAfterClose(){
-    const id = lastStone;
     setTimeout(() => {
+      if (isDesktopPanel()){
+        if (!panelOpen && tab && !tab.hidden){ tab.focus(); return; }
+      } else if (sheet === 'collapsed' && handle){ handle.focus(); return; }
+      const id = lastStone;
       const b = id && document.querySelector(`#results button[data-id="${CSS.escape(id)}"]`);
       const target = (b && b.offsetParent ? b : $('#q'));
       if (target) target.focus();
@@ -97,8 +139,12 @@
       if (isLand()) return [Math.round(side.getBoundingClientRect().width / 2), Math.round(topH() / 2)]; const sh = Math.max(heightFor('half'), side.getBoundingClientRect().height); return [0, Math.round((topH() - sh) / 2 + 30)]; },
     home(){ return homeCamera(); },
     setSheet, get sheet(){ return sheet; },
+    setPanel, get panelOpen(){ return isDesktopPanel() ? panelOpen : sheet !== 'collapsed'; },
     focusAfterClose
   };
+  if (tab){
+    tab.addEventListener('click', () => setPanel(isDesktopPanel() ? !panelOpen : sheet === 'collapsed'));
+  }
 
   /* ---------- hoja inferior (teléfono) ---------- */
   function toggleTap(){
@@ -168,7 +214,7 @@
   const q = $('#q');
   q.addEventListener('focus', () => { if (isMobile() && (sheet === 'peek' || sheet === 'collapsed')) setSheet('half'); });
   const grow = () => { if (isMobile() && (sheet === 'peek' || sheet === 'collapsed')) setSheet('half'); };
-  new MutationObserver(() => { const open = !$('#detail').hidden; side.classList.toggle('has-detail', open); if (open) grow(); }).observe($('#detail'), {attributes: true, attributeFilter: ['hidden']});
+  new MutationObserver(() => { const open = !$('#detail').hidden; side.classList.toggle('has-detail', open); if (open){ grow(); setPanel(true); } }).observe($('#detail'), {attributes: true, attributeFilter: ['hidden']});
   new MutationObserver(() => { if ($('#results').children.length && document.activeElement === q) grow(); }).observe($('#results'), {childList: true});
 
   /* ---------- menú (teléfono) ---------- */
@@ -404,9 +450,9 @@
       if (hit.length) return;
       if ($('#detail') && !$('#detail').hidden){
         closeDetail(true);
-        if (isMobile() && (sheet === 'half' || sheet === 'full')) setSheet('peek');
         return;
       }
+      if (isDesktopPanel() && panelOpen){ setPanel(false); return; }
       if (!isMobile()) return;
       if ((sheet === 'half' || sheet === 'full') && $('#detail').hidden) setSheet('peek');
     });
@@ -426,6 +472,7 @@
     }
     // En pantallas estrechas el texto largo del buscador se cortaba («…calle y ciuda»): versión corta.
     const qi = $('#q'); if (qi && isMobile() && (innerWidth < 480 || isLand())) qi.placeholder = T('searchPhShort');
+    relabelTab();
   }
   document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setTimeout(relabel, 0)));
   if (window.map) map.once('idle', relabel);
@@ -436,19 +483,14 @@
     if (document.querySelector('dialog[open]')) return;
     if (top.classList.contains('menu-open')){ e.preventDefault(); setMenu(false, true); return; }
     if (layers.classList.contains('open') && isMobile()){ e.preventDefault(); setLayers(false, true); return; }
-    if ($('#detail') && !$('#detail').hidden){ e.preventDefault(); closeDetail(true); }
+    if ($('#detail') && !$('#detail').hidden){ e.preventDefault(); closeDetail(true); return; }
+    if (isDesktopPanel() && panelOpen){ e.preventDefault(); setPanel(false); if (tab) tab.focus(); return; }
+    if (isMobile() && !isLand() && sheet !== 'collapsed'){ e.preventDefault(); setSheet('collapsed'); if (handle) handle.focus(); }
   });
 
   /* ---------- foco: volver de la ficha y cerrar diálogos (WCAG 2.4.3) ---------- */
   let lastStone = null;
-  $('#detail').addEventListener('click', e => {
-    if (!e.target.closest('#back')) return;
-    const id = lastStone;
-    setTimeout(() => {
-      const b = id && document.querySelector(`#results button[data-id="${CSS.escape(id)}"]`);
-      (b && b.offsetParent ? b : $('#q')).focus();
-    }, 0);
-  }, true);
+  // El foco al cerrar la ficha lo pone focusAfterClose (pestaña o asa), no el buscador oculto.
   new MutationObserver(() => { if (!$('#detail').hidden && typeof selected !== 'undefined' && selected) lastStone = selected; }).observe($('#detail'), {childList: true});
   let opener = null;
   document.addEventListener('click', e => { const b = e.target.closest('button,a'); if (b && !b.closest('dialog')) opener = b; }, true);
@@ -462,8 +504,14 @@
   /* ---------- arranque y cambios de tamaño ---------- */
   function layout(){
     placeFoot(); applyI18n(); relabel();
-    if (!isMobile()){ setMenu(false); setLayers(false); }
-    setSheet(isMobile() ? (side.dataset.sheet || 'peek') : 'peek', {quiet: true});
+    if (!isMobile()){ setMenu(false); setLayers(false); setSheet('peek', {quiet: true}); setPanel(panelOpen, {quiet: true}); }
+    else {
+      root.classList.remove('panel-collapsed');
+      side.classList.remove('panel-collapsed');
+      side.removeAttribute('aria-hidden');
+      if (tab) tab.hidden = true;
+      setSheet(side.dataset.sheet || 'peek', {quiet: true});
+    }
     if (window.map) map.resize();
   }
   for (const m of [mq, lq]) (m.addEventListener ? m.addEventListener('change', layout) : m.addListener(layout));

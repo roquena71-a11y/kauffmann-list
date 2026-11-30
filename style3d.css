@@ -9,6 +9,7 @@ body.dark a{color:#e4c77b}
 body.dark .back{color:#e4c77b}
 body.dark .detail-head{background:#0e1726}
 body.dark .detail-close{border-color:#8d6a32;color:#241c10}
+body.dark .panel-tab{border-color:#8d6a32;color:#241c10}
 body.dark .actions a,body.dark .actions button{background:#152033;color:#f0d48a;border-color:#8d6a32}
 body.dark .foot{background:#07111f;border-color:#24344c;color:#c5c0b4}
 body.dark .about{background:#101c30;color:#f3efe6;border-color:#24344c}
