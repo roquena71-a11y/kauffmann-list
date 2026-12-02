@@ -183,6 +183,15 @@ async def check_gestures(pg, name, mobile, fails):
     b1 = await pg.evaluate("() => map.getBearing()")
     g['twist'] = {'start': b0, 'end': b1, 'd': b1 - b0}
 
+    # two-finger pan: both fingers +80 px right, same angle — must not rotate
+    bp = await pg.evaluate("() => map.getBearing()")
+    await pg.evaluate(FIRE_TOUCH, ['touchstart', [[5, cx-40, cy], [6, cx+40, cy]]])
+    await pg.evaluate(FIRE_TOUCH, ['touchmove', [[5, cx-40+80, cy], [6, cx+40+80, cy]]])
+    await pg.evaluate(FIRE_TOUCH, ['touchend', []])
+    await pg.wait_for_timeout(80)
+    bpe = await pg.evaluate("() => map.getBearing()")
+    g['twoFingerPan'] = {'start': bp, 'end': bpe, 'd': bpe - bp}
+
     z0, bp0 = await pg.evaluate("() => [map.getZoom(), map.getBearing()]")
     await pg.evaluate(FIRE_TOUCH, ['touchstart', [[3, cx-30, cy], [4, cx+30, cy]]])
     await pg.evaluate(FIRE_TOUCH, ['touchmove', [[3, cx-90, cy], [4, cx+90, cy]]])
@@ -236,8 +245,12 @@ async def check_gestures(pg, name, mobile, fails):
     }""")
     g['safari'] = safari
 
-    if abs(g['twist']['d']) < 20:
-        fails.append(f"{name}: two-finger twist did not rotate enough: {g['twist']}")
+    # clockwise fingers (horizontal pair → A up, B down) must yield about -90° (map follows the fingers)
+    twist_err = abs(((g['twist']['d'] + 90) + 180) % 360 - 180)
+    if twist_err > 8:
+        fails.append(f"{name}: clockwise two-finger twist should turn bearing about -90° (map follows fingers): {g['twist']}")
+    if abs(g['twoFingerPan']['d']) > 0.8:
+        fails.append(f"{name}: two-finger pan (no angle change) rotated the map: {g['twoFingerPan']}")
     if g['pinch']['z1'] <= g['pinch']['z0'] + 0.05:
         fails.append(f"{name}: two-finger pinch did not zoom: {g['pinch']}")
     if abs(g['pinch']['b1'] - g['pinch']['b0']) > 8:

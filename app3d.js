@@ -1646,7 +1646,8 @@ function bindMapRotateGestures(){
     const a = ts.find(t => t.id === twist.a.id) || ts[0];
     const b = ts.find(t => t.id === twist.b.id) || ts[1];
     const d = dist(a, b);
-    const next = {bearing: twist.bearing + (ang(a, b) - twist.ang) * 180 / Math.PI};
+    // MapLibre: el rumbo crece en sentido antihorario (90 = este arriba). Un giro de dedos horario debe bajar el rumbo para que el mapa siga los dedos (como TwoFingersTouchRotateHandler).
+    const next = {bearing: twist.bearing - (ang(a, b) - twist.ang) * 180 / Math.PI};
     if (d > 0 && twist.dist > 0) next.zoom = twist.zoom + Math.log2(d / twist.dist);
     map.jumpTo(next);
   }, {passive:true});
