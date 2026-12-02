@@ -71,6 +71,7 @@ html:not(.intro-skip) .maplibregl-control-container,
 html:not(.intro-skip) .aerial-hud,
 html:not(.intro-skip) .imgcredit{display:none!important}
 .intro-skip-btn{position:absolute;top:18px;right:18px;background:transparent;color:#f6f3ec;border:1px solid rgba(246,243,236,.45);border-radius:999px;padding:.4rem .8rem;font:600 .85rem/1 var(--sans, Heebo, sans-serif);cursor:pointer}
+.intro-mark{position:absolute;top:max(18px, env(safe-area-inset-top));left:7vw;display:block;width:auto;height:clamp(96px,19vh,176px);aspect-ratio:360/346;pointer-events:none;user-select:none}
 .intro-kicker{margin:0 0 .4rem;letter-spacing:.16em;text-transform:uppercase;font-size:.75rem;color:#f0d48a}
 .intro-lower h2{font-family:var(--serif, "Frank Ruhl Libre", serif);font-weight:500;font-size:clamp(2rem, 5vw, 3.4rem);line-height:1.08;margin:0 0 .6rem;max-width:16ch}
 .intro-lower p{font-size:1.05rem;line-height:1.45;max-width:38rem;margin:.2rem 0 0;color:#f3efe6}
@@ -91,11 +92,13 @@ html:not(.intro-skip) .imgcredit{display:none!important}
   .aerial-hud{top:auto;bottom:58px;left:8px;right:8px;transform:none;width:auto}
   .imgcredit{left:8px;right:8px;width:auto;text-align:left;bottom:4px;font-size:10px}
   .intro-lower h2{font-size:2rem}
+  .intro-mark{height:clamp(88px,14vh,132px)}
   .intro-next{min-width:0;width:100%}
   .intro-nav{flex-direction:column;align-items:stretch}
   .lang button{padding:.2rem .3rem}
   .topright{gap:.3rem}
 }
+@media (max-height:460px){.intro-mark{height:56px;top:12px}}
 @media (max-width:760px){ .mapwrap .map{height:auto;flex:1} }
 .dates{margin:.15rem 0 .7rem;font-size:.95rem;line-height:1.4}
 .src-tag{margin-left:.35rem;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:#8d6a32}
