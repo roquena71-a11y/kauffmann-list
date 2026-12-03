@@ -7,10 +7,10 @@
    · Archivos de la app → con ?v=N en index.html y en SHELL; nueva versión = URL nueva, nunca mezcla de versiones.
    · Al activarse una versión nueva sobre una anterior, las pestañas abiertas se recargan una vez (también las de una versión
      antigua, que no saben escuchar 'controllerchange'). */
-const VERSION = 'kauffmann-v43-pages';
+const VERSION = 'kauffmann-v44-pages';
 const SHELL = ['./','index.html',
-  // index.html pide estos archivos con ?v=43: así una página nueva nunca se mezcla con archivos viejos de la caché.
-  'style.css?v=43','style3d.css?v=43','mapui.css?v=43','app3d.js?v=43','people.js?v=43','columns.js?v=43','imagery.js?v=43','source-links.js?v=43','dedupe.js?v=43','counter.js?v=43','mapui.js?v=43','plaquetext.js?v=43',
+  // index.html pide estos archivos con ?v=44: así una página nueva nunca se mezcla con archivos viejos de la caché.
+  'style.css?v=44','style3d.css?v=44','mapui.css?v=44','app3d.js?v=44','people.js?v=44','columns.js?v=44','imagery.js?v=44','source-links.js?v=44','dedupe.js?v=44','counter.js?v=44','mapui.js?v=44','plaquetext.js?v=44',
   'manifest.webmanifest',
   'kauffmann-list.jsonld','robots.txt','sitemap.xml','data/bio/manifest.json','data/v38/lite.json',
   'proyecto/','proyecto/index.html','proyecto/proyecto.css','proyecto/proyecto.js',
@@ -27,9 +27,9 @@ const SHELL = ['./','index.html',
   'fonts/NGS6v5_NC0k9P9H4TbFzsQ.woff2',
   'geo/de-states.json',
   'vendor/maplibre/maplibre-gl.js','vendor/maplibre/maplibre-gl.css',
-  '2d/','2d/index.html','2d/app.js?v=43','2d/style.css?v=43',
+  '2d/','2d/index.html','2d/app.js?v=44','2d/style.css?v=44',
   'vendor/leaflet/leaflet.js','vendor/leaflet/leaflet.css','vendor/leaflet.markercluster/leaflet.markercluster.js','vendor/leaflet.markercluster/MarkerCluster.css','vendor/leaflet.markercluster/MarkerCluster.Default.css',
-  'icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png','icons/icon.svg','icons/favicon-32.png','media/logo-mapa.webp'];
+  'icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png','icons/icon.svg','icons/favicon-32.png','icons/logo-cabecera.webp','media/logo-mapa.webp'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => {
   const done = (async () => {

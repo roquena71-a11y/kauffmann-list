@@ -33,7 +33,7 @@ body.dark .countries .n{color:#e0bc62}
     background:rgba(7,17,31,.94);backdrop-filter:blur(4px)}
   html.js .top:after{height:4px;background:linear-gradient(#f6f3ec,#f6f3ec) 0 0/100% 1px no-repeat, linear-gradient(#1f4f86,#1f4f86) 0 2px/100% 2px no-repeat}
   html.js .brand{gap:.55rem;min-width:0}
-  html.js .plate{width:22px;height:22px;flex:none}
+  html.js .plate{width:36px;height:auto;aspect-ratio:360/346;flex:none}
   html.js h1{font-size:1.1rem;white-space:nowrap}
   html.js .menu-btn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:40px;flex:none;border-radius:3px;border:1px solid #8d6a32;background:#101c30;color:#f0d48a;cursor:pointer;padding:0}
   html.js .menu-ic,html.js .menu-ic:before,html.js .menu-ic:after{display:block;width:20px;height:2px;background:currentColor;position:relative}

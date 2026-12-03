@@ -1,5 +1,5 @@
 {
- "version": 43,
+ "version": 44,
  "note": "Fuente \u00fanica de la versi\u00f3n. Cambiar solo con tests/bump-version.py",
  "hashes": {
   "2d/app.js": "88468005f69d55d8",
@@ -22,8 +22,9 @@
   "icons/icon-192.png": "6e823a66af7404fc",
   "icons/icon-512.png": "3104620e223e1eff",
   "icons/icon.svg": "29fc36e971afb115",
+  "icons/logo-cabecera.webp": "1204fc78efe06b83",
   "imagery.js": "debf5d4e23867b6e",
-  "mapui.css": "4c65fb6bc4632423",
+  "mapui.css": "5667bca270a4d3e8",
   "mapui.js": "b1bca839e32d870b",
   "media/logo-mapa.webp": "b31ddea6b20f1d10",
   "people.js": "d02f83ac913e3f58",
@@ -33,7 +34,7 @@
   "proyecto/proyecto.css": "f862d1a94402f07d",
   "proyecto/proyecto.js": "125a15183ac64219",
   "source-links.js": "9d79254800471562",
-  "style.css": "68589897220cf27f",
+  "style.css": "c395fc0983af6635",
   "style3d.css": "c79426302d42b123",
   "vendor/leaflet.markercluster/MarkerCluster.Default.css": "61258232d98d64dc",
   "vendor/leaflet.markercluster/MarkerCluster.css": "614dea0a98ff3f4e",
