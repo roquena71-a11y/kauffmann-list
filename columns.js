@@ -442,24 +442,77 @@
     map.getContainer().appendChild(tip);
     return tip;
   }
+  // v47 (paso 0): el globo del nombre va SIEMPRE por encima de la columna. Antes usaba 156543 m/px (teselas de 256) y
+  // sin(pitch): a z19 con 60° quedaba 84 px DENTRO del fuste. Ahora: proyección exacta de app3d.js (projectPlaque) y la
+  // caja de la columna entera en pantalla (8 esquinas, de 0 m a la cima); el globo se pone encima de esa caja, o al lado
+  // si la cima queda fuera de la vista (muy de cerca), y nunca bajo la cabecera ni bajo la hoja del móvil.
   function topPx(lo, la, h){
+    if (typeof projectPlaque === 'function') return projectPlaque(lo, la, h);
     const p = map.project([lo, la]);
-    const mpp = 156543.03392 * Math.cos(la * Math.PI/180) / Math.pow(2, map.getZoom());
+    const mpp = 78271.51696 * Math.cos(la * Math.PI/180) / Math.pow(2, map.getZoom());
     p.y -= (h / mpp) * Math.sin(map.getPitch() * Math.PI/180);
     return p;
   }
+  const TIP_PREFIX = /^(?:stolperstein|stoperstein)e?\s*(?:[:,\-–]\s*|\s(?:f[üu]r|dedicated\s+to|for)\s+|\s+)(?=\S)/i;
+  function tipName(s){ return String(s._n || s.n || '').replace(/\s+/g, ' ').trim().replace(TIP_PREFIX, ''); }
+  function colBox(s, h){
+    // caja en pantalla de la columna (media anchura + 0,25 m de margen por la placa y el marco de la elegida)
+    const half = (MODELS[current] ? MODELS[current].parts[0].half : 0.6) + 0.25;
+    const mLa = half / M_LAT, mLo = half / (M_LAT * Math.cos(s._dla * Math.PI / 180));
+    let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+    for (const [dx, dy] of [[-1,-1],[1,-1],[1,1],[-1,1]]) for (const z of [0, h]){
+      const p = topPx(s._dlo + dx * mLo, s._dla + dy * mLa, z);
+      if (!p || !isFinite(p.x) || !isFinite(p.y) || Math.abs(p.x) > 2e4 || Math.abs(p.y) > 2e4) continue;
+      x0 = Math.min(x0, p.x); x1 = Math.max(x1, p.x); y0 = Math.min(y0, p.y); y1 = Math.max(y1, p.y);
+    }
+    return isFinite(x0) ? {x0, x1, y0, y1} : null;
+  }
+  function safeArea(){
+    // zona del mapa que no tapan la cabecera fija, la hoja inferior del móvil ni los botones de la derecha
+    const box = map.getContainer().getBoundingClientRect();
+    let top = 6, bottom = box.height - 6, right = box.width - 6;
+    const hdr = document.querySelector('header.top, .top');
+    if (hdr){ const r = hdr.getBoundingClientRect(); if (r.height && r.bottom > box.top && r.top <= box.top + 4) top = Math.max(top, r.bottom - box.top + 6); }
+    const side = document.getElementById('side');
+    if (side && getComputedStyle(side).position === 'fixed'){ const r = side.getBoundingClientRect(); if (r.height && r.top < box.bottom && r.left <= box.left + 4 && r.right >= box.right - 4) bottom = Math.min(bottom, r.top - box.top - 6); }
+    const ctl = map.getContainer().querySelector('.maplibregl-ctrl-top-right');
+    return {top, bottom, right, left: 6, ctl: ctl ? ctl.getBoundingClientRect() : null, box};
+  }
   function showTip(s){
     if (!s){ hideTip(); return; }
+    const name = tipName(s);
+    if (!name){ if (tip){ tip.hidden = true; tipId = null; } return; }   // sin nombre: sin globo (antes salía «—»)
     const el = tipEl();
-    const name = ((s._n||s.n) && String(s._n||s.n).trim()) || '—';
     if (tipId !== s.id){ el.textContent = name; tipId = s.id; }
-    const hTip = topOf(s.id); const p = topPx(s._dlo, s._dla, hTip == null ? COL_H : hTip);
-    const W = map.getContainer().clientWidth, Hmap = map.getContainer().clientHeight;
+    const hTip = topOf(s.id), h = hTip == null ? COL_H : hTip;
+    const A = safeArea();
     el.hidden = false;
-    const tw = el.offsetWidth || 160, th = el.offsetHeight || 28;
-    const x = Math.max(6, Math.min(W - tw - 6, p.x - tw/2));
-    const y = Math.max(6, Math.min(Hmap - th - 6, p.y - th - 10));
-    el.style.left = x + 'px'; el.style.top = y + 'px';
+    const GAP = 10;
+    const p = topPx(s._dlo, s._dla, h);
+    const b = colBox(s, h) || {x0: p.x, x1: p.x, y0: p.y, y1: p.y};
+    el.style.maxWidth = '';
+    let tw = el.offsetWidth || 160, th = el.offsetHeight || 28;
+    // a la derecha no se pisa la botonera del mapa (+, −, brújula, 2D, ubicación)
+    const rightAt = yy => (A.ctl && yy < A.ctl.bottom - A.box.top + 4) ? Math.min(A.right, A.ctl.left - A.box.left - 8) : A.right;
+    let x = p.x - tw / 2, y = b.y0 - th - GAP, side = 'top';
+    if (y < A.top){
+      // la cima está fuera de la vista (muy de cerca o muy inclinado): el globo va AL LADO del fuste, nunca dentro.
+      const yy = Math.max(A.top, Math.min(A.bottom - th, b.y0));
+      const roomR = rightAt(yy) - (b.x1 + GAP), roomL = (b.x0 - GAP) - A.left;
+      const MIN_W = 96;
+      if (roomR >= Math.min(tw, MIN_W) || roomL >= Math.min(tw, MIN_W)){
+        side = roomR >= tw || (roomR >= roomL && roomL < tw) ? 'right' : 'left';
+        const room = side === 'right' ? roomR : roomL;
+        if (room < tw){ el.style.maxWidth = Math.floor(room) + 'px'; tw = el.offsetWidth; th = el.offsetHeight; }
+        x = side === 'right' ? b.x1 + GAP : b.x0 - GAP - tw; y = yy;
+      } else if (b.y1 + GAP + th <= A.bottom){
+        side = 'below'; x = p.x - tw / 2; y = b.y1 + GAP;   // la columna llena la pantalla a lo ancho: bajo su pie, no sobre el fuste
+      } else { side = 'top'; x = p.x - tw / 2; y = A.top; }
+    }
+    x = Math.max(A.left, Math.min(rightAt(y) - tw, x));
+    y = Math.max(A.top, Math.min(A.bottom - th, y));
+    el.dataset.side = side;
+    el.style.left = Math.round(x) + 'px'; el.style.top = Math.round(y) + 'px';
   }
   function hideTip(){
     if (!tip || tipPinned) return;
