@@ -171,24 +171,24 @@ Object.assign(I18N.en, {
 // v47 (local, sin publicar): textos de «Este día», rutas a pie y retrato de la persona
 Object.assign(I18N.es, {
   x47Dia:'Este día', x47Rutas:'Rutas a pie', x47Back:'← Volver',
-  x47DiaTitle:(d)=>`Este día: ${d}`, x47DiaSub:(n)=>`${n} ${n===1?'persona de la lista murió':'personas de la lista murieron'} un día como hoy. Solo se muestran las fechas exactas (alrededor de una de cada cinco placas).`,
-  x47DiaNone:'Ninguna fecha exacta para este día en los datos.', x47Ago:(y)=>`hace ${y} años`, x47Died:(d)=>`murió el ${d}`, x47DiaMore:(n)=>`Ver ${n} más`,
+  x47DiaTitle:(d)=>`Este día: ${d}`, x47DiaSub:(n)=>`${n} ${n===1?'persona de la lista nació':'personas de la lista nacieron'} un día como hoy. Solo se muestran las fechas exactas de nacimiento.`,
+  x47DiaNone:'Ninguna fecha exacta de nacimiento para este día en los datos.', x47Ago:(y)=>y===1?'cumpliría 1 año':`cumpliría ${y} años`, x47Born:(d)=>`nació el ${d}`, x47DiaMore:(n)=>`Ver ${n} más`,
   x47RutasTitle:'Rutas a pie · Hamburgo', x47RutasSub:'Paseos de placa en placa. Distancia aproximada a pie (línea recta entre placas × 1,3) y tiempo a 4,5 km/h, sin contar las paradas.',
   x47Stops:(n)=>`${n} paradas`, x47People:(n)=>`${n} ${n===1?'persona':'personas'}`, x47Min:(m)=>`~${m} min`, x47Km:(m)=>m>=1000?`${(m/1000).toFixed(1).replace('.',',')} km`:`${m} m`,
   x47RouteStart:'Abrir en Google Maps (a pie)', x47RouteFrom:(a)=>`Empieza en ${a}`, x47More:(n)=>`y ${n} más`, x47BackRoute:'← Volver a la ruta', x47BackRoutes:'← Todas las rutas',
   x47Portrait:(a,l)=>`Retrato: ${a||'autor desconocido'} · ${l} · Wikimedia Commons (vía Wikidata)`, x47PortraitAlt:(n)=>`Retrato de ${n}`, x47PD:'dominio público'});
 Object.assign(I18N.de, {
   x47Dia:'An diesem Tag', x47Rutas:'Rundgänge', x47Back:'← Zurück',
-  x47DiaTitle:(d)=>`An diesem Tag: ${d}`, x47DiaSub:(n)=>`${n} ${n===1?'Person der Liste starb':'Personen der Liste starben'} an einem Tag wie heute. Nur genaue Daten werden gezeigt (etwa bei jedem fünften Stein).`,
-  x47DiaNone:'Für diesen Tag gibt es in den Daten kein genaues Datum.', x47Ago:(y)=>`vor ${y} Jahren`, x47Died:(d)=>`gestorben am ${d}`, x47DiaMore:(n)=>`${n} weitere zeigen`,
+  x47DiaTitle:(d)=>`An diesem Tag: ${d}`, x47DiaSub:(n)=>`${n} ${n===1?'Person der Liste wurde':'Personen der Liste wurden'} an einem Tag wie heute geboren. Nur genaue Geburtsdaten werden gezeigt.`,
+  x47DiaNone:'Für diesen Tag gibt es in den Daten kein genaues Geburtsdatum.', x47Ago:(y)=>y===1?'würde 1 Jahr alt werden':`würde ${y} Jahre alt werden`, x47Born:(d)=>`geboren am ${d}`, x47DiaMore:(n)=>`${n} weitere zeigen`,
   x47RutasTitle:'Rundgänge · Hamburg', x47RutasSub:'Zu Fuß von Stein zu Stein. Ungefähre Wegstrecke (Luftlinie zwischen den Steinen × 1,3) und Gehzeit bei 4,5 km/h, ohne Halte.',
   x47Stops:(n)=>`${n} Stationen`, x47People:(n)=>`${n} ${n===1?'Person':'Personen'}`, x47Min:(m)=>`~${m} Min.`, x47Km:(m)=>m>=1000?`${(m/1000).toFixed(1).replace('.',',')} km`:`${m} m`,
   x47RouteStart:'In Google Maps öffnen (zu Fuß)', x47RouteFrom:(a)=>`Start: ${a}`, x47More:(n)=>`und ${n} weitere`, x47BackRoute:'← Zurück zum Rundgang', x47BackRoutes:'← Alle Rundgänge',
   x47Portrait:(a,l)=>`Porträt: ${a||'unbekannt'} · ${l} · Wikimedia Commons (über Wikidata)`, x47PortraitAlt:(n)=>`Porträt von ${n}`, x47PD:'gemeinfrei'});
 Object.assign(I18N.en, {
   x47Dia:'On this day', x47Rutas:'Walking routes', x47Back:'← Back',
-  x47DiaTitle:(d)=>`On this day: ${d}`, x47DiaSub:(n)=>`${n} ${n===1?'person on the list died':'people on the list died'} on a day like today. Only exact dates are shown (about one in five stones).`,
-  x47DiaNone:'No exact date for this day in the data.', x47Ago:(y)=>`${y} years ago`, x47Died:(d)=>`died on ${d}`, x47DiaMore:(n)=>`Show ${n} more`,
+  x47DiaTitle:(d)=>`On this day: ${d}`, x47DiaSub:(n)=>`${n} ${n===1?'person on the list was born':'people on the list were born'} on a day like today. Only exact birth dates are shown.`,
+  x47DiaNone:'No exact birth date for this day in the data.', x47Ago:(y)=>y===1?'would be 1 year old':`would be ${y} years old`, x47Born:(d)=>`born on ${d}`, x47DiaMore:(n)=>`Show ${n} more`,
   x47RutasTitle:'Walking routes · Hamburg', x47RutasSub:'Walks from stone to stone. Approximate walking distance (straight line between stones × 1.3) and time at 4.5 km/h, not counting stops.',
   x47Stops:(n)=>`${n} stops`, x47People:(n)=>`${n} ${n===1?'person':'people'}`, x47Min:(m)=>`~${m} min`, x47Km:(m)=>m>=1000?`${(m/1000).toFixed(1)} km`:`${m} m`,
   x47RouteStart:'Open in Google Maps (walking)', x47RouteFrom:(a)=>`Starts at ${a}`, x47More:(n)=>`and ${n} more`, x47BackRoute:'← Back to the route', x47BackRoutes:'← All routes',

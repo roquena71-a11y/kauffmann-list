@@ -77,7 +77,7 @@
     mode = {k:'dia', ids:new Set(L.map(x => x[0]))};
     clearMap();
     const SHOW = 60;
-    const li = x => `<li><button type="button" class="kl47-row" data-open="${esc(x[0])}"><span class="kl47-nm">${esc(x[1])}</span><span class="kl47-meta">${esc([x[3], T('x47Died')(fmtFull(x[2], t.m, t.d))].filter(Boolean).join(' · '))}</span><span class="kl47-ago">${esc(T('x47Ago')(Y - x[2]))}</span></button></li>`;
+    const li = x => `<li><button type="button" class="kl47-row" data-open="${esc(x[0])}"><span class="kl47-nm">${esc(x[1])}</span><span class="kl47-meta">${esc([x[3], T('x47Born')(fmtFull(x[2], t.m, t.d))].filter(Boolean).join(' · '))}</span><span class="kl47-ago">${esc(T('x47Ago')(Y - x[2]))}</span></button></li>`;
     show(`<h2>${esc(T('x47DiaTitle')(fmtDay(t.m, t.d)))}</h2>
       <p class="place">${L.length ? esc(T('x47DiaSub')(L.length)) : esc(T('x47DiaNone'))}</p>
       <ol class="kl47-list" id="kl47List">${L.slice(0, SHOW).map(li).join('')}</ol>
@@ -85,7 +85,7 @@
     bindOpen($d());
     const more = document.getElementById('kl47More');
     if (more) more.onclick = () => { document.getElementById('kl47List').innerHTML = L.map(li).join(''); more.remove(); bindOpen($d()); };
-    L.forEach(x => marker([x[4], x[5]], 'dot', null, x[1] + ' † ' + x[2], () => openStone(x[0])));
+    L.forEach(x => marker([x[4], x[5]], 'dot', null, x[1] + ' * ' + x[2], () => openStone(x[0])));
     if (L.length) fit(L.map(x => [x[4], x[5]]), {maxZoom:11, pitch:25, bearing:0});
   }
 
