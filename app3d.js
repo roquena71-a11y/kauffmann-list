@@ -176,7 +176,7 @@ Object.assign(I18N.es, {
   x47RutasTitle:'Rutas a pie · Hamburgo', x47RutasSub:'Paseos de placa en placa. Distancia aproximada a pie (línea recta entre placas × 1,3) y tiempo a 4,5 km/h, sin contar las paradas.',
   x47Stops:(n)=>`${n} paradas`, x47People:(n)=>`${n} ${n===1?'persona':'personas'}`, x47Min:(m)=>`~${m} min`, x47Km:(m)=>m>=1000?`${(m/1000).toFixed(1).replace('.',',')} km`:`${m} m`,
   x47RouteStart:'Abrir en Google Maps (a pie)', x47RouteFrom:(a)=>`Empieza en ${a}`, x47More:(n)=>`y ${n} más`, x47BackRoute:'← Volver a la ruta', x47BackRoutes:'← Todas las rutas',
-  x47Portrait:(a,l)=>`Retrato: ${a||'autor desconocido'} · ${l} · Wikimedia Commons (vía Wikidata)`, x47PortraitAlt:(n)=>`Retrato de ${n}`});
+  x47Portrait:(a,l)=>`Retrato: ${a||'autor desconocido'} · ${l} · Wikimedia Commons (vía Wikidata)`, x47PortraitAlt:(n)=>`Retrato de ${n}`, x47PD:'dominio público'});
 Object.assign(I18N.de, {
   x47Dia:'An diesem Tag', x47Rutas:'Rundgänge', x47Back:'← Zurück',
   x47DiaTitle:(d)=>`An diesem Tag: ${d}`, x47DiaSub:(n)=>`${n} ${n===1?'Person der Liste starb':'Personen der Liste starben'} an einem Tag wie heute. Nur genaue Daten werden gezeigt (etwa bei jedem fünften Stein).`,
@@ -184,7 +184,7 @@ Object.assign(I18N.de, {
   x47RutasTitle:'Rundgänge · Hamburg', x47RutasSub:'Zu Fuß von Stein zu Stein. Ungefähre Wegstrecke (Luftlinie zwischen den Steinen × 1,3) und Gehzeit bei 4,5 km/h, ohne Halte.',
   x47Stops:(n)=>`${n} Stationen`, x47People:(n)=>`${n} ${n===1?'Person':'Personen'}`, x47Min:(m)=>`~${m} Min.`, x47Km:(m)=>m>=1000?`${(m/1000).toFixed(1).replace('.',',')} km`:`${m} m`,
   x47RouteStart:'In Google Maps öffnen (zu Fuß)', x47RouteFrom:(a)=>`Start: ${a}`, x47More:(n)=>`und ${n} weitere`, x47BackRoute:'← Zurück zum Rundgang', x47BackRoutes:'← Alle Rundgänge',
-  x47Portrait:(a,l)=>`Porträt: ${a||'unbekannt'} · ${l} · Wikimedia Commons (über Wikidata)`, x47PortraitAlt:(n)=>`Porträt von ${n}`});
+  x47Portrait:(a,l)=>`Porträt: ${a||'unbekannt'} · ${l} · Wikimedia Commons (über Wikidata)`, x47PortraitAlt:(n)=>`Porträt von ${n}`, x47PD:'gemeinfrei'});
 Object.assign(I18N.en, {
   x47Dia:'On this day', x47Rutas:'Walking routes', x47Back:'← Back',
   x47DiaTitle:(d)=>`On this day: ${d}`, x47DiaSub:(n)=>`${n} ${n===1?'person on the list died':'people on the list died'} on a day like today. Only exact dates are shown (about one in five stones).`,
@@ -192,7 +192,7 @@ Object.assign(I18N.en, {
   x47RutasTitle:'Walking routes · Hamburg', x47RutasSub:'Walks from stone to stone. Approximate walking distance (straight line between stones × 1.3) and time at 4.5 km/h, not counting stops.',
   x47Stops:(n)=>`${n} stops`, x47People:(n)=>`${n} ${n===1?'person':'people'}`, x47Min:(m)=>`~${m} min`, x47Km:(m)=>m>=1000?`${(m/1000).toFixed(1)} km`:`${m} m`,
   x47RouteStart:'Open in Google Maps (walking)', x47RouteFrom:(a)=>`Starts at ${a}`, x47More:(n)=>`and ${n} more`, x47BackRoute:'← Back to the route', x47BackRoutes:'← All routes',
-  x47Portrait:(a,l)=>`Portrait: ${a||'unknown author'} · ${l} · Wikimedia Commons (via Wikidata)`, x47PortraitAlt:(n)=>`Portrait of ${n}`});
+  x47Portrait:(a,l)=>`Portrait: ${a||'unknown author'} · ${l} · Wikimedia Commons (via Wikidata)`, x47PortraitAlt:(n)=>`Portrait of ${n}`, x47PD:'public domain'});
 
 let lang = (new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang') || (navigator.language||'es').slice(0,2));
 if (!I18N[lang]) lang = 'es';

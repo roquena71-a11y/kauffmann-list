@@ -99,7 +99,7 @@
         <span class="kl47-meta">${esc(T('x47RouteFrom')(r.calle))}</span>
         <span class="kl47-tot"><b>${esc(T('x47Stops')(r.stops.length))}</b><b>${esc(T('x47People')(r.p))}</b><b>${esc(T('x47Km')(r.pie))}</b><b>${esc(T('x47Min')(r.min))}</b></span></button></li>`).join('')}</ol>`);
     $d().querySelectorAll('[data-route]').forEach(b => b.onclick = () => openRuta(R.rutas[+b.dataset.route]));
-    R.rutas.forEach((r, i) => marker([r.stops[0].lo, r.stops[0].la], 'start', String(i + 1), r.barrio || r.calle, () => openRuta(r)));
+    R.rutas.forEach(r => marker([r.stops[0].lo, r.stops[0].la], 'start', r.barrio || r.calle, r.barrio || r.calle, () => openRuta(r)));   // nombre del barrio (no un número: el mapa ya pinta cifras de placas)
     fit(R.rutas.map(r => [r.stops[0].lo, r.stops[0].la]), {maxZoom:13, pitch:30, bearing:0});
   }
   function gmaps(r){
@@ -134,7 +134,8 @@
       const anchor = d.querySelector('#inscDates') || d.querySelector('.place');
       if (!anchor) return;
       const fig = document.createElement('figure'); fig.className = 'kl47-portrait';
-      const lic = rec.u ? `<a href="${esc(rec.u)}" target="_blank" rel="noopener noreferrer license">${esc(rec.l)}</a>` : esc(rec.l);
+      const lname = /^public domain$/i.test(rec.l) ? T('x47PD') : rec.l;
+      const lic = rec.u ? `<a href="${esc(rec.u)}" target="_blank" rel="noopener noreferrer license">${esc(lname)}</a>` : esc(lname);
       const who = /^(unknown|anonym|photographer not credited|author of this photo is unknown|unbekannt|ungenannt|not credited)/i.test(rec.a || '') ? '' : rec.a;   // «autor desconocido» en el idioma de la página
       const cap = esc(T('x47Portrait')(who, '\u0000')).replace('\u0000', lic);
       fig.innerHTML = `<a href="${commonsPage(rec.f)}" target="_blank" rel="noopener noreferrer"><img src="${commonsThumb(rec.f, 360)}" srcset="${commonsThumb(rec.f, 360)} 1x, ${commonsThumb(rec.f, 720)} 2x" alt="${esc(T('x47PortraitAlt')(s._n || s.n || ''))}" decoding="async"></a><figcaption>${cap}</figcaption>`;
