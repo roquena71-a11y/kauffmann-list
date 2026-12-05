@@ -168,6 +168,32 @@ Object.assign(I18N.en, {
   scopeNote:'Yad Vashem and the Gedenkbuch record the Jewish victims of Nazi persecution; people persecuted for other reasons may not be listed there.',
   berlinBio:'Biography by the Stolpersteine in Berlin initiative', hamburgBio:'Biography by the Stolpersteine Hamburg initiative', bremenBio:'Biography by the Stolpersteine Bremen initiative'});
 
+// v47 (local, sin publicar): textos de «Este día», rutas a pie y retrato de la persona
+Object.assign(I18N.es, {
+  x47Dia:'Este día', x47Rutas:'Rutas a pie', x47Back:'← Volver',
+  x47DiaTitle:(d)=>`Este día: ${d}`, x47DiaSub:(n)=>`${n} ${n===1?'persona de la lista murió':'personas de la lista murieron'} un día como hoy. Solo se muestran las fechas exactas (alrededor de una de cada cinco placas).`,
+  x47DiaNone:'Ninguna fecha exacta para este día en los datos.', x47Ago:(y)=>`hace ${y} años`, x47Died:(d)=>`murió el ${d}`, x47DiaMore:(n)=>`Ver ${n} más`,
+  x47RutasTitle:'Rutas a pie · Hamburgo', x47RutasSub:'Paseos de placa en placa. Distancia aproximada a pie (línea recta entre placas × 1,3) y tiempo a 4,5 km/h, sin contar las paradas.',
+  x47Stops:(n)=>`${n} paradas`, x47People:(n)=>`${n} ${n===1?'persona':'personas'}`, x47Min:(m)=>`~${m} min`, x47Km:(m)=>m>=1000?`${(m/1000).toFixed(1).replace('.',',')} km`:`${m} m`,
+  x47RouteStart:'Abrir en Google Maps (a pie)', x47RouteFrom:(a)=>`Empieza en ${a}`, x47More:(n)=>`y ${n} más`, x47BackRoute:'← Volver a la ruta', x47BackRoutes:'← Todas las rutas',
+  x47Portrait:(a,l)=>`Retrato: ${a||'autor desconocido'} · ${l} · Wikimedia Commons (vía Wikidata)`, x47PortraitAlt:(n)=>`Retrato de ${n}`});
+Object.assign(I18N.de, {
+  x47Dia:'An diesem Tag', x47Rutas:'Rundgänge', x47Back:'← Zurück',
+  x47DiaTitle:(d)=>`An diesem Tag: ${d}`, x47DiaSub:(n)=>`${n} ${n===1?'Person der Liste starb':'Personen der Liste starben'} an einem Tag wie heute. Nur genaue Daten werden gezeigt (etwa bei jedem fünften Stein).`,
+  x47DiaNone:'Für diesen Tag gibt es in den Daten kein genaues Datum.', x47Ago:(y)=>`vor ${y} Jahren`, x47Died:(d)=>`gestorben am ${d}`, x47DiaMore:(n)=>`${n} weitere zeigen`,
+  x47RutasTitle:'Rundgänge · Hamburg', x47RutasSub:'Zu Fuß von Stein zu Stein. Ungefähre Wegstrecke (Luftlinie zwischen den Steinen × 1,3) und Gehzeit bei 4,5 km/h, ohne Halte.',
+  x47Stops:(n)=>`${n} Stationen`, x47People:(n)=>`${n} ${n===1?'Person':'Personen'}`, x47Min:(m)=>`~${m} Min.`, x47Km:(m)=>m>=1000?`${(m/1000).toFixed(1).replace('.',',')} km`:`${m} m`,
+  x47RouteStart:'In Google Maps öffnen (zu Fuß)', x47RouteFrom:(a)=>`Start: ${a}`, x47More:(n)=>`und ${n} weitere`, x47BackRoute:'← Zurück zum Rundgang', x47BackRoutes:'← Alle Rundgänge',
+  x47Portrait:(a,l)=>`Porträt: ${a||'unbekannt'} · ${l} · Wikimedia Commons (über Wikidata)`, x47PortraitAlt:(n)=>`Porträt von ${n}`});
+Object.assign(I18N.en, {
+  x47Dia:'On this day', x47Rutas:'Walking routes', x47Back:'← Back',
+  x47DiaTitle:(d)=>`On this day: ${d}`, x47DiaSub:(n)=>`${n} ${n===1?'person on the list died':'people on the list died'} on a day like today. Only exact dates are shown (about one in five stones).`,
+  x47DiaNone:'No exact date for this day in the data.', x47Ago:(y)=>`${y} years ago`, x47Died:(d)=>`died on ${d}`, x47DiaMore:(n)=>`Show ${n} more`,
+  x47RutasTitle:'Walking routes · Hamburg', x47RutasSub:'Walks from stone to stone. Approximate walking distance (straight line between stones × 1.3) and time at 4.5 km/h, not counting stops.',
+  x47Stops:(n)=>`${n} stops`, x47People:(n)=>`${n} ${n===1?'person':'people'}`, x47Min:(m)=>`~${m} min`, x47Km:(m)=>m>=1000?`${(m/1000).toFixed(1)} km`:`${m} m`,
+  x47RouteStart:'Open in Google Maps (walking)', x47RouteFrom:(a)=>`Starts at ${a}`, x47More:(n)=>`and ${n} more`, x47BackRoute:'← Back to the route', x47BackRoutes:'← All routes',
+  x47Portrait:(a,l)=>`Portrait: ${a||'unknown author'} · ${l} · Wikimedia Commons (via Wikidata)`, x47PortraitAlt:(n)=>`Portrait of ${n}`});
+
 let lang = (new URLSearchParams(location.search).get('lang') || localStorage.getItem('lang') || (navigator.language||'es').slice(0,2));
 if (!I18N[lang]) lang = 'es';
 const T = k => I18N[lang][k];
@@ -665,8 +691,10 @@ function styleFor(b){ return b==='sat' ? satStyle() : OFM + (b==='day' ? 'positr
    sat too close to day buildings #e7e0d2; z17 is #e0b020 so the shaft reads against
    the façade. Light is restored to 9025a3c0 (polar 35°, intensity 0.5) instead of
    d1df0526's more lateral light (polar 62°, intensity 0.62), which flattened the top. */
-const GOLD = ['interpolate',['linear'],['zoom'], 5,'#c6a15b', 12,'#e0bc62', 17,'#e0b020'];
-const LIGHT = {anchor:'map', position:[1.4, 210, 35], color:'#fff1d0', intensity:0.5};
+const GOLD = ['interpolate',['linear'],['zoom'], 5,'#c6a15b', 12,'#e0bc62', 17,'#e8b628', 18.5,'#f0c238'];
+// v47 «más 4K»: misma luz (polar 35°, intensidad 0,5: la cara de arriba sigue clara) con un blanco algo más limpio, y el oro de
+// calle un punto más luminoso desde z17 hasta z18,5 para que el fuste no se apague a contraluz ni de noche.
+const LIGHT = {anchor:'map', position:[1.35, 210, 35], color:'#fff4dc', intensity:0.5};
 function setBuildingsVisible(on){
   if (map && map.getLayer('bldg3d')) map.setLayoutProperty('bldg3d', 'visibility', on ? 'visible' : 'none');
 }
@@ -730,7 +758,7 @@ function addOverlays(){
     if (!STONES_FC) STONES_FC = {type:'FeatureCollection', features:VISIBLE.map(s => ({type:'Feature', properties:{id:s.id}, geometry:{type:'Polygon', coordinates:square(s._dlo,s._dla,COL_HALF,s._ang)}}))};
     map.addSource('stones',{type:'geojson', data:STONES_FC, maxzoom:16, buffer:16, tolerance:0});
     map.addLayer({id:'stones', type:'fill-extrusion', source:'stones', minzoom:14.6,
-      paint:{'fill-extrusion-color':GOLD, 'fill-extrusion-height':COL_H, 'fill-extrusion-opacity':0.95, 'fill-extrusion-vertical-gradient':true}}, 'sel-glow');
+      paint:{'fill-extrusion-color':GOLD, 'fill-extrusion-height':COL_H, 'fill-extrusion-opacity':1, 'fill-extrusion-vertical-gradient':true}}, 'sel-glow');
   }
   map.setLight(LIGHT);
   try { map.setSky(base==='day'
@@ -869,6 +897,19 @@ function fixCompassTilt(){
   }, true);
 }
 
+// v47: fluidez en el móvil. Mide los fotogramas mientras el mapa se mueve; si la media baja de ~30 fps a 3×, pasa a 2× (una vez).
+function kl47AdaptRatio(){
+  if (!map || typeof map.setPixelRatio !== 'function' || map.getPixelRatio() <= 2) return;
+  let n = 0, t0 = 0, last = 0, slow = 0, done = false;
+  const onRender = () => {
+    if (done || !map.isMoving()) { last = 0; return; }
+    const t = performance.now();
+    if (last){ const dt = t - last; if (dt < 500){ n++; t0 += dt; } }
+    last = t;
+    if (n >= 45){ const avg = t0 / n; n = 0; t0 = 0; if (avg > 34){ if (++slow >= 2){ done = true; map.setPixelRatio(2); map.off('render', onRender); } } else slow = 0; }
+  };
+  map.on('render', onRender);
+}
 function initMap(){
   const intro = shouldIntro();
   const qBase = new URLSearchParams(location.search).get('base');
@@ -884,14 +925,19 @@ function initMap(){
     bearing: intro ? -18 : 0,
     maxPitch:70, attributionControl:{compact:true}, hash:false,
     fadeDuration: narrowScreen ? 0 : 250,
-    antialias: !narrowScreen,
-    pixelRatio: Math.min(window.devicePixelRatio || 1, narrowScreen ? 2 : 3),   // resolución completa de la pantalla
+    // v47 «más 4K»: hasta 3× también en el móvil (antes 2×) y lienzo de hasta 8192 px en escritorio (MapLibre recortaba a 4096:
+    // una pantalla 2× de 2560 px se quedaba en 1,6×). Antialias (MSAA) también en móviles de hasta 2,5×; a 3× el píxel ya es invisible.
+    // Si el teléfono no llega a ~30 fps al moverse, kl47AdaptRatio() baja sola a 2× (ver más abajo).
+    antialias: !narrowScreen || (window.devicePixelRatio || 1) < 2.5,
+    pixelRatio: Math.min(window.devicePixelRatio || 1, 3),
+    maxCanvasSize: narrowScreen ? [4096, 4096] : [8192, 8192],
     projection: intro ? 'globe' : 'mercator',
-    canvasContextAttributes:{antialias: !narrowScreen}
+    canvasContextAttributes:{antialias: !narrowScreen || (window.devicePixelRatio || 1) < 2.5}
   };
   if (new URLSearchParams(location.search).has('captura')) mapOpts.maxCanvasSize = [8192, 8192];   // solo para imágenes 8K
   try { map = new maplibregl.Map(mapOpts); }
   catch (err) { console.warn('map', err); delete mapOpts.projection; map = new maplibregl.Map(mapOpts); }
+  kl47AdaptRatio();
   map.addControl(new maplibregl.NavigationControl({visualizePitch:true}), 'top-right');
   map.addControl(new PitchControl(), 'top-right');
   fixCompassTilt();
@@ -1221,7 +1267,7 @@ async function loadFull(){
     else if (!map.getSource('stones')) {
       map.addSource('stones',{type:'geojson', data:STONES_FC, maxzoom:16, buffer:16, tolerance:0});
       map.addLayer({id:'stones', type:'fill-extrusion', source:'stones', minzoom:14.6,
-        paint:{'fill-extrusion-color':GOLD, 'fill-extrusion-height':COL_H, 'fill-extrusion-opacity':0.95, 'fill-extrusion-vertical-gradient':true}}, 'sel-glow');
+        paint:{'fill-extrusion-color':GOLD, 'fill-extrusion-height':COL_H, 'fill-extrusion-opacity':1, 'fill-extrusion-vertical-gradient':true}}, 'sel-glow');
     }
   } else {
     tryAddOverlays();
@@ -1616,6 +1662,7 @@ function openStone(id, fromMap){
   renderSourceSearch(s, null);
   loadStory(s);
   paintPhotoCredit(s);
+  if (window.KLMejoras) KLMejoras.onDetail(s);   // v47: retrato (P18) y «volver a la ruta»
   if (window.KLUI && typeof KLUI.setPanel === 'function') KLUI.setPanel(true);
 }
 
@@ -1835,6 +1882,9 @@ $('#offSave').onclick = async () => {
     const urls = ['data/v38/lite.json', 'data/v38/points.json', 'data/v38/search.json'];
     for (let k = 0; k < ov.nshard; k++) urls.push('data/v38/ids/' + String(k).padStart(2, '0') + '.json');
     ov.tiles.forEach((t, i) => urls.push('data/v38/tiles/t' + String(i).padStart(4, '0') + '.json'));
+    // v47: «Este día» (12 meses), rutas a pie y retratos también sin conexión (~1 MB)
+    for (let m = 1; m <= 12; m++) urls.push('data/v47/dias/' + String(m).padStart(2, '0') + '.json');
+    urls.push('data/v47/rutas-hamburg.json', 'data/v47/retratos.json');
     const c = await caches.open(OFF_CACHE);
     let done = 0, fail = 0, next = 0;
     st.textContent = T('offSaving')(0, urls.length);

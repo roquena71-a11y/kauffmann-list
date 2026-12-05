@@ -39,9 +39,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
-<link rel="stylesheet" href="style.css?v=44">
-<link rel="stylesheet" href="style3d.css?v=44">
-<link rel="stylesheet" href="mapui.css?v=44">
+<link rel="stylesheet" href="style.css?v=47">
+<link rel="stylesheet" href="style3d.css?v=47">
+<link rel="stylesheet" href="mapui.css?v=47">
 <noscript><style>
   /* Sin JavaScript no hay intro ni mapa: se muestra el texto, la cabecera, los enlaces a los datos y el pie */
   .intro,html:not(.intro-skip) body .side,html:not(.intro-skip) body .mapwrap,html:not(.intro-skip) body .topright{display:none!important}
@@ -115,6 +115,7 @@
         <datalist id="cities"></datalist>
       </div>
       <p id="status" class="status" aria-live="polite"></p>
+      <div class="kl47-bar" role="group"><button type="button" id="kl47DiaBtn" class="kl47-chip" data-i18n="x47Dia">Este día</button><button type="button" id="kl47RutasBtn" class="kl47-chip" data-i18n="x47Rutas">Rutas a pie</button></div>
       <div id="countries" class="countries" role="group" data-i18n-aria="countries" aria-label="Países"></div>
     </div>
     <ol id="results" class="results"></ol>
@@ -721,14 +722,15 @@
 }
 </script>
 <script src="vendor/maplibre/maplibre-gl.js"></script>
-<script src="imagery.js?v=44"></script>
-<script src="source-links.js?v=44"></script>
-<script src="dedupe.js?v=44"></script>
-<script src="app3d.js?v=44"></script>
-<script src="columns.js?v=44"></script>
-<script src="people.js?v=44"></script>
-<script src="mapui.js?v=44"></script>
-<script src="counter.js?v=44"></script>
+<script src="imagery.js?v=47"></script>
+<script src="source-links.js?v=47"></script>
+<script src="dedupe.js?v=47"></script>
+<script src="app3d.js?v=47"></script>
+<script src="columns.js?v=47"></script>
+<script src="people.js?v=47"></script>
+<script src="mapui.js?v=47"></script>
+<script src="mejoras.js?v=47"></script>
+<script src="counter.js?v=47"></script>
 <script>
 /* Service worker: la página nueva llega siempre (HTML y datos primero de la red; ver sw.js).
    Si se activa una versión nueva mientras la página está abierta, se recarga una sola vez. */

@@ -121,10 +121,15 @@
   }
   const st = {ids: [], drawn: 0, mode: null, textures: 0, skipped: '', quads: []};
 
+  function hiRes(){ return typeof window !== 'undefined' && (window.devicePixelRatio || 1) * Math.max(screen.width || 0, screen.height || 0) >= 2500; }
+  // peso en memoria de cada textura respecto a una de 512 px: el total nunca supera el de antes (MAX_TEX × 512²)
+  const texW = e => e && e.n ? (e.n / 512) * (e.n / 512) : 1;
+  let texLoad = 0;
   function paint(s, mode){
     const lines = linesFor(s, mode); if (!lines) return null;
-    const N = mode === 'full' ? 512 : 256, pad = Math.round(N * 0.035), box = N - 2 * pad;
-    const f = fit(lines, box, measureAt, mode === 'full' ? 64 : 72, mode === 'full' ? 6 : 10);
+    // v46e2: en pantallas 2x/4K la placa completa se pinta a 1024 px para que la letra siga nítida de cerca
+    const N = mode === 'full' ? (hiRes() ? 1024 : 512) : 256, pad = Math.round(N * 0.035), box = N - 2 * pad, sc = mode === 'full' ? N / 512 : 1;
+    const f = fit(lines, box, measureAt, (mode === 'full' ? 64 : 72) * sc, (mode === 'full' ? 6 : 10) * sc);
     if (f.overflow) return null;   // no cabe ni a la letra mínima: la placa queda lisa (nunca se corta el texto a medias)
     const cv = document.createElement('canvas'); cv.width = cv.height = N;
     const g = cv.getContext('2d');
@@ -133,8 +138,8 @@
     const lh = f.px * 1.2, y0 = N / 2 - (f.lines.length - 1) * lh / 2;
     f.lines.forEach((l, k) => {
       // grabado: un filo claro debajo y la letra oscura encima
-      g.fillStyle = 'rgba(255,236,170,0.55)'; g.fillText(l, N / 2, y0 + k * lh + Math.max(1, f.px * 0.06));
-      g.fillStyle = INK; g.fillText(l, N / 2, y0 + k * lh);
+      g.fillStyle = 'rgba(255,236,170,0.30)'; g.fillText(l, N / 2, y0 + k * lh + Math.max(1, f.px * 0.06));   // v46e2: filo claro más suave: el oro pulido se sigue viendo alrededor de cada letra
+      g.fillStyle = INK; g.fillText(l, N / 2, y0 + k * lh);   // (opaca aquí; la translucidez de la letra la pone el shader)
     });
     return {canvas: cv, lines: f.lines, px: f.px, overflow: !!f.overflow};
   }
@@ -146,7 +151,7 @@
     let e = cache.get(key);
     if (e){ cache.delete(key); cache.set(key, e); return e; }
     const info = paint(s, mode);
-    e = {tex: null, info};
+    e = {tex: null, info, n: info && info.canvas ? info.canvas.width : 256};
     if (info){
       const tex = gl.createTexture();
       gl.bindTexture(gl.TEXTURE_2D, tex);
@@ -155,14 +160,17 @@
       gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, info.canvas);
       gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
       gl.generateMipmap(gl.TEXTURE_2D);
+      // v46e2: filtrado anisótropo si la GPU lo tiene: la placa se ve muy inclinada y sin esto la letra se emborrona
+      const an = gl.getExtension('EXT_texture_filter_anisotropic') || gl.getExtension('WEBKIT_EXT_texture_filter_anisotropic');
+      if (an) gl.texParameterf(gl.TEXTURE_2D, an.TEXTURE_MAX_ANISOTROPY_EXT, Math.min(8, gl.getParameter(an.MAX_TEXTURE_MAX_ANISOTROPY_EXT) || 1));
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR);
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
       e.tex = tex; info.canvas = null;
     }
-    cache.set(key, e);
-    while (cache.size > MAX_TEX){ const [k, old] = cache.entries().next().value; if (old.tex) gl.deleteTexture(old.tex); cache.delete(k); }
+    cache.set(key, e); texLoad += texW(e);
+    while (texLoad > MAX_TEX && cache.size > 1){ const [k, old] = cache.entries().next().value; if (old.tex) gl.deleteTexture(old.tex); cache.delete(k); texLoad -= texW(old); }
     st.textures = cache.size;
     return e;
   }
@@ -195,7 +203,13 @@
   const VS = `attribute vec3 a_pos; attribute vec2 a_uv; uniform mat4 u_m; varying vec2 v_uv;
     void main(){ v_uv = a_uv; gl_Position = u_m * vec4(a_pos, 1.0); }`;
   const FS = `precision mediump float; uniform sampler2D u_tex; uniform float u_shade; varying vec2 v_uv;
-    void main(){ vec4 c = texture2D(u_tex, v_uv); gl_FragColor = vec4(c.rgb * u_shade, c.a); }`;
+    uniform float u_sharp;
+    void main(){ vec4 c = texture2D(u_tex, v_uv, -0.5);
+      // v46e3: de cerca (modo completo) el filo de la letra se aprieta (cobertura 0,10→0,90 pasa a 0→1) para que a 4K no quede blando;
+      // la letra deja pasar un 12 % del oro de debajo: el punto caliente se ve a través del grabado sin lavarlo
+      float a = c.a; vec3 s = a > 0.004 ? c.rgb / a : vec3(0.0);
+      float a2 = mix(a, smoothstep(0.10, 0.90, a), u_sharp) * 0.88;
+      gl_FragColor = vec4(s * u_shade * a2, a2); }`;
 
   const layer = {
     id: 'plaque-text', type: 'custom', renderingMode: '3d',
@@ -204,10 +218,10 @@
       const p = gl.createProgram(); gl.attachShader(p, sh(gl.VERTEX_SHADER, VS)); gl.attachShader(p, sh(gl.FRAGMENT_SHADER, FS)); gl.linkProgram(p);
       if (!gl.getProgramParameter(p, gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(p));
       this.p = p; this.aPos = gl.getAttribLocation(p, 'a_pos'); this.aUv = gl.getAttribLocation(p, 'a_uv');
-      this.uM = gl.getUniformLocation(p, 'u_m'); this.uTex = gl.getUniformLocation(p, 'u_tex'); this.uShade = gl.getUniformLocation(p, 'u_shade');
+      this.uM = gl.getUniformLocation(p, 'u_m'); this.uTex = gl.getUniformLocation(p, 'u_tex'); this.uShade = gl.getUniformLocation(p, 'u_shade'); this.uSharp = gl.getUniformLocation(p, 'u_sharp');
       this.buf = gl.createBuffer(); this.gl = gl;
     },
-    onRemove(m, gl){ try { for (const e of cache.values()) if (e.tex) gl.deleteTexture(e.tex); cache.clear(); if (this.buf) gl.deleteBuffer(this.buf); if (this.p) gl.deleteProgram(this.p); } catch (e) {} },
+    onRemove(m, gl){ try { for (const e of cache.values()) if (e.tex) gl.deleteTexture(e.tex); cache.clear(); texLoad = 0; if (this.buf) gl.deleteBuffer(this.buf); if (this.p) gl.deleteProgram(this.p); } catch (e) {} },
     render(gl, args){
       try { if (st.backend === 'html') return;
       const z = map.getZoom(), K = window.KLCols, ks = K && K.state ? K.state() : null;
@@ -225,6 +239,7 @@
       gl.uniformMatrix4fv(this.uM, false, MM);
       gl.uniform1i(this.uTex, 0); gl.activeTexture(gl.TEXTURE0);
       gl.uniform1f(this.uShade, document.body.classList.contains('dark') ? 0.85 : 1.0);
+      gl.uniform1f(this.uSharp, mode === 'full' ? 1.0 : 0.0);   // v46e3: filo apretado solo de cerca
       gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
       gl.enable(gl.DEPTH_TEST); gl.depthFunc(gl.LEQUAL); gl.depthMask(false);
       gl.disable(gl.CULL_FACE);

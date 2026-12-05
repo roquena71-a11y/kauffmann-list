@@ -4,10 +4,11 @@
 (function(){
   // Forma de la placa original: cuadrado con esquinas redondeadas, arriba plano, sin remate.
   // half = media anchura (m); rad = radio de las esquinas como fracción de half; top = altura (m).
+  // v47 «más 4K»: fuste opaco (antes 0,96): los edificios y las caras de atrás ya no se transparentan y el canto queda limpio.
   const MODELS = {
-    1: { name:'Esquinas suaves',   parts:[{half:0.60, rad:0.18, base:0, top:16, color:'GOLD', op:0.96}] },
-    2: { name:'Esquinas redondas', parts:[{half:0.60, rad:0.38, base:0, top:16, color:'GOLD', op:0.96}] },
-    3: { name:'Esbelta',           parts:[{half:0.48, rad:0.30, base:0, top:18, color:'GOLD', op:0.96}] },
+    1: { name:'Esquinas suaves',   parts:[{half:0.60, rad:0.18, base:0, top:16, color:'GOLD', op:1}] },
+    2: { name:'Esquinas redondas', parts:[{half:0.60, rad:0.38, base:0, top:16, color:'GOLD', op:1}] },
+    3: { name:'Esbelta',           parts:[{half:0.48, rad:0.30, base:0, top:18, color:'GOLD', op:1}] },
   };
   const q = new URLSearchParams(location.search);
   let current = +(q.get('modelo') || 1);   // modelo elegido: 1 · Esquinas suaves (los otros solo con ?modelo= o ?modelos=1)
