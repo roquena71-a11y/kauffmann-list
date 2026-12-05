@@ -4,7 +4,7 @@ set -e
 cd "$(dirname "$0")/.."
 PYTHON=${PYTHON:-python3}
 CHROME=${CHROME_BIN:-/usr/bin/google-chrome}
-for f in source-links.js dedupe.js counter.js app3d.js people.js columns.js imagery.js mapui.js sw.js; do node --check "$f"; done
+for f in source-links.js dedupe.js counter.js app3d.js people.js columns.js imagery.js mapui.js mejoras.js plaquetext.js sw.js; do node --check "$f"; done
 node tests/source-links-test.mjs
 node tests/dedupe-test.cjs
 node tests/wd-added-test.cjs
