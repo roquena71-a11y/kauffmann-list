@@ -2,7 +2,7 @@
 "count":355,
 "country":"NL",
 "label":"Zutphen",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -358,7 +358,7 @@
 ["st-n4587214584","Trijntje Meijers",1932,1943,"Zutphen","mei"],
 ["st-n4587171353","Veronica Vromen-Cohen",1881,1944,"Zutphen","v"],
 ["st-n4587214585","Vrouwtje Meijers-de Liver",1909,1943,"Zutphen","liv"],
-["st-n4590583509","Willem Boutelje",1915,null,"Zutphen","bo"],
+["st-n4590583509","Willem Boutelje",1915,1943,"Zutphen","bo"],
 ["st-n4594102291","Willem Boutelje",1919,1944,"Zutphen","bo"],
 ["st-n4587563040","Wolf Jozep",1930,1943,"Zutphen","jo"]
 ],

@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"rou",
 "rows":[
 ["roubicek","wd-Q105594142","Emanuel Roubíček",1869,1942,"Praha","rou"],
@@ -13,5 +13,5 @@
 ["rouff","wd-Q138695047","Bertha Rouff",1887,1942,"Oslo","rou"],
 ["rouff","st-n13811765782","Rose Roueff",1874,1944,"Ronchamp","rou"],
 ["roulland","st-n13039489381","Roger Roulland",1921,1943,"L'Aiguillon-la-Presqu'île","rou"],
-["rouyer","st-n8935105647","René Rouyer",null,null,"Fontenay-sous-Bois","rou"]
+["rouyer","st-n8935105647","René Rouyer",null,1945,"Fontenay-sous-Bois","rou"]
 ]}

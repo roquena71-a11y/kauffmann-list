@@ -2,7 +2,7 @@
 "count":16,
 "country":"CZ",
 "label":"Miroslav",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -14,7 +14,7 @@
 ["wd-Q104547377","Frieda Fischerová",1890,1942,"Miroslav","fi"],
 ["wd-Q104707270","Hana Herzogová",1925,1943,"Miroslav","her"],
 ["wd-Q134427866","Jenny Kannová",1884,1940,"Miroslav","kan"],
-["wd-Q134428054","Josefine Hornerová",1863,null,"Miroslav","hor"],
+["wd-Q134428054","Josefine Hornerová",1863,1863,"Miroslav","hor"],
 ["st-n13260765654","Klára Haasová",1893,1942,"Miroslav","haa"],
 ["wd-Q104547609","Kurt Fischer",1888,1942,"Miroslav","fi"],
 ["wd-Q134427881","Ludwig Fischer",1856,1939,"Miroslav","fi"],

@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"rog",
 "rows":[
 ["rogalli","wd-Q132144450","Käte Rogalli",1903,1943,"Berlin","rog"],
@@ -22,6 +22,7 @@
 ["roger","st-n13796325176","Roger Varrey dit Victor",1923,1944,"Joigny","v"],
 ["roger","st-n13050678365","Sylvain Roger Nathan",1921,1942,"Esch-sur-Alzette","na"],
 ["rogerova","wd-Q105580190","Jana Rogerová",1886,1940,"Bremen","rog"],
+["rogild","wd-Q141913899","Carl Røgild Nielsen",1913,null,"Frederikshavn","ni"],
 ["roglin","wd-Q132143859","Manfred Röglin",1941,1943,"Berlin","rog"],
-["rogozinski","st-n687857415","John Rogozinski",1885,null,"Hamburg","rog"]
+["rogozinski","st-n687857415","John Rogozinski",1885,1940,"Hamburg","rog"]
 ]}

@@ -1,11 +1,11 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"et",
 "rows":[
 ["eta","wd-Q132144627","Eta Klinkowstein",1877,null,"Berlin","kl"],
 ["eta","st-n13197684985","Eta Odesaitė",1922,1944,"Kuliai","od"],
 ["etel","wd-Q105354462","Etel Bernstein",1887,1944,"Hamburg","bern"],
-["etel","st-n8946377437","Etel Chenderovitch",null,null,"Fontenay-sous-Bois","ch"],
+["etel","st-n8946377437","Etel Chenderovitch",null,1943,"Fontenay-sous-Bois","ch"],
 ["etelka","st-n13121824636","Etelka Weisz",1885,null,"Hamburg","weis"],
 ["ethel","wd-Q104652167","Ethel Friedmann",1862,1943,"Frankenwinheim","fri"],
 ["ethel","st-n4429199091","Ethel Jurmann",1865,null,"Lübeck","ju"],
@@ -22,7 +22,7 @@
 ["etta","st-n13528983383","Erna Etta Model",1910,null,"Freiburg im Breisgau","mo"],
 ["etta","st-n3050882424","Etta Gruschlawsky",1896,null,"Bremen","gru"],
 ["ettel","st-n13180706551","Else Ettel Essenfeld",1886,null,"Berlin","es"],
-["ettel","st-n1494322885","Else Ettel Mandelstein",1889,null,"Grebenstein","man"],
+["ettel","st-n1494322885","Else Ettel Mandelstein",1889,1942,"Grebenstein","man"],
 ["ettel","wd-Q104701509","Ettel Heller",1868,1944,"Berlin","hel"],
 ["ettel","wd-Q132139652","Ettel Klainberg",1900,null,"Berlin","kl"],
 ["ettel","st-Q139603137","Ettel Laje Wulf",1889,null,"Chemnitz","wu"],
@@ -55,8 +55,8 @@
 ["ettlinger","st-n2310732531","Helene Ettlinger",1858,1940,"Karlsruhe","et"],
 ["ettlinger","st-n2653437600","Hugo Ettlinger",1877,1935,"Karlsruhe","et"],
 ["ettlinger","st-n2310732548","Sophie Ettlinger",1885,null,"Karlsruhe","et"],
-["ettore","wd-Q55815938","Ettore Archinti",1878,null,"Lodi","ar"],
+["ettore","wd-Q55815938","Ettore Archinti",1878,1944,"Lodi","ar"],
 ["etty","st-n12566101158","Etty Henriette Lewin",1885,null,"Magdeburg","lew"],
 ["etzel","st-n12493047567","Wilhelmine Etzel",1872,1940,"Basteistraße 5)","et"],
-["etzold","st-n2148450859","Anneliese Etzold",null,null,"Bremen","et"]
+["etzold","st-n2148450859","Anneliese Etzold",null,1943,"Bremen","et"]
 ]}

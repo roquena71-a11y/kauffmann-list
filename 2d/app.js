@@ -67,7 +67,10 @@ Promise.all([
   '../data/xanten-added-20261121.json',
   '../data/dresden-added-20261121.json',
   '../data/erkrath-added-20261121.json',
-  '../data/dormagen-added-20261121.json'
+  '../data/dormagen-added-20261121.json',
+  '../data/osm47-added-20261206.json',
+  '../data/wd47-added-20261206.json',
+  '../data/leipzig-added-20261206.json'
 ].map(u => fetch(u).then(r => r.json()))).then(parts => {
   DATA = parts.reduce((acc, p) => acc.concat((p && p.stones) || []), []);
   for (const s of DATA) {

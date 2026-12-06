@@ -1,5 +1,5 @@
 {"columns":["id","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "rows":[
 ["st-Q100282012","wolff"],
 ["st-Q100989412","kr"],
@@ -411,6 +411,7 @@
 ["st-n8960559912","schn"],
 ["st-n897596012","fra"],
 ["st-n898048212","fi"],
+["st-n8995512612","met"],
 ["st-n911948412","pf"],
 ["st-n9122350412","weis"],
 ["st-n9190583912","schw"],

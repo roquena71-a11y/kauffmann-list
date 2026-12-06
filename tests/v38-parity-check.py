@@ -72,5 +72,5 @@ async def main():
     errs = errsF + errsT
     if missing or extra or diff or diff2 or errs:
         print('FALLA v38 paridad', missing[:5], extra[:5], errs[:3]); sys.exit(1)
-    print('OK v38 paridad: las 75.122 placas idénticas campo a campo (posición de dibujo, rumbo, fusiones, fotos) con cada tesela sola')
+    print('OK v38 paridad: las 75.476 placas idénticas campo a campo (posición de dibujo, rumbo, fusiones, fotos) con cada tesela sola')
 asyncio.run(main())

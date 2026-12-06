@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"v",
 "rows":[
 ["st-Q137857614","Giovanni Antonio Vacca",null,"Turin",45.07824,7.66129,"v"],
@@ -188,7 +188,7 @@
 ["st-n10624007953","Albert Vieth",1896,"Bad Sachsa",51.59509,10.55717,"v"],
 ["wd-Q105655893","Ellen Vijth",1925,"Kalkar",51.73973,6.29154,"v"],
 ["st-n13461920824","Vicenç Bachs Vilà",1906,"Mollet del Vallès",41.53809,2.20807,"v"],
-["st-n13871630323","Lluís Soy Vilanova",1940,"Olot",42.18312,2.48471,"v"],
+["st-n13871630323","Lluís Soy Vilanova",1908,"Olot",42.18312,2.48471,"v"],
 ["st-n13099862419","David Vilbach",1892,"Rotterdam",51.95721,4.48656,"v"],
 ["st-n13954162045","Freddij Vilbach",1923,"Rotterdam",51.95721,4.48656,"v"],
 ["st-n13954162044","Salomon Vilbach",1921,"Rotterdam",51.95721,4.48657,"v"],
@@ -452,6 +452,7 @@
 ["st-n8750746629","Else Engers-de Vries",1899,"Groningen",53.21651,6.55464,"v"],
 ["st-n11281660832","Else Lotte de Vries",1902,"Weener",53.16557,7.34981,"v"],
 ["st-Q52786209","Erich de Vries",1907,"Bremen",53.0733,8.79765,"v"],
+["st-n3453807216","Erna de Vries",1923,null,49.44729,7.78237,"v"],
 ["st-n8729402121","Erna de Vries",1902,"Steinfurt",52.14709,7.33759,"v"],
 ["st-n3991189553","Frieda de Vries",1913,"Wildeshausen",52.89837,8.43749,"v"],
 ["st-n14201833792","Heintje Limburg-de Vries",1862,"Gouda",52.00908,4.71219,"v"],

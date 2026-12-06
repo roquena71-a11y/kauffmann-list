@@ -2,13 +2,13 @@
 "count":5,
 "country":"DE",
 "label":"Gröbzig",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
-["st-n12864338692","Berthold Karger",1863,null,"Gröbzig","kar"],
+["st-n12864338692","Berthold Karger",1863,1940,"Gröbzig","kar"],
 ["wd-Q105365541","Henriette Löwenthal",1861,1943,"Gröbzig","lowent"],
-["st-n12864338694","Johanna Karger",1898,null,"Gröbzig","kar"],
+["st-n12864338694","Johanna Karger",1898,1941,"Gröbzig","kar"],
 ["wd-Q105354745","Marie Karger",1869,1940,"Gröbzig","kar"],
 ["wd-Q105373438","Rosalie Meyerstein",1860,1943,"Halle (Saale)","meyers"]
 ],

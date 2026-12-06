@@ -2,7 +2,7 @@
 "count":13,
 "country":"DE",
 "label":"Rüdesheim am Rhein",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -13,7 +13,7 @@
 ["st-Q131303586","Gertrude Götz",1914,null,"Rüdesheim am Rhein","got"],
 ["st-Q131303721","Gustav Hirschberger",1904,null,"Rüdesheim am Rhein","hirsch"],
 ["st-Q131303716","Irma Hirschberger",1896,null,"Rüdesheim am Rhein","hirsch"],
-["wd-Q105373996","Josef Moos",1869,1940,"Rüdesheim am Rhein","mo"],
+["wd-Q105373996","Josef Moos",1869,1942,"Rüdesheim am Rhein","mo"],
 ["wd-Q105388908","Karl Rothschild",1851,1942,"Rüdesheim am Rhein","rot"],
 ["st-Q131303676","Käthchen Hirschberger",1872,null,"Rüdesheim am Rhein","hirsch"],
 ["wd-Q105388920","Mathilde Rothschild",1863,1943,"Rüdesheim am Rhein","rot"],

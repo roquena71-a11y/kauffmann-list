@@ -2,7 +2,7 @@
 "count":8,
 "country":"DE",
 "label":"Jesberg",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -13,6 +13,6 @@
 ["wd-Q105387681","Johanna Rosenbaum",1891,1940,"Jesberg","rosenb"],
 ["st-Q135114199","Rolf Wolf Salomon",1912,null,"Jesberg","sal"],
 ["st-Q135114287","Rosi Stern",1932,null,"Jesberg","stern"],
-["st-Q135114271","Sally Stern",1895,null,"Jesberg","stern"]
+["st-Q135114271","Sally Stern",1895,1940,"Jesberg","stern"]
 ],
 "slug":"jesberg"}

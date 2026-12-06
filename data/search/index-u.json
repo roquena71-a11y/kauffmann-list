@@ -1,5 +1,5 @@
 {"columns":["stone_id","name","address","locality","lat","lon","jg","person_id"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"u",
 "rows":[
 ["n13686271532","Gerta von Ubisch",null,"Heidelberg",49.413918,8.685444,null,null],
@@ -218,7 +218,7 @@
 ["Q130544571","Günther Urbanczyk","Marktplatz 23, Einbeck","Einbeck",51.818173,9.867759,"1900","st-Q130544571"],
 ["Q130544573","Lothar Urbanczyk","Marktplatz 23, Einbeck","Einbeck",51.818173,9.867759,"1903","st-Q130544573"],
 ["n2500080804","Emmy Roth, geb. Urias","Steinhagen, 45525 Hattingen","Hattingen",51.396715,7.185295,"1885","wd-Q1338996"],
-["n13397922240","Miguel Iriarte Uribe","Carrer de Can Trias, 139","l'Hospitalet de Llobregat",41.359682,2.118973,null,"st-n13397922240"],
+["n13397922240","Miguel Iriarte Uribe","Carrer de Can Trias, 139","l'Hospitalet de Llobregat",41.359682,2.118973,"1905","st-n13397922240"],
 ["n12438398993","Eduard Urmann","Kolonnenstraße 10-11, 10829 Berlin","Berlin",52.485695,13.361605,"1883","wd-Q132135781"],
 ["n14209273171","Ernst Ursell","Kreutzigerstraße 23, 10247 Berlin","Berlin",52.51371,13.460495,"1904","wd-Q132137010"],
 ["Q136734980","Günther Ursell","Kölner Straße 40, Attendorn","Attendorn",51.122307,7.899202,"1921","st-Q136734980"],

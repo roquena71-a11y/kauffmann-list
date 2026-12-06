@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"mad",
 "rows":[
 ["madariaga","st-n13361154896","Pablo Ferrer Madariaga",1896,1936,"Inca","mad"],
@@ -13,7 +13,7 @@
 ["madeleine","st-n13112431041","Madeleine Fuchs",1915,1943,"Le Havre","fu"],
 ["madeleine","wd-Q132140469","Madeleine Henius",1916,null,"Berlin","hen"],
 ["madeleine","wd-Q132144087","Madeleine Henius",1897,null,"Berlin","hen"],
-["madeleine","wd-Q132138046","Madeleine Levin",1889,null,"Berlin","levi"],
+["madeleine","wd-Q132138046","Madeleine Levin",1889,1943,"Berlin","levi"],
 ["madeleine","st-n12349001962","Madeleine 'Mado' Blum",1928,1945,"Belfort","blu"],
 ["madelong","wd-Q105366234","Cäcilie Madelong",1875,1942,"Freiburg im Breisgau","mad"],
 ["mader","st-n13092939232","Erich Mäder",1904,1941,"Freiburg im Breisgau","mad"],

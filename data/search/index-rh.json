@@ -1,5 +1,5 @@
 {"columns":["stone_id","name","address","locality","lat","lon","jg","person_id"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"rh",
 "rows":[
 ["n12195091791","Eva Rhee",null,"Wolfenbüttel",52.161821,10.534541,"1922",null],
@@ -8,7 +8,7 @@
 ["n831261485","Paula Rhée","Johannes-Henry-Straße 17, 53113 Bonn","Bonn",50.726545,7.107642,"1869","wd-Q105456848"],
 ["n13309828935","Émile Rheims","71 Rue Thiers","Libourne",44.912896,-0.243469,null,"st-n13309828935"],
 ["n13051099896","Eugénie Cerf geb. Rheims","37 Avenue de la Libération","Schifflange",49.505353,6.010428,"1887","st-n13051099896"],
-["n13309828936","Hortense Rheims","71 Rue Thiers","Libourne",44.912897,-0.24347,null,"st-n13309828936"],
+["n13309828936","Hortense Rheims","71 Rue Thiers","Libourne",44.912897,-0.24347,"1881","st-n13309828936"],
 ["n2991259956","Frieda Rhein","Hauptstraße 8, Brühl","Brühl",49.39472,8.534231,"1880","st-n2991259956"],
 ["n14095366696","Grete Rhein","Krohnskamp 3, 22301 Hamburg","Hamburg",53.585727,10.004906,"1906","st-n14095366696"],
 ["n707728544","Jacob Rhein","Reeperbahn, Hamburg","Hamburg",53.549363,9.959384,"1883","st-n707728544"],

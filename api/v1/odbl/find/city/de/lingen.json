@@ -2,7 +2,7 @@
 "count":51,
 "country":"DE",
 "label":"Lingen",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -47,7 +47,7 @@
 ["st-n4457977053","Kurt Hanauer",1924,1942,"Lingen","han"],
 ["st-n4457873758","Marianne Grünberg",1892,1944,"Lingen","gru"],
 ["st-n4452890729","Max Cohen",1895,1943,"Lingen","cohe"],
-["st-n4452890731","Max Frank",1879,null,"Lingen","fra"],
+["st-n4452890731","Max Frank",1879,1942,"Lingen","fra"],
 ["wd-Q104700431","Max Hanauer",1894,1944,"Lingen","han"],
 ["wd-Q104702048","Meier Herz",1876,1940,"Lingen","her"],
 ["st-n4452890740","Neumann Okunski",1874,null,"Lingen","ok"],

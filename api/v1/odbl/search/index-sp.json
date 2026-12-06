@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"sp",
 "rows":[
 ["st-n8883674661","Cornelis Spaans",1922,"Groningen",53.21714,6.55069,"sp"],
@@ -453,7 +453,7 @@
 ["st-n13692343013","Martha Spreckels",1914,"Hamburg",53.53269,10.03937,"sp"],
 ["st-n5970437438","Karl Spreen",1896,"Bielefeld",51.99301,8.60708,"sp"],
 ["st-n676169583","Elsa Sprei",1900,"Hamburg",53.57943,9.97869,"sp"],
-["st-n2351635829","Herbert Sprei",null,"Bremen",53.06414,8.87689,"sp"],
+["st-n2351635829","Herbert Sprei",1920,"Bremen",53.06414,8.87689,"sp"],
 ["st-n893836083","Hermann Sprenger",1893,"Essen",51.46098,7.0039,"sp"],
 ["wd-Q116804111","Peter Spring",1892,"Geisenheim",49.98747,7.97103,"sp"],
 ["wd-Q132135580","Cäcilie Springer",1909,"Berlin",52.51773,13.39374,"sp"],

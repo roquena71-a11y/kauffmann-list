@@ -1,0 +1,55 @@
+{
+  "id": "wd47_opendata",
+  "name": "Stolpersteine Wikidata con coordenadas (v47)",
+  "description": "Ítems Wikidata P31 Q26703203 con P625 propia (CC0 1.0); solo placas que no estaban ya.",
+  "phase": 1,
+  "enabled": true,
+  "publish_allowed": true,
+  "adapter": "generic_tabular",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution": "Wikidata (CC0 1.0, https://www.wikidata.org)",
+  "homepage": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+  "license_family": "cc0",
+  "id_prefix": "wd47",
+  "priority": 20,
+  "input": {
+    "path": "data/wd47-added-20261206.json",
+    "format": "json",
+    "records_path": "stones",
+    "retrieved": "2026-12-06"
+  },
+  "mapping": {
+    "name": "n",
+    "places": [
+      {
+        "role": "memorial",
+        "label": "a",
+        "locality": "c",
+        "lat": "la",
+        "lon": "lo",
+        "country": "cc"
+      }
+    ],
+    "record_id": {
+      "column": "id"
+    },
+    "memorials": [
+      {
+        "type": "stolperstein",
+        "memorial_id": "id",
+        "address": "a",
+        "locality": "c",
+        "country": "cc",
+        "lat": "la",
+        "lon": "lo"
+      }
+    ],
+    "links": [
+      {
+        "type": "local_biography",
+        "url": "lb"
+      }
+    ]
+  }
+}

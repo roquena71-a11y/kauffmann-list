@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"bo",
 "rows":[
 ["wd-Q132136517","Antonie Boas",1874,"Berlin",52.49953,13.31857,"bo"],
@@ -123,6 +123,7 @@
 ["wd-Q104409520","Henriette Bodländer",1875,"Dresden",51.05064,13.7922,"bo"],
 ["wd-Q104409528","Viktor Bodländer",1868,"Dresden",51.05064,13.79218,"bo"],
 ["wd-Q132137073","Wolf Bodländer",1936,"Berlin",52.49483,13.32531,"bo"],
+["osm47-n14412984419","Alwin Bödler",1883,null,47.74029,8.96143,"bo"],
 ["st-n1407339061","Eugen Bofinger",1884,"Konstanz",47.67112,9.18346,"bo"],
 ["st-n12902117059","Marie Bofinger",1889,"Stuttgart",48.80481,9.15847,"bo"],
 ["wd-Q132141089","Ferdinand Bogen",1872,"Berlin",52.49098,13.40723,"bo"],

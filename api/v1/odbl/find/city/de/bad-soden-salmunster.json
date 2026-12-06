@@ -2,7 +2,7 @@
 "count":23,
 "country":"DE",
 "label":"Bad Soden-Salmünster",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -18,7 +18,7 @@
 ["wd-Q106595","Joseph Müller",1894,1944,"Bad Soden-Salmünster","mu"],
 ["st-n12992876981","Julius Grünebaum",1905,null,"Bad Soden-Salmünster","gru"],
 ["st-Q132859444","Karoline Dressel",1901,null,"Bad Soden-Salmünster","dr"],
-["st-n12992876999","Karoline 'Lina' Dressel",1901,null,"Bad Soden-Salmünster","dr"],
+["st-n12992876999","Karoline 'Lina' Dressel",1901,1943,"Bad Soden-Salmünster","dr"],
 ["st-n12992699286","Leopold Neuhaus",1884,null,"Bad Soden-Salmünster","neu"],
 ["st-n12992876988","Levi Stern",1878,null,"Bad Soden-Salmünster","stern"],
 ["st-n12992876984","Manfred Jakob Grünebaum",1927,1943,"Bad Soden-Salmünster","gru"],

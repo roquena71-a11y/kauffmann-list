@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":32,
+"count":34,
 "country":"ES",
 "label":"Barcelona",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -20,6 +20,7 @@
 ["st-n13337023246","Joan Adelantado",1912,"memorial",null,41.40404,2.2025],
 ["st-n13339826438","Joan de Diego Herranz",1915,"memorial","Carrer de Sardenya, 190",41.39705,2.18183],
 ["st-n13383635444","Joan Farré Rebola",1904,"memorial","Carrer d'Aragó. 220",41.38838,2.16009],
+["st-n13388278133","JOAN RABADÀ LAGÜENS",1916,"memorial","Passatge de Madoz, 5",41.38048,2.17484],
 ["st-n13344071119","Joan Riba Guixeras",1907,"memorial","Carrer de Martinez de la Rosa, 34, 36",41.39982,2.15913],
 ["st-n13388108868","Joaquín Pastor Blanco",1900,"memorial","Rambla del Raval, 36",41.37761,2.17017],
 ["st-n13344041645","José Colomé Pijoan",1907,"memorial","Carrer de Còrsega, 657B",41.41069,2.17806],
@@ -37,6 +38,7 @@
 ["st-n13444784091","Ramon Castro Ortega",1915,"memorial","Plaça de Sant Vicenç de Sarrià, 9",41.39752,2.1242],
 ["st-n13347949307","Ricardo Sierra Sanchez",1910,"memorial","Carrer de Bascònia, 37",41.43523,2.18684],
 ["st-n13397853836","Roberto Llaneza",1902,"memorial","Carrer de Gavà, 83",41.37036,2.13879],
-["st-n13390485423","Sabatia Morand",1920,"memorial","Carrer de la Creu de Molers, 64",41.37209,2.16103]
+["st-n13390485423","Sabatia Morand",1920,"memorial","Carrer de la Creu de Molers, 64",41.37209,2.16103],
+["st-n13383622420","Secundina Barceló Mirambell",1910,"memorial","Carrer de Roger de Llúria, 21",41.39101,2.17148]
 ],
 "slug":"barcelona"}

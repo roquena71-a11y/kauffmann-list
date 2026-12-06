@@ -276,6 +276,9 @@ notes.append("%d archivos find validados contra el esquema del OpenAPI; %d filas
 if os.path.exists(os.path.join(ROOT, "data", "stones.json")) and os.path.isdir(os.path.join(ROOT, "api/v1/odbl/people")):
     stones = json.load(open(os.path.join(ROOT, "data", "stones.json"), encoding="utf-8"))
     ids = {s["id"] for s in stones["stones"]}
+    import glob as _glob   # v47: las placas ODbL añadidas (OSM) van en data/osm47-added-*.json, que el mapa carga aparte
+    for _f in _glob.glob(os.path.join(ROOT, "data", "osm47-added-*.json")):
+        ids |= {s["id"] for s in json.load(open(_f, encoding="utf-8"))["stones"]}
     rnd = random.Random(7)
     d = os.path.join(ROOT, "api/v1/odbl/people/by-surname")
     miss = tot = 0

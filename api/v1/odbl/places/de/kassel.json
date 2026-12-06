@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":239,
+"count":240,
 "country":"DE",
 "label":"Kassel",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -166,6 +166,7 @@
 ["st-Q135234820","Ludwig Spangenthal",1916,"memorial","Hoffmann-von-Fallersleben-Straße 20, 34117 Kassel",51.3208,9.49739],
 ["st-n14042222006","Ludwigi Sommer",1914,"memorial",null,51.31202,9.51048],
 ["st-Q135234932","Luise Wertheim",1898,"memorial","Weißenburgstraße 8, 34117 Kassel",51.31496,9.48728],
+["st-Q135234699","Manfred Goldberg",1930,"memorial","Müllergasse 4, Kassel",51.31872,9.50328],
 ["st-Q135234995","Manfred Goldberg",1935,"memorial","Königstor 12, 34117 Kassel",51.31298,9.48777],
 ["st-Q135234971","Marga Grauer",1928,"memorial","Kurt-Schumacher-Straße ohne Nummer, 34117 Kassel",51.31764,9.50115],
 ["st-Q135234532","Margot Cilli Rosengarten",1931,"memorial","Müllergasse 2, 34117 Kassel",51.31858,9.50335],

@@ -1,5 +1,5 @@
 {"columns":["id","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "rows":[
 ["st-Q100742481","meyer_"],
 ["st-Q100884581","schu"],
@@ -241,6 +241,7 @@
 ["st-n13796325181","sam"],
 ["st-n13811911881","wein"],
 ["st-n13812368181","kat"],
+["st-n1385131981","dr"],
 ["st-n13909120181","er"],
 ["st-n13935507881","v"],
 ["st-n13956146181","bee"],
@@ -602,6 +603,7 @@
 ["wd-Q132144581","wi"],
 ["wd-Q132144681","jac"],
 ["wd-Q132145981","schw"],
+["wd-Q132146181","gu"],
 ["wd-Q132396781","lowens"],
 ["wd-Q132562481","lac"],
 ["wd-Q132562581","ab"],

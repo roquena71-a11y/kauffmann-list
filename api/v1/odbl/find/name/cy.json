@@ -1,11 +1,11 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"cy",
 "rows":[
 ["cycowski","wd-Q132144436","Joseph Roman Cycowski",1901,null,"Berlin","cy"],
 ["cycowski","wd-Q132144437","Maria Magdalena Cycowski",1907,null,"Berlin","cy"],
-["cygielman","st-n13089123347","Abram Cygielman",null,null,"Lublin","cy"],
-["cygielman","st-n13089123346","Lejb Cygielman",null,null,"Lublin","cy"],
+["cygielman","st-n13089123347","Abram Cygielman",null,1942,"Lublin","cy"],
+["cygielman","st-n13089123346","Lejb Cygielman",null,1942,"Lublin","cy"],
 ["cygler","st-n655332775","Hermann Cygler",1900,null,"Köln","cy"],
 ["cygler","st-n655332805","Ida Cygler",1900,null,"Köln","cy"],
 ["cymbalist","st-n4029263434","Leya Cymbalist",1883,1942,"Stuttgart","cy"],
@@ -22,10 +22,10 @@
 ["cyrulnik","st-n13037909869","Aaron Cyrulnik",1911,null,"Bordeaux","cy"],
 ["cyrulnik","st-n13037909868","Nadia Cyrulnik",1913,null,"Bordeaux","cy"],
 ["cytron","st-n10706635197","Leo Cytron",1889,1945,"Herzogenrath","cy"],
-["cytrynowicz","wd-Q133074453","Celad Gedalia Cytrynowicz",null,null,"Strasbourg","cy"],
-["cytrynowicz","wd-Q133074459","Maurice Cytrynowicz",null,null,"Strasbourg","cy"],
+["cytrynowicz","wd-Q133074453","Celad Gedalia Cytrynowicz",null,1943,"Strasbourg","cy"],
+["cytrynowicz","wd-Q133074459","Maurice Cytrynowicz",null,1943,"Strasbourg","cy"],
 ["cywia","wd-Q132143990","Cywia Jedwab",1891,1943,"Berlin","je"],
-["cywia","st-n8710519455","Cywia Lichtenstein",1913,null,"Groningen","lic"],
+["cywia","st-n8710519455","Cywia Lichtenstein",1913,1943,"Groningen","lic"],
 ["cyzner","wd-Q132136991","Josef Cyzner",1891,null,"Berlin","cy"],
 ["cyzner","wd-Q132141167","Selma Cyzner",1894,null,"Berlin","cy"]
 ]}

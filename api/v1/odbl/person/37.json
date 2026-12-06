@@ -1,6 +1,7 @@
 {"columns":["id","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "rows":[
+["osm47-n14374124837","meyer_"],
 ["st-Q100279837","kl"],
 ["st-Q107736037","str"],
 ["st-Q107985637","ti"],
@@ -335,6 +336,7 @@
 ["st-n5091211737","gro"],
 ["st-n512543437","fra"],
 ["st-n5219592537","bri"],
+["st-n536841537","mo"],
 ["st-n5404942337","mei"],
 ["st-n5790108137","jak"],
 ["st-n5802363437","neu"],

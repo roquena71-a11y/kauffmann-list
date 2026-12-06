@@ -2,7 +2,7 @@
 "count":15,
 "country":"DE",
 "label":"Lutherstadt Wittenberg",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -15,11 +15,11 @@
 ["st-n12995954092","Elisabeth Schwarz",1878,1942,"Lutherstadt Wittenberg","schw"],
 ["wd-Q106469207","Eugen Borinski",1875,1944,"Zerbst/Anhalt","bo"],
 ["st-n12996479559","Gertrud Seligmann",1893,null,"Lutherstadt Wittenberg","se"],
-["st-Q131451820","Jacob Israel",1878,null,"Lutherstadt Wittenberg","i"],
+["st-Q131451820","Jacob Israel",1878,1940,"Lutherstadt Wittenberg","i"],
 ["st-n12996479561","Johanna Lehmann",1922,1943,"Lutherstadt Wittenberg","leh"],
 ["wd-Q104409706","Julie Borinski",1876,1944,"Zerbst/Anhalt","bo"],
 ["st-Q131451807","Martin Israel",1911,null,"Lutherstadt Wittenberg","i"],
-["st-Q131451430","Richard Baumann",1885,null,"Lutherstadt Wittenberg","bau"],
+["st-Q131451430","Richard Baumann",1885,1943,"Lutherstadt Wittenberg","bau"],
 ["st-n12995954091","Simon Schwarz",1878,1942,"Lutherstadt Wittenberg","schw"]
 ],
 "slug":"lutherstadt-wittenberg"}

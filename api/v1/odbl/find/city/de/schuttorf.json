@@ -2,7 +2,7 @@
 "count":19,
 "country":"DE",
 "label":"Schüttorf",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -22,8 +22,8 @@
 ["st-Q131405781","Josef Löwenstein",1902,null,"Schüttorf","lowens"],
 ["st-Q131405776","Luise Löwenstein",1902,null,"Schüttorf","lowens"],
 ["st-Q131405859","Ruth Süskind",1936,1942,"Schüttorf","su"],
-["st-Q131405724","Sally Löhnberg",1872,null,"Schüttorf","loh"],
-["st-Q131405824","Salomon Süskind",1876,null,"Schüttorf","su"],
+["st-Q131405724","Sally Löhnberg",1872,1942,"Schüttorf","loh"],
+["st-Q131405824","Salomon Süskind",1876,1936,"Schüttorf","su"],
 ["st-Q131405847","Samuel Süskind",1904,1945,"Schüttorf","su"]
 ],
 "slug":"schuttorf"}

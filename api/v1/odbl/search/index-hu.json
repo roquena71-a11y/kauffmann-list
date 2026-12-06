@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"hu",
 "rows":[
 ["st-n14266974730","Anna Hubana",1898,"Schwerin",53.62962,11.39815,"hu"],
@@ -114,9 +114,9 @@
 ["st-n6853703898","Richard Hupfer",1912,"Regensburg",49.01472,12.06927,"hu"],
 ["st-Q67198938","Auguste Hüpper",1882,"Hamburg",53.55574,9.98269,"hu"],
 ["st-n11716782880","Heinrich Huppert",1896,"Helsinki",60.17902,24.95318,"hu"],
-["st-n8260116331","Irma Huppert",null,"Wien",48.20384,16.34904,"hu"],
+["st-n8260116331","Irma Huppert",1889,"Wien",48.20384,16.34904,"hu"],
 ["st-n11716782881","Kurt Huppert",1931,"Helsinki",60.17901,24.95318,"hu"],
-["st-n8260116330","Leopold Huppert",null,"Wien",48.20384,16.34905,"hu"],
+["st-n8260116330","Leopold Huppert",1912,"Wien",48.20384,16.34905,"hu"],
 ["wd-Q132136639","Siegfried Huppert",1901,"Berlin",52.513,13.29498,"hu"],
 ["wd-Q132136640","Susie Huppert",1868,"Berlin",52.513,13.29498,"hu"],
 ["st-n13432694217","Tomás González Hurtado",null,"Fuenlabrada",40.28316,-3.80008,"hu"],

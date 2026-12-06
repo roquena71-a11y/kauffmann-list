@@ -2,7 +2,7 @@
 "count":80,
 "country":"DE",
 "label":"Gladbeck",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -51,7 +51,7 @@
 ["st-n8985683024","Luzia Plesser",1912,null,"Gladbeck","pl"],
 ["st-n9212155231","Margot Philipps",1908,1941,"Gladbeck","ph"],
 ["st-n8982461351","Martha-Basie Eisenstein",1893,1943,"Gladbeck","ei"],
-["st-n9212155232","Martha Perl",1879,1942,"Gladbeck","pe"],
+["st-n9212155232","Martha Perl",1879,1943,"Gladbeck","pe"],
 ["st-n9439902231","Max Friedmann",1912,1939,"Gladbeck","fri"],
 ["st-n3893100917","Max Kaufmann",1884,1942,"Gladbeck","kau"],
 ["st-n9439902226","Mendel Friedmann",1883,null,"Gladbeck","fri"],

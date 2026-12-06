@@ -2,7 +2,7 @@
 "count":15,
 "country":"DE",
 "label":"Beverungen",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -20,6 +20,6 @@
 ["st-n10679535931","Ruth Rosenstein",1904,null,"Beverungen","rosens"],
 ["st-n10931711134","Salli Grünewald",1886,null,"Beverungen","gru"],
 ["st-n11251388560","Sally Goldschmidt",1903,null,"Beverungen","golds"],
-["st-n10679535930","Walter Rosenstein",1901,null,"Beverungen","rosens"]
+["st-n10679535930","Walter Rosenstein",1901,1942,"Beverungen","rosens"]
 ],
 "slug":"beverungen"}

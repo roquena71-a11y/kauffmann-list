@@ -2,7 +2,7 @@
 "count":20,
 "country":"DE",
 "label":"Gescher",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -13,7 +13,7 @@
 ["st-Q133257855","Johanna Marx",1881,null,"Gescher","mar"],
 ["st-Q133257953","Johanna Marx",1899,null,"Gescher","mar"],
 ["st-Q133197883","Jonas Marx",1880,null,"Gescher","mar"],
-["st-Q133260139","Josef Falkenstein",1879,null,"Gescher","fa"],
+["st-Q133260139","Josef Falkenstein",1879,1942,"Gescher","fa"],
 ["st-Q133260162","Julius Stein",1887,null,"Gescher","stei"],
 ["st-Q133260150","Lena Falkenstein",1884,null,"Gescher","fa"],
 ["st-Q133254014","Lieselotte Marx",1921,null,"Gescher","mar"],

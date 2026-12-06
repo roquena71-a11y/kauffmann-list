@@ -2,7 +2,7 @@
 "count":64,
 "country":"FR",
 "label":"Rouen",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -46,7 +46,7 @@
 ["st-n9968391096","Maurice Ettinger",1929,"memorial","8-10 Rue Eau de Robec",49.44162,1.11062],
 ["st-n13114949629","Maurice Szlakowski",1888,"memorial","28 Rue du Renard",49.44634,1.08487],
 ["st-n12925700688","Mazaltow Leon",1908,"memorial","174 Rue Eau-de-Robec",49.4415,1.10033],
-["st-Q134983185","Merkado Leon",null,"memorial","174 Rue Eau-de-Robec",49.44149,1.10046],
+["st-Q134983185","Merkado Leon",1907,"memorial","174 Rue Eau-de-Robec",49.44149,1.10046],
 ["st-n13114729138","Meyer Abramovitch",1901,"memorial","6 Rue Écuyère",49.44244,1.08987],
 ["st-n13114729137","Michel Abramovitch",1937,"memorial","6 Rue Écuyère",49.44244,1.08987],
 ["st-n13114729136","Monique Abramovitch",1930,"memorial","6 Rue Écuyère",49.44244,1.08987],

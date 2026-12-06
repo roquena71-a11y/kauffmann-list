@@ -2,7 +2,7 @@
 "count":24,
 "country":"DE",
 "label":"Kronach",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -27,7 +27,7 @@
 ["st-n6594243144","Max Tannenbaum",1879,null,"Kronach","ta"],
 ["st-n6594243145","Selma Tannenbaum",1884,null,"Kronach","ta"],
 ["st-n7197139485","Siegfried Lamm",1924,2005,"Kronach","lam"],
-["wd-Q105374131","Sofie Mosbacher",1875,1942,"Kronach","mo"],
+["wd-Q105374131","Sofie Mosbacher",1875,1943,"Kronach","mo"],
 ["st-n7197139486","Susanna Lamm",1921,2008,"Kronach","lam"],
 ["wd-Q104218838","Theodor Bamberger",1870,1940,"Kronach","bam"]
 ],

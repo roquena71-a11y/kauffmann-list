@@ -38,6 +38,9 @@ else
 fi
 # v19+: columnas DIBUJADAS fuera de los edificios de OSM (necesita playwright + Chrome; si no hay, se omite con aviso)
 if [ -x "$CHROME" ] && "$PYTHON" -c "import playwright" 2>/dev/null; then
+  if ! "$PYTHON" -c "import shapely" 2>/dev/null && [ -d /workspace/venv-se/lib/python3.13/site-packages ]; then
+    export PYTHONPATH="/workspace/venv-se/lib/python3.13/site-packages${PYTHONPATH:+:$PYTHONPATH}"
+  fi
   PORT=${KL_HTTP_PORT:-8899}
   "$PYTHON" -m http.server "$PORT" --bind 127.0.0.1 >/dev/null 2>&1 & SRV=$!
   sleep 1

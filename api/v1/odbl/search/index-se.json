@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"se",
 "rows":[
 ["wd-Q105391890","Elise Sealtil",1906,"Hamburg",53.57078,9.98257,"se"],
@@ -615,6 +615,7 @@
 ["st-n13540080017","Vicenç Expósito Serra",1909,"Sabadell",41.53684,2.11059,"se"],
 ["st-n13428157148","José Ballester Serrano",1910,"l'Hospitalet de Llobregat",41.36124,2.10549,"se"],
 ["st-Q131551775","Adolf Seruga",1924,"Stuttgart",48.8259,9.15213,"se"],
+["wd-Q141913900","Søren Christian Serup",1904,"Frederikshavn",57.33565,10.52101,"se"],
 ["st-Q137857633","Gemma Vitale in Servadio",null,"Turin",45.05788,7.66218,"se"],
 ["st-n8730679342","Arturo Servi",null,"Firenze",43.7665,11.27153,"se"],
 ["st-n8730679348","Giovacchino Servi",null,"Firenze",43.76649,11.27153,"se"],

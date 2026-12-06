@@ -2,7 +2,7 @@
 "count":20,
 "country":"FR",
 "label":"Audun-le-Tiche",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -23,7 +23,7 @@
 ["st-n13063748769","Sara Dyment",1930,1944,"Audun-le-Tiche","dy"],
 ["st-n13020889645","Tommaso Filippetti",1896,1945,"Audun-le-Tiche","fi"],
 ["st-n13007573149","Tullio Mazzola",1902,1944,"Audun-le-Tiche","maz"],
-["st-n13017677436","Ubaldo Bellucci",1897,null,"Audun-le-Tiche","bel"],
+["st-n13017677436","Ubaldo Bellucci",1897,1944,"Audun-le-Tiche","bel"],
 ["st-n13063748765","Uszer Kossowski dit Eugène",1923,1943,"Audun-le-Tiche","eu"],
 ["st-n13009120846","Vittorio Rutili",1897,1944,"Audun-le-Tiche","ru"]
 ],

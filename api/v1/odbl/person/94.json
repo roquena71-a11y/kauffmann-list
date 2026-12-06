@@ -1,6 +1,8 @@
 {"columns":["id","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "rows":[
+["osm47-n12788585694","blo"],
+["osm47-n14426763994","lew"],
 ["st-Q104419394","rot"],
 ["st-Q107370994","po"],
 ["st-Q107498994","stem"],
@@ -204,6 +206,7 @@
 ["st-n13313575594","ge"],
 ["st-n13378895294","heu"],
 ["st-n13380445294","ad"],
+["st-n13431434294","al"],
 ["st-n13434714894","kau"],
 ["st-n13436271694","sic"],
 ["st-n13460777394","op"],

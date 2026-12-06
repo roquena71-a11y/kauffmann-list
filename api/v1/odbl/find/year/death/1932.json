@@ -1,14 +1,22 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":5,
+"count":13,
 "kind":"death",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
+["st-n10624007954","Adolf Klapproth",1898,1932,"Bad Sachsa","kl"],
 ["st-n8418954658","August Hannig",1910,1932,"Essen","han"],
 ["st-n3512647998","Eugen Schendel",1890,1932,"Harburg","sche"],
+["st-Q139719925","Friedrich Schneider",1854,1932,"Luckenwalde","schn"],
+["st-n13081833538","Hubert Lubberich",1900,1932,"Hattingen","lu"],
+["st-n14216371466","Ida Katz",1883,1932,"Melsungen","kat"],
 ["st-n185612978","Isidor Horowitz",1874,1932,"Schleswig","hor"],
 ["st-n4202611385","Julius Warmann",1913,1932,"Essen","wa"],
-["st-n3893100914","Kurt Strohfeld",1911,1932,"Gladbeck","str"]
+["st-n3893100914","Kurt Strohfeld",1911,1932,"Gladbeck","str"],
+["st-n14209816714","Paul Wickenhoefer",1874,1932,"Gudensberg","wi"],
+["st-n13679139030","Sigmund Müller",1876,1932,"Arnstadt","mu"],
+["st-n9943271668","Simon Gottlieb",1874,1932,"Braunschweig","got"],
+["st-n707758407","Willi Hans Miersch",1907,1932,"Hamburg","mi"]
 ],
 "year":1932}

@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"mu",
 "rows":[
 ["wd-Q98852","Martha Muchow",1892,"Hamburg",53.57065,9.9723,"mu"],
@@ -288,6 +288,7 @@
 ["st-n2750668971","Rudolf Muniches",1913,"Stuttgart",48.76372,9.17623,"mu"],
 ["st-n13095081906","Paul Munier",1914,"Orbey",48.12548,7.15436,"mu"],
 ["st-Q131286020","Albrecht Muenk",1893,"Gifhorn",52.53219,10.52203,"mu"],
+["st-n13429616604","Ángel Antonio Poyo Muñoz",null,"Madrid",40.42844,-3.6669,"mu"],
 ["st-n13426865521","José Galinier Muñoz",null,"Madrid",40.40747,-3.69773,"mu"],
 ["st-n1219356673","Esther Münster",1920,"Hamburg",53.55685,10.035,"mu"],
 ["wd-Q105374716","Marie Münster",1874,"Würzburg",49.8,9.93715,"mu"],

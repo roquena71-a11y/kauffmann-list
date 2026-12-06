@@ -13,7 +13,7 @@
 .countries-t{color:var(--muted);margin-right:.1rem}
 /* v20: lista de países plegable (ver paintCountries) */
 .countries.has-more:not(.more-open) button.extra{display:none}
-.countries.more-open{max-height:11.5rem;overflow-y:auto;overscroll-behavior:contain}
+.countries.more-open{max-height:10rem;overflow-y:auto;overscroll-behavior:contain}
 .countries button.more{border-style:dashed}
 body.dark .countries-t{color:#b7c0cc}
 .countries button{display:inline-flex;align-items:center;gap:.4rem;min-height:32px;font:inherit;font-size:.82rem;cursor:pointer;border-radius:3px;padding:.3rem .6rem;
@@ -100,7 +100,7 @@ body.dark .countries .n{color:#e0bc62}
   /* v19: los países se parten en varias líneas (antes: una fila que se desliza y dejaba 3 de 6 fuera de la vista sin avisar) */
   html.js .countries{flex-wrap:wrap;overflow:visible;margin-top:.45rem;padding-bottom:2px;gap:.3rem}
   html.js .countries button{flex:none;min-height:36px}
-  html.js .countries.more-open{max-height:11.5rem;overflow-y:auto;overscroll-behavior:contain}   /* v20: abierta, la lista tiene scroll propio (más específico que overflow:visible de arriba) */
+  html.js .countries.more-open{max-height:10rem;overflow-y:auto;overscroll-behavior:contain}   /* v20: abierta, la lista tiene scroll propio (más específico que overflow:visible de arriba) */
   html.js .results,html.js .detail{overscroll-behavior:contain}
   html.js .results button{min-height:44px}
   /* brújula compacta sobre el mapa (por encima de la hoja y la atribución) */
@@ -127,7 +127,7 @@ body.dark .countries .n{color:#e0bc62}
   :root{--side-w:min(340px,46vw)}
   html.js .top{min-height:46px;padding-top:max(4px,env(safe-area-inset-top));padding-bottom:6px}
   /* v19: en horizontal la hoja es baja: los países van en una fila que se desliza, con un degradado que indica que hay más (se quita al llegar al final) */
-  html.js .countries{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding-bottom:6px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent)}
+  html.js .countries{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;padding-bottom:2px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 36px),transparent)}
   html.js .countries.at-end{-webkit-mask-image:none;mask-image:none}
   html.js .countries button.extra{display:inline-flex!important}   /* v20: en horizontal la fila ya se desliza: todos los países, sin botón «Más» */
   html.js .countries button.more{display:none}

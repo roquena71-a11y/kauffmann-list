@@ -2,7 +2,7 @@
 "count":12,
 "country":"DE",
 "label":"Lengerich",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -11,12 +11,12 @@
 ["st-Q131300068","Berta Heilbronn",1909,null,"Lengerich","hei"],
 ["st-Q131300098","Emil Heilbronn",1920,1945,"Lengerich","hei"],
 ["st-Q131300120","Johanna Heilbronn",1899,null,"Lengerich","hei"],
-["st-Q131300042","Josef Heilbronn",1880,null,"Lengerich","hei"],
+["st-Q131300042","Josef Heilbronn",1880,1942,"Lengerich","hei"],
 ["st-Q131300077","Julius Heilbronn",1914,null,"Lengerich","hei"],
 ["st-Q131300066","Leonard Heilbronn",1908,1942,"Lengerich","hei"],
 ["st-Q131300084","Meinhard Heilbronn",1916,null,"Lengerich","hei"],
 ["wd-Q104700975","Meta Heilbronn",1878,1943,"Lengerich","hei"],
 ["st-Q131300070","Paul Heilbronn",1912,1945,"Lengerich","hei"],
-["st-Q131300048","Rosa Heilbronn",1901,null,"Lengerich","hei"]
+["st-Q131300048","Rosa Heilbronn",1901,1941,"Lengerich","hei"]
 ],
 "slug":"lengerich"}

@@ -2,7 +2,7 @@
 "count":63,
 "country":"DE",
 "label":"Gelnhausen",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -55,7 +55,7 @@
 ["st-n12994975020","Max Hecht",1888,null,"Gelnhausen","hec"],
 ["st-n3905533910","Max Moritz",1896,1942,"Gelnhausen","mo"],
 ["st-n12996364162","Moritz Sichel",1893,1942,"Gelnhausen","sic"],
-["st-n12995040912","Paul Linick",1909,null,"Gelnhausen","lin"],
+["st-n12995040912","Paul Linick",1909,1939,"Gelnhausen","lin"],
 ["st-n12995040914","Recha Linick",1877,null,"Gelnhausen","lin"],
 ["st-n12995963623","Regine Hecht",1865,null,"Gelnhausen","hec"],
 ["st-n12996364168","Robert D. Meyer",1908,1942,"Gelnhausen","meyer_"],

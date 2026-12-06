@@ -1,5 +1,5 @@
 {"columns":["stone_id","name","address","locality","lat","lon","jg","person_id"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"wo",
 "rows":[
 ["n13277310857","Alice Wobser","Steinmetzstraße 15, 10783 Berlin","Berlin",52.49651,13.363293,"1887","st-n13277310857"],
@@ -655,7 +655,7 @@
 ["Q138634668","Jacob Wolff","Hallerplatz 4, 20146 Hamburg","Hamburg",53.571237,9.985577,"1886","st-Q138634668"],
 ["n1794272393","Jacob Wolff","Arfelder Hauptstraße 30, Bad Berleburg","Bad Berleburg",51.01446,8.437943,"1875","st-n1794272393"],
 ["n2714659468","Jacob Wolff","Reeder-Bischoff-Straße 58","Bremen",53.170875,8.621596,"1865","wd-Q106472059"],
-["n13074843291","Jacqueline Wolff","11 Grand'Rue","Sarre-Union",48.939776,7.088061,null,null],
+["n13074843291","Jacqueline Wolff","11 Grand'Rue","Sarre-Union",48.939776,7.088061,"1921",null],
 ["n2966527962","Jakob Abraham Wolff","Lilienstraße 12, 26603 Aurich","Aurich",53.470721,7.481223,"1907","st-n2966527962"],
 ["n10311322294","Jakob Wolff",null,null,50.773861,7.073283,"1902","st-n10311322294"],
 ["n11862289909","Jakob Wolff","Uhlstraße 107, 50231 Brühl","Brühl",50.825369,6.900822,"1875","st-n11862289909"],

@@ -1,10 +1,10 @@
 # Lista Kauffmann
 
-> Free, open map and static JSON data of Stolpersteine (Germany and other European countries, see the app for the full list) and victims of the Shoah: 181,668 people records across 7 licence families, each with its sources. Cada placa, cada nombre, cada historia. Nunca olvidar. · Jede Platte, jeder Name, jede Geschichte. · Every plaque, every name, every story.
+> Free, open map and static JSON data of Stolpersteine (Germany and other European countries, see the app for the full list) and victims of the Shoah: 181,762 people records across 7 licence families, each with its sources. Cada placa, cada nombre, cada historia. Nunca olvidar. · Jede Platte, jeder Name, jede Geschichte. · Every plaque, every name, every story.
 
 Este archivo es informativo y NO tiene valor jurídico propio: lo que obliga son las licencias de los datos. (This file is informational and has no legal force: the data licences bind.)
 
-Personal, non-commercial; no third-party trackers (only our own cookieless visit counter). Never invent data: if a field is missing in a record, say it is not recorded. Data date: 2026-11-22.
+Personal, non-commercial; no third-party trackers (only our own cookieless visit counter). Never invent data: if a field is missing in a record, say it is not recorded. Data date: 2026-12-06.
 
 ## Start here
 
@@ -20,9 +20,9 @@ Personal, non-commercial; no third-party trackers (only our own cookieless visit
 - [Search manifest – cc-by-4 (CC-BY-4.0)](https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-4/find/index.json): 111 people. By name: `https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-4/find/name/<prefix>.json`; by place: `find/city/index.json` → `find/city/<cc>/<slug>.json`; by year: `find/year/birth|death/<yyyy>.json`.
 - [Search manifest – cc0 (CC0-1.0)](https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/find/index.json): 118,254 people. By name: `https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/find/name/<prefix>.json`; by place: `find/city/index.json` → `find/city/<cc>/<slug>.json`; by year: `find/year/birth|death/<yyyy>.json`.
 - [Search manifest – cc0-opendata (CC0-1.0)](https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0-opendata/find/index.json): 195 people. By name: `https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0-opendata/find/name/<prefix>.json`; by place: `find/city/index.json` → `find/city/<cc>/<slug>.json`; by year: `find/year/birth|death/<yyyy>.json`.
-- dl-de-by (dl-de/by-2-0): 0 person records: the source gives no birth or death dates, so the possibly-living rule (no sign of death and born less than 110 years ago, or no year) withholds every record. The 3 physical plaques are on the map and in `data/dresden-added-*.json`.
+- dl-de-by (dl-de/by-2-0): 0 person records: the source gives no birth or death dates, so the possibly-living rule (no sign of death and born less than 110 years ago, or no year) withholds every record. The 27 physical plaques are on the map and in `data/dresden-added-*.json`, `data/leipzig-added-*.json`.
 - [Search manifest – dl-de-zero (dl-de/zero-2-0)](https://roquena71-a11y.github.io/kauffmann-list/api/v1/dl-de-zero/find/index.json): 361 people. By name: `https://roquena71-a11y.github.io/kauffmann-list/api/v1/dl-de-zero/find/name/<prefix>.json`; by place: `find/city/index.json` → `find/city/<cc>/<slug>.json`; by year: `find/year/birth|death/<yyyy>.json`.
-- [Search manifest – odbl (ODbL-1.0)](https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/find/index.json): 62,519 people. By name: `https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/find/name/<prefix>.json`; by place: `find/city/index.json` → `find/city/<cc>/<slug>.json`; by year: `find/year/birth|death/<yyyy>.json`.
+- [Search manifest – odbl (ODbL-1.0)](https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/find/index.json): 62,613 people. By name: `https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/find/name/<prefix>.json`; by place: `find/city/index.json` → `find/city/<cc>/<slug>.json`; by year: `find/year/birth|death/<yyyy>.json`.
 
 1. Normalise a word of the name with fold(): lowercase, ß→ss, strip accents, ä→a ö→o ü→u, ae/oe/ue→a/o/u, keep a-z0-9 (Müller → `muller`).
 2. Try the first 6, 5, … 1 letters of that key (pad short keys with `_`) until a prefix exists in `name.prefixes` of the manifest.
@@ -39,12 +39,12 @@ Personal, non-commercial; no third-party trackers (only our own cookieless visit
 
 ## Licences
 
-- `api/v1/odbl/`, `data/search/`, `data/stones.json`: ODbL 1.0, derived from OpenStreetMap (© OpenStreetMap contributors, https://www.openstreetmap.org/copyright) + Wikidata (CC0). Share-alike and attribution if you redistribute the database or a substantial extract.
-- `api/v1/cc0/`: Wikidata only, CC0 1.0.
+- `api/v1/odbl/`, `data/search/`, `data/stones.json`, `data/osm47-added-*.json`: ODbL 1.0, derived from OpenStreetMap (© OpenStreetMap contributors, https://www.openstreetmap.org/copyright) + Wikidata (CC0). Share-alike and attribution if you redistribute the database or a substantial extract.
+- `api/v1/cc0/`, `data/wd47-added-*.json`: Wikidata only, CC0 1.0.
 - `api/v1/cc-by/`, `data/berlin-added-*.json`: Creative Commons Attribution (cc-by), Koordinierungsstelle Stolpersteine Berlin, https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin. The catalogue lists license_id cc-by; the version (3.0 vs 4.0) is not stated on the dataset page. Names, address, birth year and coordinates only; biographies from stolpersteine-berlin.de are never copied.
 - `api/v1/cc-by-4/`, `data/denhaag-added-*.json`, `data/firenze-added-*.json`, `data/memmingen-added-*.json`: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Attribution: Gemeente Den Haag (CC BY 4.0, https://data.overheid.nl/dataset/stolpersteine); Geodaten Stadt Memmingen; Comune di Firenze / Regione Toscana (CC BY 4.0, https://dati.toscana.it/dataset/pietre-d-inciampo). Den Haag: the national catalogue (data.overheid.nl) shows CC0 1.0 for the dataset but CC BY 4.0 for every download; we use a download and keep CC BY 4.0 with attribution.
 - `api/v1/dl-de-zero/`, `data/dormagen-added-*.json`, `data/erkrath-added-*.json`, `data/koeln-added-*.json`, `data/krefeld-added-*.json`, `data/moenchengladbach-added-*.json`, `data/moers-added-*.json`, `data/viersen-added-*.json`, `data/xanten-added-*.json`: Datenlizenz Deutschland – Zero – Version 2.0 (https://www.govdata.de/dl-de/zero-2-0). No prose biographies copied.
-- `api/v1/dl-de-by/`, `data/dresden-added-*.json`: Datenlizenz Deutschland – Namensnennung – Version 2.0 (`Datenquelle: Landeshauptstadt Dresden, dl-de/by-2-0, opendata.dresden.de`).
+- `api/v1/dl-de-by/`, `data/dresden-added-*.json`, `data/leipzig-added-*.json`: Datenlizenz Deutschland – Namensnennung – Version 2.0 (`Datenquelle: Landeshauptstadt Dresden, dl-de/by-2-0, opendata.dresden.de`).
 - `api/v1/cc0-opendata/`, `data/grevenbroich-added-*.json`, `data/monza-added-*.json`: CC0 1.0 municipal open datasets (kept separate from Wikidata `api/v1/cc0/`). Source credit: Provincia di Monza e della Brianza (CC0 1.0, https://www.dati.lombardia.it/d/42ik-bq75); Stadt Grevenbroich / Rhein-Kreis Neuss (CC0 1.0, https://opendata.rhein-kreis-neuss.de/explore/dataset/grevenbroich-stolpersteine-gv-18012023/).
 - Wikipedia text is never copied (links only; CC BY-SA 4.0).
 - Documentation and catalogues: CC0 1.0. Each data file states its licence in `meta.license`.

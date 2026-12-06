@@ -1,5 +1,5 @@
 {"columns":["stone_id","name","address","locality","lat","lon","jg","person_id"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"q",
 "rows":[
 ["Q132862027","Karl Quaas","Kjeirstraße 14, Westerland, Sylt","Westerland",54.90945,8.310371,"1895","st-Q132862027"],
@@ -12,8 +12,8 @@
 ["n1664890081","Alfred Quass","Am Hauptbahnhof 2, Essen","Essen",51.452387,7.013516,"1889","st-n1664890081"],
 ["Q54860192","Angela Quast","Henny-Schütz-Allee Haus 25, 22419 Hamburg","Hamburg",53.672261,10.00618,"1942","st-Q54860192"],
 ["n4451407476","Hermann Quast","Benittstraße 26","Hamburg",53.533658,9.878567,"1936","st-n4451407476"],
-["n12558645954","Ramon Alandí Qui","Carrer de la Democràcia 11","Lleida",41.619161,0.630106,null,"st-n12558645954"],
-["n14089132316","Honorato Cortés Quiles","Passeig de Colom, 23","Barcelona",41.377545,2.178908,null,"st-n14089132316"],
+["n12558645954","Ramon Alandí Qui","Carrer de la Democràcia 11","Lleida",41.619161,0.630106,"1907","st-n12558645954"],
+["n14089132316","Honorato Cortés Quiles","Passeig de Colom, 23","Barcelona",41.377545,2.178908,"1897","st-n14089132316"],
 ["n9782142339","Sofie Quindel","Brandestraße 24, 30519 Hannover","Hannover",52.345875,9.76505,"1870","wd-Q126728569"],
 ["n9570949608","Edith Quitsch",null,"Stralsund",54.311785,13.088185,"1911","st-n9570949608"],
 ["n2604499878","Antonie Quittner","Hochstraße 33, Nürnberg","Nürnberg",49.453465,11.060432,"1868","wd-Q105456310"],

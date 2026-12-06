@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"o",
 "rows":[
 ["st-n13004808592","Josef Leib Obarzanek",1896,"München",48.13595,11.55874,"ob"],
@@ -772,7 +772,7 @@
 ["wd-Q113076972","Wilhelm Ernst Oswalt",1877,"Frankfurt am Main",50.11287,8.65921,"os"],
 ["st-n11823004283","Vidor (Weisz) Oszkár",1899,"Budapest",47.48602,19.06406,"os"],
 ["st-n3829985377","Sofie Oetinger",1881,"Ludwigsburg",48.89827,9.18357,"ot"],
-["st-n2148450887","Ursula Oetjen",null,"Bremen",53.09831,8.87265,"ot"],
+["st-n2148450887","Ursula Oetjen",1926,"Bremen",53.09831,8.87265,"ot"],
 ["st-n4382975596","Erich August Ott",1920,"Offenbach a.M.",50.1037,8.76849,"ot"],
 ["st-n12431988855","Heinrich Ott",1888,"Stuttgart",48.78091,9.20818,"ot"],
 ["st-Q130980640","Ludwig Ott",1886,"Augsburg",48.38109,10.88565,"ot"],

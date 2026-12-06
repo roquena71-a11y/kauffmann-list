@@ -1,5 +1,5 @@
 {"columns":["stone_id","name","address","locality","lat","lon","jg","person_id"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"kr",
 "rows":[
 ["n8883674656","Kornelis Kraal",null,"Groningen",53.217587,6.552558,"1921","st-n8883674656"],
@@ -607,7 +607,7 @@
 ["n9634139248","Fritz Arnold Kruse","Uni-Gelände / östlich Mensa","Magdeburg",52.13924,11.648087,"1890","st-n9634139248"],
 ["n14068991056","Walter Kruse","Papenhuder Straße 49, Hamburg","Hamburg",53.567953,10.018379,"1906","st-n14068991056"],
 ["n7182703732","Icek (Jacques) Kruszel","Rue de Roumanie - Roemeniëstraat 5","Saint-Gilles - Sint-Gillis",50.828465,4.351487,null,"st-n7182703732"],
-["n7182703730","Maria Laja Kruszel","Rue de Roumanie - Roemeniëstraat 5","Saint-Gilles - Sint-Gillis",50.828465,4.351492,null,null],
+["n7182703730","Maria Laja Kruszel","Rue de Roumanie - Roemeniëstraat 5","Saint-Gilles - Sint-Gillis",50.828465,4.351492,"1929",null],
 ["Q125870756","Berta Kruszynski","Körnerstraße 26, 04107 Leipzig","Leipzig",51.325361,12.372969,"1878","st-Q125870756"],
 ["Q127257304","Emma Kruszynski","Körnerstraße 26, 04107 Leipzig","Leipzig",51.325361,12.372969,"1880","st-Q127257304"],
 ["Q127272993","Jenny Kruszynski","Körnerstraße 26, 04107 Leipzig","Leipzig",51.325361,12.372969,"1883","st-Q127272993"],

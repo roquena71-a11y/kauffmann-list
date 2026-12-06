@@ -2,12 +2,12 @@
 "count":5,
 "country":"DE",
 "label":"Weida",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
-["st-Q141598279","Clara Fröhlich",1877,null,"Weida","fro"],
-["st-Q141598285","Egon Sabersky",1911,null,"Weida","sab"],
+["st-Q141598279","Clara Fröhlich",1877,1944,"Weida","fro"],
+["st-Q141598285","Egon Sabersky",1911,1943,"Weida","sab"],
 ["st-Q141598282","Fritz Sabersky",1905,null,"Weida","sab"],
 ["wd-Q105389173","Margarete Sabersky",1877,1944,"Weida","sab"],
 ["wd-Q104653910","Simon Fröhlich",1876,1945,"Weida","fro"]

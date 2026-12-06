@@ -1,0 +1,57 @@
+{
+  "id": "osm47_opendata",
+  "name": "Stolpersteine OpenStreetMap Europa (v47)",
+  "description": "Nodos memorial=stolperstein de OpenStreetMap (Geofabrik/Overpass 2026-12), ODbL 1.0; solo placas que no estaban ya.",
+  "phase": 1,
+  "enabled": true,
+  "publish_allowed": true,
+  "adapter": "generic_tabular",
+  "license": "ODbL-1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "attribution": "© OpenStreetMap contributors (ODbL 1.0, https://www.openstreetmap.org/copyright)",
+  "homepage": "https://www.openstreetmap.org/copyright",
+  "license_family": "odbl",
+  "id_prefix": "osm47",
+  "priority": 20,
+  "input": {
+    "path": "data/osm47-added-20261206.json",
+    "format": "json",
+    "records_path": "stones",
+    "retrieved": "2026-12-06"
+  },
+  "mapping": {
+    "name": "n",
+    "places": [
+      {
+        "role": "memorial",
+        "label": "a",
+        "locality": "c",
+        "lat": "la",
+        "lon": "lo",
+        "country": "cc"
+      }
+    ],
+    "record_id": {
+      "column": "id"
+    },
+    "memorials": [
+      {
+        "type": "stolperstein",
+        "memorial_id": "id",
+        "address": "a",
+        "locality": "c",
+        "country": "cc",
+        "lat": "la",
+        "lon": "lo"
+      }
+    ],
+    "links": [
+      {
+        "type": "local_biography",
+        "url": "lb"
+      }
+    ],
+    "birth_date": "b",
+    "death_date": "d"
+  }
+}

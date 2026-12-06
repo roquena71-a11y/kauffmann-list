@@ -1,5 +1,5 @@
 {"columns":["stone_id","name","address","locality","lat","lon","jg","person_id"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"kl",
 "rows":[
 ["n11949990825","Karl Klaar","Trommsdorffstraße 5, Erfurt","Erfurt",50.976518,11.037797,"1890","wd-Q130459193"],
@@ -71,7 +71,7 @@
 ["n2530398064","Paula Kern geb. Klaus","Landauer Straße 26, 76833 Böchingen","Böchingen",49.236348,8.092244,"1891","st-n2530398064"],
 ["n2478709768","Sigmund Klaus","Maingasse 3, Wertheim","Wertheim",49.760266,9.516503,"1897","st-n2478709768"],
 ["n12839617900","Walter Klausch",null,"Potsdam",52.394984,13.085795,"1907","st-n12839617900"],
-["n2313306118","Friedrich Klausen","Riensberger Straße 119","Bremen",53.09711,8.869594,null,"st-n2313306118"],
+["n2313306118","Friedrich Klausen","Riensberger Straße 119","Bremen",53.09711,8.869594,"1905","st-n2313306118"],
 ["n4081694384","Erich Klausener","Leo-Statz-Platz, 40217 Düsseldorf","Düsseldorf",51.214604,6.7704,"1885","wd-Q64781"],
 ["Q137777528","Franz Klauser","Altenheim St. Ulrich, Überlingen","Überlingen",47.765568,9.165667,"1907","wd-Q141438801"],
 ["Q135294976","Friedrich Karl Klausing","Willibrachtstraße 13, 60431 Frankfurt am Main","Frankfurt am Main",50.155848,8.654196,"1920","wd-Q84350"],

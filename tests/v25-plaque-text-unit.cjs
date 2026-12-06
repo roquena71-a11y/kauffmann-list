@@ -9,7 +9,7 @@ const D = require('../dedupe.js');
 const ROOT = path.join(__dirname, '..');
 function assert(c, m){ if (!c){ console.error('FAIL: ' + m); process.exit(1); } }
 const stones = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'stones.json'), 'utf8')).stones;
-for (const f of fs.readdirSync(path.join(ROOT, 'data')).filter(f => /-added-2026112\d\.json$/.test(f))){
+for (const f of fs.readdirSync(path.join(ROOT, 'data')).filter(f => /-added-2026\d{4}\.json$/.test(f))){
   const j = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', f), 'utf8'));
   for (const s of (Array.isArray(j.stones) ? j.stones : [])) stones.push(s);
 }

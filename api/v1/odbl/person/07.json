@@ -1,6 +1,8 @@
 {"columns":["id","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "rows":[
+["osm47-n14366360507","berg"],
+["osm47-n14399412507","fre"],
 ["st-Q100282007","wolff"],
 ["st-Q100742507","her"],
 ["st-Q100748207","meyerh"],
@@ -143,6 +145,7 @@
 ["st-n12444524807","fri"],
 ["st-n12461266507","do"],
 ["st-n12465372207","gu"],
+["st-n12472085607","zo"],
 ["st-n12478209907","ze"],
 ["st-n1248833407","kay"],
 ["st-n12517162107","lan"],

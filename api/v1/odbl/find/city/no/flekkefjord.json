@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":6,
+"count":7,
 "country":"NO",
 "label":"Flekkefjord",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -10,6 +10,7 @@
 ["st-n13432887351","Arne Jostein Ingebrethsen",1903,1945,"Flekkefjord","i"],
 ["st-n13433013540","Arne Nordheim Hansson",1908,null,"Flekkefjord","han"],
 ["wd-Q134369798","Einar Korsvig Rasmussen",1895,1942,"Flekkefjord","ra"],
+["st-n13432887350","Sverre Johansen",1910,null,"Flekkefjord","jo"],
 ["st-n13432887345","Thorvald Markus Thorkildsen",1901,1945,"Flekkefjord","th"],
 ["wd-Q7825261","Tor Njaa",1912,1944,"Flekkefjord","nj"]
 ],

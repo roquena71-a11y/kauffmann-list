@@ -2,7 +2,7 @@
 "count":117,
 "country":"DE",
 "label":"Bremerhaven",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -56,7 +56,7 @@
 ["st-n2689118243","Heinz Schocken",1910,null,"Bremerhaven","scho"],
 ["st-n2689799208","Hennie Hornberg",1930,null,"Bremerhaven","hor"],
 ["st-Q108750298","Herbert Jakob Seligmann",1911,null,"Bremerhaven","se"],
-["st-n2689799184","Herbert Leeser",1909,null,"Bremerhaven","lee"],
+["st-n2689799184","Herbert Leeser",1909,1941,"Bremerhaven","lee"],
 ["st-Q52479692","Herbert Wulff",1906,null,"Bremerhaven","wu"],
 ["st-n2689799192","Hermann Goldmann",1896,null,"Bremerhaven","goldm"],
 ["st-n2678502267","Hermann Rosenberg",1889,null,"Bremerhaven","rosenb"],
@@ -73,7 +73,7 @@
 ["st-Q130395824","Johanna Goldschmidt",1899,null,"Bremerhaven","golds"],
 ["st-n2684110192","Johanna Liebenthal",1893,null,"Bremerhaven","lie"],
 ["st-n3122524050","Johannes Müller",1897,1941,"Bremerhaven","mu"],
-["st-n2678502089","Johannes Prigge",1992,null,"Bremerhaven","pr"],
+["st-n2678502089","Johannes Prigge",1992,1934,"Bremerhaven","pr"],
 ["st-n2689799201","Josef Riesel",1910,null,"Bremerhaven","ri"],
 ["wd-Q105454854","Joseph Obermeier",1882,1940,"Bremerhaven","ob"],
 ["st-Q52475488","Josephine Jacob",1874,null,"Bremerhaven","jac"],
@@ -108,10 +108,10 @@
 ["st-n2689118241","Regina Weinthrop",1897,null,"Bremerhaven","wein"],
 ["st-Q52473770","Rosa Cohn",1884,null,"Bremerhaven","cohn"],
 ["st-n2689118240","Rosa Weinthrop",1921,null,"Bremerhaven","wein"],
-["st-Q108750243","Ruth Bachenheimer",1905,null,"Bremerhaven","bac"],
+["st-Q108750243","Ruth Bachenheimer",1905,1942,"Bremerhaven","bac"],
 ["st-Q58296859","Sally Goldner",1900,null,"Bremerhaven","goldn"],
 ["st-Q108750246","Salomon Bachenheimer",1863,null,"Bremerhaven","bac"],
-["st-Q108750281","Siegfried Meyer",1881,null,"Bremerhaven","meyer_"],
+["st-Q108750281","Siegfried Meyer",1881,1943,"Bremerhaven","meyer_"],
 ["wd-Q105392183","Siegfried Seligmann",1878,1942,"Bremerhaven","se"],
 ["st-Q130395834","Simon Gottschalk",1898,null,"Bremerhaven","got"],
 ["st-Q58297146","Theodor Julius Porwoll",1887,1943,"Bremerhaven","po"],
@@ -122,6 +122,6 @@
 ["wd-Q131919158","Walter Seligmann",1912,1978,"Bremerhaven","se"],
 ["st-Q58296913","Wilhelmine Goldner",1907,null,"Bremerhaven","goldn"],
 ["st-Q58298434","Wilma Johanne Grawi",1894,null,"Bremerhaven","gra"],
-["wd-Q104408636","Zipora Blumenthal",1872,1940,"Bremerhaven","blu"]
+["wd-Q104408636","Zipora Blumenthal",1872,1942,"Bremerhaven","blu"]
 ],
 "slug":"bremerhaven"}

@@ -2,7 +2,7 @@
 "count":20,
 "country":"DE",
 "label":"Ochtrup",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -12,7 +12,7 @@
 ["st-n9543828307","Erich Terhoch",1912,1943,"Ochtrup","te"],
 ["st-n9537524960","Erika Löwenberg",1928,1943,"Ochtrup","lowenb"],
 ["st-n8733498005","Frieda Portje",1888,1942,"Ochtrup","po"],
-["st-n8733498011","Hermann Scheipers",1913,null,"Ochtrup","sche"],
+["st-n8733498011","Hermann Scheipers",1913,1945,"Ochtrup","sche"],
 ["st-n9537524957","Ida Lebenstein",1888,1943,"Ochtrup","leb"],
 ["st-n9537524958","Irma Lebenstein",1911,1943,"Ochtrup","leb"],
 ["st-n8733498010","Isaak Cohen",1903,1943,"Ochtrup","cohe"],

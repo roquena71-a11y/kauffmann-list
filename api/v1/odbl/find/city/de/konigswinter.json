@@ -2,7 +2,7 @@
 "count":35,
 "country":"DE",
 "label":"Königswinter",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -39,7 +39,7 @@
 ["st-n12444147347","Ruth Illfelder",1937,1942,"Königswinter","i"],
 ["st-n9283693431","Ruth Keller",1935,1942,"Königswinter","ke"],
 ["st-n10175706684","Selma Leopold",1874,1942,"Königswinter","leo"],
-["st-n687702033","Settchen 'Sara' Baehr",1872,null,"Königswinter","bah"],
+["st-n687702033","Settchen 'Sara' Baehr",1872,1944,"Königswinter","bah"],
 ["st-n676472282","Sophie Cohn",1890,1942,"Königswinter","cohn"]
 ],
 "slug":"konigswinter"}

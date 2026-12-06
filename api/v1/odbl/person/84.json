@@ -1,6 +1,7 @@
 {"columns":["id","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "rows":[
+["osm47-n14426669784","tr"],
 ["st-Q100280184","op"],
 ["st-Q100316184","v"],
 ["st-Q100412684","berg"],
@@ -405,6 +406,7 @@
 ["st-n883435284","rei"],
 ["st-n8857817984","wou"],
 ["st-n8860720584","reh"],
+["st-n8894901484","bi"],
 ["st-n9065342984","stern"],
 ["st-n9117768284","sim"],
 ["st-n9122644684","rot"],

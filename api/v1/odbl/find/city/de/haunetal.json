@@ -2,7 +2,7 @@
 "count":20,
 "country":"DE",
 "label":"Haunetal",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -23,7 +23,7 @@
 ["st-n12847796582","Natalia Pfifferling",1924,null,"Haunetal","pf"],
 ["st-n12847738712","Rickchen Metzger",1884,null,"Haunetal","met"],
 ["st-n12847751888","Rudi Klebe",1922,1945,"Haunetal","kl"],
-["st-n12847751886","Sally Klebe",1884,null,"Haunetal","kl"],
+["st-n12847751886","Sally Klebe",1884,1944,"Haunetal","kl"],
 ["st-n12847738711","Selma Metzger",1919,null,"Haunetal","met"],
 ["st-n12847751890","Senta Klebe",1925,null,"Haunetal","kl"]
 ],

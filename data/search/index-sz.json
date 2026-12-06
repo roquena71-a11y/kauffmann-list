@@ -1,5 +1,5 @@
 {"columns":["stone_id","name","address","locality","lat","lon","jg","person_id"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"sz",
 "rows":[
 ["n13078776973","Andrzej Szablewski","Poppenbüttler Hauptstraße 44, Hamburg","Hamburg",53.66594,10.091918,"1913","wd-Q20979937"],
@@ -31,7 +31,7 @@
 ["n13114949631","Henri Szlakowski","28 Rue du Renard","Rouen",49.446342,1.084869,null,"st-n13114949631"],
 ["n13114949633","Jean Szlakowski","28 Rue du Renard","Rouen",49.446342,1.084868,null,"st-n13114949633"],
 ["n13114949629","Maurice Szlakowski","28 Rue du Renard","Rouen",49.446343,1.084869,null,"st-n13114949629"],
-["n13114949632","Sophie Szlakowski","28 Rue du Renard","Rouen",49.446341,1.08487,null,"st-n13114949632"],
+["n13114949632","Sophie Szlakowski","28 Rue du Renard","Rouen",49.446341,1.08487,"1932","st-n13114949632"],
 ["n13677139989","Ilse Szlecki","Unterm Markt 8, 99310 Arnstadt","Arnstadt",50.83382,10.943976,null,null],
 ["n2355137001","GERDA SZNIZER","Taunusstr. 44, Offenbach a.M., DE","Offenbach a.M.",50.109615,8.753441,"1929","st-n2355137001"],
 ["n2355136999","JEAN SZNIZER","Taunusstr. 44, Offenbach a.M., DE","Offenbach a.M.",50.109627,8.753433,"1927","st-n2355136999"],
@@ -57,7 +57,7 @@
 ["n11415337690","Bernard Szulc","Siegburger Straße 42, 53229 Bonn","Bonn",50.740992,7.131485,"1925","st-n11415337690"],
 ["n11415337689","Klara Szulc","Siegburger Straße 42, 53229 Bonn","Bonn",50.740988,7.131484,"1921",null],
 ["n13046042365","David Szwed","Alte Schönhauser Straße 3, 10119 Berlin","Berlin",52.52822,13.408848,"1898","st-n13046042365"],
-["n12228264289","Hans Eduard Szybilski","Apelbergsgatan 36","Stockholm",59.336415,18.064509,null,"wd-Q58425875"],
+["n12228264289","Hans Eduard Szybilski","Apelbergsgatan 36","Stockholm",59.336415,18.064509,"1907","wd-Q58425875"],
 ["n12434348342","Adolf Szydlo","Linienstraße 44, 10119 Berlin","Berlin",52.528375,13.408462,"1927","wd-Q132140207"],
 ["n12434348335","Ester Szydlo","Linienstraße 44, 10119 Berlin","Berlin",52.528381,13.408437,"1895","wd-Q132135588"],
 ["n12434348337","Harri Szydlo","Linienstraße 44, 10119 Berlin","Berlin",52.528377,13.408443,"1930","wd-Q132135586"],
@@ -87,11 +87,11 @@
 ["n3705546814","Hirsch David Szymanoviez","Merler Straße 20, 53340 Meckenheim","Meckenheim",50.62532,7.02221,"1887","st-n3705546814"],
 ["n3705549022","Julie Szymanoviez","Merler Straße 20, 53340 Meckenheim","Meckenheim",50.625318,7.02221,"1883","st-n3705549022"],
 ["n3705549023","Senta Szymanoviez","Merler Straße 20, 53340 Meckenheim","Meckenheim",50.625319,7.02221,"1931",null],
-["n13032352976","Blanche Szymkovicz","8 Avenue Voltaire","Lunéville",48.591355,6.505761,null,"st-n13032352976"],
+["n13032352976","Blanche Szymkovicz","8 Avenue Voltaire","Lunéville",48.591355,6.505761,"1897","st-n13032352976"],
 ["n13032352971","Ernest Szymkovicz","8 Avenue Voltaire","Lunéville",48.591357,6.505763,null,null],
 ["n13032352972","Jacques Szymkovicz","8 Avenue Voltaire","Lunéville",48.591356,6.505758,null,"st-n13032352972"],
 ["n13032352975","Lyb Szymkovicz","8 Avenue Voltaire","Lunéville",48.591355,6.505759,null,"st-n13032352975"],
-["n13032352970","Paulette Szymkovicz","8 Avenue Voltaire","Lunéville",48.591357,6.505761,null,"st-n13032352970"],
+["n13032352970","Paulette Szymkovicz","8 Avenue Voltaire","Lunéville",48.591357,6.505761,"1930","st-n13032352970"],
 ["n13032352974","Roger Szymkovicz","8 Avenue Voltaire","Lunéville",48.591356,6.505759,null,"st-n13032352974"],
-["n13032352973","Yvette Szymkovicz","8 Avenue Voltaire","Lunéville",48.591356,6.505756,null,"st-n13032352973"]
+["n13032352973","Yvette Szymkovicz","8 Avenue Voltaire","Lunéville",48.591356,6.505756,"1939","st-n13032352973"]
 ]}

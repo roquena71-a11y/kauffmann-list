@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"ke",
 "rows":[
 ["st-n2653437625","Walter Keck",1908,"Karlsruhe",49.01774,8.38125,"ke"],
@@ -73,6 +73,7 @@
 ["st-Q135294955","Ludwig Keller",1897,"Frankfurt am Main",50.15658,8.65552,"ke"],
 ["st-Q135294957","Max Keller",1893,"Frankfurt am Main",50.15658,8.65552,"ke"],
 ["st-n9813946142","Meier Wolfgang Keller",1931,"Magdeburg",52.11883,11.63106,"ke"],
+["osm47-n14412878630","Otto Keller",1893,null,47.73668,8.97049,"ke"],
 ["st-Q52818414","Paula Keller",1882,"Bremen",53.08404,8.83002,"ke"],
 ["st-Q52818420","Paula Keller",1882,"Bremen",53.08167,8.82802,"ke"],
 ["wd-Q105355384","Regina Keller",1876,"München",48.1273,11.58166,"ke"],
@@ -126,6 +127,7 @@
 ["st-n3748493044","Rudy Alfred Kempenich",1911,"Emmerich",51.8304,6.24142,"ke"],
 ["st-n2966026348","Walter Kempenich",1883,"Mülheim an der Ruhr",51.42018,6.88203,"ke"],
 ["st-n11870745172","Hermann Kempf",1900,"Bad Marienberg",50.65251,7.95628,"ke"],
+["osm47-n14443956703","Julie Kempf",1891,null,47.76232,8.83617,"ke"],
 ["st-n13983149877","Abraham Kempinski",1900,"Bochum",51.48048,7.22179,"ke"],
 ["st-n13983149876","Eugenie Kempinski",1897,"Bochum",51.48048,7.22179,"ke"],
 ["st-n684316352","Friedrich Kempk",1890,"Hamburg",53.53367,10.04138,"ke"],

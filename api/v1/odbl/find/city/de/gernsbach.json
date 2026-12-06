@@ -2,7 +2,7 @@
 "count":16,
 "country":"DE",
 "label":"Gernsbach",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -15,7 +15,7 @@
 ["st-n13240371070","Franz Emil Viola",1886,1940,"Gernsbach","v"],
 ["st-n13240371071","Hedwig Stern",1898,null,"Gernsbach","stern"],
 ["st-n13236220798","Heinrich Kilgus",1920,1940,"Gernsbach","ki"],
-["st-n9545780355","Hermann Nachmann",1867,null,"Gernsbach","na"],
+["st-n9545780355","Hermann Nachmann",1867,1942,"Gernsbach","na"],
 ["st-n9545780351","Hilda Dreyfuss",1899,null,"Gernsbach","dr"],
 ["st-n13240371065","Karl Gebhard",1910,1940,"Gernsbach","ge"],
 ["st-n13240371067","Ludwig Schneiderhan",1908,1940,"Gernsbach","schn"],

@@ -45,16 +45,29 @@
 
   /* ---------- medidas de la pantalla del teléfono ---------- */
   const COLLAPSED_H = 46;
+  const ATTRIB_GAP = 56;   // barra de atribución (~44 px) + holgura: no debe tapar zoom/brújula/3D/ubicación
   let sheet = 'peek', peekH = 150;
   function topH(){ return isMobile() && top ? top.getBoundingClientRect().height : 0; }
   function vh(){ return window.innerHeight || document.documentElement.clientHeight; }
+  function roomBelowControls(){
+    const tr = document.querySelector('.maplibregl-ctrl-top-right');
+    if (!tr || isLand()) return Infinity;
+    const bottom = tr.getBoundingClientRect().bottom;
+    if (!(bottom > 0)) return Infinity;
+    return Math.round(vh() - bottom - ATTRIB_GAP);
+  }
+  function capSheet(h){
+    const room = roomBelowControls();
+    return isFinite(room) ? Math.max(96, Math.min(h, room)) : h;
+  }
   function measurePeek(){
     if (!isMobile()) return;
     const search = side.querySelector('.search'), filters = side.querySelector('.filters');
     if (!search || getComputedStyle(search).display === 'none') return;
     const fh = (filters && getComputedStyle(filters).display !== 'none') ? filters.getBoundingClientRect().height + 8 : 0;
     peekH = Math.round(handle.getBoundingClientRect().height + search.getBoundingClientRect().height - fh);
-    peekH = Math.max(96, Math.min(peekH, Math.round(vh() * (isLand() ? 0.5 : 0.4))));   // v19: en horizontal la hoja cerrada puede llegar a la mitad para que se vea la fila de países entera
+    peekH = Math.max(96, Math.min(peekH, Math.round(vh() * (isLand() ? 0.56 : 0.43))));   // v47: un poco más de hoja para que quepan 6 + «Más países» y, en horizontal, la fila entera dentro de la pantalla
+    peekH = capSheet(peekH);
   }
   function heightFor(st){
     const max = vh() - topH() - 6;
@@ -62,12 +75,10 @@
     if (st === 'full' || (st === 'half' && isLand())) return max;
     if (st === 'half'){
       let hh = Math.min(max, Math.max(peekH + 120, Math.round(vh() * 0.5)));
-      // v19 ronda 4: en pantallas bajas la hoja a media altura no debe tapar los controles de la derecha (zoom, brújula, 3D, ubicación) ni dejar la atribución encima de ellos (24 px + holgura)
-      const tr = document.querySelector('.maplibregl-ctrl-top-right');
-      if (tr && !isLand()){ const bottom = tr.getBoundingClientRect().bottom; if (bottom > 0) hh = Math.max(peekH + 60, Math.min(hh, Math.round(vh() - bottom - 40))); }
-      return hh;
+      // tope duro: la atribución queda bajo el último control (antes peek+60 podía anular el tope y taparlo)
+      return capSheet(Math.max(hh, peekH));
     }
-    return peekH;
+    return capSheet(peekH);
   }
   function paintVars(h){
     root.style.setProperty('--top-h', topH() + 'px');
@@ -297,7 +308,14 @@
     box.innerHTML = `<span class="countries-t">${esc(T('countries'))}:</span>` + COUNTRIES.map((c, i) =>
       `<button type="button" data-cc="${esc(c.cc)}"${more && i >= COUNTRIES_SHOWN ? ' class="extra"' : ''}><span class="sq" aria-hidden="true"></span>${esc(cname(c.cc))} <span class="n">${fmtNum(c.n)}</span></button>`).join('')
       + (more ? `<button type="button" class="more" data-more="1" aria-expanded="${countriesOpen}" aria-controls="countries">${esc(String(T(countriesOpen ? 'countriesLess' : 'countriesMore')).replace('{n}', hidden))}</button>` : '');
-    if (isMobile() && sheet === 'peek') setSheet('peek');   // v19: la fila de países ahora se parte en líneas: volver a medir la hoja cerrada
+    if (isMobile() && sheet === 'peek' && !countriesOpen) setSheet('peek');   // v19/v47: medir la hoja plegada; abierta, la lista hace scroll dentro de la misma altura
+    if (box){
+      box.style.maxHeight = '';
+      if (isMobile() && countriesOpen && !isLand()){
+        const overflow = Math.ceil(box.getBoundingClientRect().bottom - vh());
+        if (overflow > 0) box.style.maxHeight = Math.max(96, Math.round(box.getBoundingClientRect().height - overflow)) + 'px';
+      }
+    }
   }
   // v19: degradado de «hay más países» (solo en horizontal, ver mapui.css): se quita cuando la fila llega al final
   (function(){ const box = $('#countries'); if (!box) return;

@@ -2,11 +2,11 @@
 "count":19,
 "country":"DE",
 "label":"Egelsbach",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
-["st-Q132859545","Daniel Katz",1861,null,"Egelsbach","kat"],
+["st-Q132859545","Daniel Katz",1861,1939,"Egelsbach","kat"],
 ["st-Q132859550","David Katz",1878,null,"Egelsbach","kat"],
 ["st-Q132859632","Dina Simon",1885,null,"Egelsbach","sim"],
 ["st-Q132859617","Edith Bacharach",1936,null,"Egelsbach","bac"],
@@ -19,11 +19,11 @@
 ["st-Q132859640","Isaak Simon",1881,null,"Egelsbach","sim"],
 ["st-Q132859601","Johanna Eisemann",1895,1941,"Egelsbach","ei"],
 ["st-Q132859665","Johanna Reis",1882,null,"Egelsbach","rei"],
-["st-Q132859571","Ludwig Bacharach",1892,null,"Egelsbach","bac"],
+["st-Q132859571","Ludwig Bacharach",1892,1940,"Egelsbach","bac"],
 ["st-Q132859605","Manfred Eisemann",1923,1941,"Egelsbach","ei"],
 ["st-Q132859567","Pauline Katz",1900,1941,"Egelsbach","kat"],
 ["st-Q132859638","Siegfried Simon",1913,null,"Egelsbach","sim"],
 ["st-Q132859624","Thekla Lehmann",1897,1942,"Egelsbach","leh"],
-["st-Q132859656","Theodor Reis",1928,null,"Egelsbach","rei"]
+["st-Q132859656","Theodor Reis",1928,1944,"Egelsbach","rei"]
 ],
 "slug":"egelsbach"}

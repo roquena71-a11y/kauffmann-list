@@ -2,7 +2,7 @@
 "count":29,
 "country":"DE",
 "label":"Goldbach",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -23,7 +23,7 @@
 ["st-n14255897057","Jakob Brandstädter",1897,null,"Goldbach","bra"],
 ["st-n14256371953","Josef Brandstädter",1923,null,"Goldbach","bra"],
 ["st-n14256371962","Josef Oppenheimer",1885,null,"Goldbach","op"],
-["st-Q131675861","Josef Rothschild",1899,null,"Goldbach","rot"],
+["st-Q131675861","Josef Rothschild",1899,1942,"Goldbach","rot"],
 ["st-n14256371959","Karoline Löwenthal",1877,null,"Goldbach","lowent"],
 ["st-n14256371954","Lore Dina Brandstädter",1929,null,"Goldbach","bra"],
 ["st-n14256371961","Ludwig Löwenthal",1906,1944,"Goldbach","lowent"],
@@ -34,6 +34,6 @@
 ["wd-Q105456517","Rosa Regenstein",1899,1940,"Goldbach","reg"],
 ["st-n14256371955","Rosa Schönfeld",1900,null,"Goldbach","scho"],
 ["st-n14256371960","Walter Oppenheimer",1917,null,"Goldbach","op"],
-["st-Q131675862","Willy Rothschild",1904,null,"Goldbach","rot"]
+["st-Q131675862","Willy Rothschild",1904,1942,"Goldbach","rot"]
 ],
 "slug":"goldbach"}

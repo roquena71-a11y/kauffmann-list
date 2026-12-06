@@ -1,6 +1,7 @@
 {"columns":["id","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "rows":[
+["osm47-n13110575642","levy"],
 ["st-Q100279842","stei"],
 ["st-Q100412642","su"],
 ["st-Q106921142","fra"],
@@ -265,6 +266,7 @@
 ["st-n1943988642","schi"],
 ["st-n1995157542","hirsch"],
 ["st-n2121782042","pl"],
+["st-n2175649642","bi"],
 ["st-n2206012642","da"],
 ["st-n2270772942","mo"],
 ["st-n2276506342","berg"],

@@ -2,7 +2,7 @@
 "count":17,
 "country":"DE",
 "label":"Bad Salzungen",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -18,10 +18,10 @@
 ["st-Q138035856","Jette Eisemann",1889,null,"Bad Salzungen","ei"],
 ["st-n9067472543","Jette Eisemann, geg. Hauschild",1889,null,"Bad Salzungen","hau"],
 ["st-n9071521443","Julie Koeppl",1881,null,"Bad Salzungen","kop"],
-["st-n9082560548","Klara Frank",1884,null,"Bad Salzungen","fra"],
+["st-n9082560548","Klara Frank",1884,1942,"Bad Salzungen","fra"],
 ["st-n9071521442","Mathilde Koeppl",1880,1941,"Bad Salzungen","kop"],
 ["st-n9071521444","Sophia Koeppl",1882,null,"Bad Salzungen","kop"],
 ["st-n9071521440","Vera Eisemann",1910,null,"Bad Salzungen","ei"],
-["st-Q138055385","Willy Frank",1887,null,"Bad Salzungen","fra"]
+["st-Q138055385","Willy Frank",1887,1942,"Bad Salzungen","fra"]
 ],
 "slug":"bad-salzungen"}

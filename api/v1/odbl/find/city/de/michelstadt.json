@@ -2,7 +2,7 @@
 "count":28,
 "country":"DE",
 "label":"Michelstadt",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -17,7 +17,7 @@
 ["wd-Q82985700","Erna Bacharach",1899,1944,"Michelstadt","bac"],
 ["st-n4303629554","Franziska Lorch",1903,null,"Michelstadt","lor"],
 ["st-n4305474558","Fred Haas",1928,null,"Michelstadt","haa"],
-["st-n4303647409","Hedwig Ladenburger",1899,null,"Michelstadt","lad"],
+["st-n4303647409","Hedwig Ladenburger",1899,1942,"Michelstadt","lad"],
 ["wd-Q105455056","Heinrich Oppenheimer",1876,1942,"Michelstadt","op"],
 ["st-n4301619255","Herbert Strauss",1932,1943,"Michelstadt","str"],
 ["st-n4303629556","Hilde Rothschild",1899,1941,"Michelstadt","rot"],

@@ -1,6 +1,7 @@
 {"columns":["id","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "rows":[
+["osm47-n14426764000","gl"],
 ["st-Q100254200","ri"],
 ["st-Q101072500","bern"],
 ["st-Q101424600","sto"],
@@ -572,6 +573,7 @@
 ["wd-Q136469700","hol"],
 ["wd-Q140387000","fl"],
 ["wd-Q141417200","her"],
+["wd-Q141913900","se"],
 ["wd-Q1467000","kl"],
 ["wd-Q1612000","lis"],
 ["wd-Q1692600","wel"],

@@ -2,7 +2,7 @@
 "count":6,
 "country":"DE",
 "label":"Reinbek",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -11,6 +11,6 @@
 ["st-n8067017487","Helene Ilse Talke",1899,null,"Reinbek","ta"],
 ["st-n8067017392","Jacob Hans Bauer",1899,1941,"Reinbek","bau"],
 ["st-n8067017390","Johannes Kröger",1876,1940,"Reinbek","kr"],
-["st-n8067017686","Katharina Goldschmidt",1882,null,"Reinbek","golds"]
+["st-n8067017686","Katharina Goldschmidt",1882,1942,"Reinbek","golds"]
 ],
 "slug":"reinbek"}

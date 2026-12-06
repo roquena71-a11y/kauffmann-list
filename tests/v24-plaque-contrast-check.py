@@ -33,10 +33,10 @@ HEAP_MB = 512
 def check_source():
     app = (ROOT / 'app3d.js').read_text()
     cols = (ROOT / 'columns.js').read_text()
-    gold = re.search(r"const GOLD = \['interpolate',\[\'linear\'\],\['zoom'\],\s*5,'(#......)',\s*12,'(#......)',\s*17,'(#......)'\]", app)
+    gold = re.search(r"const GOLD = \['interpolate',\[\'linear\'\],\['zoom'\],\s*5,'(#......)',\s*12,'(#......)',\s*17,'(#......)',\s*18\.5,'(#......)'\]", app)
     assert gold, 'GOLD interpolate not found in app3d.js'
     assert gold.group(1) == '#c6a15b' and gold.group(2) == '#e0bc62', f'overview GOLD stops changed: {gold.groups()}'
-    assert gold.group(3) == '#e0b020', f'street GOLD stop should be #e0b020, got {gold.group(3)}'
+    assert gold.group(3) == '#e8b628' and gold.group(4) == '#f0c238', f'street GOLD stops should be #e8b628 / #f0c238, got {gold.groups()[2:]}'
     light = re.search(r"const LIGHT = \{anchor:'map', position:\[([0-9.]+),\s*([0-9.]+),\s*([0-9.]+)\], color:'(#......)', intensity:([0-9.]+)\}", app)
     assert light, 'LIGHT constant not found'
     assert float(light.group(3)) == 35 and float(light.group(5)) == 0.5, f'LIGHT is not 9025a3c0: {light.groups()}'
@@ -45,7 +45,7 @@ def check_source():
     assert 'PLACA_MINZOOM' in cols and 'GROOVE_MINZOOM' in cols
     # No invented inscription text in plaque geometry.
     assert not re.search(r'HIER WOHNTE|inscription|placaText|engravedText', cols)
-    print(f"OK source: GOLD z5={gold.group(1)} z12={gold.group(2)} z17={gold.group(3)}; LIGHT polar={light.group(3)} intensity={light.group(5)}")
+    print(f"OK source: GOLD z5={gold.group(1)} z12={gold.group(2)} z17={gold.group(3)} z18.5={gold.group(4)}; LIGHT polar={light.group(3)} intensity={light.group(5)}")
     return gold.groups()
 
 
@@ -410,7 +410,7 @@ async def main():
         assert not info['textish'], f"plaque features carry text properties: {info}"
         assert info['light'] and abs(info['light']['position'][2] - 35) < 0.1 and abs(info['light']['intensity'] - 0.5) < 0.01, info['light']
         gold = info['gold']
-        assert isinstance(gold, list) and gold[-1] == '#e0b020', gold
+        assert isinstance(gold, list) and gold[-3] == '#e8b628' and gold[-1] == '#f0c238', gold
 
         day = await sample_regions(pg, WESTEND)
         assert day and day['col'] and day['bldg'], f"could not sample day pixels: {day}"

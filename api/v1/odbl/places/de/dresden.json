@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":426,
+"count":427,
 "country":"DE",
 "label":"Dresden",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -298,6 +298,7 @@
 ["st-Q126959014","Margarete Schreiber",1886,"memorial","Freiberger Straße 43, 01159 Dresden",51.04871,13.71783],
 ["st-n10170494677","Margarete Schreiber",1896,"memorial",null,51.04896,13.71903],
 ["st-n3305941051","Margot Felicja Silbermann",1927,"memorial","Strehlener Straße 19, Dresden",51.03605,13.74245],
+["st-Q63840560","Margot Höxter",1920,"memorial","Hans-Böheim-Straße 2, 01309 Dresden",51.04592,13.77652],
 ["st-n10170673494","Maria Lange",1906,"memorial","Geisingstraße 14, 01309 Dresden",51.04359,13.7833],
 ["wd-Q95312436","Maria Sachs",1883,"memorial","Max-Sachs-Straße 2, Dresden",51.06577,13.66624],
 ["wd-Q1896910","Marianne Schönfelder",1917,"memorial","Köpckestraße 1, Dresden",51.05747,13.74362],

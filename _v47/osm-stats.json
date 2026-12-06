@@ -1,0 +1,186 @@
+{
+ "AD": {
+  "osm": 8,
+  "ya_id": 7,
+  "excluido_antes": 1
+ },
+ "AT": {
+  "osm": 1503,
+  "excluido_antes": 416,
+  "ya_id": 1087
+ },
+ "BA": {
+  "osm": 1,
+  "sin_nombre": 1
+ },
+ "BE": {
+  "osm": 239,
+  "ya_id": 171,
+  "excluido_antes": 67,
+  "NUEVO": 1
+ },
+ "BY": {
+  "osm": 46,
+  "sin_nombre": 8,
+  "sin_datos": 20,
+  "ya_id": 17,
+  "excluido_antes": 1
+ },
+ "CH": {
+  "osm": 44,
+  "ya_id": 37,
+  "excluido_antes": 7
+ },
+ "CZ": {
+  "osm": 2157,
+  "ya_id": 539,
+  "excluido_antes": 1615,
+  "repetido_en_otro_extracto": 1,
+  "dup_nombre_coord": 1,
+  "NUEVO": 2
+ },
+ "DE": {
+  "osm": 45969,
+  "ya_id": 45339,
+  "repetido_en_otro_extracto": 12,
+  "dup_nombre_coord": 327,
+  "NUEVO": 212,
+  "ya_wd": 85,
+  "sin_nombre": 3,
+  "nombre_no_coincide_inscripcion": 1,
+  "sin_datos": 2
+ },
+ "DK": {
+  "osm": 19,
+  "ya_id": 2,
+  "excluido_antes": 17
+ },
+ "ES": {
+  "osm": 434,
+  "ya_id": 325,
+  "excluido_antes": 109
+ },
+ "FI": {
+  "osm": 8,
+  "excluido_antes": 1,
+  "ya_id": 7
+ },
+ "FR": {
+  "osm": 1402,
+  "ya_id": 1144,
+  "excluido_antes": 248,
+  "repetido_en_otro_extracto": 3,
+  "NUEVO": 9,
+  "dup_nombre_coord": 1
+ },
+ "GB": {
+  "osm": 2,
+  "ya_id": 1,
+  "excluido_antes": 1
+ },
+ "GR": {
+  "osm": 7,
+  "excluido_antes": 7
+ },
+ "HR": {
+  "osm": 33,
+  "ya_id": 4,
+  "excluido_antes": 29
+ },
+ "HU": {
+  "osm": 371,
+  "excluido_antes": 288,
+  "ya_id": 83
+ },
+ "IE": {
+  "osm": 9,
+  "excluido_antes": 2,
+  "ya_id": 6,
+  "sin_datos": 1
+ },
+ "IT": {
+  "osm": 562,
+  "ya_id": 383,
+  "excluido_antes": 178,
+  "dup_nombre_coord": 1,
+  "repetido_en_otro_extracto": 3
+ },
+ "LI": {
+  "osm": 2,
+  "ya_id": 2
+ },
+ "LT": {
+  "osm": 77,
+  "ya_id": 70,
+  "excluido_antes": 4,
+  "sin_nombre": 1,
+  "sin_datos": 2
+ },
+ "LU": {
+  "osm": 134,
+  "ya_id": 130,
+  "excluido_antes": 4,
+  "repetido_en_otro_extracto": 31
+ },
+ "LV": {
+  "osm": 4,
+  "ya_id": 4
+ },
+ "MK": {
+  "osm": 1,
+  "sin_datos": 1
+ },
+ "NL": {
+  "repetido_en_otro_extracto": 8,
+  "osm": 2742,
+  "excluido_antes": 1457,
+  "ya_id": 1269,
+  "dup_nombre_coord": 5,
+  "sin_datos": 2,
+  "sin_nombre": 8,
+  "NUEVO": 1
+ },
+ "NO": {
+  "osm": 164,
+  "excluido_antes": 89,
+  "ya_id": 69,
+  "dup_nombre_coord": 1,
+  "ya_wd": 1,
+  "NUEVO": 4
+ },
+ "PL": {
+  "osm": 32,
+  "excluido_antes": 21,
+  "repetido_en_otro_extracto": 214,
+  "ya_id": 11
+ },
+ "RU": {
+  "osm": 1,
+  "sin_nombre": 1
+ },
+ "SE": {
+  "osm": 7,
+  "ya_id": 6,
+  "excluido_antes": 1
+ },
+ "SI": {
+  "repetido_en_otro_extracto": 5,
+  "osm": 5,
+  "excluido_antes": 5
+ },
+ "SK": {
+  "osm": 83,
+  "ya_id": 33,
+  "excluido_antes": 50
+ },
+ "UA": {
+  "osm": 106,
+  "excluido_antes": 88,
+  "sin_datos": 18,
+  "repetido_en_otro_extracto": 15
+ },
+ "XK": {
+  "osm": 1,
+  "sin_datos": 1
+ }
+}

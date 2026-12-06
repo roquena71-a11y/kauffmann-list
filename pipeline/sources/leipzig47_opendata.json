@@ -1,0 +1,56 @@
+{
+  "id": "leipzig47_opendata",
+  "name": "Stolpersteine Leipzig (Stadt Leipzig, Open Data)",
+  "description": "Stolpersteine.csv de la Stadt Leipzig (dl-de/by-2-0); una persona por fila; posición geocodificada por dirección (Nominatim, © OpenStreetMap contributors).",
+  "phase": 1,
+  "enabled": true,
+  "publish_allowed": true,
+  "adapter": "generic_tabular",
+  "license": "dl-de/by-2-0",
+  "license_url": "https://www.govdata.de/dl-de/by-2-0",
+  "attribution": "Datenquelle: Stadt Leipzig, Stolpersteine, dl-de/by-2-0, opendata.leipzig.de (Daten verändert; Geokodierung © OpenStreetMap contributors)",
+  "homepage": "https://opendata.leipzig.de/",
+  "license_family": "dl-de-by",
+  "id_prefix": "le",
+  "priority": 20,
+  "input": {
+    "path": "data/leipzig-added-20261206.json",
+    "format": "json",
+    "records_path": "stones",
+    "retrieved": "2026-12-06"
+  },
+  "mapping": {
+    "name": "n",
+    "places": [
+      {
+        "role": "memorial",
+        "label": "a",
+        "locality": "c",
+        "lat": "la",
+        "lon": "lo",
+        "country": "cc"
+      }
+    ],
+    "record_id": {
+      "column": "id",
+      "strip_prefix": "le-"
+    },
+    "memorials": [
+      {
+        "type": "stolperstein",
+        "memorial_id": "id",
+        "address": "a",
+        "locality": "c",
+        "country": "cc",
+        "lat": "la",
+        "lon": "lo"
+      }
+    ],
+    "links": [
+      {
+        "type": "local_biography",
+        "url": "lb"
+      }
+    ]
+  }
+}

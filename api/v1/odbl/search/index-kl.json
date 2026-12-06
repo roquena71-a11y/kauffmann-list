@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"kl",
 "rows":[
 ["wd-Q130459193","Karl Klaar",1890,"Erfurt",50.97652,11.0378,"kl"],
@@ -72,7 +72,7 @@
 ["st-Q58045012","Otto Klaus",1892,"Mitte",50.07506,8.23208,"kl"],
 ["st-n2478709768","Sigmund Klaus",1897,"Wertheim",49.76027,9.5165,"kl"],
 ["st-n12839617900","Walter Klausch",1907,"Potsdam",52.39498,13.0858,"kl"],
-["st-n2313306118","Friedrich Klausen",null,"Bremen",53.09711,8.86959,"kl"],
+["st-n2313306118","Friedrich Klausen",1905,"Bremen",53.09711,8.86959,"kl"],
 ["wd-Q64781","Erich Klausener",1885,"Düsseldorf",51.2146,6.7704,"kl"],
 ["wd-Q141438801","Franz Klauser",1907,"Überlingen",47.76557,9.16567,"kl"],
 ["wd-Q84350","Friedrich Karl Klausing",1920,"Frankfurt am Main",50.15585,8.6542,"kl"],

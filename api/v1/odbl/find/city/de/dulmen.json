@@ -2,7 +2,7 @@
 "count":35,
 "country":"DE",
 "label":"Dülmen",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -29,7 +29,7 @@
 ["st-n2805482943","Karl Frankenberg",1889,null,"Dülmen","fra"],
 ["st-n2805482944","Kurt Frankenberg",1918,null,"Dülmen","fra"],
 ["st-n2797692922","Lina Salomon",1883,null,"Dülmen","sal"],
-["st-n2805795294","Louis Pins",1874,null,"Dülmen","pi"],
+["st-n2805795294","Louis Pins",1874,1939,"Dülmen","pi"],
 ["st-n2805028472","Margarethe Wolff",1897,1944,"Dülmen","wolff"],
 ["st-n2805795295","Martha Davidson",1911,null,"Dülmen","da"],
 ["st-Q101422812","Martha Johanna Davidson",1911,null,"Dülmen","da"],

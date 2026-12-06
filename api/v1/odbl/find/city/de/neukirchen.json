@@ -2,7 +2,7 @@
 "count":33,
 "country":"DE",
 "label":"Neukirchen",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -23,7 +23,7 @@
 ["st-n13599121106","Johanna Nussbaum",1905,null,"Neukirchen","nu"],
 ["wd-Q105457585","Johanna Sonn",1860,1940,"Neukirchen","so"],
 ["st-n13599262406","Johanna Spier-Strauss",1896,null,"Neukirchen","sp"],
-["st-n13598257014","Julius Bachrach",1891,null,"Neukirchen","bac"],
+["st-n13598257014","Julius Bachrach",1891,1940,"Neukirchen","bac"],
 ["st-n13599121105","Julius Nussbaum",1902,null,"Neukirchen","nu"],
 ["st-n13599121104","Levi Nussbaum",1899,null,"Neukirchen","nu"],
 ["st-n13599344140","Martin Nussbaum",1909,null,"Neukirchen","nu"],
@@ -38,6 +38,6 @@
 ["st-n13599121102","Siegbert Sonn",1925,1942,"Neukirchen","so"],
 ["st-n13599035500","Thea Grünebaum",1913,null,"Neukirchen","gru"],
 ["st-n13599344142","Theodor Nussbaum",1906,null,"Neukirchen","nu"],
-["st-n13598253118","Willy Spier",1890,null,"Neukirchen","sp"]
+["st-n13598253118","Willy Spier",1890,1935,"Neukirchen","sp"]
 ],
 "slug":"neukirchen"}

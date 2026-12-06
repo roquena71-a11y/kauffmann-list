@@ -2,7 +2,7 @@
 "count":16,
 "country":"DE",
 "label":"Datteln",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -10,17 +10,17 @@
 ["st-Q137972396","Berta Goldberg",1914,null,"Datteln","goldb"],
 ["st-Q137972393","David Goldberg",1882,null,"Datteln","goldb"],
 ["st-Q137972364","Else Meyer",1878,null,"Datteln","meyer_"],
-["st-Q137972937","Hanna Ilse Löwenberg",1924,null,"Datteln","lowenb"],
+["st-Q137972937","Hanna Ilse Löwenberg",1924,1944,"Datteln","lowenb"],
 ["st-Q138000257","Hanna Rosenbaum",1890,null,"Datteln","rosenb"],
 ["st-Q137972397","Hans Goldberg",1915,null,"Datteln","goldb"],
-["st-Q137972395","Hedwig Goldberg",1894,null,"Datteln","goldb"],
+["st-Q137972395","Hedwig Goldberg",1894,1944,"Datteln","goldb"],
 ["st-Q137994028","Henriette Hecht",1895,1945,"Datteln","hec"],
-["st-Q137972934","Jenny Löwenberg",1894,null,"Datteln","lowenb"],
-["st-Q137972920","Karl Löwenberg",1879,null,"Datteln","lowenb"],
+["st-Q137972934","Jenny Löwenberg",1894,1944,"Datteln","lowenb"],
+["st-Q137972920","Karl Löwenberg",1879,1944,"Datteln","lowenb"],
 ["st-Q138000241","Leopold Rosenbaum",1894,null,"Datteln","rosenb"],
 ["st-Q138001108","Louis Löwenberg",1884,null,"Datteln","lowenb"],
 ["st-Q138001115","Rika Löwenberg",1896,null,"Datteln","lowenb"],
-["st-Q137972935","Ruth Löwenberg",1922,null,"Datteln","lowenb"],
-["st-Q137994021","Salomon Hecht",1862,null,"Datteln","hec"]
+["st-Q137972935","Ruth Löwenberg",1922,1944,"Datteln","lowenb"],
+["st-Q137994021","Salomon Hecht",1862,1944,"Datteln","hec"]
 ],
 "slug":"datteln"}

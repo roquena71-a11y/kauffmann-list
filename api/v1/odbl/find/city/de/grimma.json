@@ -2,7 +2,7 @@
 "count":19,
 "country":"DE",
 "label":"Grimma",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -19,11 +19,11 @@
 ["st-Q125666275","Lippmann Urbach",1900,null,"Grimma","u"],
 ["st-Q125966041","Margarethe Heimann",1903,null,"Grimma","hei"],
 ["st-Q125966135","Markus Glaser",1907,null,"Grimma","gl"],
-["st-Q125966089","Max Moses",1878,null,"Grimma","mo"],
+["st-Q125966089","Max Moses",1878,1938,"Grimma","mo"],
 ["st-Q125965849","Paul Nikusch",1883,null,"Grimma","ni"],
 ["st-Q125965894","Rosalia Nikusch",1888,null,"Grimma","ni"],
 ["st-Q125965833","Siesel Urbach",1892,null,"Grimma","u"],
-["st-Q125965956","Tauba Schorr",1889,null,"Grimma","scho"],
+["st-Q125965956","Tauba Schorr",1889,1938,"Grimma","scho"],
 ["st-Q125965899","Walter Nikusch",1926,null,"Grimma","ni"]
 ],
 "slug":"grimma"}

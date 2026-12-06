@@ -2,7 +2,7 @@
 "count":17,
 "country":"DE",
 "label":"Prichsenstadt",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -18,8 +18,8 @@
 ["st-Q134931338","Isaak Künstler",1903,null,"Prichsenstadt","ku"],
 ["st-Q134931339","Justin Künstler",1911,null,"Prichsenstadt","ku"],
 ["st-Q134931341","Martha Löwenberger",1884,null,"Prichsenstadt","lowenb"],
-["st-Q134931330","Max Fleischmann",1892,null,"Prichsenstadt","fl"],
-["st-Q134931345","Max Reich",1884,null,"Prichsenstadt","rei"],
+["st-Q134931330","Max Fleischmann",1892,1934,"Prichsenstadt","fl"],
+["st-Q134931345","Max Reich",1884,1937,"Prichsenstadt","rei"],
 ["wd-Q105360193","Pauline Künstler",1870,1943,"Prichsenstadt","ku"],
 ["st-Q134931331","Trude Fleischmann",1927,null,"Prichsenstadt","fl"],
 ["st-Q134931346","Willy Reich",1922,1945,"Prichsenstadt","rei"]

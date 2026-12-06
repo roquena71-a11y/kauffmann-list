@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"sc",
 "rows":[
 ["st-Q137857655","Luigi Scala",null,"Turin",45.06534,7.69564,"sca"],
@@ -297,6 +297,7 @@
 ["wd-Q132137913","Helene Schauer",1879,"Berlin",52.4525,13.25256,"scha"],
 ["st-n11039449942","Friedrich Schauss",1891,null,50.31213,7.51764,"scha"],
 ["st-n14303092156","Karoline Schauss",1897,"Frankfurt am Main",50.12374,8.65192,"scha"],
+["osm47-n14404201745","Agnes Schawer",1886,null,52.50261,13.47563,"scha"],
 ["st-n2840665790","Auguste Schay",1852,"Wesel",51.65713,6.61342,"scha"],
 ["wd-Q105390360","Elsbeth Schaye",1871,"Görlitz",51.14991,14.98192,"scha"],
 ["st-n12205566892","Eva Schaye",1924,null,52.17587,10.53907,"scha"],

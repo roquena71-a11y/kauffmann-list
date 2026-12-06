@@ -21,7 +21,7 @@ ROSEN = 'n2432838644'
 
 def marked_ids():
     ids = set()
-    files = [os.path.join(ROOT, 'data', 'stones.json')] + sorted(glob.glob(os.path.join(ROOT, 'data', '*-added-2026112*.json')))
+    files = [os.path.join(ROOT, 'data', 'stones.json')] + sorted(glob.glob(os.path.join(ROOT, 'data', '*-added-2026*.json')))
     for f in files:
         for s in json.load(open(f, encoding='utf-8')).get('stones', []):
             recs = [s] + list(s.get('_also') or [])

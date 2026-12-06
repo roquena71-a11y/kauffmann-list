@@ -2,7 +2,7 @@
 "count":26,
 "country":"DE",
 "label":"Meppen",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -15,7 +15,7 @@
 ["st-n4478018053","Grete Herz",1900,1944,"Meppen","her"],
 ["st-n4900463397","Heinz Wertheimer",1900,null,"Meppen","wer"],
 ["st-n4478018052","Herta Berta Cohen",1910,null,"Meppen","cohe"],
-["st-Q131312371","Herta Cohen",1910,null,"Meppen","cohe"],
+["st-Q131312371","Herta Cohen",1910,1941,"Meppen","cohe"],
 ["st-n4478329245","Isidor Fiebelmann",1906,1945,"Meppen","fi"],
 ["st-n4900494135","Iwan Alexander",1894,1940,"Meppen","al"],
 ["st-n4478329244","Johanna Fiebelmann",1890,null,"Meppen","fi"],

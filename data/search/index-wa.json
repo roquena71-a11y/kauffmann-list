@@ -1,5 +1,5 @@
 {"columns":["stone_id","name","address","locality","lat","lon","jg","person_id"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"wa",
 "rows":[
 ["n3855551164","Bertha Heinsius, geborene Waack","Poelerstraße 59","Wismar",53.900791,11.471117,"1889","st-n3855551164"],
@@ -403,7 +403,7 @@
 ["Q63928242","Hugo Wallach","Osterende 7, 30890 Barsinghausen, Deutschland","Barsinghausen",52.3656,9.48,"1886","st-Q63928242"],
 ["n2674456101","Hugo Wallach","Exerzierplatz 25","Kiel",54.322145,10.127418,"1886","st-n2674456101"],
 ["n4074783489","Irma Wallach","Hauptstraße 189, Langerwehe","Langerwehe",50.816628,6.364806,"1906","st-n4074783489"],
-["n13936621292","Jacqueline Wallach","5 Rue de la Montagne","Herrlisheim-près-Colmar",48.016715,7.328375,null,"st-n13936621292"],
+["n13936621292","Jacqueline Wallach","5 Rue de la Montagne","Herrlisheim-près-Colmar",48.016715,7.328375,"1920","st-n13936621292"],
 ["n12974816787","Jenny Wallach","Lindenstraße 8","Bad Willdungen",51.12017,9.124274,"1857","wd-Q105460650"],
 ["n13596330485","Jenny Wallach",null,null,51.024558,10.110665,"1887","st-n13596330485"],
 ["n13596330488","Jenny Wallach",null,null,51.024574,10.110694,"1890","st-n13596330488"],

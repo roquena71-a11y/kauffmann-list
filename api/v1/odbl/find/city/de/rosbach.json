@@ -2,7 +2,7 @@
 "count":12,
 "country":"DE",
 "label":"Rosbach",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -14,7 +14,7 @@
 ["st-n4504879892","Henny Schönthal",1906,1943,"Rosbach","scho"],
 ["st-n4504926091","Hermann Moses",1865,1943,"Rosbach","mo"],
 ["st-n4491278390","Herta Hirsch",1915,1945,"Rosbach","hirsch"],
-["st-n4491340790","Ida Gottschalk",1881,null,"Rosbach","got"],
+["st-n4491340790","Ida Gottschalk",1881,1941,"Rosbach","got"],
 ["st-n4491368791","Rosa Israel",1909,1945,"Rosbach","i"],
 ["st-n4491310791","Siegmund Seligmann",1877,1942,"Rosbach","se"],
 ["st-n4504966789","Sophie Moses",1883,1943,"Rosbach","mo"]

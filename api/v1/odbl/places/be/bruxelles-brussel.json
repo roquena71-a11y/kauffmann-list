@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":44,
+"count":45,
 "country":"BE",
 "label":"Bruxelles - Brussel",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -35,7 +35,7 @@
 ["st-n7241047527","Maurice Isidore Berenbaum",1925,"memorial","Rue des Tanneurs - Huidevettersstraat 77",50.83916,4.34601],
 ["st-n7241047531","Max Berenbaum",1939,"memorial","Rue des Tanneurs - Huidevettersstraat 77",50.83916,4.34602],
 ["st-n11569540692","Max Chaimowitsch",1910,"memorial","Rue Blaes - Blaesstraat 145",50.83769,4.34712],
-["st-n7242332635","Mayern Frusz",null,"memorial","Rue des Tanneurs - Huidevettersstraat 33",50.84045,4.34663],
+["st-n7242332635","Mayern Frusz",1922,"memorial","Rue des Tanneurs - Huidevettersstraat 33",50.84045,4.34663],
 ["st-n11882088468","Moszek Gryn",1901,"memorial","Rue Haute - Hoogstraat 310",50.83487,4.34647],
 ["st-n12385519153","Nachmann Mesner",null,"memorial","Rue Haute 60, 1000 Bruxelles",50.84059,4.35149],
 ["st-n7242332634","Rachel Lanzet",1886,"memorial","Rue des Tanneurs - Huidevettersstraat 33",50.84044,4.34665],
@@ -49,6 +49,7 @@
 ["st-n7242332631","Suzanne Kagalny",1932,"memorial","Rue des Tanneurs - Huidevettersstraat 33",50.84045,4.34663],
 ["st-n11969171044","Szyja (Simon) Suknik",1900,"memorial","Rue Haute - Hoogstraat 208",50.83739,4.34906],
 ["st-n11569540691","Tanchen Nuchen Chaimowitsch",1882,"memorial","Rue Blaes - Blaesstraat 145",50.83768,4.34711],
-["st-n7242332641","Tatiana Igolinsky",1924,"memorial","Rue des Tanneurs - Huidevettersstraat 35",50.84045,4.34665]
+["st-n7242332641","Tatiana Igolinsky",1924,"memorial","Rue des Tanneurs - Huidevettersstraat 35",50.84045,4.34665],
+["st-n7242332639","Valentine Zaslavsky",1924,"memorial","Rue des Tanneurs - Huidevettersstraat 37",50.84045,4.34665]
 ],
 "slug":"bruxelles-brussel"}

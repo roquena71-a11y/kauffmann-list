@@ -2,12 +2,12 @@
 "count":21,
 "country":"DE",
 "label":"Teltow",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-11-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
-["st-Q133575260","Alfred Dreyfuss",1876,null,"Teltow","dr"],
-["st-n11704197141","Auguste Fischer",1881,null,"Teltow","fi"],
+["st-Q133575260","Alfred Dreyfuss",1876,1940,"Teltow","dr"],
+["st-n11704197141","Auguste Fischer",1881,1942,"Teltow","fi"],
 ["st-Q133575282","Curt Glaser",1873,null,"Teltow","gl"],
 ["st-n12704071595","Emma Wahlsdorf",1883,1940,"Teltow","wa"],
 ["st-Q133575280","Ernst Dreyfuss",1913,null,"Teltow","dr"],
@@ -25,7 +25,7 @@
 ["st-n12704185356","Ludwig Niedermaier",1906,null,"Teltow","ni"],
 ["st-n12706714965","Martin Baumann",1881,1941,"Teltow","bau"],
 ["st-n12701955776","Oskar Pollner",1885,null,"Teltow","po"],
-["st-n12706714964","Walter Zehden",1882,null,"Teltow","ze"],
+["st-n12706714964","Walter Zehden",1882,1941,"Teltow","ze"],
 ["st-Q133575288","Werner David",1909,null,"Teltow","da"]
 ],
 "slug":"teltow"}

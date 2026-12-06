@@ -24,7 +24,7 @@ import roadway20 as RWY
 from geo import hav, M_LAT
 
 BLOCK = ('kl-contador', 'workers.dev')
-N_DATA, N_VIS = 75122, 74979
+N_DATA, N_VIS = 75476, 75333
 COL_HALF, MARGIN, GAP, STEP, MAXMOVE = 0.60, 0.50, 1.55, 1.85, 25.0
 QTOL = 0.015   # «no más cerca que en v28»: el centro del archivo va en grados·1e7 (±0,6 cm por eje), así que se admite 1,5 cm
 EPS = 1e-6
@@ -120,8 +120,8 @@ def main():
     # coordenadas registradas: idénticas con y sin alineación y a los archivos de datos
     filerec = {}
     for s in json.load(open(R / 'data' / 'stones.json'))['stones']: filerec[str(s['id'])] = (s['la'], s['lo'])
-    for f in sorted((R / 'data').glob('*-added-20261121.json')):
-        for s in json.load(open(f))['stones']: filerec[str(s['id'])] = (s['la'], s['lo'])
+    for f in sorted((R / 'data').glob('*-added-2026*.json')):
+        for s in json.load(open(f)).get('stones') or []: filerec[str(s['id'])] = (s['la'], s['lo'])
     bad_rec = [i for i in S1 if (S1[i][4], S1[i][5]) != (S0[i][4], S0[i][5]) or (S1[i][4], S1[i][5]) != filerec.get(i)]
     if bad_rec or len(filerec) != N_DATA: FAIL.append('coordenadas registradas cambiadas: %d (archivos %d)' % (len(bad_rec), len(filerec)))
     # posición = archivo; fuera del archivo = v28
@@ -138,8 +138,10 @@ def main():
     changed = {i for i in vis if i in moved or abs(S1[i][8] - S0[i][8]) > 1e-12}
     print('placas en el archivo %d · movidas %d · solo giradas %d · sin cambio %d' % (len(listed), len(moved), len(changed - moved), len(vis) - len(changed)), flush=True)
     exc = {}
-    for f, k in (('residuales-acera-v20.csv', 'edif'), ('calzada-v20.csv', 'calzada'), ('calzada-v21.csv', 'calzada'), ('excepciones-25m-v20.csv', '25m'), ('excepciones-25m-v21.csv', '25m')):
-        for row in csv.DictReader(open(R / f, encoding='utf-8')): exc.setdefault(k, set()).add(row['id'])
+    for f, k in (('residuales-acera-v20.csv', 'edif'), ('residuales-acera-v47.csv', 'edif'), ('calzada-v20.csv', 'calzada'), ('calzada-v21.csv', 'calzada'), ('excepciones-25m-v20.csv', '25m'), ('excepciones-25m-v21.csv', '25m')):
+        fp = R / f
+        if not fp.exists(): continue
+        for row in csv.DictReader(open(fp, encoding='utf-8')): exc.setdefault(k, set()).add(row['id'])
     exc['edif'] |= {r['id'] for r in json.load(open(R / 'data' / 'sidewalk-v20.json', encoding='utf-8'))['stones'] if r.get('estado') == 'legitima'}   # dentro de un edificio por diseño
     def documented(kind, sid): return sid in exc.get(kind, set()) and sid not in changed
     # 1) apiladas y separación global
