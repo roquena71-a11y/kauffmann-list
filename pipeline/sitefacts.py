@@ -108,7 +108,7 @@ def apply_jsonld_text(x, F, what):
     others = F["added_total"] - a.get("berlin", 0) - a.get("koeln", 0)
     extra = "; ".join("{:,} in {}".format(F["by_cc"][cc], COUNTRY_EN.get(cc, cc)) for cc in sorted(F["added_cc"], key=lambda k: -F["added_cc"][k]) if cc != "DE")
     status = ("Status {d}, in preparation, not published: {odbl:,} stones (ODbL, OpenStreetMap + Wikidata) plus {be:,} from Berlin Open Data, "
-              "{ko:,} from Köln Open.NRW, and {ot:,} from {nl} municipal open-data lists added in v22 (map total {tot:,}) in {c} countries "
+              "{ko:,} from Köln Open.NRW, and {ot:,} from {nl} municipal open-data lists added since v22 (map total {tot:,}) in {c} countries "
               "({de:,} in Germany, of which {deo:,} are in the ODbL dataset{extra})").format(
         d=F["data_date"], odbl=F["odbl"], be=a.get("berlin", 0), ko=a.get("koeln", 0), ot=others, nl=F["lists"] - 2,
         tot=F["map_total"], c=c, de=F["by_cc"].get("DE", 0), deo=F["odbl_by_cc"].get("DE", 0), extra=("; " + extra) if extra else "")

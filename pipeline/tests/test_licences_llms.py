@@ -26,6 +26,7 @@ class LicencesInLlms(unittest.TestCase):
         cls.families = load_families(sources=cls.sources)
         fam_indexes = {f: {"count_people": 1} for f in cls.families if not f.startswith("partners/")}
         fam_indexes["dl-de-by"] = {"count_people": 0}
+        fam_indexes["dl-de-by-odbl"] = {"count_people": 0}   # v47: Leipzig (sin fechas) en su propia familia dl-de-by + ODbL
         cls.txt = agents.llms_txt(fam_indexes, cls.families, "2026-11-26", cls.sources)
 
     def test_every_added_file_under_its_source_family(self):
@@ -51,6 +52,10 @@ class LicencesInLlms(unittest.TestCase):
         self.assertIn("0 person records", line)
         self.assertIn("possibly-living rule", line)
         self.assertIn("data/dresden-added-*.json", line)
+        self.assertNotIn("Search manifest – dl-de-by-odbl", self.txt)
+        line2 = [l for l in self.txt.splitlines() if l.startswith("- dl-de-by-odbl (")][0]
+        self.assertIn("0 person records", line2)
+        self.assertIn("data/leipzig-added-*.json", line2)
 
 
 if __name__ == "__main__":

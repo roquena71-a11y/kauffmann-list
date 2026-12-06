@@ -74,6 +74,35 @@
       ],
       "source_url": "https://creativecommons.org/publicdomain/zero/1.0/",
       "description": "Placas añadidas de conjuntos municipales bajo CC0 1.0 (Monza e Brianza, Grevenbroich). Separadas de la familia cc0 (solo Wikidata) y de ODbL."
+    },
+    "cc-by-sa": {
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": [
+        "Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo"
+      ],
+      "source_url": "https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine",
+      "description": "Placas añadidas desde las listas de Stolpersteine de Wikipedia (CC BY-SA 4.0, share-alike + atribución). Familia separada: nunca se fusiona con ODbL, CC0 ni las listas municipales."
+    },
+    "cc-by-sa-odbl": {
+      "license": "CC-BY-SA-4.0 AND ODbL-1.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": [
+        "Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo",
+        "Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"
+      ],
+      "source_url": "https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine",
+      "description": "Placas de las listas de Stolpersteine de Wikipedia (CC BY-SA 4.0) cuyas coordenadas no vienen del artículo sino de una geocodificación de la dirección con Nominatim (OpenStreetMap, ODbL 1.0). Se aplican las dos licencias (atribución a Wikipedia y a OpenStreetMap; share-alike de ambas). Familia separada: nunca se fusiona con cc-by-sa (coordenadas del artículo), ODbL, CC0 ni las listas municipales."
+    },
+    "dl-de-by-odbl": {
+      "license": "dl-de/by-2-0 AND ODbL-1.0",
+      "license_url": "https://www.govdata.de/dl-de/by-2-0",
+      "attribution": [
+        "Datenquelle: Stadt Leipzig, Stolpersteine, dl-de/by-2-0, opendata.leipzig.de (Daten verändert: eine Person je Zeile, Position per Adresse geokodiert)",
+        "Geokodierung: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"
+      ],
+      "source_url": "https://opendata.leipzig.de/",
+      "description": "Placas de Leipzig (Stadt Leipzig, dl-de/by-2-0) cuya posición se obtuvo geocodificando la dirección con Nominatim (OpenStreetMap, ODbL 1.0). Se aplican las dos licencias (atribución a la Stadt Leipzig y a OpenStreetMap; share-alike de ODbL). Familia separada de dl-de-by (Dresden) y de ODbL."
     }
   }
 }

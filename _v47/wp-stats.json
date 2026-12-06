@@ -1,0 +1,93 @@
+{
+ "por_idioma": {
+  "de": {
+   "filas": 86379,
+   "NUEVO": 11248,
+   "dup_imagen": 35800,
+   "dup_nombre_30m": 19020,
+   "dup_nombre_300m": 812,
+   "nombre_invalido": 3716,
+   "dup_nombre_calle": 2437,
+   "dup_dir": 515,
+   "nuevo_sin_coord": 12130,
+   "dup_interno": 139,
+   "dup_interno_sin_coord": 562
+  },
+  "nl": {
+   "filas": 13283,
+   "NUEVO": 1978,
+   "dup_nombre_30m": 14,
+   "dup_imagen": 487,
+   "dup_nombre_300m": 2,
+   "nombre_invalido": 52,
+   "nuevo_sin_coord": 8450,
+   "dup_dir": 302,
+   "dup_nombre_calle": 52,
+   "dup_interno": 87,
+   "dup_interno_sin_coord": 1859
+  },
+  "cs": {
+   "filas": 2564,
+   "dup_nombre_30m": 176,
+   "NUEVO": 894,
+   "dup_imagen": 104,
+   "dup_nombre_300m": 1,
+   "nombre_invalido": 31,
+   "nuevo_sin_coord": 1174,
+   "dup_interno": 147,
+   "dup_interno_sin_coord": 37
+  },
+  "it": {
+   "filas": 1154,
+   "dup_nombre_30m": 68,
+   "NUEVO": 441,
+   "dup_imagen": 113,
+   "dup_nombre_300m": 23,
+   "nombre_invalido": 5,
+   "dup_nombre_calle": 1,
+   "nuevo_sin_coord": 76,
+   "dup_interno": 343,
+   "dup_interno_sin_coord": 84
+  },
+  "en": {
+   "filas": 1538,
+   "dup_imagen": 601,
+   "dup_nombre_30m": 418,
+   "NUEVO": 47,
+   "nombre_invalido": 26,
+   "dup_nombre_300m": 29,
+   "dup_nombre_calle": 18,
+   "nuevo_sin_coord": 66,
+   "dup_interno": 206,
+   "dup_interno_sin_coord": 127
+  },
+  "fr": {
+   "filas": 145,
+   "dup_imagen": 36,
+   "nuevo_sin_coord": 26,
+   "nombre_invalido": 5,
+   "dup_nombre_calle": 3,
+   "dup_interno_sin_coord": 75
+  }
+ },
+ "nuevos_por_pais": {
+  "DE": 9136,
+  "NL": 2593,
+  "CZ": 1229,
+  "IT": 1039,
+  "AT": 270,
+  "HU": 109,
+  "ES": 67,
+  "NO": 43,
+  "SI": 32,
+  "BE": 32,
+  "PL": 13,
+  "SK": 10,
+  "UA": 10,
+  "CH": 9,
+  "GR": 6,
+  "DK": 5,
+  "LT": 3,
+  "FR": 2
+ }
+}

@@ -554,7 +554,7 @@ class TestNetworkAdapters(BuildCase):
 class TestRepoConfig(unittest.TestCase):
     def test_all_sources_valid_and_phase2_closed(self):
         srcs = load_sources()
-        self.assertEqual(sorted(srcs), ['arolsen', 'berlin_opendata', 'bundesarchiv_gedenkbuch', 'denhaag_opendata', 'dormagen_opendata', 'dresden_opendata', 'erkrath_opendata', 'firenze_opendata', 'grevenbroich_opendata', 'koeln_opendata', 'krefeld_opendata', 'leipzig47_opendata', 'memmingen_opendata', 'moenchengladbach_opendata', 'moers_opendata', 'monza_opendata', 'osm47_opendata', 'osm_stolpersteine_europe', 'stolpersteine_de', 'ushmm', 'viersen_opendata', 'wd47_opendata', 'wikidata_holocaust_victims', 'xanten_opendata', 'yadvashem'])
+        self.assertEqual(sorted(srcs), ['arolsen', 'berlin_opendata', 'bundesarchiv_gedenkbuch', 'denhaag_opendata', 'dormagen_opendata', 'dresden_opendata', 'erkrath_opendata', 'firenze_opendata', 'grevenbroich_opendata', 'koeln_opendata', 'krefeld_opendata', 'leipzig47_opendata', 'memmingen_opendata', 'moenchengladbach_opendata', 'moers_opendata', 'monza_opendata', 'osm47_opendata', 'osm_stolpersteine_europe', 'stolpersteine_de', 'ushmm', 'viersen_opendata', 'wd47_opendata', 'wikidata_holocaust_victims', 'wp47_wikipedia', 'wpgeo47_wikipedia_nominatim', 'xanten_opendata', 'yadvashem'])
         for s in srcs.values():
             if s["phase"] == 2:
                 self.assertFalse(s["publish_allowed"])

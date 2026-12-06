@@ -1,0 +1,2 @@
+id,pais,nombre,tipo,estado_solver,holgura3d_m,holgura2d_m,deficit_m,motivo
+wp-ae1bb03a06,NL,Hartog Cohen,fallo,ajustada,,,,"v47 Wikipedia: grupo de 1 placas; sin hueco libre de edificios de OSM a <=24,5 m de la coordenada del artículo para la cuadrícula completa; se coloca en cuadrícula sin apilar y no se aleja más para no falsear su dirección"

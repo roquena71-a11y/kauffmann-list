@@ -1,22 +1,24 @@
-# v47 mejoras · copia local (NO publicada) · 5.12.2026 (hora de Berlín)
+# AUDITORÍA v47 (local, sin publicar) — 6-12-2026
 
-Carpeta: /workspace/kl-v47-mejoras · rama local `v47-mejoras-local` (sin push, sin merge, sin publicar.yml). Base: v44 en vivo (04a70048).
+Tres pasadas independientes sobre todo el trabajo v47. Los archivos de trabajo de cada pasada se borraron al terminar.
 
-## Qué hay
-- Paso 0 · nombres arriba (columns.js, style3d.css): el globo usa la proyección exacta (projectPlaque) y la caja de la columna en pantalla; va encima de la cima, o al lado del fuste si la cima queda fuera de la vista; nunca bajo la cabecera, la hoja del móvil ni los botones. La v46e4 de Memoria NO arreglaba el globo (solo toca plaquetext.js y estela.js); de ella se reutiliza solo la placa HD de plaquetext.js.
-- Paso 5 · retrato (mejoras.js, data/v47/retratos.json): P18 de Wikidata para las personas enlazadas (campo p); 394 retratos (570 placas); fuera: fotos de placas, monumentos, sellos, anuncios, retoques con IA, licencias no libres, nombres que no coinciden. Pie con autor y licencia (enlace a Commons). Sin retrato o sin conexión: la ficha queda igual que antes.
-- Paso 2 · «Este día» (data/v47/dias/01–12.json): **cumpleaños** (t123u, 5.12.2026). 16.937 nacimientos con fecha exacta (día y mes), sin las 543 con fechas discutidas entre fuentes, 318 duplicados y 7 sin nombre usable (de 17.805 fechas exactas en bruto). Hoy 5.12: 50 personas. Textos en es/de/en: «nacieron un día como hoy» / «cumpliría N años» (y equivalentes). Los pines siguen siendo círculos.
-- Paso 1 · rutas a pie de Hamburgo (data/v47/rutas-hamburg.json): 6 rutas de 11 paradas (1,3–1,7 km aprox., 17–22 min); distancia = línea recta ×1,3; enlace a Google Maps a pie.
-- Columnas «más 4K» (app3d.js, columns.js, plaquetext.js): hasta 3× también en móvil (antes 2×) con bajada automática a 2× si va a menos de ~30 fps; lienzo hasta 8192 px en escritorio (antes se recortaba a 4096); antialias en móviles hasta 2,5×; fuste opaco; oro de calle algo más luminoso; inscripción de la placa a 1024 px con filtrado anisótropo (de v46e).
-- Versión 47 con tests/bump-version.py --sync; sw.js guarda mejoras.js y los datos v47; «Guardar sin conexión» incluye los 12 meses, rutas y retratos.
+## Pasada 1 · datos
+- Comprobado: ids repetidos (0), duplicados contra stones.json y listas (0 por nombre ≤300 m), coordenadas fuera del país (0), nombres/fechas (año de nacimiento 1840–1945, colocación ≤ hoy), posición en el mar (Natural Earth 10 m), apilados, regla de «posiblemente vivas».
+- Hallado y corregido (`_v47/audit_fixes.py`, integrado en `finish_geocode.sh`): 25 duplicados exactos (misma foto de Commons + mismo nombre) entre listas/idiomas de Wikipedia; 12 duplicados difusos (misma foto, apellido, año y ≤60 m, p. ej. «Elsa»/«Eliska Loheitová»); 5 nombres no válidos («Und Arbeitete» ×3, «Außenlager des KZ Ravensbrück», «Michal/erna»). Total quitado: 42.
+- Una coordenada errónea real (Liborio Baldanza, lista it de Sicilia, 35,857 °N, en el mar a 19 km; la lista de da 37,857 °N): era además duplicado, se queda la buena. Las demás placas «en el mar» (81) están a <1,1 km de la costa (puertos/diques; precisión de la costa del mapa de referencia).
+- Límite conocido: 50 filas de HR, RS y BA quedan fuera porque el filtro de país por caja no las incluía (no es error de dato).
 
-## Auditorías (3 pasadas)
-1. Funcional (es/de/en × escritorio/móvil): retrato visible con pie traducido; ficha sin retrato intacta; «Este día» (cumpleaños) 50 filas y 50 puntos (5.12); 6 rutas; ruta con 11 paradas y línea; «Volver a la ruta» funciona. Arreglado tras la 1.ª: «Unknown author»/«Public domain» traducidos; en el mapa de rutas, nombres de barrio en vez de números (chocaban con las cifras de placas).
-2. Visual: capturas revisadas en los 3 idiomas y 2 tamaños. Globo: barrido de 96 casos (z17,5–20,5 × inclinación 0–70° × 3 rumbos, escritorio y móvil): 0 casos dentro de su columna; hueco sobre la cima ≥ 10 px.
-3. Consola y PWA: 0 errores de consola con conexión. Sin conexión (tras «Guardar el mapa»): la app carga, «Este día» y rutas funcionan, la ficha abre sin retrato. Cambio de idioma y de mapa base con una ruta abierta: se mantiene. Pruebas del repo: node --check, source-links, dedupe, plaque-text, counter-sw, update-flow, version (v47), sidewalk, v38 split, sidewalk-render y map2d: OK.
+## Pasada 2 · licencias y atribución
+- Las 11.246 placas geocodificadas con Nominatim ya no están solas en cc-by-sa: familia propia `cc-by-sa-odbl` (CC BY-SA 4.0 + ODbL 1.0, atribución a Wikipedia y a OpenStreetMap), cableada en pipeline/sources, families.json, agents.py (llms.txt), publicar.yml (`--sources`), app3d.js (es/de/en), 2d/app.js, LICENCIAS.md y pipeline/tests.
+- Hallado y corregido: Leipzig (24 placas, posición geocodificada con Nominatim) estaba en dl-de-by con el crédito de OSM solo en texto → familia propia `dl-de-by-odbl` (dl-de/by-2-0 + ODbL 1.0).
+- Regla de posiblemente vivas igual que wp47: la API no publica fichas sin año o nacidas hace <110 años (máx. año publicado 1916).
+- Cifras de LICENCIAS.md al día; index.html y JSON-LD: la frase «40.000+ sin mapa» ya no valía con 101.305 placas → «15.000 o más».
+- Test de pipeline corregido (fixture de familias con 0 personas), más estricto, no más débil.
 
-## Límites
-- La distancia a pie es aproximada (sin enrutado real); la línea va recta entre placas.
-- Solo salen en «Este día» las personas con fecha exacta de nacimiento (16.937). Las demás no aparecen.
-- La mejora de las columnas se nota sobre todo en pantallas de alta densidad y móviles 3×; en capturas con GPU por software la diferencia es leve.
-- Regenerar datos: `_v47/fetch_p18.py` (Wikidata/Commons), `_v47/build_retratos.py`, `_v47/build_extras.py`.
+## Pasada 3 · sitio y cifras
+- es/de/en: las 23 claves x47 existen 3 veces (una por idioma).
+- Sin conexión: el service worker conserva `*-added-*.json` (wpgeo47 incluido), `v47/*.json` y `v47/dias/`.
+- Cumpleaños: 16.937, 12 meses, 0 ids inexistentes (las placas de Wikipedia solo traen año, no día, así que no entran). Rutas de Hamburgo: 0 ids inexistentes. Retratos por Qid.
+- Cifras: mismo total en dump del mapa, teselas (split check), parity, API (stats.json), llms.txt, index.html y JSON-LD (sitefacts): 101.305 placas, 101.161 visibles.
+- 2D/3D, móvil, columnas de oro, atribución, contraste y demás: cubiertos por tests/run-all.sh.
+- Hallado al correr los tests y corregido: en 360×740 la hoja plegada (tope 0,43·vh) recortaba «Francia» y «Más países» (recuentos de 5 dígitos, 4 filas). Tope 0,50·vh; capSheet intacto. Faltaban los nombres de Eslovenia, Ucrania y Grecia en es/de/en.

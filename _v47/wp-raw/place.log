@@ -1,0 +1,67 @@
+nuevas 14607 grupos 6185 mayor 46
+  geo DE: 926491 edif, 454427 vías
+== DE 9136 55
+   DE 0 / 3611 {'ok': 46} 56
+   DE 500 / 3611 {'ok': 3325} 61
+   DE 1000 / 3611 {'ok': 5222} 66
+   DE 1500 / 3611 {'ok': 6548} 69
+   DE 2000 / 3611 {'ok': 7526} 71
+   DE 2500 / 3611 {'ok': 8026} 73
+   DE 3000 / 3611 {'ok': 8526} 74
+   DE 3500 / 3611 {'ok': 9026} 75
+  geo NL: 118915 edif, 25154 vías
+== NL 2593 81
+   NL 0 / 1040 {'ok': 9166} 81
+   NL 500 / 1040 {'ok': 11041} 88
+   NL 1000 / 1040 {'ok': 11690} 91
+  geo CZ: 33584 edif, 24091 vías
+== CZ 1229 92
+   CZ 0 / 558 {'ok': 11742} 92
+   CZ 500 / 558 {'ok': 12901} 102
+  geo IT: 15615 edif, 12104 vías
+== IT 1038 103
+   IT 0 / 668 {'ok': 12970} 103
+   IT 500 / 668 {'ok': 13829} 105
+  geo AT: 18912 edif, 18831 vías
+== AT 270 107
+   AT 0 / 134 {'ok': 14024} 107
+  geo HU: 8166 edif, 5242 vías
+== HU 109 108
+   HU 0 / 66 {'ok': 14272} 108
+  geo ES: 23039 edif, 10760 vías
+== ES 67 109
+   ES 0 / 30 {'ok': 14391} 109
+  geo NO: 10505 edif, 10606 vías
+== NO 43 110
+   NO 0 / 23 {'ok': 14446} 110
+  geo SI: 219 edif, 269 vías
+== SI 32 110
+   SI 0 / 9 {'ok': 14491} 110
+  geo BE: 14939 edif, 3921 vías
+== BE 32 111
+   BE 0 / 17 {'ok': 14523} 111
+  geo PL: 1915 edif, 2217 vías
+== PL 13 111
+   PL 0 / 5 {'ok': 14554} 111
+  geo SK: 1310 edif, 1240 vías
+== SK 10 111
+   SK 0 / 3 {'ok': 14569} 111
+  geo UA: 160 edif, 285 vías
+== UA 10 111
+   UA 0 / 6 {'ok': 14575} 111
+  geo CH: 5426 edif, 3301 vías
+== CH 9 112
+   CH 0 / 8 {'ok': 14584} 112
+  geo GR: 23 edif, 30 vías
+== GR 6 112
+   GR 0 / 1 {'ok': 14597} 112
+  geo DK: 1508 edif, 748 vías
+== DK 5 112
+   DK 0 / 2 {'ok': 14600} 112
+  geo LT: 1093 edif, 862 vías
+== LT 3 112
+   LT 0 / 2 {'ok': 14604} 112
+  geo FR: 59873 edif, 13691 vías
+== FR 2 114
+   FR 0 / 2 {'ok': 14606} 114
+colocadas 14607 {'ok': 14607} dla escritos 11419 residuales 0 (114s)

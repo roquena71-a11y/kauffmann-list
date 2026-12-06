@@ -66,7 +66,7 @@
     if (!search || getComputedStyle(search).display === 'none') return;
     const fh = (filters && getComputedStyle(filters).display !== 'none') ? filters.getBoundingClientRect().height + 8 : 0;
     peekH = Math.round(handle.getBoundingClientRect().height + search.getBoundingClientRect().height - fh);
-    peekH = Math.max(96, Math.min(peekH, Math.round(vh() * (isLand() ? 0.56 : 0.43))));   // v47: un poco más de hoja para que quepan 6 + «Más países» y, en horizontal, la fila entera dentro de la pantalla
+    peekH = Math.max(96, Math.min(peekH, Math.round(vh() * (isLand() ? 0.56 : 0.50))));   // v47: la hoja plegada cubre 6 países + «Más países» (con recuentos de 5 dígitos la fila ocupa 4 líneas en 360 px; el tope 0,50 y capSheet evitan tapar controles/atribución)
     peekH = capSheet(peekH);
   }
   function heightFor(st){

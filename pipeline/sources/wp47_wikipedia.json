@@ -1,0 +1,60 @@
+{
+  "id": "wp47_wikipedia",
+  "name": "Listas de Stolpersteine de Wikipedia (v47)",
+  "description": "Filas con coordenadas de los artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0; solo placas que no estaban ya. Nombre, dirección, inscripción, año de nacimiento, fecha de colocación y foto de Commons; no se copian biografías. Cada registro enlaza su artículo y la versión usada.",
+  "phase": 1,
+  "enabled": true,
+  "publish_allowed": true,
+  "adapter": "generic_tabular",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Wikipedia contributors, «Liste der Stolpersteine …» (CC BY-SA 4.0); article and revision linked per record",
+  "homepage": "https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine",
+  "license_family": "cc-by-sa",
+  "id_prefix": "wp47",
+  "priority": 20,
+  "input": {
+    "path": "data/wp47-added-20261206.json",
+    "format": "json",
+    "records_path": "stones",
+    "retrieved": "2026-12-06"
+  },
+  "mapping": {
+    "name": "n",
+    "places": [
+      {
+        "role": "memorial",
+        "label": "a",
+        "locality": "c",
+        "lat": "la",
+        "lon": "lo",
+        "country": "cc"
+      }
+    ],
+    "record_id": {
+      "column": "id"
+    },
+    "memorials": [
+      {
+        "type": "stolperstein",
+        "memorial_id": "id",
+        "inscription": "i",
+        "address": "a",
+        "locality": "c",
+        "country": "cc",
+        "lat": "la",
+        "lon": "lo",
+        "laid": "laid",
+        "image": "img"
+      }
+    ],
+    "links": [
+      {
+        "type": "wikipedia_list_entry",
+        "url": "lb",
+        "label": "Wikipedia (CC BY-SA 4.0)"
+      }
+    ],
+    "birth_date": "b"
+  }
+}

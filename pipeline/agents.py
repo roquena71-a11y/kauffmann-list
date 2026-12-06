@@ -14,17 +14,17 @@ SCOPE = ("La API de personas (api/v1) excluye a las personas posiblemente vivas 
          "físicos en la calle) e incluyen TODAS las placas, también las de personas posiblemente vivas. data/search/ solo "
          "contiene nombre tal como figura en la placa, dirección, coordenadas y año; data/stones.json es la base de placas "
          "completa (OpenStreetMap + Wikidata) con la inscripción y las etiquetas y enlaces que esas placas tienen en "
-         "OSM/Wikidata. Las placas añadidas de listas municipales abiertas están en data/*-added-*.json (Berlín CC BY; Köln, Mönchengladbach, Krefeld, Viersen, Moers GDI-DE, Xanten, Erkrath y Dormagen bajo dl-de/zero-2-0; Dresden bajo dl-de/by-2-0; Den Haag, Memmingen y Firenze bajo CC BY 4.0; Monza e Brianza y Grevenbroich bajo CC0 1.0), fuera de stones.json y de data/search/ (estos dos siguen siendo solo ODbL); el mapa las carga aparte. La API las publica por familia de licencia en api/v1/ (cc-by, cc-by-4, dl-de-zero, dl-de-by, cc0-opendata); la regla de posiblemente vivas se aplica igual (sin indicio de muerte y nacidas hace menos de 110 años, o sin año, no hay ficha). Para datos de personas usa api/v1.")
+         "OSM/Wikidata. Las placas añadidas de listas municipales abiertas están en data/*-added-*.json (Berlín CC BY; Köln, Mönchengladbach, Krefeld, Viersen, Moers GDI-DE, Xanten, Erkrath y Dormagen bajo dl-de/zero-2-0; Dresden bajo dl-de/by-2-0; Leipzig bajo dl-de/by-2-0 + ODbL 1.0 por su posición geocodificada; Den Haag, Memmingen y Firenze bajo CC BY 4.0; Monza e Brianza y Grevenbroich bajo CC0 1.0; listas de Stolpersteine de Wikipedia bajo CC BY-SA 4.0 en data/wp47-added-*.json, y las de esas listas con posición geocodificada con Nominatim bajo CC BY-SA 4.0 + ODbL 1.0 en data/wpgeo47-added-*.json), fuera de stones.json y de data/search/ (estos dos siguen siendo solo ODbL); el mapa las carga aparte. La API las publica por familia de licencia en api/v1/ (cc-by, cc-by-4, dl-de-zero, dl-de-by, cc0-opendata, cc-by-sa, cc-by-sa-odbl, dl-de-by-odbl); la regla de posiblemente vivas se aplica igual (sin indicio de muerte y nacidas hace menos de 110 años, o sin año, no hay ficha). Para datos de personas usa api/v1.")
 V38_LOAD = ("Carga rápida (v38). `data/v38/` (`lite.json`, `points.json`, `search.json` y las teselas en `tiles/`) "
             "es un formato de carga del mapa: un mismo archivo puede mezclar placas de varias familias. Cada placa "
             "conserva su campo `src` y la licencia de su familia (ODbL 1.0 para las de OpenStreetMap; las listas "
-            "municipales conservan CC BY, CC BY 4.0, dl-de/zero-2-0, dl-de/by-2-0 o CC0 1.0, como ya está listado). "
+            "municipales conservan CC BY, CC BY 4.0, dl-de/zero-2-0, dl-de/by-2-0 o CC0 1.0, y las de las listas de Wikipedia CC BY-SA 4.0, como ya está listado). "
             "`data/stones.json` y `data/search/` siguen siendo solo ODbL.")
 DOC_LICENSE = {"name": "CC0-1.0", "url": "https://creativecommons.org/publicdomain/zero/1.0/"}
 
 USAGE_RULES = [
     "Cita siempre: 'Lista Kauffmann' + enlace a la ficha + la fuente original (sources[] de cada registro).",
-    "Respeta la licencia de cada familia: ODbL 1.0 (share-alike + atribución '© OpenStreetMap contributors') en odbl/; CC0 en cc0/ (solo Wikidata) y cc0-opendata/ (Monza e Brianza, Grevenbroich); Creative Commons Attribution (cc-by) en cc-by/ (Berlín; versión 3.0 vs 4.0 no declarada en origen) y CC BY 4.0 en cc-by-4/ (Den Haag, Memmingen, Firenze); dl-de/zero-2-0 en dl-de-zero/ (Köln, Mönchengladbach, Krefeld, Viersen, Moers GDI-DE, Xanten, Erkrath, Dormagen); dl-de/by-2-0 en dl-de-by/ (Dresden). No se copian biografías salvo campos estructurados o inscripciones literales permitidas. Cada familia se publica por separado.",
+    "Respeta la licencia de cada familia: ODbL 1.0 (share-alike + atribución '© OpenStreetMap contributors') en odbl/; CC0 en cc0/ (solo Wikidata) y cc0-opendata/ (Monza e Brianza, Grevenbroich); Creative Commons Attribution (cc-by) en cc-by/ (Berlín; versión 3.0 vs 4.0 no declarada en origen) y CC BY 4.0 en cc-by-4/ (Den Haag, Memmingen, Firenze); dl-de/zero-2-0 en dl-de-zero/ (Köln, Mönchengladbach, Krefeld, Viersen, Moers GDI-DE, Xanten, Erkrath, Dormagen); dl-de/by-2-0 en dl-de-by/ (Dresden) y dl-de/by-2-0 + ODbL 1.0 en dl-de-by-odbl/ (Leipzig, posición geocodificada con Nominatim, © OpenStreetMap contributors); CC BY-SA 4.0 en cc-by-sa/ (listas de Stolpersteine de Wikipedia con coordenadas del artículo, share-alike, cita el artículo y su versión) y CC BY-SA 4.0 + ODbL 1.0 en cc-by-sa-odbl/ (las mismas listas con la posición geocodificada con Nominatim, © OpenStreetMap contributors). No se copian biografías salvo campos estructurados o inscripciones literales permitidas. Cada familia se publica por separado.",
     "No combines registros de familias distintas en un mismo objeto para redistribuirlo; crúzalos solo por identificador (Qid de Wikidata o id institucional).",
     "No presentes inferencias como hechos: los datos proceden de placas y bases abiertas y pueden contener errores; remite a la fuente primaria.",
     "Prohibido usar estos datos para acosar, elaborar listas de descendientes, perfiles étnico-religiosos de personas vivas, negacionismo o fines antisemitas.",
@@ -413,7 +413,7 @@ def llms_txt(fam_indexes, families, generated, sources=None):
     a("## Cite")
     a("")
     a("- Always cite: **Lista Kauffmann** + the person link + the original source from `sources[].url` + data date + licence.")
-    a("- Person link (opens it in the map): cc0 → `%s/#p=<id>`; all memorial families (odbl, cc-by, cc-by-4, dl-de-zero, dl-de-by, cc0-opendata) → `%s/#s=<memorials[0].memorial_id>` (the plaque). Machine-readable record: `%s/<family>/people/by-surname/<people_prefix>.json` (object with that id)." % (SITE, SITE, API))
+    a("- Person link (opens it in the map): cc0 → `%s/#p=<id>`; all memorial families (odbl, cc-by, cc-by-4, dl-de-zero, dl-de-by, cc0-opendata, cc-by-sa, cc-by-sa-odbl, dl-de-by-odbl) → `%s/#s=<memorials[0].memorial_id>` (the plaque). Machine-readable record: `%s/<family>/people/by-surname/<people_prefix>.json` (object with that id)." % (SITE, SITE, API))
     a("- Template: `%s`" % CITE_TEMPLATE)
     a("- Use only fields present in the record. Do not add biography, family, motives or dates that are not in `sources[]`.")
     a("")
@@ -426,8 +426,11 @@ def llms_txt(fam_indexes, families, generated, sources=None):
     a("- `api/v1/cc-by-4/`%s: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Attribution: %s. Den Haag: the national catalogue (data.overheid.nl) shows CC0 1.0 for the dataset but CC BY 4.0 for every download; we use a download and keep CC BY 4.0 with attribution." % (files("cc-by-4"), att("cc-by-4")))
     a("- `api/v1/dl-de-zero/`%s: Datenlizenz Deutschland – Zero – Version 2.0 (https://www.govdata.de/dl-de/zero-2-0). No prose biographies copied." % files("dl-de-zero"))
     a("- `api/v1/dl-de-by/`%s: Datenlizenz Deutschland – Namensnennung – Version 2.0 (`%s`)." % (files("dl-de-by"), att("dl-de-by")))
+    a("- `api/v1/dl-de-by-odbl/`%s: Datenlizenz Deutschland – Namensnennung – Version 2.0 **and** ODbL 1.0 (both apply). Stadt Leipzig plaques whose position was geocoded from the address with Nominatim (© OpenStreetMap contributors). Attribution: %s." % (files("dl-de-by-odbl"), att("dl-de-by-odbl")))
     a("- `api/v1/cc0-opendata/`%s: CC0 1.0 municipal open datasets (kept separate from Wikidata `api/v1/cc0/`). Source credit: %s." % (files("cc0-opendata"), att("cc0-opendata")))
-    a("- Wikipedia text is never copied (links only; CC BY-SA 4.0).")
+    a("- `api/v1/cc-by-sa/`%s: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), share-alike. Plaque rows (name, address, inscription, birth year, coordinates, laying date, Commons photo name) from Wikipedia's Stolpersteine list articles; each record links the article revision used (authors: its history). Attribution: %s." % (files("cc-by-sa"), att("cc-by-sa")))
+    a("- `api/v1/cc-by-sa-odbl/`%s: CC BY-SA 4.0 **and** ODbL 1.0 (both apply). Same Wikipedia Stolpersteine list rows as cc-by-sa but without coordinates in the article: the position was geocoded from the address with Nominatim (© OpenStreetMap contributors, https://www.openstreetmap.org/copyright; only house-level hits, outliers dropped). Each record links the article revision used (authors: its history). Attribution: %s." % (files("cc-by-sa-odbl"), att("cc-by-sa-odbl")))
+    a("- Wikipedia biography text is never copied (links only; CC BY-SA 4.0).")
     a("- Documentation and catalogues: CC0 1.0. Each data file states its licence in `meta.license`.")
     a("- [Complete ODbL plaque database](%s): transcription of public street memorials from OSM + Wikidata, not person records, and not mixed with the municipal additions." % FULL_DOWNLOAD)
     a("")
@@ -531,7 +534,7 @@ def llms_full_txt(fam_indexes, families, generated):
     a("")
     a("Minimum: **Lista Kauffmann** + person link + original source + data date + licence.")
     a("")
-    a("- Person link (opens it in the map): cc0 → `%s/#p=<id>`; memorial families (odbl, cc-by, cc-by-4, dl-de-zero, dl-de-by, cc0-opendata) → `%s/#s=<memorials[0].memorial_id>` (the plaque). Machine record: `%s/<family>/people/by-surname/<people_prefix>.json` (object with that id)." % (SITE, SITE, API))
+    a("- Person link (opens it in the map): cc0 → `%s/#p=<id>`; memorial families (odbl, cc-by, cc-by-4, dl-de-zero, dl-de-by, cc0-opendata, cc-by-sa, cc-by-sa-odbl, dl-de-by-odbl) → `%s/#s=<memorials[0].memorial_id>` (the plaque). Machine record: `%s/<family>/people/by-surname/<people_prefix>.json` (object with that id)." % (SITE, SITE, API))
     a("- Original source: each `sources[].url` (OpenStreetMap node, Wikidata item…) and, when present, `links[]` (Gedenkbuch, Yad Vashem, USHMM, municipal pages).")
     a("- Template:")
     a("")
@@ -539,7 +542,7 @@ def llms_full_txt(fam_indexes, families, generated):
     a(CITE_TEMPLATE)
     a("```")
     a("")
-    a("- Licence text: see `meta.license` and `meta.attribution` of each family (`odbl` ODbL-1.0, `cc0` CC0-1.0 Wikidata, `cc0-opendata` CC0-1.0 municipal open data, `cc-by` Berlin, `cc-by-4` CC-BY-4.0, `dl-de-zero` dl-de/zero-2-0, `dl-de-by` dl-de/by-2-0).")
+    a("- Licence text: see `meta.license` and `meta.attribution` of each family (`odbl` ODbL-1.0, `cc0` CC0-1.0 Wikidata, `cc0-opendata` CC0-1.0 municipal open data, `cc-by` Berlin, `cc-by-4` CC-BY-4.0, `dl-de-zero` dl-de/zero-2-0, `dl-de-by` dl-de/by-2-0, `dl-de-by-odbl` dl-de/by-2-0 + ODbL-1.0 (Leipzig), `cc-by-sa` CC-BY-SA-4.0 Wikipedia lists, `cc-by-sa-odbl` CC-BY-SA-4.0 + ODbL-1.0 Wikipedia lists with Nominatim-geocoded position).")
     a("- Write only what the record says. Missing death date → say \"no consta\"/\"not recorded\". Never fill gaps from memory.")
     a("- Records without a name (anonymous memorials, `name` = null; they exist in the person files and in the place/year files, not in `find/name/`): cite them as \"sin nombre\" / \"no name recorded\", never as \"None\" or \"null\".")
     a("- `meta.attribution` is a list: join it with \"; \" when you write the citation.")
