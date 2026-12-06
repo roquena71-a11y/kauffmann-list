@@ -1,0 +1,63 @@
+/* Lista Kauffmann — páginas legales y de correcciones.
+   Misma paleta y tipografía que 404.html y proyecto/ (papel, marina, latón). */
+:root{
+  --navy:#07111f; --navy-2:#101c30; --tallit:#1f4f86; --tallit-2:#3c6eae;
+  --paper:#f4f1ea; --card:#f7f4ee; --ink:#1a1814; --muted:#5c574e;
+  --brass:#c6a15b; --brass-2:#8d6a32; --brass-text:#6b4c16; --line:#e0d6c6;
+  --pending-bg:#fbf4e0; --pending-ink:#3a2a0a;
+  --serif:"Frank Ruhl Libre","Times New Roman",serif;
+  --sans:Heebo,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:1.55;min-height:100vh;display:flex;flex-direction:column}
+a{color:var(--tallit);text-underline-offset:.15em}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{
+  outline:3px solid var(--tallit);outline-offset:2px
+}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:var(--ink);padding:.5rem .8rem}
+.skip:focus{left:.5rem;top:.5rem;z-index:2}
+.top{position:relative;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.85rem 6vw 1rem;background:var(--navy);color:#f6f3ec}
+.top:after{content:"";position:absolute;left:0;right:0;bottom:0;height:7px;background:linear-gradient(#f6f3ec,#f6f3ec) 0 0/100% 2px no-repeat,linear-gradient(#1f4f86,#1f4f86) 0 3px/100% 4px no-repeat}
+.brand{display:flex;gap:.75rem;align-items:center;min-width:0;color:#f6f3ec;text-decoration:none}
+.brand:hover{text-decoration:underline}
+.brand:focus-visible{outline-color:#f0d48a}
+.plate{width:28px;height:28px;flex:none;border-radius:2px;background:linear-gradient(160deg,#f0d48a,#c6a15b 50%,#8d6a32)}
+.brand p{margin:0;font-family:var(--serif);font-size:1.35rem;line-height:1}
+.tools{display:flex;align-items:center;gap:.6rem}
+.lang button{font:600 .8rem/1 var(--sans);background:transparent;color:#f6f3ec;border:1px solid #3a4e6b;border-radius:999px;padding:.4rem .7rem;cursor:pointer;min-height:44px;min-width:44px}
+.lang button[aria-pressed=true]{background:#f6f3ec;color:var(--navy);border-color:#f6f3ec}
+.wrap{flex:1;width:100%;max-width:44rem;margin:0 auto;padding:2.2rem 1.3rem 4rem}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.1;margin:.2rem 0 .7rem}
+h2{font-family:var(--serif);font-weight:500;font-size:1.35rem;margin:2rem 0 .6rem;line-height:1.2}
+p,ul{margin:0 0 1rem}
+ul{padding-left:1.15rem}
+li{margin:.35rem 0}
+.lead{font-size:1.05rem}
+.note{color:var(--muted);font-size:.92rem}
+.box{background:var(--card);border-left:4px solid var(--brass);padding:.85rem 1rem;margin:1.2rem 0}
+.pending{background:var(--pending-bg);border:2px solid var(--brass-2);color:var(--pending-ink);padding:.85rem 1rem;margin:1rem 0;border-radius:3px}
+.pending strong{display:block;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;margin:0 0 .35rem}
+.kicker{letter-spacing:.14em;text-transform:uppercase;font-size:.75rem;color:var(--brass-text);margin:0 0 .35rem}
+.foot{background:var(--navy);color:#d9d3c7;padding:1rem 6vw;font-size:.85rem}
+.foot p{margin:0}
+.foot a{color:#f0d48a}
+.foot nav{display:flex;flex-wrap:wrap;gap:.35rem .9rem;margin-bottom:.4rem}
+label{display:block;margin:1rem 0 .35rem;font-weight:600}
+input,select,textarea{width:100%;box-sizing:border-box;font:inherit;font-size:1rem;padding:.65rem .75rem;border:1px solid #8a8274;border-radius:3px;background:#fff;color:var(--ink);min-height:44px}
+textarea{min-height:8rem;resize:vertical}
+.hint{color:var(--muted);font-size:.9rem;margin:.35rem 0 0}
+.check{display:flex;align-items:flex-start;gap:.6rem;margin:1rem 0;font-weight:400}
+.check input{width:auto;min-height:24px;min-width:24px;margin-top:.2rem}
+button.send{margin-top:1.2rem;font:inherit;font-weight:700;padding:.75rem 1.2rem;border:0;border-radius:3px;background:var(--navy);color:#f6f3ec;cursor:pointer;min-height:44px}
+button.send:hover{background:var(--navy-2)}
+.bind{font-size:.92rem;color:var(--muted);margin:0 0 1.2rem}
+@media (max-width:700px){
+  .top{flex-wrap:wrap;padding:.75rem 1rem 1rem}
+  .tools{width:100%;justify-content:flex-end}
+  .wrap{padding:1.4rem 1rem 3rem}
+}

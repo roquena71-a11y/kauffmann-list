@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutz · Lista Kauffmann</title>
+<meta name="description" content="Datenschutzerklärung der Lista Kauffmann: keine Cookies, kein Tracking, nur ein anonymer Besucherzähler.">
+<meta name="theme-color" content="#07111f">
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="canonical" href="https://roquena71-a11y.github.io/kauffmann-list/datenschutz.html">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="legal.css">
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt · Ir al contenido · Skip to content</a>
+<header class="top">
+  <a class="brand" href="./">
+    <span class="plate" aria-hidden="true"></span>
+    <p>Lista Kauffmann</p>
+  </a>
+  <div class="tools">
+    <nav class="lang" aria-label="Sprache / Language / Idioma">
+      <button type="button" data-l="de" aria-pressed="true">DE</button>
+      <button type="button" data-l="es">ES</button>
+      <button type="button" data-l="en">EN</button>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <p class="kicker">Lista Kauffmann</p>
+  <h1 data-t="h1">Datenschutzerklärung</h1>
+  <div id="body"></div>
+</main>
+<footer class="foot">
+  <nav aria-label="Rechtliches / Legal">
+    <a href="./" data-f="map">Zur Karte</a>
+    <a href="impressum.html">Impressum</a>
+    <a href="datenschutz.html" data-f="privacy">Datenschutz</a>
+    <a href="correcciones.html" data-f="fix">Korrekturen</a>
+    <a href="proyecto/" data-f="project">Über das Projekt</a>
+    <a href="LICENCIAS.md" data-f="lic">Lizenzen</a>
+  </nav>
+  <p>Lista Kauffmann · Jede Platte, jeder Name, jede Geschichte. Nie vergessen.</p>
+</footer>
+<script>
+
+const FOOT={
+  de:{map:'Zur Karte',privacy:'Datenschutz',fix:'Korrekturen',project:'Über das Projekt',lic:'Lizenzen'},
+  es:{map:'Al mapa',privacy:'Privacidad',fix:'Correcciones',project:'Sobre el proyecto',lic:'Licencias'},
+  en:{map:'To the map',privacy:'Privacy',fix:'Corrections',project:'About the project',lic:'Licences'}
+};
+function pickLang(){
+  const q=new URLSearchParams(location.search).get('lang');
+  let L=(q||(typeof localStorage!=='undefined'&&localStorage.getItem('lang'))||(navigator.language||'de')).slice(0,2);
+  if(!FOOT[L])L='de';
+  return L;
+}
+function paintFooter(L){
+  document.querySelectorAll('.foot [data-f]').forEach(a=>{const t=FOOT[L][a.dataset.f]; if(t)a.textContent=t;});
+}
+function bindLang(paint){
+  document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{
+    paint(b.dataset.l);
+  }));
+}
+
+const T={
+  de:{h1:'Datenschutzerklärung', html:'\n  <p class="note">Stand: 6. Dezember 2026</p>\n  <h2 id="verantwortlicher">1. Verantwortlicher</h2>\n  <p>Verantwortlicher: Kauffmannlist, 7640 NW 25th St, Miami, FL 33122, USA<br>\n  E-Mail: <a href="mailto:info@kauffmannlist.com">info@kauffmannlist.com</a><br>\n  Siehe auch <a href="impressum.html">Impressum</a></p>\n  <p>Die Lista Kauffmann ist eine statische Webseite: Sie hat keine Benutzerkonten, kein Kontaktformular mit Server, keine Werbung, keine Analyse-Dienste Dritter und setzt keine Cookies.</p>\n\n  <h2 id="hosting">2. Hosting bei GitHub Pages</h2>\n  <p>Die Seite wird über GitHub Pages ausgeliefert (GitHub, Inc., 88 Colin P. Kelly Jr. St., San Francisco, CA 94107, USA; ein Unternehmen von Microsoft). Beim Aufruf verarbeitet GitHub technisch notwendige Daten, insbesondere Ihre IP-Adresse, Datum und Uhrzeit, die aufgerufene Datei und Angaben zum Browser, um die Seite auszuliefern und vor Angriffen zu schützen. Wir haben keinen Zugriff auf diese Protokolle.<br>\n  Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer sicheren und zuverlässigen Bereitstellung der Seite).<br>\n  Dabei können Daten in die USA übermittelt werden. Datenschutzerklärung von GitHub: <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement</a></p>\n\n  <h2 id="zaehler">3. Eigener Besucherzähler (Cloudflare)</h2>\n  <p>Beim Öffnen einer Seite sendet der Browser nur den Namen des Bereichs (Karte, 2D-Karte oder Projektseite) an einen eigenen Zähler, der auf Cloudflare Workers läuft (Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA). Gespeichert wird nur: Tag, Bereich und Anzahl der Aufrufe, in einer Datenbank mit Speicherort in der EU. Wir speichern keine IP-Adressen, keine Browser-Angaben, kein Land und keine Herkunftsseite; Protokolle sind abgeschaltet. Cloudflare verarbeitet beim Empfang technisch bedingt Ihre IP-Adresse.<br>\n  Wenn Ihr Browser „Do Not Track“ oder „Global Privacy Control“ meldet, wird nichts gesendet.<br>\n  Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (Interesse zu wissen, wie viele Menschen das Erinnerungsprojekt nutzen). Die Zahlen sind öffentlich einsehbar und enthalten keine personenbezogenen Daten.<br>\n  Datenschutzerklärung von Cloudflare: <a href="https://www.cloudflare.com/de-de/privacypolicy/" rel="noopener">https://www.cloudflare.com/de-de/privacypolicy/</a></p>\n\n  <h2 id="karten">4. Kartendaten, Luftbilder und Fotos von Dritten</h2>\n  <p>Damit die Karte angezeigt werden kann, lädt Ihr Browser Kartenkacheln, Luftbilder und Fotos direkt von den folgenden Anbietern. Dabei erhalten diese Ihre IP-Adresse und übliche Browser-Angaben. Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (Darstellung der Karte).</p>\n  <ul>\n    <li><strong>OpenFreeMap</strong> (tiles.openfreemap.org): Grundkarte der 3D-Karte. <a href="https://openfreemap.org" rel="noopener">https://openfreemap.org</a></li>\n    <li><strong>OpenStreetMap Foundation</strong> (tile.openstreetmap.org), St John’s Innovation Centre, Cambridge, Vereinigtes Königreich: Grundkarte der 2D-Karte. <a href="https://osmfoundation.org/wiki/Privacy_Policy" rel="noopener">https://osmfoundation.org/wiki/Privacy_Policy</a></li>\n    <li><strong>EOX IT Services GmbH</strong>, Wien, Österreich (tiles.maps.eox.at, „Sentinel-2 cloudless“): Satellitenbild, wenn Sie diese Ansicht wählen. <a href="https://eox.at" rel="noopener">https://eox.at</a></li>\n    <li><strong>Vermessungs- und Geodatenverwaltungen der Bundesländer</strong> (amtliche Luftbilddienste von Baden-Württemberg, Bayern, Berlin, Brandenburg, Bremen, Hamburg, Hessen, Mecklenburg-Vorpommern, Niedersachsen, Nordrhein-Westfalen, Saarland, Sachsen, Sachsen-Anhalt, Schleswig-Holstein, Thüringen): nur wenn Sie die Luftbild-Ansicht wählen und nur für das Land, das gerade sichtbar ist. Rheinland-Pfalz ist im Code vorgesehen, wird aber nicht geladen, weil der Dienst in diesem Browser die Karte nicht anzeigen kann (kein CORS).</li>\n    <li><strong>Wikimedia Foundation, Inc.</strong>, San Francisco, USA (commons.wikimedia.org / upload.wikimedia.org): Fotos von Stolpersteinen, wenn Sie einen Eintrag mit Foto öffnen. <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" rel="noopener">https://foundation.wikimedia.org/wiki/Policy:Privacy_policy</a></li>\n  </ul>\n\n  <h2 id="browser">5. Speicherung im Browser (keine Cookies)</h2>\n  <p>Die Seite speichert einige Einstellungen nur in Ihrem Browser („localStorage“): gewählte Sprache (auch auf der Projektseite), gewählte Grundkarte, ob die Einführung schon gezeigt wurde und ob Sie die Offline-Nutzung eingeschaltet haben. Wenn Sie „offline speichern“ wählen, legt ein Service Worker Dateien der Seite im Browser-Speicher ab. Diese Angaben verlassen Ihr Gerät nicht und werden nicht an uns übertragen. Sie können sie jederzeit in den Browser-Einstellungen löschen.<br>\n  Rechtsgrundlage: § 25 Abs. 2 Nr. 2 TDDDG (für den von Ihnen gewünschten Dienst unbedingt erforderlich).</p>\n\n  <h2 id="standort">6. Standort</h2>\n  <p>Die Schaltfläche „Meinen Standort zeigen“ fragt Ihren Standort nur nach Ihrer Zustimmung im Browser ab. Der Standort wird nur in Ihrem Browser verwendet, um die Karte zu verschieben, und nicht an uns gesendet.</p>\n\n  <h2 id="links">7. Externe Links</h2>\n  <p>Links zu Archiven, Quellen oder zur Routenplanung (Google Maps) werden erst geöffnet, wenn Sie sie anklicken. Ab dann gilt die Datenschutzerklärung des jeweiligen Anbieters.</p>\n\n  <h2 id="korrektur">8. Korrekturen und Kontakt per E-Mail</h2>\n  <p>Wenn Sie uns schreiben (<a href="mailto:info@kauffmannlist.com">info@kauffmannlist.com</a> oder <a href="mailto:correcciones@kauffmannlist.com">correcciones@kauffmannlist.com</a>), verarbeiten wir Ihre E-Mail-Adresse, Ihren Namen (falls angegeben) und den Inhalt Ihrer Nachricht, um Ihr Anliegen zu bearbeiten. Das Korrekturformular der Seite hat keinen eigenen Server: Es öffnet nur Ihr E-Mail-Programm.<br>\n  Die E-Mails werden über Google Workspace verarbeitet (Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland).<br>\n  Inhaltliche Korrekturen zu einem Eintrag geben wir an das Archiv oder die Quelle weiter, aus der der Eintrag stammt. Ihren Namen und Ihre E-Mail-Adresse geben wir nur weiter, wenn Sie zustimmen.<br>\n  Wir löschen die Korrespondenz spätestens 12 Monate nach Abschluss des Anliegens, soweit keine gesetzliche Aufbewahrungspflicht besteht.<br>\n  Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (Bearbeitung Ihrer Anfrage) bzw. Art. 6 Abs. 1 lit. a DSGVO (Ihre Einwilligung zur Weitergabe).</p>\n\n  <h2 id="opfer">9. Angaben zu den Opfern</h2>\n  <p>Die Karte zeigt Namen und Lebensdaten von Menschen, die im Nationalsozialismus verfolgt wurden, so wie sie auf Stolpersteinen und in öffentlichen Gedenkverzeichnissen stehen. Daten Verstorbener fallen nicht unter die DSGVO. Bei Personen, die noch leben könnten (Geburt vor weniger als 110 Jahren und kein Hinweis auf den Tod), veröffentlichen wir über den öffentlich sichtbaren Steintext hinaus keine Personendaten. Angehörige können jederzeit eine Korrektur oder die Entfernung eines Eintrags verlangen (<a href="#korrektur">Abschnitt 8</a>); wir antworten innerhalb von 14 Tagen.</p>\n\n  <h2 id="rechte">10. Ihre Rechte</h2>\n  <p>Sie haben das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage von Art. 6 Abs. 1 lit. f (Art. 21). Eine erteilte Einwilligung können Sie jederzeit mit Wirkung für die Zukunft widerrufen. Schreiben Sie dazu an <a href="mailto:info@kauffmannlist.com">info@kauffmannlist.com</a>.<br>\n  Sie können sich außerdem bei einer Datenschutz-Aufsichtsbehörde beschweren, insbesondere in dem Mitgliedstaat Ihres Aufenthaltsorts.</p>\n  <p>Eine automatisierte Entscheidungsfindung oder Profilbildung findet nicht statt.</p>\n'},
+  es:{h1:'Privacidad (resumen)', html:'\n  <p class="bind">El texto vinculante es la <a href="?lang=de">versión alemana</a>. Esto es un resumen.</p>\n  <p class="note">Fecha: 6 de diciembre de 2026</p>\n  <p><strong>Responsable:</strong> Kauffmannlist, 7640 NW 25th St, Miami, FL 33122, USA. Correo: <a href="mailto:info@kauffmannlist.com">info@kauffmannlist.com</a>. Véase también el <a href="impressum.html">Impressum</a>.</p>\n  <ul>\n    <li><strong>Sin cookies, sin publicidad, sin analítica de terceros, sin cuentas.</strong> Es una página estática.</li>\n    <li><strong>Alojamiento:</strong> GitHub Pages (GitHub, Inc., EE. UU.) recibe tu dirección IP para servir la página. Base: art. 6.1.f RGPD.</li>\n    <li><strong>Contador propio:</strong> solo envía la sección visitada; guardamos día, sección y número, en una base de datos en la UE. No guardamos IP. Funciona en Cloudflare (EE. UU.), que recibe la IP técnicamente. Si tu navegador pide «no rastrear» (DNT/GPC), no se envía nada.</li>\n    <li><strong>Mapas y fotos:</strong> tu navegador carga teselas y fotos de OpenFreeMap, OpenStreetMap, EOX (satélite), los servicios oficiales de ortofoto de los Länder alemanes (solo si eliges esa vista; Renania-Palatinado no se carga porque el navegador no puede mostrarlo) y Wikimedia Commons (fotos). Reciben tu IP.</li>\n    <li><strong>En tu navegador:</strong> guardamos idioma (también en la página del proyecto), mapa base, si viste la introducción y el modo sin conexión (localStorage y, si lo activas, un service worker). No sale de tu equipo.</li>\n    <li><strong>Ubicación:</strong> solo si pulsas el botón y lo permites; se usa en tu navegador y no nos llega.</li>\n    <li><strong>Correcciones por correo</strong> (<a href="mailto:correcciones@kauffmannlist.com">correcciones@kauffmannlist.com</a>, vía Google Workspace): usamos tus datos solo para tu petición; enviamos la corrección al archivo de origen, pero tu nombre y correo solo si lo aceptas. Borramos el correo como máximo 12 meses después de cerrar el caso.</li>\n    <li><strong>Víctimas:</strong> mostramos lo que dicen las placas y los registros públicos; de personas que podrían seguir vivas (nacidas hace menos de 110 años y sin indicio de muerte) no publicamos nada más allá del texto visible de la placa. Los familiares pueden pedir corrección o retirada; respondemos en 14 días.</li>\n    <li><strong>Tus derechos:</strong> acceso, rectificación, supresión, limitación, portabilidad y oposición (arts. 15–21 RGPD), y reclamar ante una autoridad de protección de datos.</li>\n  </ul>\n'},
+  en:{h1:'Privacy (summary)', html:'\n  <p class="bind">The binding text is the <a href="?lang=de">German version</a>. This is a summary.</p>\n  <p class="note">Updated: 6 December 2026</p>\n  <p><strong>Controller:</strong> Kauffmannlist, 7640 NW 25th St, Miami, FL 33122, USA. Email: <a href="mailto:info@kauffmannlist.com">info@kauffmannlist.com</a>. See also the <a href="impressum.html">Impressum</a>.</p>\n  <ul>\n    <li><strong>No cookies, no ads, no third-party analytics, no accounts.</strong> This is a static site.</li>\n    <li><strong>Hosting:</strong> GitHub Pages (GitHub, Inc., USA) receives your IP address to deliver the site. Basis: Art. 6(1)(f) GDPR.</li>\n    <li><strong>Own visit counter:</strong> only the section visited is sent; we store day, section and count in an EU-located database. We do not store IP addresses. It runs on Cloudflare (USA), which technically receives the IP. If your browser sends Do Not Track or GPC, nothing is sent.</li>\n    <li><strong>Maps and photos:</strong> your browser loads tiles and photos from OpenFreeMap, OpenStreetMap, EOX (satellite), the official aerial-imagery services of the German states (only if you choose that view; Rhineland-Palatinate is not loaded because the browser cannot display it) and Wikimedia Commons (photos). They receive your IP.</li>\n    <li><strong>In your browser:</strong> we keep language (including on the project page), base map, whether you saw the intro and offline mode (localStorage and, if you turn it on, a service worker). This never leaves your device.</li>\n    <li><strong>Location:</strong> only if you press the button and allow it; it is used in your browser and never sent to us.</li>\n    <li><strong>Corrections by email</strong> (<a href="mailto:correcciones@kauffmannlist.com">correcciones@kauffmannlist.com</a>, via Google Workspace): your data is used only for your request; we pass the correction to the source archive, and your name and email only if you agree. We delete the mail at most 12 months after the case is closed.</li>\n    <li><strong>Victims:</strong> we show what the plaques and public records say; for people who might still be alive (born less than 110 years ago, no sign of death) we publish nothing beyond the visible text of the stone. Relatives can ask for a correction or removal; we answer within 14 days.</li>\n    <li><strong>Your rights:</strong> access, rectification, erasure, restriction, portability and objection (Arts. 15–21 GDPR), and complaint to a data protection authority.</li>\n  </ul>\n'}
+};
+function paint(L){
+  if(!T[L])L='de';
+  document.documentElement.lang=L;
+  const t=T[L];
+  document.querySelector('[data-t="h1"]').textContent=t.h1;
+  document.getElementById('body').innerHTML=t.html;
+  document.querySelectorAll('.lang button').forEach(btn=>btn.setAttribute('aria-pressed',btn.dataset.l===L));
+  paintFooter(L);
+}
+bindLang(paint);
+paint(pickLang());
+</script>
+</body>
+</html>

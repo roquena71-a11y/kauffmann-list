@@ -5,14 +5,12 @@
 (function(){
   'use strict';
   const API = 'api/v1/cc0/';
-  const REPO_ISSUES = 'https://github.com/roquena71-a11y/kauffmann-list/issues/new';
-
   Object.assign(I18N.es, {
     wdPeople:'Personas registradas en Wikidata (sin placa en este mapa)', wdMore:'Busque por apellido para ver más personas de Wikidata.',
     wdData:'Datos de Wikidata', wdNote:'Datos de Wikidata (CC0). No hay placa de esta persona en el mapa.', wdStone:'Datos de Wikidata (CC0). Esta persona tiene placa en el mapa:',
     fate:'Destino', murdered:'Asesinado/a', suicide:'Suicidio durante la persecución', records:'Fichas en archivos y memoriales',
     hcz:'holocaust.cz — Base de víctimas (Chequia)', jm:'Joods Monument (Países Bajos)', wikipedia:'Wikipedia',
-    fix:'Corregir o pedir retirada', fixNote:'Abre un formulario en GitHub (necesita cuenta). Indique qué dato es erróneo y la fuente.',
+    fix:'Corregir / retirar', fixNote:'Abre la página de correcciones. El formulario solo abre su programa de correo.',
     nearPlace:'Ver lugar en el mapa', shareP:'Copiar enlace a esta ficha'
   });
   Object.assign(I18N.de, {
@@ -20,7 +18,7 @@
     wdData:'Daten aus Wikidata', wdNote:'Daten aus Wikidata (CC0). Für diese Person gibt es keinen Stein auf der Karte.', wdStone:'Daten aus Wikidata (CC0). Für diese Person gibt es einen Stein auf der Karte:',
     fate:'Schicksal', murdered:'Ermordet', suicide:'Suizid während der Verfolgung', records:'Einträge in Archiven und Gedenkstätten',
     hcz:'holocaust.cz — Opferdatenbank (Tschechien)', jm:'Joods Monument (Niederlande)', wikipedia:'Wikipedia',
-    fix:'Korrektur oder Entfernung beantragen', fixNote:'Öffnet ein Formular auf GitHub (Konto nötig). Bitte Fehler und Quelle angeben.',
+    fix:'Korrigieren / entfernen', fixNote:'Öffnet die Korrekturseite. Das Formular öffnet nur Ihr E-Mail-Programm.',
     nearPlace:'Ort auf der Karte zeigen', shareP:'Link zu diesem Eintrag kopieren'
   });
   Object.assign(I18N.en, {
@@ -28,7 +26,7 @@
     wdData:'Data from Wikidata', wdNote:'Data from Wikidata (CC0). There is no stone for this person on the map.', wdStone:'Data from Wikidata (CC0). This person has a stone on the map:',
     fate:'Fate', murdered:'Murdered', suicide:'Suicide during persecution', records:'Records in archives and memorials',
     hcz:'holocaust.cz — Victims database (Czechia)', jm:'Joods Monument (Netherlands)', wikipedia:'Wikipedia',
-    fix:'Report a correction or request removal', fixNote:'Opens a form on GitHub (account needed). Please state the error and the source.',
+    fix:'Correct / remove', fixNote:'Opens the corrections page. The form only opens your email program.',
     nearPlace:'Show place on the map', shareP:'Copy link to this record'
   });
 
@@ -128,10 +126,16 @@
       .map(l => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener noreferrer">${esc(T(LINK_LABEL[l.type]))}</a></li>`).join('');
     return {facts, recs};
   }
-  function fixLink(kind, id, name){
-    const title = `${kind === 'stone' ? 'Placa' : 'Persona'} ${id}: corrección / retirada`;
-    const body = `Ficha: ${location.origin}${location.pathname}#${kind === 'stone' ? 's' : 'p'}=${encodeURIComponent(id)}\nNombre: ${name||''}\n\nQué dato es erróneo o por qué pide la retirada:\n\nFuente que lo demuestra:\n`;
-    return `<p class="note"><a href="${REPO_ISSUES}?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}" target="_blank" rel="noopener noreferrer">${esc(T('fix'))}</a> — ${esc(T('fixNote'))}</p>`;
+  function fixLink(kind, id, name, place){
+    const q = new URLSearchParams();
+    if (id) q.set('id', id);
+    const nm = (typeof plainTxt === 'function' ? plainTxt(name) : name) || '';
+    if (nm) q.set('name', nm);
+    const pl = (typeof plainTxt === 'function' ? plainTxt(place) : place) || '';
+    if (pl) q.set('place', pl);
+    if (typeof lang === 'string' && lang) q.set('lang', lang);
+    const href = 'correcciones.html?' + q.toString();
+    return `<p class="note"><a class="fix-link" href="${esc(href)}" target="_blank" rel="noopener">${esc(T('fix'))}</a></p>`;
   }
 
   async function openPerson(pid, pt){
@@ -185,7 +189,7 @@
     _openStone(id, fromMap);
     const s = byId.get(id); if (!s) return;
     const d = $('#detail');
-    d.insertAdjacentHTML('beforeend', fixLink('stone', id, s.n));
+    d.insertAdjacentHTML('beforeend', fixLink('stone', id, s._n||s.n, [s.a, (typeof cityOf==='function' && s.a && !String(s.a).includes(cityOf(s)) ? cityOf(s) : '')].filter(Boolean).join(', ')));
     if (!s.p) return;
     loadPerson('wd-' + s.p).then(p => {
       if (!p || selected !== id) return;

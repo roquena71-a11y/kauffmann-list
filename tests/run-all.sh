@@ -21,6 +21,8 @@ node tests/v25-plaque-text-unit.cjs
 node tests/counter-sw-test.cjs
 node tests/update-flow-test.cjs
 node tests/version-test.cjs
+# v40: páginas legales y enlace de correcciones (estático; no publica nada).
+"$PYTHON" tests/v40-legal-check.py
 # v38: carga rápida — el resumen data/v38 (lite, points, search, ids, teselas) coincide con los datos de origen (sha256) y se regenera
 # idéntico byte a byte (teselas e índice de ids desde data/stones.json + listas + align); sin Chrome. También en publicar.yml.
 "$PYTHON" tests/v38/split.py check
@@ -123,6 +125,8 @@ if [ -x "$CHROME" ] && "$PYTHON" -c "import playwright" 2>/dev/null; then
   tail -1 /tmp/kl-v38parity.log
   "$PYTHON" tests/v38-tiles-ui-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-v38ui.log 2>&1 || { tail -30 /tmp/kl-v38ui.log; kill $SRV; exit 1; }
   tail -1 /tmp/kl-v38ui.log
+  "$PYTHON" tests/v40-legal-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-v40legal.log 2>&1 || { tail -30 /tmp/kl-v40legal.log; kill $SRV; exit 1; }
+  tail -1 /tmp/kl-v40legal.log
   "$PYTHON" tests/v24-plaque-contrast-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-v24plaque.log 2>&1 || { tail -30 /tmp/kl-v24plaque.log; kill $SRV; exit 1; }
   tail -3 /tmp/kl-v24plaque.log
   # v25: remates — esquinas redondas, marco uniforme, surcos sobre la cara (geometría real del cliente, cuantización simulada)

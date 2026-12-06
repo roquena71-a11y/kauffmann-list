@@ -88,7 +88,7 @@ const I18N = {
 const EXTRA = {
   es:{ remember:'Recordar a todos', baseNight:'Noche', baseDay:'Día', baseHoy:'Hoy', baseSat:'2016', sourcesBtn:'Fuentes', pause:'Pausar', resume:'Continuar', exit:'Salir',
        replay:'Introducción', project:'Sobre el proyecto', dlGeo:'Descargar GeoJSON', dlKml:'Descargar KML',
-       classic:'Mapa clásico 2D', dataapi:'Datos abiertos y API', searchPh:'Nombre, apellido o dirección (calle y ciudad)…',
+       classic:'Mapa clásico 2D', dataapi:'Datos abiertos y API', legalPrivacy:'Privacidad', legalCorrections:'Correcciones', legalLinksHtml:'<a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Privacidad</a> · <a href="correcciones.html">Correcciones</a>', searchPh:'Nombre, apellido o dirección (calle y ciudad)…',
        vigilCount:n=>`${n} nombres`, vigilText:'Cada columna dorada recuerda a una persona, frente a la casa donde vivió. En silencio, recordamos sus nombres.',
        vigilPlace:(p,n)=>`${p} · ${n} placas`,
        nogl:'Este dispositivo no puede mostrar el mapa 3D. <a href="2d/">Abrir el mapa clásico 2D</a>.',
@@ -105,7 +105,7 @@ const EXTRA = {
        attribution3d:'Datos: © <a href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</a> (ODbL), <a href="https://www.wikidata.org">Wikidata</a> (CC0), Koordinierungsstelle Stolpersteine Berlin (CC BY) y conjuntos municipales abiertos (dl-de/zero-2-0, dl-de/by-2-0, CC BY 4.0, CC0). Mapa base: <a href="https://openfreemap.org">OpenFreeMap</a> © OpenMapTiles.' },
   de:{ remember:'Aller gedenken', baseNight:'Nacht', baseDay:'Tag', baseHoy:'Heute', baseSat:'2016', sourcesBtn:'Quellen', pause:'Anhalten', resume:'Fortsetzen', exit:'Beenden',
        replay:'Einführung', project:'Über das Projekt', dlGeo:'GeoJSON herunterladen', dlKml:'KML herunterladen',
-       classic:'Klassische 2D-Karte', dataapi:'Offene Daten und API', searchPh:'Vorname, Nachname oder Adresse (Straße und Ort)…',
+       classic:'Klassische 2D-Karte', dataapi:'Offene Daten und API', legalPrivacy:'Datenschutz', legalCorrections:'Korrekturen', legalLinksHtml:'<a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="correcciones.html">Korrekturen</a>', searchPh:'Vorname, Nachname oder Adresse (Straße und Ort)…',
        vigilCount:n=>`${n} Namen`, vigilText:'Jede goldene Säule erinnert an einen Menschen, vor dem Haus, in dem er lebte. In Stille gedenken wir ihrer Namen.',
        vigilPlace:(p,n)=>`${p} · ${n} Steine`,
        nogl:'Dieses Gerät kann die 3D-Karte nicht anzeigen. <a href="2d/">Klassische 2D-Karte öffnen</a>.',
@@ -122,7 +122,7 @@ const EXTRA = {
        attribution3d:'Daten: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a> (ODbL), <a href="https://www.wikidata.org">Wikidata</a> (CC0), Koordinierungsstelle Stolpersteine Berlin (CC BY) und offene kommunale Datensätze (dl-de/zero-2-0, dl-de/by-2-0, CC BY 4.0, CC0). Karte: <a href="https://openfreemap.org">OpenFreeMap</a> © OpenMapTiles.' },
   en:{ remember:'Remember them all', baseNight:'Night', baseDay:'Day', baseHoy:'Today', baseSat:'2016', sourcesBtn:'Sources', pause:'Pause', resume:'Resume', exit:'Exit',
        replay:'Introduction', project:'About the project', dlGeo:'Download GeoJSON', dlKml:'Download KML',
-       classic:'Classic 2D map', dataapi:'Open data and API', searchPh:'First name, surname or address (street and city)…',
+       classic:'Classic 2D map', dataapi:'Open data and API', legalPrivacy:'Privacy', legalCorrections:'Corrections', legalLinksHtml:'<a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Privacy</a> · <a href="correcciones.html">Corrections</a>', searchPh:'First name, surname or address (street and city)…',
        vigilCount:n=>`${n} names`, vigilText:'Each golden column remembers one person, in front of the home where they lived. In silence, we remember their names.',
        vigilPlace:(p,n)=>`${p} · ${n} stones`,
        nogl:'This device cannot display the 3D map. <a href="2d/">Open the classic 2D map</a>.',
@@ -1861,7 +1861,7 @@ $('#q').addEventListener('input',debounced); $('#city').addEventListener('input'
 $('#results').addEventListener('click',e=>{const b=e.target.closest('button[data-id]'); if(b) openStone(b.dataset.id);});
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{lang=b.dataset.lang; localStorage.setItem('lang',lang); applyI18n(); if (window.KLImagery) KLImagery.refresh(); if(selected) openStone(selected,true); else search();});
 document.querySelectorAll('.basemaps button[data-base]').forEach(b=>b.onclick=()=>setBase(b.dataset.base));
-$('#aboutLink').onclick=e=>{e.preventDefault(); paintOffSave(); $('#aboutBody').innerHTML=T('aboutHtml')({...META,count:fmtNum(META.count||DATA.length),odbl_count:fmtNum(META.odbl_count||0),berlin_count:fmtNum(META.berlin_count||0),koeln_count:fmtNum(META.koeln_count||0),v22_count:fmtNum(META.v22_new_count||0)})+T('privacyHtml')(typeof KLCounter!=='undefined' && KLCounter.isOn()); $('#about').showModal();};
+$('#aboutLink').onclick=e=>{e.preventDefault(); paintOffSave(); $('#aboutBody').innerHTML=T('aboutHtml')({...META,count:fmtNum(META.count||DATA.length),odbl_count:fmtNum(META.odbl_count||0),berlin_count:fmtNum(META.berlin_count||0),koeln_count:fmtNum(META.koeln_count||0),v22_count:fmtNum(META.v22_new_count||0)})+T('privacyHtml')(typeof KLCounter!=='undefined' && KLCounter.isOn())+'<p>'+T('legalLinksHtml')+'</p>'; $('#about').showModal();};
 window.addEventListener('hashchange', route);
 function stoneProps(s){
   return {id:s.id, name:s.n||'', inscription:s.i||'', address:s.a||'', city:s.c||'', city_derived:s.cd||'', country:s.cc||'DE',

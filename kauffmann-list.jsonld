@@ -57,8 +57,8 @@
         "map"
       ],
       "creator": {
-        "@type": "Person",
-        "name": "Carlos Kauffmann"
+        "@type": "Organization",
+        "name": "Kauffmannlist"
       },
       "spatialCoverage": [
         {
@@ -443,8 +443,8 @@
       "isAccessibleForFree": true,
       "termsOfService": "https://roquena71-a11y.github.io/kauffmann-list/llms.txt",
       "provider": {
-        "@type": "Person",
-        "name": "Carlos Kauffmann"
+        "@type": "Organization",
+        "name": "Kauffmannlist"
       },
       "potentialAction": {
         "@type": "SearchAction",
@@ -482,8 +482,8 @@
         "@id": "#dataset"
       },
       "creator": {
-        "@type": "Person",
-        "name": "Carlos Kauffmann"
+        "@type": "Organization",
+        "name": "Kauffmannlist"
       }
     },
     {
@@ -493,8 +493,8 @@
       "url": "https://roquena71-a11y.github.io/kauffmann-list/proyecto/",
       "creativeWorkStatus": "In preparation",
       "founder": {
-        "@type": "Person",
-        "name": "Carlos Kauffmann"
+        "@type": "Organization",
+        "name": "Kauffmannlist"
       },
       "contactPoint": {
         "@type": "ContactPoint",

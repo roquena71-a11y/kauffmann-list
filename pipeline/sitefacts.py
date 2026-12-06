@@ -129,8 +129,8 @@ def apply_sitemap(t, F):
     def lm(m):
         loc = m.group(1)
         rel = loc.split("/kauffmann-list/", 1)[1]
-        if rel.startswith("proyecto/"):
-            return m.group(0)                       # textos del proyecto: no dependen de los datos
+        if rel.startswith("proyecto/") or rel in ("impressum.html", "datenschutz.html", "correcciones.html"):
+            return m.group(0)                       # textos del proyecto y páginas legales: no dependen de los datos
         d = F["generated"] if (rel.startswith("api/") or rel.startswith("llms")) else F["data_date"]
         return m.group(0)[:m.start(2) - m.start(0)] + d + m.group(0)[m.end(2) - m.start(0):]
     return _sub(r"<loc>([^<]+)</loc>\s*<lastmod>(\d{4}-\d\d-\d\d)</lastmod>", lm, t, "+", "sitemap")

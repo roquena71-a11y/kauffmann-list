@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Korrektur oder Entfernung melden · Lista Kauffmann</title>
+<meta name="description" content="Korrektur oder Entfernung eines Eintrags der Lista Kauffmann melden. Das Formular öffnet nur Ihr E-Mail-Programm.">
+<meta name="theme-color" content="#07111f">
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="canonical" href="https://roquena71-a11y.github.io/kauffmann-list/correcciones.html">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="legal.css">
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt · Ir al contenido · Skip to content</a>
+<header class="top">
+  <a class="brand" href="./">
+    <span class="plate" aria-hidden="true"></span>
+    <p>Lista Kauffmann</p>
+  </a>
+  <div class="tools">
+    <nav class="lang" aria-label="Sprache / Language / Idioma">
+      <button type="button" data-l="de" aria-pressed="true">DE</button>
+      <button type="button" data-l="es">ES</button>
+      <button type="button" data-l="en">EN</button>
+    </nav>
+  </div>
+</header>
+<main id="main" class="wrap">
+  <p class="kicker">Lista Kauffmann</p>
+  <h1 data-t="h1"></h1>
+  <p class="lead" data-t="intro"></p>
+  <div class="box" data-t="promise"></div>
+
+  <form id="f">
+    <label for="kind" data-t="kindL"></label>
+    <select id="kind">
+      <option value="fix" data-t="kFix"></option>
+      <option value="remove" data-t="kRemove"></option>
+      <option value="missing" data-t="kMissing"></option>
+      <option value="other" data-t="kOther"></option>
+    </select>
+
+    <label for="who" data-t="whoL"></label>
+    <input id="who" name="who" required autocomplete="off">
+    <label for="where" data-t="whereL"></label>
+    <input id="where" name="where" autocomplete="off">
+    <p class="hint" data-t="whereH"></p>
+
+    <label for="what" data-t="whatL"></label>
+    <textarea id="what" name="what" required></textarea>
+    <label for="src" data-t="srcL"></label>
+    <input id="src" name="src" autocomplete="off">
+
+    <label for="rel" data-t="relL"></label>
+    <input id="rel" name="rel" autocomplete="off">
+    <label class="check"><input type="checkbox" id="share"> <span data-t="shareL"></span></label>
+
+    <button class="send" type="submit" data-t="send"></button>
+  </form>
+  <p class="hint" data-t="direct"></p>
+  <p class="hint" data-t="privacy"></p>
+  <noscript><p>E-Mail: <a href="mailto:correcciones@kauffmannlist.com">correcciones@kauffmannlist.com</a></p></noscript>
+</main>
+<footer class="foot">
+  <nav aria-label="Rechtliches / Legal">
+    <a href="./" data-f="map">Zur Karte</a>
+    <a href="impressum.html">Impressum</a>
+    <a href="datenschutz.html" data-f="privacy">Datenschutz</a>
+    <a href="correcciones.html" data-f="fix">Korrekturen</a>
+    <a href="proyecto/" data-f="project">Über das Projekt</a>
+    <a href="LICENCIAS.md" data-f="lic">Lizenzen</a>
+  </nav>
+  <p>Lista Kauffmann · Jede Platte, jeder Name, jede Geschichte. Nie vergessen.</p>
+</footer>
+<script>
+const TO='correcciones@kauffmannlist.com';
+const FOOT={
+  de:{map:'Zur Karte',privacy:'Datenschutz',fix:'Korrekturen',project:'Über das Projekt',lic:'Lizenzen'},
+  es:{map:'Al mapa',privacy:'Privacidad',fix:'Correcciones',project:'Sobre el proyecto',lic:'Licencias'},
+  en:{map:'To the map',privacy:'Privacy',fix:'Corrections',project:'About the project',lic:'Licences'}
+};
+const T={
+ de:{h1:'Korrektur oder Entfernung melden',
+  intro:'Ist ein Name, ein Datum oder ein Ort falsch? Fehlt ein Stein? Möchten Sie als Angehörige oder Angehöriger, dass ein Eintrag entfernt wird? Schreiben Sie uns.',
+  promise:'Wir antworten innerhalb von 14 Tagen. Entfernungswünsche von Angehörigen haben Vorrang. Korrekturen geben wir an das Archiv oder die Quelle weiter, aus der der Eintrag stammt.',
+  kindL:'Worum geht es?',kFix:'Fehler korrigieren',kRemove:'Eintrag entfernen',kMissing:'Fehlender Stein oder Name',kOther:'Sonstiges',
+  whoL:'Name der Person auf dem Stein *',whereL:'Ort / Adresse des Steins oder Link zum Eintrag',whereH:'Die Adresse des Steins genügt.',
+  whatL:'Was ist falsch, was soll geändert werden? *',srcL:'Quelle für die Korrektur (optional)',relL:'Ihre Beziehung zur Person (optional)',
+  shareL:'Mein Name und meine E-Mail dürfen an das Quellarchiv weitergegeben werden.',
+  send:'E-Mail vorbereiten',direct:'Das Formular öffnet nur Ihr E-Mail-Programm; nichts wird über diese Seite gesendet. Direkt: '+TO,
+  privacy:'Datenschutz: siehe die Datenschutzerklärung, Abschnitt 8.',subj:'Korrektur',
+  b:['Art','Person','Ort/Link','Was','Quelle','Beziehung','Weitergabe an Archiv erlaubt','ja','nein']},
+ es:{h1:'Pedir una corrección o una retirada',
+  intro:'¿Hay un nombre, una fecha o un lugar mal? ¿Falta una placa? ¿Eres familiar y quieres que retiremos una ficha? Escríbenos.',
+  promise:'Respondemos en 14 días. Las retiradas pedidas por familiares van primero. Enviamos las correcciones al archivo o fuente de origen.',
+  kindL:'¿Qué necesitas?',kFix:'Corregir un error',kRemove:'Retirar una ficha',kMissing:'Falta una placa o un nombre',kOther:'Otra cosa',
+  whoL:'Nombre de la persona de la placa *',whereL:'Lugar / dirección de la placa o enlace a la ficha',whereH:'Basta con la dirección de la placa.',
+  whatL:'¿Qué está mal y qué hay que cambiar? *',srcL:'Fuente de la corrección (opcional)',relL:'Tu relación con la persona (opcional)',
+  shareL:'Podéis pasar mi nombre y correo al archivo de origen.',
+  send:'Preparar el correo',direct:'El formulario solo abre tu programa de correo; esta página no envía nada. Directo: '+TO,
+  privacy:'Privacidad: ver la política de privacidad, punto 8.',subj:'Corrección',
+  b:['Tipo','Persona','Lugar/enlace','Qué','Fuente','Relación','Se puede pasar al archivo','sí','no']},
+ en:{h1:'Report a correction or removal',
+  intro:'Is a name, date or place wrong? Is a stone missing? Are you a relative who wants an entry removed? Write to us.',
+  promise:'We answer within 14 days. Removal requests from relatives come first. We pass corrections on to the archive or source the entry comes from.',
+  kindL:'What is it about?',kFix:'Fix an error',kRemove:'Remove an entry',kMissing:'Missing stone or name',kOther:'Something else',
+  whoL:'Name of the person on the stone *',whereL:'Place / address of the stone or link to the entry',whereH:'The address of the stone is enough.',
+  whatL:'What is wrong, and what should change? *',srcL:'Source for the correction (optional)',relL:'Your relationship to the person (optional)',
+  shareL:'My name and email may be passed on to the source archive.',
+  send:'Prepare email',direct:'The form only opens your email program; nothing is sent through this page. Direct: '+TO,
+  privacy:'Privacy: see the privacy policy, section 8.',subj:'Correction',
+  b:['Type','Person','Place/link','What','Source','Relationship','May be passed to archive','yes','no']}
+};
+const $=id=>document.getElementById(id);
+let L=(new URLSearchParams(location.search).get('lang')|| (typeof localStorage!=='undefined' && localStorage.getItem('lang')) || navigator.language||'de').slice(0,2);
+if(!T[L])L='de';
+function paint(){
+  document.documentElement.lang=L;
+  document.querySelectorAll('[data-t]').forEach(e=>{
+    if(e.dataset.t==='privacy'){
+      e.textContent='';
+      const t=T[L];
+      e.appendChild(document.createTextNode(t.privacy.replace(/,\s*(Abschnitt|punto|section)\s*8\.?$/,'').trim()+' '));
+      const a=document.createElement('a');
+      a.href='datenschutz.html#korrektur';
+      a.textContent=L==='es'?'punto 8':(L==='en'?'section 8':'Abschnitt 8');
+      e.appendChild(a);
+      e.appendChild(document.createTextNode('.'));
+    } else {
+      e.textContent=T[L][e.dataset.t];
+    }
+  });
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
+  document.querySelectorAll('.foot [data-f]').forEach(a=>{const t=FOOT[L][a.dataset.f]; if(t)a.textContent=t;});
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{L=b.dataset.l;paint();}));
+const q=new URLSearchParams(location.search);
+if(q.get('name'))$('who').value=q.get('name');
+if(q.get('place')||q.get('id'))$('where').value=[q.get('place'),q.get('id')].filter(Boolean).join(' · ');
+$('f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const t=T[L],b=t.b,k=$('kind');
+  const body=[b[0]+': '+k.options[k.selectedIndex].text,b[1]+': '+$('who').value,b[2]+': '+$('where').value,
+    b[3]+':\n'+$('what').value,b[4]+': '+$('src').value,b[5]+': '+$('rel').value,b[6]+': '+($('share').checked?b[7]:b[8])].join('\n\n');
+  location.href='mailto:'+TO+'?subject='+encodeURIComponent(t.subj+': '+$('who').value+(q.get('id')?' ['+q.get('id')+']':''))+'&body='+encodeURIComponent(body);
+});
+paint();
+</script>
+</body>
+</html>

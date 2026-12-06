@@ -11,7 +11,7 @@ const COPY = {
     "h-what": "Worum es geht",
     "p-what": "Die Kauffmann-Liste ist eine freie, nicht kommerzielle Karte der Stolpersteine in Deutschland und 26 weiteren Ländern Europas. Eine Familie soll von überall einen Vornamen, einen Nachnamen oder eine Adresse suchen und die Platte vor dem Haus sehen können, samt dem, was wir belegt haben. Nicht mehr.",
     "h-who": "Wer",
-    "p-who": "Begründet von Carlos Kauffmann. Eine weitere Biografie veröffentlichen wir hier nicht: dafür fehlt eine Quelle, und wir erfinden keine.",
+    "p-who": "Ein Projekt von Kauffmannlist.",
     "h-today": "Was heute steht",
     "p-today": "Zahlen vom 20. November 2026. Quelle der Steine: OpenStreetMap, ODbL (Deutschland, Irland, Schweden, Jersey, Finnland und Rumänien: Auszug vom 4. November 2026; die übrigen Länder: Auszug vom 18. November 2026, am 20. November 2026 per Id aufgefrischt), und Wikidata, CC0 (Stand 18. November 2026 für jene sechs Länder, 20. November 2026 für die übrigen); die Zahlen zu Biografietexten und Links unten gelten nur für Deutschland (Stand 18. November 2026, gemessen an den damals als Deutschland gezählten 65.820 Steinen); bei den Wikidata-Steinen ohne eigene Koordinaten kommt die Position aus der Adresse in OpenStreetMap (ODbL). Die Karte ist unvollständig. Die Stiftung Spuren – Gunter Demnig zählt mehr als 116.000 Stolpersteine in 31 Ländern; in offenen Daten zu Deutschland fehlen schätzungsweise 40.000.",
     "cap-stones": "Steine auf der Karte",
@@ -55,7 +55,7 @@ const COPY = {
     "p-pdf": "Eine Seite, zum Weitergeben. Dieselben Grenzen wie diese Seite: in Vorbereitung, keine Partnerschaft, keine erfundenen Zahlen.",
     "pdf-de": "PDF auf Deutsch",
     "pdf-en": "PDF in English",
-    back: "Zurück zur Karte"
+    back: "Zurück zur Karte", legalPrivacy: "Datenschutz", legalCorrections: "Korrekturen"
   },
   en: {
     title: "Kauffmann List — for institutions",
@@ -66,7 +66,7 @@ const COPY = {
     "h-what": "What this is",
     "p-what": "The Kauffmann List is a free, non-commercial map of the Stolpersteine in Germany and 26 other European countries. A family anywhere should be able to search a first name, a surname or an address and see the plaque in front of the house, together with what we can source. Nothing beyond that.",
     "h-who": "Who",
-    "p-who": "Founded by Carlos Kauffmann. We do not publish a longer biography here: there is no source for one on this page, and we do not invent one.",
+    "p-who": "A project of Kauffmannlist.",
     "h-today": "What exists today",
     "p-today": "Figures of 20 November 2026. The stones come from OpenStreetMap, ODbL (Germany, Ireland, Sweden, Jersey, Finland and Romania: extract of 4 November 2026; the other countries: extract of 18 November 2026, refreshed by id on 20 November 2026), and Wikidata, CC0 (as of 18 November 2026 for those six countries, 20 November 2026 for the rest); the figures on biography texts and links below are for Germany only (as of 18 November 2026, measured on the 65,820 stones then counted as Germany); for Wikidata stones without coordinates of their own, the position comes from the address in OpenStreetMap (ODbL). The map is incomplete. Stiftung Spuren – Gunter Demnig counts more than 116,000 Stolpersteine in 31 countries; open data for Germany are short by an estimated 40,000.",
     "cap-stones": "stones on the map",
@@ -110,7 +110,7 @@ const COPY = {
     "p-pdf": "One page, to pass on. The same limits as this page: in preparation, no partnership, no invented figures.",
     "pdf-de": "PDF in German",
     "pdf-en": "PDF in English",
-    back: "Back to the map"
+    back: "Back to the map", legalPrivacy: "Privacy", legalCorrections: "Corrections"
   },
   es: {
     title: "Lista Kauffmann — para instituciones",
@@ -121,7 +121,7 @@ const COPY = {
     "h-what": "De qué se trata",
     "p-what": "La Lista Kauffmann es un mapa libre y no comercial de las Stolpersteine en Alemania y otros 26 países de Europa. Una familia, desde cualquier lugar, debe poder buscar un nombre, un apellido o una dirección y ver la placa frente a la casa, con lo que podamos citar. Nada más.",
     "h-who": "Quién",
-    "p-who": "La inició Carlos Kauffmann. No publicamos aquí una biografía más larga: no hay fuente para ello en esta página, y no inventamos una.",
+    "p-who": "Un proyecto de Kauffmannlist.",
     "h-today": "Lo que hay hoy",
     "p-today": "Cifras del 20 de noviembre de 2026. Las placas vienen de OpenStreetMap, ODbL (Alemania, Irlanda, Suecia, Jersey, Finlandia y Rumanía: extracto del 4 de noviembre de 2026; los demás países: extracto del 18 de noviembre de 2026, refrescado por id el 20 de noviembre), y de Wikidata, CC0 (a 18 de noviembre de 2026 para esos seis países, 20 de noviembre para los demás); las cifras de textos biográficos y enlaces de abajo son solo de Alemania (a 18 de noviembre de 2026, medidas sobre las 65.820 placas que entonces se contaban como Alemania); en las placas de Wikidata sin coordenadas propias, la posición sale de la dirección en OpenStreetMap (ODbL). El mapa está incompleto. La Stiftung Spuren – Gunter Demnig cuenta más de 116.000 Stolpersteine en 31 países; en los datos abiertos de Alemania faltan unas 40.000.",
     "cap-stones": "placas en el mapa",
@@ -165,7 +165,7 @@ const COPY = {
     "p-pdf": "Una página, para pasar. Los mismos límites que esta: en preparación, sin colaboración acordada, sin cifras inventadas.",
     "pdf-de": "PDF en alemán",
     "pdf-en": "PDF en inglés",
-    back: "Volver al mapa"
+    back: "Volver al mapa", legalPrivacy: "Privacidad", legalCorrections: "Correcciones"
   }
 };
 

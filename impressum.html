@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impressum · Lista Kauffmann</title>
+<meta name="description" content="Impressum der Lista Kauffmann nach § 5 DDG. Privates, nicht-kommerzielles Erinnerungsprojekt.">
+<meta name="theme-color" content="#07111f">
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="canonical" href="https://roquena71-a11y.github.io/kauffmann-list/impressum.html">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="legal.css">
+</head>
+<body>
+<a class="skip" href="#main">Zum Inhalt · Ir al contenido · Skip to content</a>
+<header class="top">
+  <a class="brand" href="./">
+    <span class="plate" aria-hidden="true"></span>
+    <p>Lista Kauffmann</p>
+  </a>
+  <div class="tools">
+    <nav class="lang" aria-label="Sprache / Language / Idioma">
+      <button type="button" data-l="de" aria-pressed="true">DE</button>
+      <button type="button" data-l="es">ES</button>
+      <button type="button" data-l="en">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <p class="kicker">Lista Kauffmann</p>
+  <h1 data-t="h1">Impressum</h1>
+  <p class="bind" data-t="bind" hidden></p>
+  <div id="body"></div>
+</main>
+<footer class="foot">
+  <nav aria-label="Rechtliches / Legal">
+    <a href="./" data-f="map">Zur Karte</a>
+    <a href="impressum.html">Impressum</a>
+    <a href="datenschutz.html" data-f="privacy">Datenschutz</a>
+    <a href="correcciones.html" data-f="fix">Korrekturen</a>
+    <a href="proyecto/" data-f="project">Über das Projekt</a>
+    <a href="LICENCIAS.md" data-f="lic">Lizenzen</a>
+  </nav>
+  <p>Lista Kauffmann · Jede Platte, jeder Name, jede Geschichte. Nie vergessen.</p>
+</footer>
+
+<script>
+
+const FOOT={
+  de:{map:'Zur Karte',privacy:'Datenschutz',fix:'Korrekturen',project:'Über das Projekt',lic:'Lizenzen'},
+  es:{map:'Al mapa',privacy:'Privacidad',fix:'Correcciones',project:'Sobre el proyecto',lic:'Licencias'},
+  en:{map:'To the map',privacy:'Privacy',fix:'Corrections',project:'About the project',lic:'Licences'}
+};
+function pickLang(){
+  const q=new URLSearchParams(location.search).get('lang');
+  let L=(q||(typeof localStorage!=='undefined'&&localStorage.getItem('lang'))||(navigator.language||'de')).slice(0,2);
+  if(!FOOT[L])L='de';
+  return L;
+}
+function paintFooter(L){
+  document.querySelectorAll('.foot [data-f]').forEach(a=>{const t=FOOT[L][a.dataset.f]; if(t)a.textContent=t;});
+}
+function bindLang(paint){
+  document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{
+    paint(b.dataset.l);
+  }));
+}
+
+const T={
+de:{h1:'Impressum',bind:'',
+ html:`
+  <h2>Angaben gemäß § 5 DDG</h2>
+  <p>Kauffmannlist<br>
+  7640 NW 25th St<br>
+  Miami, FL 33122, USA</p>
+  <h2>Kontakt</h2>
+  <p>E-Mail: <a href="mailto:info@kauffmannlist.com">info@kauffmannlist.com</a><br>
+  Korrekturen und Entfernungswünsche: <a href="mailto:correcciones@kauffmannlist.com">correcciones@kauffmannlist.com</a> (siehe <a href="correcciones.html">Korrekturen</a>)</p>
+  <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
+  <p>Kauffmannlist (Anschrift wie oben)</p>
+  <h2>Über dieses Angebot</h2>
+  <p>Die Lista Kauffmann ist ein privates, nicht-kommerzielles Erinnerungsprojekt ohne Werbung. Sie zeigt auf einer Karte die Stolpersteine für alle Opfer des Nationalsozialismus, deren Steine in offenen Quellen verzeichnet sind, ergänzt um Namen jüdischer Opfer aus weiteren Quellen. Es gibt keinen Verein und keinen Träger; verantwortlich ist Kauffmannlist.</p>
+  <h2>Quellen und Lizenzen</h2>
+  <p>Die Daten stammen aus offenen Quellen (u. a. OpenStreetMap-Mitwirkende, ODbL 1.0; Wikidata, CC0; offene Daten von Städten und Initiativen). Quelle und Lizenz sind bei jedem Eintrag und auf der Seite <a href="LICENCIAS.md">Lizenzen</a> angegeben. Daten aus Archiven werden nur mit deren Erlaubnis angezeigt und verlinken auf den jeweiligen Archiveintrag.</p>
+  <h2>Haftung für Inhalte und Links</h2>
+  <p>Die Inhalte wurden mit Sorgfalt aus den genannten Quellen zusammengestellt. Fehler sind trotzdem möglich; bitte melden Sie sie über <a href="mailto:correcciones@kauffmannlist.com">correcciones@kauffmannlist.com</a>, wir antworten innerhalb von 14 Tagen. Für Inhalte externer Seiten, auf die verlinkt wird, sind deren Betreiber verantwortlich. Werden uns Rechtsverletzungen bekannt, entfernen wir den betreffenden Inhalt oder Link umgehend.</p>
+`},
+es:{h1:'Impressum',bind:'El texto vinculante es el alemán. Esta es una traducción.',
+ html:`
+  <h2>Datos conforme al § 5 DDG</h2>
+  <p>Kauffmannlist<br>
+  7640 NW 25th St<br>
+  Miami, FL 33122, USA</p>
+  <h2>Contacto</h2>
+  <p>Correo: <a href="mailto:info@kauffmannlist.com">info@kauffmannlist.com</a><br>
+  Correcciones y peticiones de retirada: <a href="mailto:correcciones@kauffmannlist.com">correcciones@kauffmannlist.com</a> (véase <a href="correcciones.html">Correcciones</a>)</p>
+  <h2>Responsable del contenido según el § 18 apdo. 2 MStV</h2>
+  <p>Kauffmannlist (dirección como arriba)</p>
+  <h2>Sobre esta página</h2>
+  <p>La Lista Kauffmann es un proyecto de memoria personal, no comercial y sin publicidad. Muestra en un mapa los Stolpersteine de todas las víctimas del nacionalsocialismo cuyas placas figuran en fuentes abiertas, más nombres de víctimas judías de otras fuentes. No hay asociación ni entidad titular; responde Kauffmannlist.</p>
+  <h2>Fuentes y licencias</h2>
+  <p>Los datos proceden de fuentes abiertas (entre otras, colaboradores de OpenStreetMap, ODbL 1.0; Wikidata, CC0; datos abiertos de ciudades e iniciativas). La fuente y la licencia constan en cada ficha y en la página <a href="LICENCIAS.md">Licencias</a>. Los datos de archivos se muestran solo con su permiso y enlazan a la ficha del archivo.</p>
+  <h2>Responsabilidad por contenidos y enlaces</h2>
+  <p>Los contenidos se han reunido con cuidado a partir de esas fuentes. Aun así puede haber errores; por favor, avise en <a href="mailto:correcciones@kauffmannlist.com">correcciones@kauffmannlist.com</a>; respondemos en 14 días. De los contenidos de páginas externas enlazadas responden sus operadores. Si tenemos noticia de una infracción, retiramos el contenido o el enlace de inmediato.</p>
+`},
+en:{h1:'Impressum (legal notice)',bind:'The binding text is the German version. This is a translation.',
+ html:`
+  <h2>Information required by § 5 DDG</h2>
+  <p>Kauffmannlist<br>
+  7640 NW 25th St<br>
+  Miami, FL 33122, USA</p>
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:info@kauffmannlist.com">info@kauffmannlist.com</a><br>
+  Corrections and removal requests: <a href="mailto:correcciones@kauffmannlist.com">correcciones@kauffmannlist.com</a> (see <a href="correcciones.html">Corrections</a>)</p>
+  <h2>Responsible for the content under § 18 (2) MStV</h2>
+  <p>Kauffmannlist (address as above)</p>
+  <h2>About this site</h2>
+  <p>The Lista Kauffmann is a private, non-commercial memorial project with no advertising. It shows on a map the Stolpersteine for all victims of National Socialism whose stones are recorded in open sources, plus names of Jewish victims from further sources. There is no association and no sponsoring body; Kauffmannlist is responsible.</p>
+  <h2>Sources and licences</h2>
+  <p>The data come from open sources (including OpenStreetMap contributors, ODbL 1.0; Wikidata, CC0; open data from cities and initiatives). Source and licence are given on each record and on the <a href="LICENCIAS.md">Licences</a> page. Data from archives are shown only with their permission and link to the archive record.</p>
+  <h2>Liability for content and links</h2>
+  <p>The content has been compiled with care from the sources named. Errors are still possible; please report them to <a href="mailto:correcciones@kauffmannlist.com">correcciones@kauffmannlist.com</a>; we reply within 14 days. The operators of external sites that we link to are responsible for those sites. If we become aware of a legal violation, we remove the content or link at once.</p>
+`}
+};
+function paint(L){
+  if(!T[L])L='de';
+  document.documentElement.lang=L;
+  const t=T[L];
+  document.querySelector('[data-t="h1"]').textContent=t.h1;
+  const b=document.querySelector('[data-t="bind"]');
+  b.textContent=t.bind; b.hidden=!t.bind;
+  document.getElementById('body').innerHTML=t.html;
+  document.querySelectorAll('.lang button').forEach(btn=>btn.setAttribute('aria-pressed',btn.dataset.l===L));
+  paintFooter(L);
+}
+bindLang(paint);
+paint(pickLang());
+</script>
+</body>
+</html>

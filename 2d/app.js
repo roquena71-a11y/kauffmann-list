@@ -15,13 +15,26 @@ const cluster = L.markerClusterGroup({chunkedLoading:true, maxClusterRadius:48, 
 const icon = L.divIcon({className:'', iconSize:[12,12], iconAnchor:[6,6],
   html:'<span style="display:block;width:12px;height:12px;background:linear-gradient(135deg,#f0d48a,#c6a15b);border:1px solid #6b5424"></span>'});
 
+function fixLabel(){
+  let L='es';
+  try { L = (localStorage.getItem('lang') || (navigator.language||'es')).slice(0,2); } catch (e) {}
+  if (L==='de') return 'Korrigieren / entfernen';
+  if (L==='en') return 'Correct / remove';
+  return 'Corregir / retirar';
+}
 function popup(s){
   const name = plainTxt(s.n) || '—';
   const place = [plainTxt(s.a), s.c || s.cd, s.cc && s.cc!=='DE' ? s.cc : ''].filter(Boolean).join(', ');
+  const fq = new URLSearchParams();
+  if (s.id) fq.set('id', s.id);
+  if (name && name!=='—') fq.set('name', name);
+  if (place) fq.set('place', place);
+  try { const L=(localStorage.getItem('lang')||'').slice(0,2); if (L) fq.set('lang', L); } catch (e) {}
   return '<strong>'+esc(name)+'</strong><br>'+esc(place)+
     (s.gm ? '<br><small>Posición aproximada (del edificio, por su dirección en OpenStreetMap)</small>' : '')+
     (s.disc ? '<br><small>Las fuentes no coinciden en la dirección (OpenStreetMap: «'+esc(plainTxt(s.a))+'»; otras fuentes: «'+esc(plainTxt(s.disc.alt))+'»). Ver la ficha en el mapa 3D.</small>' : '')+
-    '<br><a href="../#s='+encodeURIComponent(s.id)+'">Abrir en el mapa 3D</a>';
+    '<br><a href="../#s='+encodeURIComponent(s.id)+'">Abrir en el mapa 3D</a>'+
+    '<br><a class="fix-link" href="../correcciones.html?'+esc(fq.toString())+'" target="_blank" rel="noopener">'+esc(fixLabel())+'</a>';
 }
 // v33: sin marcado HTML/wiki al mostrar (../dedupe.js, KLDedupe.inscInline); los datos no cambian
 function plainTxt(t){ return t == null || t === '' ? '' : (window.KLDedupe && KLDedupe.inscInline ? KLDedupe.inscInline(t) : String(t)); }
@@ -85,3 +98,14 @@ Promise.all([
   const m = /[#?]s=([^&]+)/.exec(location.hash + location.search);
   if (m && byId.has(decodeURIComponent(m[1]))) show(byId.get(decodeURIComponent(m[1])));
 }).catch(() => { $('#status').textContent = 'No se pudieron cargar las placas.'; });
+
+(function(){
+  let L='es';
+  try { L = (localStorage.getItem('lang') || (navigator.language||'es')).slice(0,2); } catch (e) {}
+  const priv = {de:'Datenschutz', es:'Privacidad', en:'Privacy'};
+  const corr = {de:'Korrekturen', es:'Correcciones', en:'Corrections'};
+  const p = document.getElementById('legalPrivacy');
+  const c = document.getElementById('legalCorrections');
+  if (p && priv[L]) p.textContent = priv[L];
+  if (c && corr[L]) c.textContent = corr[L];
+})();
