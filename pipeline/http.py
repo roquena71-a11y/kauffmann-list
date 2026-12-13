@@ -1,9 +1,13 @@
 """Cliente HTTP mínimo (stdlib) con caché en disco, reintentos y límite de velocidad.
 
 - User-Agent genérico (no se envía ningún dato personal).
-- Caché: pipeline/cache/<namespace>/<sha256>.body (+ .meta.json). Ignorada por git.
+- Caché: pipeline/cache/<namespace>/<sha256>.body (+ .meta.json). OJO: pipeline/cache ESTÁ versionada en el repo
+  (2.010 archivos, 18–20 nov 2026) aunque .gitignore la nombre; por eso una entrada de caché nunca caduca sola.
+- Caducidad opcional: variable KL_CACHE_MAX_AGE_DAYS=N (o max_age_days=N): las entradas más viejas se vuelven a pedir
+  (solo online; en --offline se usa la caché sea cual sea su edad). Sin la variable, el comportamiento es el de siempre.
 - Modo offline: solo caché; si falta, lanza OfflineCacheMiss.
 """
+import calendar
 import hashlib
 import json
 import os
@@ -28,7 +32,7 @@ class HttpError(Exception):
 
 class HttpClient:
     def __init__(self, namespace, offline=False, min_interval=1.0, retries=4, timeout=120,
-                 cache_dir=None, sleep=time.sleep, opener=None):
+                 cache_dir=None, sleep=time.sleep, opener=None, max_age_days=None):
         self.namespace = namespace
         self.offline = offline
         self.min_interval = float(min_interval)
@@ -38,6 +42,9 @@ class HttpClient:
         self._last = 0.0
         self._sleep = sleep
         self._opener = opener or urllib.request.urlopen
+        if max_age_days is None and os.environ.get("KL_CACHE_MAX_AGE_DAYS"):
+            max_age_days = float(os.environ["KL_CACHE_MAX_AGE_DAYS"])
+        self.max_age_days = max_age_days
         self.stats = {"requests": 0, "cache_hits": 0, "retries": 0}
 
     def _key(self, method, url, body):
@@ -55,6 +62,16 @@ class HttpClient:
             self._sleep(wait)
         self._last = time.monotonic()
 
+    def _stale(self, path):
+        if not self.max_age_days or self.offline:
+            return False
+        try:
+            with open(path[:-5] + ".meta.json", encoding="utf-8") as f:
+                fetched = calendar.timegm(time.strptime(json.load(f)["fetched"], "%Y-%m-%dT%H:%M:%SZ"))
+        except Exception:
+            fetched = os.path.getmtime(path)
+        return (time.time() - fetched) > self.max_age_days * 86400
+
     def request(self, url, params=None, data=None, headers=None, method=None):
         if params:
             url = url + ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
@@ -64,7 +81,7 @@ class HttpClient:
         method = method or ("POST" if body is not None else "GET")
         key = self._key(method, url, body)
         path = os.path.join(self.cache_dir, key[:2], key + ".body")
-        if os.path.exists(path):
+        if os.path.exists(path) and not self._stale(path):
             self.stats["cache_hits"] += 1
             with open(path, "rb") as f:
                 return f.read()

@@ -1,0 +1,38 @@
+# Vigilante del JSON para agentes. SOLO LEE: no publica, no escribe en el repo, no lanza otros workflows.
+# Cada día mira el sitio EN VIVO y falla (GitHub avisa por correo al propietario) si:
+#   - api/index.json no responde o no es JSON válido;
+#   - los datos tienen más de 8 días (generated_at);
+#   - algún archivo de entrada (llms.txt, OpenAPI, stats, stones.json…) no es 200 o su sha256 no coincide con el índice;
+#   - falta CORS * o el content-type de un .json no es JSON;
+#   - lo publicado no es el último commit de main (main lleva más de 2 h sin publicarse).
+name: Vigilante del JSON para agentes
+
+on:
+  schedule:
+    - cron: "17 5 * * *"      # 05:17 UTC = 06:17 Berlín (invierno)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Sitio en vivo al día (máx. 8 días) y con los mismos sha256 que su índice
+        run: python3 tests/agentes-json-check.py --live https://roquena71-a11y.github.io/kauffmann-list --max-age-days 8
+
+      - name: Lo publicado es el último main
+        run: |
+          live=$(curl -fsS "https://roquena71-a11y.github.io/kauffmann-list/api/index.json?x=$(date +%s)" | python3 -c "import sys,json;print(json.load(sys.stdin)['commit'])")
+          head=$(git rev-parse HEAD)
+          echo "en vivo: $live · main: $head"
+          if [ "$live" != "$head" ]; then
+            age=$(( $(date +%s) - $(git log -1 --format=%ct) ))
+            if [ "$age" -gt 7200 ]; then echo "::error::main ($head) lleva más de 2 h sin publicarse; en vivo está $live"; exit 1; fi
+          fi

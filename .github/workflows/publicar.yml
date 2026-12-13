@@ -3,11 +3,21 @@
 # se crean aquí en cada publicación. Requiere: Settings → Pages → Source = "GitHub Actions".
 name: Publicar sitio y datos
 
-# Solo se publica a mano y con el OK de Carlos (Actions → «Publicar sitio y datos» → Run workflow,
-# o `gh workflow run publicar.yml`). Sin publicación automática por push ni por calendario.
-# Para refrescar Wikidata, basta con lanzar este mismo workflow a mano.
+# Se publica cuando Carlos dice «Pública»: el push (fast-forward) a main ES la publicación, y también se puede lanzar a mano
+# (Actions → «Publicar sitio y datos» → Run workflow). Nada se publica por calendario ni desde otras ramas.
+# Wikidata: la caché de pipeline/cache está versionada y NO caduca sola; para releer Wikidata hay que lanzar a mano
+# con «refrescar_wikidata» = true (pide de nuevo todo lo que tenga más de 7 días; tarda ≈90 min).
+# v49-json: tras generar se escribe api/index.json (fecha y hora, commit, recuentos, sha256) y se comprueba el JSON para agentes;
+# tras desplegar se comprueba el sitio EN VIVO contra ese índice. El vigilante diario está en vigilante-json.yml.
 on:
   workflow_dispatch:
+    inputs:
+      refrescar_wikidata:
+        description: "Volver a pedir a Wikidata lo que tenga más de 7 días (≈90 min)"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
 
 permissions:
   contents: read
@@ -47,11 +57,21 @@ jobs:
         run: python3 -m unittest discover -s pipeline/tests -t .
 
       - name: Generar datos
+        env:
+          KL_CACHE_MAX_AGE_DAYS: ${{ inputs.refrescar_wikidata && '7' || '' }}
         # --strict: si una fuente falla no se publica nada y sigue en línea la versión anterior.
         run: python3 -m pipeline build --strict --sources stolpersteine_de,wikidata_holocaust_victims,berlin_opendata,koeln_opendata,moenchengladbach_opendata,denhaag_opendata,krefeld_opendata,monza_opendata,viersen_opendata,memmingen_opendata,moers_opendata,grevenbroich_opendata,firenze_opendata,xanten_opendata,dresden_opendata,erkrath_opendata,dormagen_opendata,osm47_opendata,wd47_opendata,leipzig47_opendata,wp47_wikipedia,wpgeo47_wikipedia_nominatim,essen_opendata,duisburg_opendata,madrid_opendata
 
+      # Índice estable para agentes: api/index.json con generated_at (UTC), commit, versión, recuentos, snapshots y sha256.
+      - name: Índice para agentes (api/index.json)
+        run: python3 tools/agentes_manifest.py
+
       - name: Validar
         run: python3 -m pipeline validate
+
+      # Falla si el JSON para agentes no cuadra: sha256, JSON parseable (todo api/), recuentos, fechas, versión.
+      - name: Comprobar el JSON para agentes
+        run: python3 tests/agentes-json-check.py --site . --full
 
       # Puerta para IA: enlaces, OpenAPI, coherencia de find/ con las fichas y una IA simulada
       # que busca 10 personas por nombre/ciudad solo con los archivos públicos y las cita.
@@ -94,3 +114,12 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: tests/agentes-json-check.py
+          sparse-checkout-cone-mode: false
+
+      # El sitio EN VIVO debe servir este commit, con los mismos sha256, CORS y content-type correctos.
+      - name: Comprobar el sitio en vivo
+        run: python3 tests/agentes-json-check.py --live https://roquena71-a11y.github.io/kauffmann-list --expect-commit "$GITHUB_SHA" --retries 15 --max-age-days 1

@@ -388,6 +388,7 @@ def llms_txt(fam_indexes, families, generated, sources=None):
     a("")
     a("## Start here")
     a("")
+    a("- [Agent index with freshness (api/index.json)](%s/api/index.json): generation time, data date, plaque and people counts, source snapshot dates and sha256 of every entry file. Check it first; if generated_at is older than 8 days, say the data may be out of date." % SITE)
     a("- [Full agent guide (llms-full.txt)](%s/llms-full.txt): step-by-step how to find a person, normalisation code, citation template, licences." % SITE)
     a("- [OpenAPI 3.1](%s/openapi.json): every static endpoint with schemas and examples." % API)
     a("- [API catalogue](%s/index.json): licence families, endpoints, usage rules." % API)
@@ -582,6 +583,7 @@ def write_site_files(site_root, fam_indexes, families, generated):
         "service-doc": [{"href": SITE + "/llms.txt", "type": "text/plain"},
                         {"href": SITE + "/llms-full.txt", "type": "text/plain"}],
         "describedby": [{"href": API + "/index.json", "type": "application/json"}],
+        "status": [{"href": SITE + "/api/index.json", "type": "application/json"}],
         "license": licenses,
     }]}
     files[".well-known/api-catalog"] = write_json(os.path.join(site_root, ".well-known", "api-catalog"), linkset)

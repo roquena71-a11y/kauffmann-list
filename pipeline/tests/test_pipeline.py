@@ -550,6 +550,39 @@ class TestNetworkAdapters(BuildCase):
         with self.assertRaises(OfflineCacheMiss):
             off.get_json("https://example.org/otro")
 
+    def test_http_cache_max_age(self):
+        import json as _json
+        import os as _os
+        from pipeline.http import HttpClient
+
+        tmp, _ = self.env(partner=False)
+
+        class Resp(io.BytesIO):
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+        n = {"c": 0}
+
+        def opener(req, timeout=None):
+            n["c"] += 1
+            return Resp(b'{"v": %d}' % n["c"])
+        c = HttpClient("ttl", cache_dir=tmp, min_interval=0, sleep=lambda s: None, opener=opener)
+        self.assertEqual(c.get_json("https://example.org/t"), {"v": 1})
+        c2 = HttpClient("ttl", cache_dir=tmp, min_interval=0, sleep=lambda s: None, opener=opener, max_age_days=7)
+        self.assertEqual(c2.get_json("https://example.org/t"), {"v": 1})          # reciente: caché
+        for root, _, fs in _os.walk(_os.path.join(tmp, "ttl")):
+            for f in fs:
+                if f.endswith(".meta.json"):
+                    p = _os.path.join(root, f)
+                    m = _json.load(open(p))
+                    m["fetched"] = "2026-11-18T00:00:00Z"
+                    _json.dump(m, open(p, "w"))
+        self.assertEqual(c2.get_json("https://example.org/t"), {"v": 2})          # caducada: se vuelve a pedir
+        off = HttpClient("ttl", cache_dir=tmp, offline=True, max_age_days=7)
+        self.assertEqual(off.get_json("https://example.org/t"), {"v": 2})         # offline: nunca caduca
+
 
 class TestRepoConfig(unittest.TestCase):
     def test_all_sources_valid_and_phase2_closed(self):
