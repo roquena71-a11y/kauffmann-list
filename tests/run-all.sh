@@ -4,6 +4,14 @@ set -e
 cd "$(dirname "$0")/.."
 PYTHON=${PYTHON:-python3}
 CHROME=${CHROME_BIN:-/usr/bin/google-chrome}
+# v48 (auditoría): los servidores http de la batería se paran SIEMPRE al salir (antes quedaban huérfanos si una prueba fallaba
+# y la pasada siguiente chocaba con el puerto ocupado: run-all-final7). Y un puerto ocupado se detecta ANTES de empezar.
+SRV=; SRV20=; SRV21=
+trap 'for p in $SRV $SRV20 $SRV21; do kill "$p" 2>/dev/null || true; done' EXIT
+port_busy(){ "$PYTHON" -c "import socket,sys; s=socket.socket(); sys.exit(0 if s.connect_ex(('127.0.0.1', int(sys.argv[1]))) == 0 else 1)" "$1"; }
+for p in "${KL_HTTP_PORT:-8899}" "${KL_HTTP_PORT_V20:-8970}" "${KL_HTTP_PORT_V21:-8971}"; do
+  if port_busy "$p"; then echo "run-all: FALLA — el puerto $p ya está ocupado (¿un servidor huérfano?). Use otro con KL_HTTP_PORT/KL_HTTP_PORT_V20/KL_HTTP_PORT_V21."; exit 1; fi
+done
 for f in source-links.js dedupe.js counter.js app3d.js people.js columns.js imagery.js mapui.js mejoras.js plaquetext.js sw.js; do node --check "$f"; done
 node tests/source-links-test.mjs
 node tests/dedupe-test.cjs
@@ -20,9 +28,16 @@ node tests/sidewalk-test.cjs
 node tests/v25-plaque-text-unit.cjs
 node tests/counter-sw-test.cjs
 node tests/update-flow-test.cjs
-node tests/version-test.cjs
+# v48: la subida de versión (bump-version.py) se hace SOLO al publicar, con permiso de Carlos. Antes de publicar, KL_PREPUBLICACION=1 deja
+# constancia y omite únicamente esta puerta; sin la variable (valor por defecto) la prueba falla como siempre.
+if [ "${KL_PREPUBLICACION:-0}" = 1 ]; then echo "AVISO: puerta de versión omitida (KL_PREPUBLICACION=1): hay que correr tests/bump-version.py al publicar"; else node tests/version-test.cjs; fi
 # v40: páginas legales y enlace de correcciones (estático; no publica nada).
 "$PYTHON" tests/v40-legal-check.py
+# v48: ciclo de calidad calle por calle (fuentes con permiso): pruebas sin red, deterministas.
+"$PYTHON" tests/ciclo-calidad-test.py > /tmp/kl-ciclo.log 2>&1 || { tail -30 /tmp/kl-ciclo.log; exit 1; }
+tail -1 /tmp/kl-ciclo.log
+"$PYTHON" tests/fuente-wien-test.py
+"$PYTHON" tests/fuente-leipzig-test.py
 # v38: carga rápida — el resumen data/v38 (lite, points, search, ids, teselas) coincide con los datos de origen (sha256) y se regenera
 # idéntico byte a byte (teselas e índice de ids desde data/stones.json + listas + align); sin Chrome. También en publicar.yml.
 "$PYTHON" tests/v38/split.py check
@@ -107,6 +122,17 @@ if [ -x "$CHROME" ] && "$PYTHON" -c "import playwright" 2>/dev/null; then
   tail -1 /tmp/kl-disc.log
   "$PYTHON" tests/attribution-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-attr.log 2>&1 || { tail -15 /tmp/kl-attr.log; kill $SRV; exit 1; }
   tail -1 /tmp/kl-attr.log
+  # v48 (auditoría): los presupuestos de carga (DCL, overview, overlays, calle) se miden con la máquina en calma. Si otro trabajo la
+  # ocupa (render de otro agente), se ESPERA a que la carga de 1 min baje de la mitad de los núcleos en dos lecturas seguidas (30 s),
+  # hasta 120 min. Los presupuestos NO cambian; si no llega la calma, se mide igual y puede fallar.
+  NCPU=$(nproc 2>/dev/null || echo 8); W=0; OKN=0
+  while [ "$W" -lt 240 ] && [ "$OKN" -lt 2 ]; do
+    if [ "$(awk -v n="$NCPU" '{print ($1 < n/2) ? 1 : 0}' /proc/loadavg)" = 1 ]; then OKN=$((OKN+1)); else OKN=0; fi
+    [ "$OKN" -lt 2 ] || break
+    [ "$W" = 0 ] && echo "(esperando calma para medir presupuestos: carga $(cut -d' ' -f1 /proc/loadavg), núcleos $NCPU)"
+    sleep 30; W=$((W+1))
+  done
+  echo "presupuestos medidos con carga $(cut -d' ' -f1 /proc/loadavg) (espera $((W*30)) s)"
   "$PYTHON" tests/v23-ux-and-perf-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-v23ux.log 2>&1 || { tail -20 /tmp/kl-v23ux.log; kill $SRV; exit 1; }
   tail -3 /tmp/kl-v23ux.log
   "$PYTHON" tests/v40-panel-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-v40panel.log 2>&1 || { tail -20 /tmp/kl-v40panel.log; kill $SRV; exit 1; }
@@ -144,6 +170,20 @@ if [ -x "$CHROME" ] && "$PYTHON" -c "import playwright" 2>/dev/null; then
   # v35: nombres en la placa al seleccionar (C1), umbrales del teléfono (C2), primer plano inclinado (C3)
   "$PYTHON" tests/v26-nombres-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-v26nombres.log 2>&1 || { tail -30 /tmp/kl-v26nombres.log; kill $SRV; exit 1; }
   tail -1 /tmp/kl-v26nombres.log
+  # v48 (auditoría): sin JavaScript (texto, cabecera, pie y enlaces pulsables) y WCAG 2.2 AA con axe en TODAS las páginas publicadas
+  "$PYTHON" tests/noscript-check.py http://127.0.0.1:${PORT}/index.html > /tmp/kl-noscript.log 2>&1 || { tail -15 /tmp/kl-noscript.log; exit 1; }
+  tail -1 /tmp/kl-noscript.log
+  "$PYTHON" tests/axe-pages-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-axe.log 2>&1 || { tail -25 /tmp/kl-axe.log; exit 1; }
+  tail -1 /tmp/kl-axe.log
+  # v48 (auditoría): la capa de inscripciones se monta aunque sigan llegando teselas (fallo intermitente de v26 C2)
+  "$PYTHON" tests/plaquetext-install-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-pti.log 2>&1 || { tail -15 /tmp/kl-pti.log; exit 1; }
+  tail -1 /tmp/kl-pti.log
+  # v48 (auditoría): regresión de la vigilia (pausa en la vista general + seguir)
+  "$PYTHON" tests/vigil-pausa-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-vigil.log 2>&1 || { tail -15 /tmp/kl-vigil.log; exit 1; }
+  tail -1 /tmp/kl-vigil.log
+  # v48 (auditoría, hallazgo 26): sin placas montadas en la vista general y caché de polígonos con tope (Target crashed en v33)
+  "$PYTHON" tests/columnas-memoria-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-colmem.log 2>&1 || { tail -15 /tmp/kl-colmem.log; exit 1; }
+  tail -1 /tmp/kl-colmem.log
   # encuadre de países (9 tamaños + 320x568; ~7 min). SKIP_COUNTRY_BUTTONS=1 lo omite en iteraciones rápidas.
   if [ -z "$SKIP_COUNTRY_BUTTONS" ]; then
     "$PYTHON" tests/country-buttons-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-cb.log 2>&1 || { tail -25 /tmp/kl-cb.log; kill $SRV; exit 1; }
@@ -153,5 +193,4 @@ if [ -x "$CHROME" ] && "$PYTHON" -c "import playwright" 2>/dev/null; then
 else
   echo "(omitido: tests/sidewalk-render-check.py necesita playwright y Chrome)"
 fi
-# Navegador (opcional, necesita playwright y Chrome): sin JavaScript y WCAG con axe → tests/noscript-check.py y work-ia/axe*.py
 echo "run-all: OK"

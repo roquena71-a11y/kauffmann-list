@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin (Creative Commons Attribution (cc-by), https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by/index.json","family":"cc-by","generated":"2026-12-06","license":"CC-BY","license_url":"https://opendefinition.org/licenses/cc-by/","source_url":"https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"},
+"meta":{"attribution":["Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin (Creative Commons Attribution (cc-by), https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin)","Stadt Duisburg, Stolpersteine (CC BY 3.0 DE, https://geoportal.duisburg.de/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by/index.json","family":"cc-by","generated":"2026-12-14","license":"CC-BY","license_url":"https://opendefinition.org/licenses/cc-by/","source_url":"https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"},
 "prefix":"w",
 "rows":[
 ["walter","ber-11944","Heinrich Walter Nelki",1901,null,"Berlin","n"],
@@ -7,10 +7,17 @@
 ["walter","ber-3545","Walter Michaelis",1896,null,"Berlin","m"],
 ["walter","ber-11777","Walter Schwalba",1896,null,"Berlin","s"],
 ["walter","ber-12179","Walter Wind",1891,null,"Berlin","w"],
+["walther","ber-77","Walther Brock",1896,null,"Berlin","b"],
+["wartenburg","ber-4677","Herta Wartenburg",1895,null,"Berlin","w"],
+["wartenburg","ber-4676","Max Wartenburg",1896,null,"Berlin","w"],
 ["weisbrodt","ber-11324","Arthur Kurt Paul Weisbrodt",1909,null,"Berlin","w"],
 ["weisbrodt","ber-11325","Frida Weisbrodt",1881,null,"Berlin","w"],
+["weiss","ber-12371","Moritz Weiss",1879,null,"Berlin","w"],
 ["wilhelm","ber-11946","Otto Wilhelm Nelki",1899,null,"Berlin","n"],
+["wilhelm","ber-5265","Wilhelm Croner",1869,null,"Berlin","c"],
 ["wilhelm","ber-11978","Wilhelm Meier",1915,null,"Berlin","m"],
+["wilhelm","ber-2332","Wilhelm Scheer",1906,null,"Berlin","s"],
+["willy","ber-7388","Willy Hirsch",1880,null,"Berlin","h"],
 ["wind","ber-12180","Lisbeth Wind",1898,null,"Berlin","w"],
 ["wind","ber-12179","Walter Wind",1891,null,"Berlin","w"],
 ["wolf","ber-11539","Wolf Engelard",1890,null,"Berlin","e"],
@@ -23,5 +30,7 @@
 ["wolffberg","ber-12273","Regina Wolffberg",1878,null,"Berlin","w"],
 ["wolffsohn","ber-11961","Margareth Wolffsohn",1890,null,"Berlin","w"],
 ["wolkenberg","ber-12097","Oskar Wolkenberg",1886,null,"Berlin","w"],
-["woltge","ber-10403","Hildegard Wöltge",1901,null,"Berlin","w"]
+["woltge","ber-10403","Hildegard Wöltge",1901,null,"Berlin","w"],
+["wurzel","ber-780","Chaim (Heinrich) Wurzel",1891,null,"Berlin","w"],
+["wydra","ber-11981","Dalila Wydra",1914,null,"Berlin","w"]
 ]}

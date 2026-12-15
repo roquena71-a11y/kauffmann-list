@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"pf",
 "rows":[
 ["pfaffenzeller","wd-Q127795363","Maria Pfaffenzeller",1883,1941,"Augsburg","pf"],
@@ -12,6 +12,7 @@
 ["pfeffer","st-n2532239086","Josef Pfeffer",1912,1945,"Salzburg","pf"],
 ["pfeffer","st-n13623068571","Rosa Pfeffer",1851,1939,null,"pf"],
 ["pfeffer","wd-Q132135490","Salomon Pfeffer",1882,1941,"Berlin","pf"],
+["pfefferkorn","osm47-n14461354495","Josef Pfefferkorn",1857,1942,null,"pf"],
 ["pfeffermann","wd-Q105455493","Hedwig Pfeffermann",1888,1940,"Berlin","pf"],
 ["pfefferova","wd-Q105572350","Alena Pfefferová",null,null,"Josefov","pf"],
 ["pfefferova","wd-Q105572374","Jiřina Pfefferová",null,null,"Praha","pf"],

@@ -1,0 +1,114 @@
+[
+ {
+  "key": "muenchen",
+  "city": "München",
+  "cc": "DE",
+  "prefijo": "mu-",
+  "candidatos": "muenchen-candidatos.json",
+  "lector": "python3 _v48/socios/fuente_muenchen.py --fetch",
+  "archivo": "data/muenchen-added-20261213.json",
+  "estado_ok": [
+   "Stolperstein verlegt"
+  ],
+  "caja": [
+   47.98,
+   11.3,
+   48.28,
+   11.78
+  ],
+  "lic": "permiso-escrito",
+  "licencia": "Permiso escrito del titular (no es una licencia abierta; uso solo en este mapa)",
+  "licencia_url": null,
+  "atribucion": "Initiative Stolpersteine für München e.V. (stolpersteine-muenchen.de), mit Erlaubnis / con permiso",
+  "etiqueta_mapa": "Initiative Stolpersteine für München e.V. (con permiso)",
+  "url": "https://www.stolpersteine-muenchen.de/muenchen/alle-stolpersteine/",
+  "permiso": {
+   "organizacion": "Initiative Stolpersteine für München e.V.",
+   "persona": "Terry",
+   "contacto": "initiative@stolpersteine-muenchen.de",
+   "fecha": "2026-12-11",
+   "gmail_id": "1a26423d971f8b9d",
+   "texto": "Unser Erlaubnis habt Ihr.",
+   "ampliacion": "1a264a59984fa55f (2026-12-11: Caro y Roland Meier, datos; Frank Eiberle, fotos en Komoot)"
+  },
+  "nota": "Placas de la Initiative Stolpersteine für München e.V., con su permiso escrito. Solo nombre, dirección, coordenada de su mapa, año de nacimiento, fecha de colocación y enlace a su ficha; no se copian biografías. Solo piedras con estado «Stolperstein verlegt». Cada posición verificada calle+número (tools/ciclo_calidad.py).",
+  "cableada": true,
+  "refrescar": [
+   "raw/mu-alle.html",
+   "raw/mu-verlegte.html"
+  ]
+ },
+ {
+  "key": "wien_sde",
+  "city": "Wien",
+  "cc": "AT",
+  "prefijo": "sde-",
+  "candidatos": "wien_sde-candidatos.json",
+  "lector": "python3 _v48/socios/fuente_wien_sde.py",
+  "archivo": "data/wiensde-added-20261213.json",
+  "estado_ok": [
+   "ok"
+  ],
+  "caja": [
+   48.11,
+   16.17,
+   48.33,
+   16.58
+  ],
+  "palabra_prohibida": "Stolperstein",
+  "lic": "permiso-escrito",
+  "licencia": "Permiso escrito del titular (no es una licencia abierta; uso solo en este mapa)",
+  "licencia_url": null,
+  "atribucion": "Verein Steine der Erinnerung (steinedererinnerung.net), mit Erlaubnis / con permiso",
+  "etiqueta_mapa": "Steine der Erinnerung, Wien (con permiso)",
+  "url": "https://steinedererinnerung.net/karte/",
+  "permiso": {
+   "organizacion": "Verein Steine der Erinnerung",
+   "persona": "Daliah Hindler",
+   "contacto": "info@steinedererinnerung.net",
+   "fecha": "2026-12-11",
+   "gmail_id": "1a264ed873c012de",
+   "texto": "Sie können gerne unsere Daten aufnehmen. Offiziell sind wir jedoch nicht Teil der Stolpersteine, sondern ein eigenes Projekt."
+  },
+  "nota": "Steine der Erinnerung (Wien), proyecto independiente, con su permiso escrito. No son «Stolpersteine».",
+  "cableada": true,
+  "refrescar": [
+   "raw/wi-1.geojson"
+  ]
+ },
+ {
+  "key": "leipzig_ab",
+  "city": "Leipzig",
+  "cc": "DE",
+  "prefijo": "abl-",
+  "candidatos": "leipzig_ab-candidatos.json",
+  "lector": "python3 _v48/socios/fuente_leipzig_ab.py --fetch",
+  "archivo": "data/leipzigab-added-20261213.json",
+  "estado_ok": null,
+  "caja": [
+   51.23,
+   12.23,
+   51.45,
+   12.55
+  ],
+  "lic": "permiso-escrito",
+  "licencia": "Permiso escrito del titular (no es una licencia abierta; uso solo en este mapa)",
+  "licencia_url": null,
+  "atribucion": "Archiv Bürgerbewegung Leipzig e.V., AG Stolpersteine Leipzig (stolpersteine-leipzig.de), mit Erlaubnis / con permiso",
+  "etiqueta_mapa": "AG Stolpersteine Leipzig, Archiv Bürgerbewegung Leipzig e.V. (con permiso)",
+  "url": "https://www.stolpersteine-leipzig.de/",
+  "permiso": {
+   "organizacion": "Archiv Bürgerbewegung Leipzig e.V.",
+   "persona": "Achim Beier",
+   "contacto": "stolpersteine@archiv-buergerbewegung.de",
+   "fecha": "2026-12-11",
+   "gmail_id": "1a26597230b7ce1f",
+   "texto": "Sie können auch unsere Daten verwenden."
+  },
+  "nota": "AG Stolpersteine Leipzig (Archiv Bürgerbewegung Leipzig e.V.), con su permiso escrito.",
+  "cableada": true,
+  "refrescar": [
+   "raw/le-stones-*.json"
+  ]
+ }
+]

@@ -1,0 +1,16 @@
+{
+ "sin_resultado": 2009,
+ "no_es_casa": 2041,
+ "region_sin_localidad": 37,
+ "sin_direccion": 1446,
+ "direccion_historica": 12,
+ "otra_localidad_nominatim": 263,
+ "otra_calle_nominatim": 22,
+ "otro_pais": 1,
+ "otro_numero": 556,
+ "otra_calle": 197,
+ "otra_localidad": 137,
+ "ACEPTADA_nominatim-address": 1381,
+ "atipico_vs_articulo": 17,
+ "ACEPTADA_pdok-bag": 355
+}

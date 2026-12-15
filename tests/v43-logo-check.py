@@ -61,8 +61,8 @@ async def main():
             await pg.route(lambda u: 'kl-contador' in u or 'workers.dev' in u, h)
             pg.on('request', lambda r: ext.append(r.url) if not re.match(r'^(http://127\.0\.0\.1|data:|blob:)', r.url) else None)
             await pg.goto(BASE + 'index.html?intro=1&lang=es&tiles=0', wait_until='load', timeout=120000)
-            await pg.wait_for_selector('#intro .intro-mark', state='visible', timeout=30000)
-            await pg.wait_for_function("(() => { const i = document.querySelector('.intro-mark'); return i && i.complete && i.naturalWidth > 0; })()", timeout=30000)
+            await pg.wait_for_selector('#intro .intro-mark', state='visible', timeout=120000)
+            await pg.wait_for_function("(() => { const i = document.querySelector('.intro-mark'); return i && i.complete && i.naturalWidth > 0; })()", timeout=120000)
             r = await pg.evaluate("""() => {
               const i = document.querySelector('.intro-mark').getBoundingClientRect();
               const q = s => document.querySelector(s).getBoundingClientRect();

@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":258,
+"count":257,
 "country":"DE",
 "label":"Regensburg",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -108,7 +108,6 @@
 ["st-n12097580587","Heinrich Lutterbach",1909,"memorial","Georgenplatz 2, Regensburg",49.02037,12.10216],
 ["st-Q134931553","Heinrich Weiherer",1913,"memorial","Weitoldstraße 3, Regensburg",49.02117,12.08523],
 ["wd-Q104248578","Henriette Benario",1874,"memorial","Von-der-Tann-Straße 29, Regensburg",49.01664,12.10655],
-["st-Q140772882","Henriette Uhlfelder",1877,"memorial","Von-der-Tann-Straße 6, 93047 Regensburg",49.01602,12.10265],
 ["st-n6513672409","Henriette Uhlfelder",1877,"memorial","Von-der-Tann Straße 6, Regensburg",49.01608,12.10265],
 ["st-n1944541589","Hermann Frank",1922,"memorial","Obere Bachgasse 18, Regensburg",49.01693,12.09455],
 ["st-n7021849442","Hermann Rehbach",1872,"memorial","Margaretenstraße 7, 93047 Regensburg",49.01336,12.09085],

@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":39,
+"count":38,
 "country":"DE",
 "label":"Waldshut-Tiengen",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -16,7 +16,6 @@
 ["st-Q138024221","Erny Abraham",1898,"memorial","Glockenbergstraße 10, 79761 Waldshut-Tiengen",47.63717,8.27201],
 ["st-Q138024235","Fanny Guggenheim",1889,"memorial","Hauptstraße 61, 79761 Waldshut-Tiengen",47.63426,8.27419],
 ["st-n11774292025","Fanny Guggenheim",1881,"memorial",null,47.63516,8.27635],
-["st-Q138024233","Fanny Guggenheim-Hauser",1881,"memorial","Hauptstraße 41, 79761 Waldshut-Tiengen",47.63516,8.27635],
 ["st-Q138024229","Ferdinand Schlesinger",1875,"memorial","Zubergasse 2, 79761 Waldshut-Tiengen",47.63534,8.27711],
 ["st-Q138024236","Fritz Birk",1894,"memorial","Priestergasse 21, 79761 Waldshut-Tiengen",47.63579,8.27736],
 ["st-Q138028815","Gottlieb Reinhardt",1920,"memorial","Am Liederbach 2–8, 79761 Waldshut-Tiengen",47.61785,8.18611],

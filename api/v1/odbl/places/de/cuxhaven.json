@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":27,
+"count":26,
 "country":"DE",
 "label":"Cuxhaven",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -26,7 +26,6 @@
 ["st-n2099131403","Leo Ehrlich",1886,"memorial","Poststraße 11, Cuxhaven",53.86363,8.6969],
 ["st-n13291231458","Lieschen Ehrlich",1888,"memorial","Poststraße 11, Cuxhaven",53.86363,8.6969],
 ["st-n13275308194","Marianne Janecke",1934,"memorial","Beethovenallee 7",53.86535,8.69099],
-["wd-Q104421354","Max Cahn",1865,"memorial","Strichweg 29, 27472 Cuxhaven",53.87447,8.69228],
 ["st-n13275308198","Max Moritz Cahn",1865,"memorial","Strichweg 29, Cuxhaven",53.87441,8.69236],
 ["st-n13291303450","Minna Rosenthal",1895,"memorial","Große Hardewiek 1, Cuxhaven",53.85838,8.70062],
 ["st-n2521595506","Oskar Dankner",1890,"memorial","Deichstraße 20, Cuxhaven",53.86672,8.70264],

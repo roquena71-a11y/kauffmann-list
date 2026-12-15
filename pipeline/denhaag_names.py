@@ -41,7 +41,7 @@ def _extract_born_date(s: str) -> tuple[str | None, str]:
     m2 = re.search(r"\(\s*born\s+(1[89]\d{2}|20\d{2})\s*\)", s, re.I)
     if m2:
         b = m2.group(1)
-        s2 = (s[:m2.start()] + " " + s2_end(s, m2)).strip() if False else (s[:m2.start()] + " " + s[m2.end():]).strip()
+        s2 = (s[:m2.start()] + " " + s[m2.end():]).strip()
         return b, s2
     return None, s
 

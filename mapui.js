@@ -41,7 +41,6 @@
   const isLand = () => mq.matches && lq.matches;   // en horizontal la lista va a la izquierda, a toda altura
   const side = $('#side'), handle = $('#sheetHandle'), top = $('.top'), foot = $('.foot'), menuBtn = $('#menuBtn'),
         menu = $('#topMenu'), layersBtn = $('#layersBtn'), layers = $('#basemapsPanel'), root = document.documentElement;
-  const DEFAULT_BOUNDS = [[-6.4, 47.2], [15.1, 55.1]];   // Alemania + Irlanda (antes de cargar los datos)
 
   /* ---------- medidas de la pantalla del teléfono ---------- */
   const COLLAPSED_H = 46;
@@ -354,12 +353,7 @@
     if (isMobile()) return {top: topH() + 16, bottom: Math.max(Math.round(heightFor('peek')) + 104, rotClear()), left: 72, right: 84};   // v20: left 72 (la caja de 32 px de una placa en el borde izquierdo no toca el botón de capas, que llega a x=54, y=108)   // v19 ronda 4: left 40 (a 320 px el recuadro de Hyam Goldman tocaba el botón de capas, que llega a x=54). v19 ronda 3: encima de la hoja van los botones ⟲ N ⟳ (a 46 px de la hoja, 40 px de alto): el país no debe quedar detrás
     return {top: 20, bottom: 100, left: 20, right: 60};   // escritorio: la barra de capas (Noche · Día · Hoy…) ocupa ~70 px abajo; v18: Malmö quedaba tapada
   }
-  function dataBounds(){
-    if (!COUNTRIES.length) return DEFAULT_BOUNDS;
-    let w = 180, s = 90, e = -180, n = -90;
-    for (const c of COUNTRIES){ w = Math.min(w, c.w); s = Math.min(s, c.s); e = Math.max(e, c.e); n = Math.max(n, c.nn); }
-    return [[w - 0.2, s - 0.2], [e + 0.2, n + 0.2]];
-  }
+
   // Cámara en Mercator (cameraForBounds de MapLibre aleja de más con el mapa inclinado).
   function fitCamera(bounds, pad){
     const el = map.getContainer(), p = pad || padding();

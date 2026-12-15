@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":185,
+"count":184,
 "country":"DE",
 "label":"Dortmund",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -89,7 +89,6 @@
 ["st-n2523730631","Herbert Gollubier",1905,"memorial","Schüruferstraße 221, 44269 Dortmund",51.4923,7.54296],
 ["st-n2531989729","Hermann Cappell",1923,"memorial","Haydnstraße 37, 44145 Dortmund",51.52625,7.46062],
 ["st-n2527982192","Hermann Kleeblatt",1874,"memorial","Lindenhorster Straße 237, 44339 Dortmund",51.55204,7.44711],
-["st-n2535681117","Hermann Wollf",1888,"memorial","Münsterstraße 40, 44145 Dortmund",51.52165,7.4646],
 ["st-n1888130370","Herta Katzenstein",1899,"memorial","Köln-Berliner Straße 13, 44287 Dortmund",51.49282,7.55606],
 ["st-n1888130357","Hildegard Wollstein",1901,"memorial","Köln-Berliner Straße 13, 44287 Dortmund",51.49282,7.55606],
 ["st-n2531826562","Hulda Jenny Hayum",1899,"memorial","Heckelbeckstraße 1, 44379 Dortmund",51.52617,7.36438],

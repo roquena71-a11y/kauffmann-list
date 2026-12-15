@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":26,
+"count":25,
 "country":"DE",
 "label":"Borken",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -28,7 +28,6 @@
 ["st-Q133190660","Paula Kaufmann",1893,"memorial","Pferdetränke 2, 34582 Borken",51.0462,9.28244],
 ["wd-Q105355534","Regina Klaber",1871,"memorial","Ahauser Straße 21",51.85246,6.86432],
 ["st-n12084069926","Rosa Buxbaum",1877,"memorial",null,51.06546,9.21639],
-["wd-Q104421265","Rosa Buxbaum",1877,"memorial","Stiegelbachstraße 9, 34582 Borken",51.0662,9.21707],
 ["st-Q133189109","Sally Stern",1891,"memorial","Bahnhofstraße 106, 34582 Borken",51.04587,9.28499],
 ["st-Q133190667","Siegfried Kaufmann",1882,"memorial","Pferdetränke 2, 34582 Borken",51.0462,9.28244],
 ["st-Q133189131","Ursula Speier",1925,"memorial","Bahnhofstraße 110, 34582 Borken",51.04558,9.2849]

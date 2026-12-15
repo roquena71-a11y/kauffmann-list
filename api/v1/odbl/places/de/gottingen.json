@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":92,
+"count":91,
 "country":"DE",
 "label":"Göttingen",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -34,7 +34,6 @@
 ["st-n5403946534","Gerda Silbergleit",1881,"memorial","Groner Straße 52, 37073 Göttingen",51.53216,9.93231],
 ["st-n5403946529","Gertrud Tana Hahn",1893,"memorial","Weender Straße 70, 37073 Göttingen",51.53566,9.93497],
 ["st-n7044261481","Gustav Eisenstein",1871,"memorial","Bühlstraße 28, 37073 Göttingen",51.53778,9.94254],
-["st-Q130564405","Hans Hermann Fränkel",1916,"memorial","Münchhausenstraße 27, Göttingen",51.52904,9.94817],
 ["wd-Q70478","Hans Hermann Frankel",1888,"memorial","Münchhausenstraße 27, 37085 Göttingen",51.52904,9.94816],
 ["wd-Q105458387","Hedwig Steinberg",1867,"memorial","Bühlstraße 4, 37073 Göttingen",51.53527,9.94212],
 ["st-n7044300790","Helene Gräfenberg",1889,"memorial","Weender Straße 19, 37073 Göttingen",51.53378,9.93522],

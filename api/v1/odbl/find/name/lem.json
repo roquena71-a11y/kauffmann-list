@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"lem",
 "rows":[
 ["leman","st-n14318433660","Betje Keizer-Leman",1864,1943,"Zwolle","ke"],
@@ -39,8 +39,6 @@
 ["lemo","st-n3947825438","Lazar Lemo",null,null,"Sassnitz","lem"],
 ["lemoine","st-n13515858683","Yvonne Lucienne Lemoine",1895,1944,"Paris","lem"],
 ["lemos","st-Q107558715","Amalie de Lemos",1861,null,"Hamburg","lem"],
-["lemos","st-Q99557194","Amalie de Lemos",1861,null,"Hamburg","lem"],
 ["lemos","st-Q107558725","Franziska de Lemos",1894,null,"Hamburg","lem"],
-["lemos","st-Q99703652","Franziska de Lemos",1894,null,"Hamburg","lem"],
 ["lempert","st-n7295275263","Ovchie Lempert",1908,null,"Gent","lem"]
 ]}

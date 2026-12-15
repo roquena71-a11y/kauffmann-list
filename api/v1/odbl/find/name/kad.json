@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"kad",
 "rows":[
 ["kadden","st-Q100987984","Berta Blanka Kadden",1866,null,"Rathenow","kad"],
@@ -10,7 +10,6 @@
 ["kadeerewa","st-n10759958035","Michel Kadeerewa",1944,1944,"Bad Gandersheim","kad"],
 ["kader","st-n3878309739","Isser Kader",1895,1942,"Rendsburg","kad"],
 ["kader","st-n3878309738","Regina Kader",1906,1942,"Rendsburg","kad"],
-["kadisch","wd-Q132137470","Adolf Abraham Kadisch",1878,1942,"Berlin","kad"],
 ["kadisch","st-n8274277128","Adolf Kadisch",1878,1942,"Berlin","kad"],
 ["kadisch","wd-Q132138571","Auguste Kadisch",1892,1943,"Berlin","kad"],
 ["kadisch","wd-Q132138572","Berthold Kadisch",1878,1939,"Berlin","kad"],

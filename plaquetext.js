@@ -246,12 +246,12 @@
       gl.bindBuffer(gl.ARRAY_BUFFER, this.buf);
       gl.enableVertexAttribArray(this.aPos); gl.enableVertexAttribArray(this.aUv);
       gl.vertexAttribPointer(this.aPos, 3, gl.FLOAT, false, 20, 0); gl.vertexAttribPointer(this.aUv, 2, gl.FLOAT, false, 20, 12);
-      const drawn = [], quads = [], sel = typeof selected !== 'undefined' ? selected : null;
+      const drawn = [], quads = [];
       for (const s of inView){
         // v35 C1: también se escribe la placa seleccionada (antes se saltaba y solo quedaba el fuste pálido)
         const top = K.topOf(s.id); if (!top) continue;
         const e = texFor(gl, s, mode); if (!e.tex) continue;
-        const A = s._ang || 0, ca = Math.cos(A), sa = Math.sin(A);
+        const A = s._ang || 0;
         // de los 4 giros de 90° de la placa, el que deja el texto más derecho en pantalla
         let best = 0, bd = -2;
         for (let q = 0; q < 4; q++){ const a = A + q * Math.PI / 2, ue = -Math.sin(a), un = Math.cos(a), d = ue * upE + un * upN; if (d > bd){ bd = d; best = q; } }
@@ -323,13 +323,17 @@
     if (!st._fbOn){ st._fbOn = true; map.on('move', paintHtml); map.on('moveend', () => { refresh(); paintHtml(); }); document.addEventListener('kl:align', paintHtml); }
     paintHtml();
   }
+  // v48 (auditoría): antes se esperaba a map.isStyleLoaded(), que en MapLibre es falso mientras CUALQUIER tesela se está cargando:
+  // en la calle (teselas llegando sin parar, red lenta) la capa de nombres tardaba en montarse y, justo al quedar el mapa quieto,
+  // aún faltaban hasta 300 ms (fallo intermitente de v26-nombres C2). Ahora se monta en cuanto el ESTILO está listo.
   function install(){
-    if (!window.map || !map.getStyle || !map.isStyleLoaded()) return setTimeout(install, 300);
+    if (!window.map || !map.getStyle) return setTimeout(install, 300);
     if (st.backend === 'html'){ paintHtml(); return; }
     if (map.getLayer('plaque-text')) return;
     try {
       const before = map.getLayer('sel-glow') ? 'sel-glow' : undefined;
-      map.addLayer(layer, before);
+      try { map.addLayer(layer, before); }
+      catch (e) { if (/not done loading/i.test(String(e && e.message))) { setTimeout(install, 100); return; } throw e; }
       refresh();
       map.on('moveend', () => { refresh(); map.triggerRepaint(); });
       document.addEventListener('kl:align', () => { refresh(); map.triggerRepaint(); });

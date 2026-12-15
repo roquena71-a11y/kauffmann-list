@@ -1,0 +1,56 @@
+{
+  "id": "essen_opendata",
+  "name": "Stolpersteine Essen (Stadt Essen, Open Data)",
+  "description": "Stolpersteine.geojson de la Stadt Essen (dl-de/by-2-0); una persona por entidad con coordenadas propias.",
+  "phase": 1,
+  "enabled": true,
+  "publish_allowed": true,
+  "adapter": "generic_tabular",
+  "license": "dl-de/by-2-0",
+  "license_url": "https://www.govdata.de/dl-de/by-2-0",
+  "attribution": "Datenquelle: Stadt Essen, Stolpersteine, dl-de/by-2-0, opendata.essen.de (Daten verändert)",
+  "homepage": "https://opendata.essen.de/dataset/stolpersteine",
+  "license_family": "dl-de-by",
+  "id_prefix": "es",
+  "priority": 20,
+  "input": {
+    "path": "data/essen-added-20261210.json",
+    "format": "json",
+    "records_path": "stones",
+    "retrieved": "2026-12-10"
+  },
+  "mapping": {
+    "name": "n",
+    "places": [
+      {
+        "role": "memorial",
+        "label": "a",
+        "locality": "c",
+        "lat": "la",
+        "lon": "lo",
+        "country": "cc"
+      }
+    ],
+    "record_id": {
+      "column": "id",
+      "strip_prefix": "es-"
+    },
+    "memorials": [
+      {
+        "type": "stolperstein",
+        "memorial_id": "id",
+        "address": "a",
+        "locality": "c",
+        "country": "cc",
+        "lat": "la",
+        "lon": "lo"
+      }
+    ],
+    "links": [
+      {
+        "type": "local_biography",
+        "url": "lb"
+      }
+    ]
+  }
+}

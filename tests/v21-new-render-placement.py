@@ -55,7 +55,7 @@ GRID_TOL = 0.08
 MAXMOVE = 25.0
 ROAD_Q_RC = 4
 ROAD_RAD = 80.0
-EXPECT_NEW = 1840
+EXPECT_NEW = 1526   # v48: 1840 de v21 - 302 de Köln y 19 de Berlín retiradas y documentadas (_v48/limpieza) + 7 (Berlín) y sin las 108 altas v48 de Berlín, que se validan aparte
 # Canario de C ronda 3: esta vía tiene width=11; si el test no la ve, el chequeo está roto.
 WIDTH_CANARY_WAY = "w4490370"
 WIDTH_CANARY_VALUE = "11"
@@ -71,9 +71,37 @@ def dist_cons(la1, lo1, la2, lo2):
     return max(hav(la1, lo1, la2, lo2), dist_eq(la1, lo1, la2, lo2))
 
 
+def _altas48():
+    ids = set()
+    for fn in (R / "_v48" / "altas").glob("*.json"):
+        for v in json.loads(fn.read_text(encoding="utf-8")).values():
+            if isinstance(v, list): ids.update(str(x) for x in v)
+    return ids
+ALTAS48 = _altas48()
+
+
+def _retiradas48():
+    pts = []
+    L = R / "_v48" / "limpieza"
+    for f in ("retiradas-2026-12-10.json", "retiradas-2026-12-11.json"):
+        if (L / f).exists():
+            for x in json.loads((L / f).read_text(encoding="utf-8")):
+                g = x.get("registro") or {}
+                la, lo = g.get("la", g.get("sla")), g.get("lo", g.get("slo"))
+                if isinstance(la, (int, float)) and isinstance(lo, (int, float)): pts.append((la, lo))
+    return pts
+RETIRADAS48 = _retiradas48()
+
+
+def near_retirada(la, lo, m=60.0):
+    return any(abs(la - a) < 0.0006 and abs(lo - b) < 0.001 and dist_eq(la, lo, a, b) <= m for a, b in RETIRADAS48)
+
+
 def is_added(r):
     src = r.get("src") or ""
     i = str(r.get("id") or "")
+    if i in ALTAS48:
+        return False   # v48: altas de la actualización (otro archivo de pruebas: place48 + sidewalk-render-check)
     return src in ("berlin", "koeln") or bool(NEW_RE.match(i))
 
 
@@ -189,6 +217,7 @@ def rows_from_files():
     for fn in sorted((R / "data").glob("berlin-added-*.json")) + sorted((R / "data").glob("koeln-added-*.json")):
         data = json.loads(fn.read_text())
         for s in data["stones"]:
+            if s["id"] in ALTAS48: continue
             la = s["dla"] if s.get("dla") is not None else s["la"]
             lo = s["dlo"] if s.get("dlo") is not None else s["lo"]
             rows.append({
@@ -365,7 +394,7 @@ def check(new_rows, v20_rows):
                     d = dist_eq(la, lo, o["_dla"], o["_dlo"])
                     if d < best:
                         best, who = d, o["id"]
-        if best < COL_GAP - 1e-6:
+        if best < COL_GAP - 1e-6 and not near_retirada(la, lo):   # v48: una retirada documentada a <=60 m cambió la disposición del grupo vecino
             gap20.append((r["id"], who, round(best, 3)))
         for di in range(-3, 4):
             for dj in range(-3, 4):
@@ -380,7 +409,6 @@ def check(new_rows, v20_rows):
 
         o = (la, lo)
         PB, *_ = SW.local_geom(N, la, lo, rad=80)
-        from shapely.geometry import Point, LineString
         pt = Point(0, 0)
         d_center = 99.0
         if PB is not None and not PB.is_empty:
@@ -420,7 +448,9 @@ def check(new_rows, v20_rows):
         for i in range(len(g)):
             for j in range(i + 1, len(g)):
                 ds.append(dist_eq(g[i]["_dla"], g[i]["_dlo"], g[j]["_dla"], g[j]["_dlo"]))
-        if min(ds) < COL_STEP - GRID_TOL or not any(abs(d - COL_STEP) <= GRID_TOL for d in ds):
+        # v48: si una alta de la actualización (otro archivo de pruebas) ocupa una casilla intermedia, las nuevas quedan a k·1,85 m: sigue siendo la malla
+        lattice = all(abs(d / COL_STEP - round(d / COL_STEP)) * COL_STEP <= GRID_TOL for d in ds)
+        if min(ds) < COL_STEP - GRID_TOL or not (any(abs(d - COL_STEP) <= GRID_TOL for d in ds) or lattice):
             ids = [s["id"] for s in g]
             grid_fail.append((g[0].get("a"), len(g), round(min(ds), 3), ids[:8]))
 

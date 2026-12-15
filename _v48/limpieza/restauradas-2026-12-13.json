@@ -1,0 +1,122 @@
+[
+{
+"motivo": "duplicado de Q101070070",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q111685633",
+"la": 53.566223,
+"lo": 9.978559,
+"src": "wd",
+"wd": "Q111685633",
+"i": "Hier wohnte Sara Delmonte geb. Delmonte Jg. 1860 deportiert 1942 Theresienstadt ermordet in Treblinka",
+"a": "Bundesstraße 35, 20146 Hamburg",
+"c": "Hamburg",
+"img": "Sara Delmonte - Bundesstraße 35 (Hamburg-Rotherbaum).Stolperstein.nnw.jpg",
+"p": "Q104424730",
+"b": "1868-09-16",
+"d": "1940",
+"us": [
+"9233770"
+],
+"n": "Moses Delmonte"
+},
+"restaurada": "2026-12-13",
+"motivo_restauracion": "la inscripción es de Sara Delmonte geb. Delmonte, no de Moses Delmonte"
+},
+{
+"motivo": "duplicado de Q131287941",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q131287946",
+"la": 52.10405,
+"lo": 9.36903,
+"src": "wd",
+"wd": "Q131287946",
+"i": "Hier wohnte Alfred Birnbaum Jg. 1924 Kindertransport 1939 England",
+"a": "Deisterstraße 45, Hameln",
+"c": "Hameln",
+"img": "Stolperstein in Hameln für Alfred Birnbaum.jpg",
+"n": "Alfred Birnbaum"
+},
+"restaurada": "2026-12-13",
+"motivo_restauracion": "Alfred Birnbaum (1924), no Grete Birnbaum (1922)"
+},
+{
+"motivo": "duplicado de n3310495439",
+"archivo": "data/stones.json",
+"registro": {
+"id": "n3310495440",
+"la": 51.254208,
+"lo": 6.9712191,
+"src": "osm",
+"n": "Auguste Simson",
+"i": "Hier wohnte Wilhelm Simson",
+"a": "Goethestraße ehemals Pfingstgarten 288",
+"laid": "2007-10-30"
+},
+"restaurada": "2026-12-13",
+"motivo_restauracion": "la inscripción es de Wilhelm Simson, no de Auguste Simson"
+},
+{
+"motivo": "duplicado de n4870354521",
+"archivo": "data/stones.json",
+"registro": {
+"id": "n4870354522",
+"la": 52.2754688,
+"lo": 9.1345791,
+"src": "osm+wd",
+"n": "Frieda Schönfeld geb. Herzberg",
+"i": "Hier wohnte Frieda Schönfeld geb. Herzberg Jg. 1892 deportiert 1941 Riga 1944 Stutthof ermordet",
+"a": "Sülbecker Weg 19, Obernkirchen",
+"c": "Obernkirchen",
+"b": "1892-05-18",
+"img": "Stolperstein Obernkirchen Sülbecker Weg 19 Frieda Schönfeld geb. Herzberg.jpg",
+"w": [
+"https://www.stolpersteine.eu/"
+],
+"laid": "2015-07-01",
+"ref": "A3",
+"wd": "Q131356479",
+"dla": 52.2754602,
+"dlo": 9.1345405
+},
+"restaurada": "2026-12-13",
+"motivo_restauracion": "apellido de soltera distinto (geb. Herzberg / geb. Hammerschlag): dos mujeres"
+},
+{
+"motivo": "duplicado de n830095194",
+"archivo": "data/stones.json",
+"registro": {
+"id": "n830095182",
+"la": 50.0755345,
+"lo": 8.2314546,
+"src": "osm",
+"n": "Sophie Morgenthau geb. Bender",
+"i": "Hier wohnte Sophie Morgenthau geb. Bender Jg. 1864 deportiert 1942 Theresienstadt tot 2.12.1942",
+"a": "Adelheidstraße 94, Wiesbaden",
+"c": "Wiesbaden",
+"dla": 50.0757059,
+"dlo": 8.2314312
+},
+"restaurada": "2026-12-13",
+"motivo_restauracion": "Sophie Morgenthau geb. Bender (1864), no Simon Morgenthau (1850)"
+},
+{
+"motivo": "duplicado de Q139006758",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q139006760",
+"la": 52.01999,
+"lo": 11.72988,
+"src": "wd",
+"wd": "Q139006760",
+"i": "Hier wohnte Hilde Lewin Jg.1920 Flucht 1937 USA",
+"a": "Bahnhofstraße 24, 39218 Schönebeck (Elbe)",
+"c": "Schönebeck (Elbe)",
+"img": "Schönebeck (Elbe) Bahnhofstraße 24 Hilde Lewin.jpg",
+"n": "Hilde Lewin, geb.1920"
+},
+"restaurada": "2026-12-13",
+"motivo_restauracion": "v12: dos ítems de Wikidata con su propia placa (Hilde Lewin)"
+}
+]

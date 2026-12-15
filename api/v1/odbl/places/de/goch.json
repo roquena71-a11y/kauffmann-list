@@ -2,7 +2,7 @@
 "count":93,
 "country":"DE",
 "label":"Goch",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -19,7 +19,7 @@
 ["st-n3915245796","Clara Koppel",1861,"memorial","Mühlenstraße 27, 47574 Goch",51.67692,6.15393],
 ["st-n3915245797","Edith Meyer",1937,"memorial","Mühlenstraße 5, 47574 Goch",51.67619,6.15489],
 ["st-n3915804862","Elise Cohen",1904,"memorial","Herzogenstraße 8, 47574 Goch",51.67543,6.1588],
-["wd-Q105361389","Ellen Leeuwen",1919,"memorial","Leeger-Weezer-Weg",51.67172,6.15739],
+["wd-Q105361389","Ellen Leeuwen",1919,"memorial","Voßstraße 16",51.67521,6.15667],
 ["st-n3915800992","Ellen van Leeuwen",1919,"memorial","Leeger-Weezer-Weg, 47574 Goch",51.67172,6.15739],
 ["st-n3921536151","Ellen van Leeuwen",1919,"memorial","Voßstraße 16, 47574 Goch",51.67521,6.15667],
 ["st-n5320571217","Elli Frank",1899,"memorial","Wiesenstraße 5, 47574 Goch",51.67801,6.15911],

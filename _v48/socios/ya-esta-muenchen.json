@@ -1,0 +1,3562 @@
+[
+{
+"id": "mu-abraham-adolf-stern",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359882",
+"n": "Abraham Adolf Stern",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/abraham-adolf-stern/",
+"bd": "15.03.1865"
+},
+{
+"id": "mu-abraham-heidecker",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808588",
+"n": "Abraham Heidecker",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/abraham-heidecker/",
+"bd": "18.09.1867"
+},
+{
+"id": "mu-adolf-kaufmann",
+"motivo": "mismo_nombre_300m",
+"existente": "n10717571950",
+"n": "Adolf Kaufmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/adolf-kaufmann/",
+"bd": "25.12.1883"
+},
+{
+"id": "mu-adolf-lehmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808547",
+"n": "Adolf Lehmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/adolf-lehmann/",
+"bd": null
+},
+{
+"id": "mu-albert-aron-rothschild",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808542",
+"n": "Albert Aron Rothschild",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/albert-aron-rothschild/",
+"bd": "07.06.1867"
+},
+{
+"id": "mu-albert-gruenzeug",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342160575",
+"n": "Albert Grünzeug",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/albert-gruenzeug/",
+"bd": "27.04.1904"
+},
+{
+"id": "mu-albert-seligmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12844430852",
+"n": "Albert Seligmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/albert-seligmann/",
+"bd": "13.06.1885"
+},
+{
+"id": "mu-alfred-gaber",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342141412",
+"n": "Alfred Gaber",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/alfred-gaber/",
+"bd": "04.02.1922"
+},
+{
+"id": "mu-alfred-loeffler",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13123270253",
+"n": "Alfred Löffler",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/alfred-loeffler/",
+"bd": "04.03.1882"
+},
+{
+"id": "mu-alfred-weil",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q142178898",
+"n": "Alfred Weil",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/alfred-weil/",
+"bd": "26.01.1898"
+},
+{
+"id": "mu-alice-margarethe-selz-geb-herz",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13140777037",
+"n": "Alice Margarethe Selz",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/alice-margarethe-selz-geb-herz/",
+"bd": "03.05.1896"
+},
+{
+"id": "mu-alice-steudler",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875886204",
+"n": "Alice Steudler, geb. Weinschenk",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/alice-steudler/",
+"bd": "25.05.1903"
+},
+{
+"id": "mu-amalie-malka-rosner-geb-laufer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359870",
+"n": "Amalie Malka Rosner, geb. Laufer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/amalie-malka-rosner-geb-laufer/",
+"bd": "10.10.1877"
+},
+{
+"id": "mu-amalie-schuster-geb-reichenberger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134360134",
+"n": "Amalie Schuster, geb. Reichenberger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/amalie-schuster-geb-reichenberger/",
+"bd": "31.03.1884"
+},
+{
+"id": "mu-annemarie-baldauf",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13123270251",
+"n": "Annemarie Baldauf",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/annemarie-baldauf/",
+"bd": "19.11.1919"
+},
+{
+"id": "mu-antonie-kohn",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915170033",
+"n": "Antonie Kohn",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/antonie-kohn/",
+"bd": "02.08.1889"
+},
+{
+"id": "mu-arnold-feith",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13175385318",
+"n": "Arnold Feith",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/arnold-feith/",
+"bd": "20.02.1874"
+},
+{
+"id": "mu-arnold-mendl",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12871418421",
+"n": "Arnold Mendl",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/arnold-mendl/",
+"bd": "20.03.1897"
+},
+{
+"id": "mu-aron-armin-stern",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359883",
+"n": "Aron Armin Stern",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/aron-armin-stern/",
+"bd": "02.07.1895"
+},
+{
+"id": "mu-arthur-frei",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875938681",
+"n": "Arthur Frei",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/arthur-frei/",
+"bd": "28.05.1886"
+},
+{
+"id": "mu-arthur-mayer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13175430127",
+"n": "Arthur Mayer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/arthur-mayer/",
+"bd": "01.07.1904"
+},
+{
+"id": "mu-babette-adler-geb-fuchs",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13014890257",
+"n": "Babette Adler, geb. Fuchs",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/babette-adler-geb-fuchs/",
+"bd": "08.02.1884"
+},
+{
+"id": "mu-babette-sommer-geb-neumetzger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12376245004",
+"n": "Babette Sommer, geb. Neumetzger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/babette-sommer-geb-neumetzger/",
+"bd": "07.12.1898"
+},
+{
+"id": "mu-beate-rosenfeld",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q140609162",
+"n": "Beate Rosenfeld",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/beate-rosenfeld/",
+"bd": "04.06.1908"
+},
+{
+"id": "mu-beila-grosser-geb-holz",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342092630",
+"n": "Beila Grosser",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/beila-grosser-geb-holz/",
+"bd": "07.09.1885"
+},
+{
+"id": "mu-bella-koerber-geb-gruenzeug",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342160582",
+"n": "Bella Körber, geb. Grünzeug",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/bella-koerber-geb-gruenzeug/",
+"bd": "21.10.1895"
+},
+{
+"id": "mu-bella-zernik-geb-hoexter",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875946890",
+"n": "Bella Zernik, geb. Höxter",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/bella-zernik-geb-hoexter/",
+"bd": "11.03.1890"
+},
+{
+"id": "mu-benjamin-altmann-2",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12871418418",
+"n": "Benjamin Altmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/benjamin-altmann-2/",
+"bd": "31.05.1883"
+},
+{
+"id": "mu-benjamin-breisacher",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875946895",
+"n": "Benjamin Breisacher",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/benjamin-breisacher/",
+"bd": "06.05.1872"
+},
+{
+"id": "mu-benno-ascher",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13123268154",
+"n": "Benno Ascher",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/benno-ascher/",
+"bd": "28.06.1899"
+},
+{
+"id": "mu-benno-bing",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875371624",
+"n": "Benno Bing",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/benno-bing/",
+"bd": "22.12.1874"
+},
+{
+"id": "mu-bernhard-leimberg",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342141407",
+"n": "Bernhard Leimberg",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/bernhard-leimberg/",
+"bd": "19.08.1906"
+},
+{
+"id": "mu-berta-blueth-geb-sauer",
+"motivo": "mismo_nombre_300m",
+"existente": "n13175430123",
+"n": "Berta Blüth, geb. Sauer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/berta-blueth-geb-sauer/",
+"bd": "03.09.1880"
+},
+{
+"id": "mu-berta-charlotte-kaphan-geb-aronade",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011645915",
+"n": "Berta Charlotte Kaphan, geb. Aronade",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/berta-charlotte-kaphan-geb-aronade/",
+"bd": "23.05.1900"
+},
+{
+"id": "mu-berta-koppmair-geb-bauer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342141401",
+"n": "Berta Koppmair, geb. Bauer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/berta-koppmair-geb-bauer/",
+"bd": "18.11.1865"
+},
+{
+"id": "mu-berta-proelsdorfer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915174680",
+"n": "Berta Prölsdorfer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/berta-proelsdorfer/",
+"bd": "03.02.1890"
+},
+{
+"id": "mu-bertha-benjamin",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q136812799",
+"n": "Bertha Benjamin",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/bertha-benjamin/",
+"bd": "20.05.1865"
+},
+{
+"id": "mu-bertha-wolf-geb-ullmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915174679",
+"n": "Bertha Wolf, geb. Ullmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/bertha-wolf-geb-ullmann/",
+"bd": "09.02.1872"
+},
+{
+"id": "mu-berthold-triest",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011645910",
+"n": "Berthold Triest",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/berthold-triest/",
+"bd": "08.01.1886"
+},
+{
+"id": "mu-betty-berger-geb-sufryn",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n1690786630",
+"n": "Betty Berger, geb. Sufryn",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/betty-berger-geb-sufryn/",
+"bd": "04.12.1893"
+},
+{
+"id": "mu-blanka-weinstock",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808572",
+"n": "Blanka Weinstock",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/blanka-weinstock/",
+"bd": "21.07.1922"
+},
+{
+"id": "mu-caecilie-kuh-geb-goldscheider",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q140659324",
+"n": "Cäcilie Kuh, geb. Goldscheider",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/caecilie-kuh-geb-goldscheider/",
+"bd": "29.04.1866"
+},
+{
+"id": "mu-caecilie-veit-geb-zinn",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875870100",
+"n": "Cäcilie Veit, geb. Zinn",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/caecilie-veit-geb-zinn/",
+"bd": "24.04.1893"
+},
+{
+"id": "mu-carola-steiner-geb-landauer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12376245002",
+"n": "Carola Steiner, geb. Landauer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/carola-steiner-geb-landauer/",
+"bd": "20.02.1892"
+},
+{
+"id": "mu-clara-hermine-moritz-geb-mayer",
+"motivo": "nombre_30m",
+"existente": "n12376247965",
+"n": "Clara Hermine Moritz, geb. Mayer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/clara-hermine-moritz-geb-mayer/",
+"bd": "20.11.1891"
+},
+{
+"id": "mu-clothilde-katz",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875946899",
+"n": "Clothilde Katz",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/clothilde-katz/",
+"bd": "19.08.1881"
+},
+{
+"id": "mu-daniel-schlesinger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13140777040",
+"n": "Daniel Schlesinger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/daniel-schlesinger/",
+"bd": "25.06.1868"
+},
+{
+"id": "mu-david-goldenblatt",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011632857",
+"n": "David Goldenblatt",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/david-goldenblatt/",
+"bd": "06.11.1895"
+},
+{
+"id": "mu-david-mayer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n1690786640",
+"n": "David Mayer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/david-mayer/",
+"bd": "15.05.1873"
+},
+{
+"id": "mu-david-mayer-2",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12376245007",
+"n": "David Mayer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/david-mayer-2/",
+"bd": "17.02.1871"
+},
+{
+"id": "mu-dora-helbing-geb-goldstein",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915174994",
+"n": "Dora Helbing, geb. Goldstein",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/dora-helbing-geb-goldstein/",
+"bd": "02.03.1895"
+},
+{
+"id": "mu-dora-hellmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808594",
+"n": "Dora Hellman",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/dora-hellmann/",
+"bd": "20.08.1898"
+},
+{
+"id": "mu-dora-wainschel-geb-landau",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12871731600",
+"n": "Dora Wainschel",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/dora-wainschel-geb-landau/",
+"bd": "13.06.1864"
+},
+{
+"id": "mu-doris-flaschner-geb-treumann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808580",
+"n": "Doris Flaschner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/doris-flaschner-geb-treumann/",
+"bd": "31.10.1895"
+},
+{
+"id": "mu-dorothea-abeles-geb-aschenbrenner",
+"motivo": "nombre_30m",
+"existente": "n12844532246",
+"n": "Dorothea Abeles, geb. Aschenbrenner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/dorothea-abeles-geb-aschenbrenner/",
+"bd": "07.01.1867"
+},
+{
+"id": "mu-dorothea-ambrunn-geb-rosenberger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011686619",
+"n": "Dorothea Ambrunn, geborene Rosenberger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/dorothea-ambrunn-geb-rosenberger/",
+"bd": "16.11.1882"
+},
+{
+"id": "mu-dr-albert-oppenheimer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808589",
+"n": "Dr. jur. Albert Oppenheimer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/dr-albert-oppenheimer/",
+"bd": "17.12.1897"
+},
+{
+"id": "mu-dr-alfred-mai",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875938673",
+"n": "Dr. Ing. Alfred Mai",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/dr-alfred-mai/",
+"bd": "24.04.1881"
+},
+{
+"id": "mu-dr-anton-braun",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12959416600",
+"n": "Dr. Anton Braun",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/dr-anton-braun/",
+"bd": "22.07.1910"
+},
+{
+"id": "mu-dr-arthur-weiss",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134360122",
+"n": "Dr. rer. pol. Arthur Weiss",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/dr-arthur-weiss/",
+"bd": "28.02.1867"
+},
+{
+"id": "mu-dr-jur-artur-gern",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q140660135",
+"n": "Dr. jur. Artur Gern",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/dr-jur-artur-gern/",
+"bd": "27.02.1884"
+},
+{
+"id": "mu-dr-jur-leo-benario",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359841",
+"n": "Dr. jur. Leo Benario",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/dr-jur-leo-benario/",
+"bd": "20.09.1869"
+},
+{
+"id": "mu-dr-max-feuchtwanger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13306430266",
+"n": "Dr. jur. Max Feuchtwanger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/dr-max-feuchtwanger/",
+"bd": "17.12.1873"
+},
+{
+"id": "mu-dr-med-dent-oskar-max-bloch",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12844412699",
+"n": "Dr. med. dent. Oskar Max Bloch",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/dr-med-dent-oskar-max-bloch/",
+"bd": "29.02.1876"
+},
+{
+"id": "mu-dr-oskar-groebel",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915130797",
+"n": "Dr. dent. Oskar Gröbel",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/dr-oskar-groebel/",
+"bd": "18.04.1909"
+},
+{
+"id": "mu-dr-phil-dr-med-leopold-flatow",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875938680",
+"n": "Dr. phil. Dr. med. Leopold Flatow",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/dr-phil-dr-med-leopold-flatow/",
+"bd": "03.12.1877"
+},
+{
+"id": "mu-dr-phil-elisabeth-kohn",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875919875",
+"n": "Dr. phil. Elisabeth Kohn",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/dr-phil-elisabeth-kohn/",
+"bd": "11.02.1902"
+},
+{
+"id": "mu-dr-phil-ernst-darmstaedter",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n10717571953",
+"n": "Dr. Phil. Ernst Darmstaedter",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/dr-phil-ernst-darmstaedter/",
+"bd": "13.01.1877"
+},
+{
+"id": "mu-dr-robert-mand",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875946892",
+"n": "Dr. Ing. Robert Mand",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/dr-robert-mand/",
+"bd": "23.09.1880"
+},
+{
+"id": "mu-dr-robert-richard-cohn",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011645905",
+"n": "Dr. Robert Richard Cohn",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/dr-robert-richard-cohn/",
+"bd": "28.06.1907"
+},
+{
+"id": "mu-dr-siegfried-oppenheimer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808586",
+"n": "Dr. Siegfried Oppenheimer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/dr-siegfried-oppenheimer/",
+"bd": "20.02.1883"
+},
+{
+"id": "mu-edith-langenbach-geb-siedner",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13175430138",
+"n": "Edith Langenbach, geb. Siedner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/edith-langenbach-geb-siedner/",
+"bd": "25.01.1894"
+},
+{
+"id": "mu-elfriede-meerowicz",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12871830504",
+"n": "Elfriede Meerowicz",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/elfriede-meerowicz/",
+"bd": "09.11.1930"
+},
+{
+"id": "mu-elisabeth-gern-geb-ehrlich",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q140660795",
+"n": "Elisabeth Gern, geb. Ehrlich",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/elisabeth-gern-geb-ehrlich/",
+"bd": "29.12.1894"
+},
+{
+"id": "mu-elisabeth-rosa-jochsberger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875938676",
+"n": "Elisabeth Rosa Jochsberger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/elisabeth-rosa-jochsberger/",
+"bd": "14.09.1910"
+},
+{
+"id": "mu-elise-bauer-geb-bleuer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342105298",
+"n": "Elise Bauer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/elise-bauer-geb-bleuer/",
+"bd": "20.04.1879"
+},
+{
+"id": "mu-ella-gruenbaum-geb-stern",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359848",
+"n": "Ella Grünbaum, geb. Stern",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ella-gruenbaum-geb-stern/",
+"bd": "15.08.1900"
+},
+{
+"id": "mu-elsa-cheikowsky",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915152601",
+"n": "Elsa Cheikowsky",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/elsa-cheikowsky/",
+"bd": "28.12.1908"
+},
+{
+"id": "mu-elsa-weiss-geb-wolf",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134360123",
+"n": "Elsa Weiss, geb. Wolf",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/elsa-weiss-geb-wolf/",
+"bd": "12.09.1877"
+},
+{
+"id": "mu-elsa-wolfsheimer-geb-steinmeier",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12373969397",
+"n": "Elsa Wolfsheimer, geb. Steinmeier",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/elsa-wolfsheimer-geb-steinmeier/",
+"bd": "12.02.1897"
+},
+{
+"id": "mu-else-basch-geb-ordenstein",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n2307374028",
+"n": "Else Basch, geb. Ordenstein",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/else-basch-geb-ordenstein/",
+"bd": "04.08.1878"
+},
+{
+"id": "mu-else-brueck-geb-neumeyer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875932480",
+"n": "Else Brück, geboren Neumeyer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/else-brueck-geb-neumeyer/",
+"bd": "05.12.1890"
+},
+{
+"id": "mu-else-levi-geb_joseph",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359859",
+"n": "Else Levi, geb. Joseph",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/else-levi-geb_joseph/",
+"bd": "06.06.1889"
+},
+{
+"id": "mu-else-samson-geb-lauchheimer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13014890259",
+"n": "Else Samson, geb. Lauchheimer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/else-samson-geb-lauchheimer/",
+"bd": "14.11.1887"
+},
+{
+"id": "mu-emanuel-berge",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12914991856",
+"n": "Emanuel Berge",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/emanuel-berge/",
+"bd": "05.12.1879"
+},
+{
+"id": "mu-emanuel-gutmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n2307374039",
+"n": "Emanuel Gutmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/emanuel-gutmann/",
+"bd": "29.12.1873"
+},
+{
+"id": "mu-emil-oestreicher",
+"motivo": "nombre_30m",
+"existente": "n13011632858",
+"n": "Emil Oestreicher",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/emil-oestreicher/",
+"bd": "18.12.1873"
+},
+{
+"id": "mu-emil-steppacher",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808578",
+"n": "Emil Steppacher",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/emil-steppacher/",
+"bd": "28.05.1896"
+},
+{
+"id": "mu-emma-charon-geb-ansbacher",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n11974145136",
+"n": "Emma Charon, geb. Ansbacher",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/emma-charon-geb-ansbacher/",
+"bd": "06.11.1873"
+},
+{
+"id": "mu-emma-lehmann-geb-berg",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808550",
+"n": "Emma Lehmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/emma-lehmann-geb-berg/",
+"bd": "14.10.1883"
+},
+{
+"id": "mu-emma-levinger-geb-nordschild",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13123280913",
+"n": "Emma Levinger, geb. Nordschild",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/emma-levinger-geb-nordschild/",
+"bd": "26.03.1851"
+},
+{
+"id": "mu-emma-rothschild-geb-kraft",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915152718",
+"n": "Emma Rothschild, geb. Kraft",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/emma-rothschild-geb-kraft/",
+"bd": "30.10.1876"
+},
+{
+"id": "mu-emma-sondhelm-geb-kahn",
+"motivo": "nombre_30m",
+"existente": "n13004808593",
+"n": "Emma Sondhelm",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/emma-sondhelm-geb-kahn/",
+"bd": "22.09.1857"
+},
+{
+"id": "mu-emmy-strauss-geb-mosbacher",
+"motivo": "misma_direccion_y_nombre",
+"existente": "wp-0193d6e2ec",
+"n": "Emmy Strauß, geb. Mosbacher",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/emmy-strauss-geb-mosbacher/",
+"bd": "13.04.1899"
+},
+{
+"id": "mu-erika-veit",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13141235157",
+"n": "Erika Veit",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/erika-veit/",
+"bd": "18.03.1911"
+},
+{
+"id": "mu-erna-lehmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13141235168",
+"n": "Erna Lehmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/erna-lehmann/",
+"bd": "15.01.1910"
+},
+{
+"id": "mu-erna-leimberg",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342141409",
+"n": "Erna Leimberg",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/erna-leimberg/",
+"bd": "14.03.1910"
+},
+{
+"id": "mu-erna-rosner",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359871",
+"n": "Erna Rosner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/erna-rosner/",
+"bd": "12.06.1915"
+},
+{
+"id": "mu-erna-simon",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011645906",
+"n": "Erna Simon",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/erna-simon/",
+"bd": "16.02.1882"
+},
+{
+"id": "mu-erna-wilhelmine-mittereder",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134360129",
+"n": "Erna Wilhelmine Mittereder",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/erna-wilhelmine-mittereder/",
+"bd": "20.04.1925"
+},
+{
+"id": "mu-ernestine-fuchs-geb-guggenheim",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875946898",
+"n": "Ernestine Fuchs, geb. Guggenheim",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ernestine-fuchs-geb-guggenheim/",
+"bd": "07.12.1853"
+},
+{
+"id": "mu-ernestine-gruenzeug",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342160577",
+"n": "Ernestine Grünzeug",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ernestine-gruenzeug/",
+"bd": "26.10.1898"
+},
+{
+"id": "mu-ernst-basch",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359933",
+"n": "Ernst Basch",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ernst-basch/",
+"bd": "11.03.1909"
+},
+{
+"id": "mu-ernst-finkel",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q136806731",
+"n": "Ernst Finkel",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ernst-finkel/",
+"bd": "30.10.1911"
+},
+{
+"id": "mu-ernst-gern",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q140661235",
+"n": "Ernst Gern",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ernst-gern/",
+"bd": "06.02.1916"
+},
+{
+"id": "mu-ernst-jochsberger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875371625",
+"n": "Ernst Jochsberger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ernst-jochsberger/",
+"bd": "26.02.1879"
+},
+{
+"id": "mu-ernst-merzbacher",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13141235170",
+"n": "Ernst Merzbacher",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ernst-merzbacher/",
+"bd": "11.02.1871"
+},
+{
+"id": "mu-esther-berger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n1690786670",
+"n": "Esther Berger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/esther-berger/",
+"bd": "11.06.1929"
+},
+{
+"id": "mu-eugen-abeles",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12844532247",
+"n": "Eugen Abeles",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/eugen-abeles/",
+"bd": "02.09.1897"
+},
+{
+"id": "mu-eugen-abeles2",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011645912",
+"n": "Eugen Abeles",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/eugen-abeles2/",
+"bd": "02.09.1897"
+},
+{
+"id": "mu-eugen-brueck",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875932481",
+"n": "Eugen Brück",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/eugen-brueck/",
+"bd": "30.11.1920"
+},
+{
+"id": "mu-eugenie-benario-geb-gutmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n1690786676",
+"n": "Eugenie Benario, geb. Gutmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/eugenie-benario-geb-gutmann/",
+"bd": "06.09.1876"
+},
+{
+"id": "mu-eugenie-isaac-geb-lay",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n1690786689",
+"n": "Eugenie Isaac, geb. Lay",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/eugenie-isaac-geb-lay/",
+"bd": "07.08.1867"
+},
+{
+"id": "mu-eva-emma-rosenberger-geb-heymann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011686617",
+"n": "Eva Emma Rosenberger, geb. Heymann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/eva-emma-rosenberger-geb-heymann/",
+"bd": "22.06.1860"
+},
+{
+"id": "mu-eva-gruenzeug-geb-klein",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342160581",
+"n": "Eva Grünzeug, geb. Klein",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/eva-gruenzeug-geb-klein/",
+"bd": "17.12.1868"
+},
+{
+"id": "mu-fajwel-philipp-altmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359816",
+"n": "Fajwel Philipp Altmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/fajwel-philipp-altmann/",
+"bd": "04.12.1907"
+},
+{
+"id": "mu-fanny-franziska-wertheimer-geb-steppacher",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808566",
+"n": "Fanny (Franziska) Wertheimer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/fanny-franziska-wertheimer-geb-steppacher/",
+"bd": "07.05.1891"
+},
+{
+"id": "mu-fanny-leimberg",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342141408",
+"n": "Fanny Leimberg",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/fanny-leimberg/",
+"bd": "18.09.1903"
+},
+{
+"id": "mu-felix-zernik",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875371626",
+"n": "Felix Erich Zernik",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/felix-zernik/",
+"bd": "01.12.1894"
+},
+{
+"id": "mu-ferdinand-loeb",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q136812610",
+"n": "Ferdinand Löb",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ferdinand-loeb/",
+"bd": "12.11.1912"
+},
+{
+"id": "mu-flora-boehm-geb-fuchs",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13141235166",
+"n": "Flora Böhm, geb. Fuchs",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/flora-boehm-geb-fuchs/",
+"bd": "12.12.1863"
+},
+{
+"id": "mu-franz-kohn",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134360034",
+"n": "Franz Kohn",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/franz-kohn/",
+"bd": "02.11.1895"
+},
+{
+"id": "mu-franziska-bloch-geb-adler",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12844430849",
+"n": "Franziska Bloch, geb. Adler",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/franziska-bloch-geb-adler/",
+"bd": "03.05.1885"
+},
+{
+"id": "mu-franziska-monschein",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13175430137",
+"n": "Franziska Monschein",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/franziska-monschein/",
+"bd": "14.06.1919"
+},
+{
+"id": "mu-franziska-seligmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12844430853",
+"n": "Franzsiska Seligmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/franziska-seligmann/",
+"bd": "15.06.1886"
+},
+{
+"id": "mu-frieda-ambrunn-geb-frei",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875938678",
+"n": "Frieda Ambrunn, geb. Frei",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/frieda-ambrunn-geb-frei/",
+"bd": "16.11.1882"
+},
+{
+"id": "mu-frieda-groeger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808557",
+"n": "Frieda Gröger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/frieda-groeger/",
+"bd": "18.03.1902"
+},
+{
+"id": "mu-frieda-hamburger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12374059444",
+"n": "Frieda Hamburger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/frieda-hamburger/",
+"bd": "07.01.1883"
+},
+{
+"id": "mu-frieda-lindemann-geb-bluhrn",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875858957",
+"n": "Frieda Lindemann, geb. Bluhrn",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/frieda-lindemann-geb-bluhrn/",
+"bd": "12.10.1882"
+},
+{
+"id": "mu-frieda-steiner",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808581",
+"n": "Frieda Steiner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/frieda-steiner/",
+"bd": "16.12.1892"
+},
+{
+"id": "mu-friedrich-abeles",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12844532248",
+"n": "Friedrich Abeles",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/friedrich-abeles/",
+"bd": "01.04.1892"
+},
+{
+"id": "mu-friedrich-david-helbing",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915174993",
+"n": "Friedrich David Helbing",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/friedrich-david-helbing/",
+"bd": "16.12.1888"
+},
+{
+"id": "mu-fritz-heinrich-hermann",
+"motivo": "mismo_anio_apellido_inicial",
+"existente": "n12461266506",
+"n": "Fritz Heinrich Hermann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/fritz-heinrich-hermann/",
+"bd": "09.10.1888"
+},
+{
+"id": "mu-fritz-wirth",
+"motivo": "nombre_30m",
+"existente": "n13175430122",
+"n": "Fritz Wirth",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/fritz-wirth/",
+"bd": "09.03.1911"
+},
+{
+"id": "mu-fritz-zacharias-f-reiter",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915174681",
+"n": "Fritz (Zacharias F.) Reiter",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/fritz-zacharias-f-reiter/",
+"bd": "27.12.1873"
+},
+{
+"id": "mu-gad-gabriel-einstein",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12914991857",
+"n": "Gad \"Gabriel\" Einstein",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/gad-gabriel-einstein/",
+"bd": "27.02.1866"
+},
+{
+"id": "mu-georg-fischler",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n5805071375",
+"n": "Georg Fischler",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/georg-fischler/",
+"bd": "12.08.1908"
+},
+{
+"id": "mu-georg-hermann-dobriner",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12461266507",
+"n": "Georg Hermann Dobriner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/georg-hermann-dobriner/",
+"bd": "28.10.1903"
+},
+{
+"id": "mu-georg-schneer-meerowicz",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12871830501",
+"n": "Georg Schneer Meerowicz",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/georg-schneer-meerowicz/",
+"bd": "13.04.1893"
+},
+{
+"id": "mu-georgine-fischhoff",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875371621",
+"n": "Georgine Fischhoff",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/georgine-fischhoff/",
+"bd": "09.04.1877"
+},
+{
+"id": "mu-gertraud-getta-neuhoefer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808595",
+"n": "Gertraud Getta Neuhöfer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/gertraud-getta-neuhoefer/",
+"bd": "31.03.1904"
+},
+{
+"id": "mu-gertrud-fanny-lewin-geb-samson",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875968701",
+"n": "Gertrud Fanny Lewin, geb. Samson",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/gertrud-fanny-lewin-geb-samson/",
+"bd": "27.05.1911"
+},
+{
+"id": "mu-gisela-groebel-geb-batscha",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12914991851",
+"n": "Gisela Gröbel, geb. Batscha",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/gisela-groebel-geb-batscha/",
+"bd": "08.02.1885"
+},
+{
+"id": "mu-gisela-meerowicz",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12871830503",
+"n": "Gisela Meerowicz",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/gisela-meerowicz/",
+"bd": "14.01.1925"
+},
+{
+"id": "mu-golda-lippmann-geb-farnbacher-verw-neuhoefer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808558",
+"n": "Golda Lippmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/golda-lippmann-geb-farnbacher-verw-neuhoefer/",
+"bd": "09.12.1867"
+},
+{
+"id": "mu-gottlieb-branz",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q142178465",
+"n": "Gottlieb Branz",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/gottlieb-branz/",
+"bd": "13.09.1896"
+},
+{
+"id": "mu-grete-irma-breunig-geb-fuchs",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13123280914",
+"n": "Grete Irma Breunig, geb. Fuchs",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/grete-irma-breunig-geb-fuchs/",
+"bd": "13.03.1899"
+},
+{
+"id": "mu-guenther-baldauf",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13123270252",
+"n": "Günther Baldauf",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/guenther-baldauf/",
+"bd": "20.05.1923"
+},
+{
+"id": "mu-guenther-gern",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q140663274",
+"n": "Günther Gern",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/guenther-gern/",
+"bd": "14.11.1918"
+},
+{
+"id": "mu-guenther-koppel",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q136812822",
+"n": "Günther Koppel",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/guenther-koppel/",
+"bd": "06.03.1924"
+},
+{
+"id": "mu-gusta-rosner",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359872",
+"n": "Gusta Rosner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/gusta-rosner/",
+"bd": "04.03.1913"
+},
+{
+"id": "mu-gustav-baldauf",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13123270249",
+"n": "Gustav Baldauf",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/gustav-baldauf/",
+"bd": "31.03.1880"
+},
+{
+"id": "mu-gustav-bechhoefer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808567",
+"n": "Gustav Bechhöfer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/gustav-bechhoefer/",
+"bd": "02.03.1868"
+},
+{
+"id": "mu-hanna-berger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n1690786717",
+"n": "Hanna Berger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hanna-berger/",
+"bd": "17.12.1930"
+},
+{
+"id": "mu-hanna-blumenfeld",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808565",
+"n": "Hanna Blumenfeld",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hanna-blumenfeld/",
+"bd": "19.02.1924"
+},
+{
+"id": "mu-hanna-cohn",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011645903",
+"n": "Hanna Cohn",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hanna-cohn/",
+"bd": "01.01.1938"
+},
+{
+"id": "mu-hannelore-strauss",
+"motivo": "misma_direccion_y_nombre",
+"existente": "wp-39c91b5816",
+"n": "Hannelore Strauß",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hannelore-strauss/",
+"bd": "06.10.1926"
+},
+{
+"id": "mu-hans-berthold-lewin",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875968704",
+"n": "Hans Berthold Lewin",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hans-berthold-lewin/",
+"bd": "15.09.1935"
+},
+{
+"id": "mu-hans-erich-mai",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875938674",
+"n": "Hans Erich Mai",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hans-erich-mai/",
+"bd": "01.05.1918"
+},
+{
+"id": "mu-hans-ferdinand-wolff",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134360124",
+"n": "Hans Ferdinand Wolff",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hans-ferdinand-wolff/",
+"bd": "19.02.1901"
+},
+{
+"id": "mu-hans-heinz-wolfsheimer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12376235498",
+"n": "Hans Heinz Wolfsheimer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hans-heinz-wolfsheimer/",
+"bd": "03.04.1924"
+},
+{
+"id": "mu-hans-loeb",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q136812656",
+"n": "Hans Löb",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hans-loeb/",
+"bd": "16.02.1920"
+},
+{
+"id": "mu-harald-zernik",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875946891",
+"n": "Harald Ludwig Paul Zernik",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/harald-zernik/",
+"bd": "30.07.1928"
+},
+{
+"id": "mu-hedwig-geng-geb-berg",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808559",
+"n": "Hedwig Geng",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hedwig-geng-geb-berg/",
+"bd": "23.04.1891"
+},
+{
+"id": "mu-hedwig-hedda-rosenberger-berger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011686618",
+"n": "Hedwig \"Hedda\" Rosenberger \"Berger\"",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hedwig-hedda-rosenberger-berger/",
+"bd": "26.01.1892"
+},
+{
+"id": "mu-hedwig-koerber-geb-hahn",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342160579",
+"n": "Hedwig Körber, geb. Hahn",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hedwig-koerber-geb-hahn/",
+"bd": "05.10.1903"
+},
+{
+"id": "mu-hedwig-mayer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875886202",
+"n": "Hedwig Mayer, geb. Kupfer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hedwig-mayer/",
+"bd": "17.09.1878"
+},
+{
+"id": "mu-heinrich-cohen-2",
+"motivo": "mismo_anio_apellido_inicial",
+"existente": "n10717571952",
+"n": "Heinrich Cohen",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/heinrich-cohen-2/",
+"bd": "03.05.1903"
+},
+{
+"id": "mu-heinrich-goldstein",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12914991854",
+"n": "Heinrich Goldstein",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/heinrich-goldstein/",
+"bd": "29.12.1862"
+},
+{
+"id": "mu-heinrich-kohn",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875919877",
+"n": "Heinrich Kohn",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/heinrich-kohn/",
+"bd": "10.06.1866"
+},
+{
+"id": "mu-heinrich-oestreicher",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n697334734",
+"n": "Heinrich Oestreicher",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/heinrich-oestreicher/",
+"bd": "12.05.1868"
+},
+{
+"id": "mu-heinrich-picard",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12844430850",
+"n": "Heinrich Picard",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/heinrich-picard/",
+"bd": "13.03.1895"
+},
+{
+"id": "mu-heinrich-spiegel",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808584",
+"n": "Heinrich Spiegel",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/heinrich-spiegel/",
+"bd": "25.05.1887"
+},
+{
+"id": "mu-heinrich-wolf",
+"motivo": "nombre_30m",
+"existente": "n13175385319",
+"n": "Heinrich Wolf",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/heinrich-wolf/",
+"bd": "24.03.1872"
+},
+{
+"id": "mu-heinz-abeles",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12844532249",
+"n": "Heinz Abeles",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/heinz-abeles/",
+"bd": "06.12.1922"
+},
+{
+"id": "mu-heinz-triest",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011645908",
+"n": "Heinz Triest",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/heinz-triest/",
+"bd": "29.03.1923"
+},
+{
+"id": "mu-helene-kurz-geb-strauss",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q142155233",
+"n": "Helene Kurz, geb. Strauss",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/helene-kurz-geb-strauss/",
+"bd": "07.03.1871"
+},
+{
+"id": "mu-helene-landauer-geb-mayer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12374059442",
+"n": "Helene Landauer, geboren Mayer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/helene-landauer-geb-mayer/",
+"bd": "08.10.1873"
+},
+{
+"id": "mu-helene-neu-geb-bach",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915157428",
+"n": "Helene Neu, geb. Bach",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/helene-neu-geb-bach/",
+"bd": "29.12.1859"
+},
+{
+"id": "mu-helene-simons-geb-deutschmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359881",
+"n": "Helene Simons, geb. Deutschmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/helene-simons-geb-deutschmann/",
+"bd": "07.10.1879"
+},
+{
+"id": "mu-helene-strauss-geb-stein",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134360046",
+"n": "Helene Strauss, geboren Stein",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/helene-strauss-geb-stein/",
+"bd": "02.03.1886"
+},
+{
+"id": "mu-helene-winkler-geb-zorkoczy-von-zorkocz",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134360143",
+"n": "Helene Constantine Priska Winkler, geb. Zorkoczy von Zorkocz",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/helene-winkler-geb-zorkoczy-von-zorkocz/",
+"bd": "23.09.1899"
+},
+{
+"id": "mu-hellmuth-gern",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q140661500",
+"n": "Hellmuth Gern",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hellmuth-gern/",
+"bd": "23.01.1917"
+},
+{
+"id": "mu-henriette-drey",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n10717571948",
+"n": "Henriette Drey",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/henriette-drey/",
+"bd": "05.05.1873"
+},
+{
+"id": "mu-henriette-eppstein-geb-saal",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915157424",
+"n": "Henriette Eppstein, geb. Saal",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/henriette-eppstein-geb-saal/",
+"bd": "20.01.1902"
+},
+{
+"id": "mu-henriette-fexer-geb-isaak",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808574",
+"n": "Henriette Fexer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/henriette-fexer-geb-isaak/",
+"bd": "26.08.1869"
+},
+{
+"id": "mu-henriette-gertrud-schaeffer-geb-sarsky",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13123268152",
+"n": "Henriette Gertrud Schäffer, geb. Sarsky",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/henriette-gertrud-schaeffer-geb-sarsky/",
+"bd": "21.09.1885"
+},
+{
+"id": "mu-henriette-lotte-stern-geb-grau",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359884",
+"n": "Henriette Lotte Stern, geb. Grau",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/henriette-lotte-stern-geb-grau/",
+"bd": "11.04.1873"
+},
+{
+"id": "mu-henriette-rosner",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359873",
+"n": "Henriette Rosner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/henriette-rosner/",
+"bd": "27.02.1917"
+},
+{
+"id": "mu-herbert-aberbach",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808545",
+"n": "Herbert Aberbach",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/herbert-aberbach/",
+"bd": "23.06.1925"
+},
+{
+"id": "mu-herbert-feder",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342141411",
+"n": "Herbert Feder",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/herbert-feder/",
+"bd": "16.06.1908"
+},
+{
+"id": "mu-herbert-maier",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342141403",
+"n": "Herbert Maier",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/herbert-maier/",
+"bd": "16.09.1910"
+},
+{
+"id": "mu-hermann-mainzer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13123268155",
+"n": "Hermann Mainzer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hermann-mainzer/",
+"bd": "01.02.1884"
+},
+{
+"id": "mu-hermann-veit",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875870099",
+"n": "Hermann Veit",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hermann-veit/",
+"bd": "29.09.1890"
+},
+{
+"id": "mu-hermine-bach",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915157427",
+"n": "Hermine Bach",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hermine-bach/",
+"bd": "13.06.1889"
+},
+{
+"id": "mu-hertha-behrend",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808560",
+"n": "Hertha Behrend",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hertha-behrend/",
+"bd": "17.03.1898"
+},
+{
+"id": "mu-hilda-brueck",
+"motivo": "nombre_30m",
+"existente": "n12875932483",
+"n": "Hilda Brück",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hilda-brueck/",
+"bd": "09.10.1925"
+},
+{
+"id": "mu-hilda-goldstein-geb-einstein",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915174992",
+"n": "Hilda Goldstein, geb. Einstein",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hilda-goldstein-geb-einstein/",
+"bd": "19.04.1860"
+},
+{
+"id": "mu-hilde-feuchtwanger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13306556402",
+"n": "Hilde Feuchtwanger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hilde-feuchtwanger/",
+"bd": "30.12.1915"
+},
+{
+"id": "mu-hildegard-rosenfeld",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q140610148",
+"n": "Hildegard Rosenfeld",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hildegard-rosenfeld/",
+"bd": "18.08.1909"
+},
+{
+"id": "mu-hugo-lindemann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875371623",
+"n": "Hugo Lindemann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/hugo-lindemann/",
+"bd": "16.02.1873"
+},
+{
+"id": "mu-ida-haymann-geb-gruener",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808585",
+"n": "Ida Haymann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ida-haymann-geb-gruener/",
+"bd": "25.08.1894"
+},
+{
+"id": "mu-ida-judis-dresdner-geb-baer",
+"motivo": "mismo_nombre_300m",
+"existente": "n13175430120",
+"n": "Ida Judis Dresdner, geb. Baer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ida-judis-dresdner-geb-baer/",
+"bd": "30.01.1871"
+},
+{
+"id": "mu-ida-mann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808549",
+"n": "Ida Mann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ida-mann/",
+"bd": "03.12.1881"
+},
+{
+"id": "mu-ilse-jetti-loeffler-geb-homburger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13123270254",
+"n": "Ilse Jetti Löffler, geb. Homburger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ilse-jetti-loeffler-geb-homburger/",
+"bd": "15.09.1912"
+},
+{
+"id": "mu-ilse-roedelheimer",
+"motivo": "mismo_nombre_300m",
+"existente": "n13306511700",
+"n": "Ilse Rödelheimer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ilse-roedelheimer/",
+"bd": "29.12.1936"
+},
+{
+"id": "mu-inge-strauss",
+"motivo": "misma_direccion_y_nombre",
+"existente": "wp-ad46dcdbbb",
+"n": "Inge Strauß",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/inge-strauss/",
+"bd": "08.05.1928"
+},
+{
+"id": "mu-irene-luise-kaiser",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808573",
+"n": "Irene Luise Kaiser",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/irene-luise-kaiser/",
+"bd": "07.03.1921"
+},
+{
+"id": "mu-irma-reiss-geb-kullmann",
+"motivo": "nombre_30m",
+"existente": "n1690786721",
+"n": "Irma Reiß, geb. Kullmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/irma-reiss-geb-kullmann/",
+"bd": "23.07.1892"
+},
+{
+"id": "mu-irmgard-koppmair",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342141402",
+"n": "Irmgard Koppmair",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/irmgard-koppmair/",
+"bd": "03.10.1907"
+},
+{
+"id": "mu-isaak-gordin",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12914991853",
+"n": "Isaak Gordin",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/isaak-gordin/",
+"bd": "25.01.1875"
+},
+{
+"id": "mu-isidor-blueth",
+"motivo": "mismo_nombre_300m",
+"existente": "n13175430124",
+"n": "Isidor Blüth",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/isidor-blueth/",
+"bd": "29.09.1873"
+},
+{
+"id": "mu-isidor-spiegl",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134360045",
+"n": "Isidor Spiegl",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/isidor-spiegl/",
+"bd": "02.07.1868"
+},
+{
+"id": "mu-israel-wolff",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342089996",
+"n": "Israel Wolff",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/israel-wolff/",
+"bd": "09.08.1939"
+},
+{
+"id": "mu-jakob-gordin",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915196498",
+"n": "Jakob Gordin",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/jakob-gordin/",
+"bd": "18.07.1910"
+},
+{
+"id": "mu-jakob-kaphan",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011645914",
+"n": "Jakob Kaphan",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/jakob-kaphan/",
+"bd": "14.12.1876"
+},
+{
+"id": "mu-jakob-klopfer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011632855",
+"n": "Jakob Klopfer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/jakob-klopfer/",
+"bd": "11.07.1878"
+},
+{
+"id": "mu-jakob-koerber",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342160580",
+"n": "Jakob Körber",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/jakob-koerber/",
+"bd": "07.06.1892"
+},
+{
+"id": "mu-jakob-metzger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342089998",
+"n": "Jakob Metzger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/jakob-metzger/",
+"bd": "29.06.1909"
+},
+{
+"id": "mu-jakob-pindrik",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808553",
+"n": "Jakob Pindrik",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/jakob-pindrik/",
+"bd": "31.07.1920"
+},
+{
+"id": "mu-jakob-steinmeier",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12376235500",
+"n": "Jakob Steinmeier",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/jakob-steinmeier/",
+"bd": "24.09.1863"
+},
+{
+"id": "mu-jeanette-berg-geb-hirschmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808562",
+"n": "Jeanette Berg",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/jeanette-berg-geb-hirschmann/",
+"bd": "16.03.1861"
+},
+{
+"id": "mu-jeanette-feder-geb-barterer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342141410",
+"n": "Jeanette Feder, geb. Barterer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/jeanette-feder-geb-barterer/",
+"bd": "10.12.1914"
+},
+{
+"id": "mu-jeanette-weiss-geb-bauer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n697334725",
+"n": "Jeanette Weiss, geb. Bauer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/jeanette-weiss-geb-bauer/",
+"bd": "27.03.1871"
+},
+{
+"id": "mu-jenny-kaufmann-geb-rothschild",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12914991859",
+"n": "Jenny Kaufmann, geb. Rothschild",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/jenny-kaufmann-geb-rothschild/",
+"bd": "08.07.1887"
+},
+{
+"id": "mu-johanna-adler-geb-schwarz",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808551",
+"n": "Johanna Adler",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/johanna-adler-geb-schwarz/",
+"bd": "01.11.1876"
+},
+{
+"id": "mu-johanna-amalie-basch-geb-kirschner",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13141235162",
+"n": "Johanna Amalie Basch, geb. Kirschner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/johanna-amalie-basch-geb-kirschner/",
+"bd": "07.05.1868"
+},
+{
+"id": "mu-johanna-bechhoefer-geb-kraemer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808570",
+"n": "Johanna Bechhöfer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/johanna-bechhoefer-geb-kraemer/",
+"bd": "22.10.1870"
+},
+{
+"id": "mu-johanna-kramer-geb-reh",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12914991858",
+"n": "Johanna Kramer, geb. Reh",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/johanna-kramer-geb-reh/",
+"bd": "23.05.1871"
+},
+{
+"id": "mu-johanna-pfeiffer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808583",
+"n": "Johanna Pfeiffer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/johanna-pfeiffer/",
+"bd": "14.12.1873"
+},
+{
+"id": "mu-johanna-picard-geb-bloch",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12844430851",
+"n": "Johanna Picard, geb. Bloch",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/johanna-picard-geb-bloch/",
+"bd": "06.08.1906"
+},
+{
+"id": "mu-johanna-roedelheimer",
+"motivo": "mismo_nombre_300m",
+"existente": "n13306511699",
+"n": "Johanna Rödelheimer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/johanna-roedelheimer/",
+"bd": "27.08.1898"
+},
+{
+"id": "mu-johanna-schafranek",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12844412697",
+"n": "Johanna Schafranek",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/johanna-schafranek/",
+"bd": "31.05.1896"
+},
+{
+"id": "mu-johanna-zollner",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13175430139",
+"n": "Johanna Zollner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/johanna-zollner/",
+"bd": "15.09.1911"
+},
+{
+"id": "mu-josef-edlmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13175385316",
+"n": "Josef Edlmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/josef-edlmann/",
+"bd": "26.07.1905"
+},
+{
+"id": "mu-josef-halmos-geb-kohn",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134360062",
+"n": "Josef Halmos, geb. Kohn",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/josef-halmos-geb-kohn/",
+"bd": "08.03.1876"
+},
+{
+"id": "mu-josef-hebenstreit",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915130799",
+"n": "Josef Hebenstreit",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/josef-hebenstreit/",
+"bd": "20.06.1863"
+},
+{
+"id": "mu-josef-leib-obarzanek",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808592",
+"n": "Josef Leib Obarzanek",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/josef-leib-obarzanek/",
+"bd": "30.06.1896"
+},
+{
+"id": "mu-josef-zollner",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13175384428",
+"n": "Josef Zollner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/josef-zollner/",
+"bd": "16.04.1891"
+},
+{
+"id": "mu-josefine-hamberger-geb_trieb",
+"motivo": "nombre_30m",
+"existente": "n12915186975",
+"n": "Josefine Hamberger, geb. Trieb",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/josefine-hamberger-geb_trieb/",
+"bd": "09.01.1887"
+},
+{
+"id": "mu-joseph-ambrunn",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011686621",
+"n": "Joseph Ambrunn",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/joseph-ambrunn/",
+"bd": "14.10.1882"
+},
+{
+"id": "mu-joseph-chaim-gruenbaum",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359849",
+"n": "Joseph Chaim Grünbaum",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/joseph-chaim-gruenbaum/",
+"bd": "28.02.1895"
+},
+{
+"id": "mu-joseph-finkel",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q136806721",
+"n": "Joseph Finkel",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/joseph-finkel/",
+"bd": "24.12.1871"
+},
+{
+"id": "mu-joseph-schuster",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134360135",
+"n": "Joseph Schuster",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/joseph-schuster/",
+"bd": "05.07.1873"
+},
+{
+"id": "mu-joseph-stettner",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13175430133",
+"n": "Joseph Stettner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/joseph-stettner/",
+"bd": "05.04.1925"
+},
+{
+"id": "mu-josephine-peppi-marx-geb-gerstle",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808546",
+"n": "Josephine Marx, geb. Gerstle",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/josephine-peppi-marx-geb-gerstle/",
+"bd": "23.12.1863"
+},
+{
+"id": "mu-juda-baruch-rosner",
+"motivo": "mismo_anio_apellido_inicial",
+"existente": "Q134359874",
+"n": "Juda Baruch Rosner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/juda-baruch-rosner/",
+"bd": "21.10.1880"
+},
+{
+"id": "mu-judith-ziegler-geb-gruenberg",
+"motivo": "nombre_30m",
+"existente": "n697334718",
+"n": "Judith Ziegler",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/judith-ziegler-geb-gruenberg/",
+"bd": "25.12.1864"
+},
+{
+"id": "mu-julia-frueh-geb-baer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n1690786728",
+"n": "Julia Früh, geb. Bär",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/julia-frueh-geb-baer/",
+"bd": "05.01.1874"
+},
+{
+"id": "mu-julian-branz",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q142178508",
+"n": "Julian Branz",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/julian-branz/",
+"bd": null
+},
+{
+"id": "mu-julie-feith-geb-friedmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13175430131",
+"n": "Julie Feith, geb. Friedmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/julie-feith-geb-friedmann/",
+"bd": "18.11.1892"
+},
+{
+"id": "mu-julie-haenlein-geboren-landauer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134360031",
+"n": "Julie Haenlein, geboren Landauer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/julie-haenlein-geboren-landauer/",
+"bd": "27.04.1878"
+},
+{
+"id": "mu-julie-hellmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13306556403",
+"n": "Julie Hellmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/julie-hellmann/",
+"bd": "13.08.1913"
+},
+{
+"id": "mu-julie-katharina-weiss",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n697334729",
+"n": "Julie Katharina Weiss",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/julie-katharina-weiss/",
+"bd": "30.05.1901"
+},
+{
+"id": "mu-julie-stettner-geb-monschein",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13175385315",
+"n": "Julie Stettner, geb. Monschein",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/julie-stettner-geb-monschein/",
+"bd": "01.10.1894"
+},
+{
+"id": "mu-julie-strauss-geb-baer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12844532256",
+"n": "Julie Strauß, geb. Bär",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/julie-strauss-geb-baer/",
+"bd": "31.01.1867"
+},
+{
+"id": "mu-julius-ambrunn",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875938671",
+"n": "Julius Ambrunn",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/julius-ambrunn/",
+"bd": "28.08.1877"
+},
+{
+"id": "mu-julius-basch",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n2307374071",
+"n": "Julius Basch",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/julius-basch/",
+"bd": "15.05.1876"
+},
+{
+"id": "mu-julius-gerstle",
+"motivo": "misma_direccion_y_nombre",
+"existente": "wp-316721e191",
+"n": "Julius Gerstle",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/julius-gerstle/",
+"bd": null
+},
+{
+"id": "mu-julius-mannheimer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12374059440",
+"n": "Julius Mannheimer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/julius-mannheimer/",
+"bd": "14.07.1886"
+},
+{
+"id": "mu-kaethe-kaufmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915157423",
+"n": "Käthe Kaufmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/kaethe-kaufmann/",
+"bd": "20.07.1926"
+},
+{
+"id": "mu-karl-heinrich-flaschner",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808577",
+"n": "Karl Heinrich Flaschner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/karl-heinrich-flaschner/",
+"bd": "28.08.1924"
+},
+{
+"id": "mu-karl-levi",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359860",
+"n": "Karl Levi",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/karl-levi/",
+"bd": "07.02.1887"
+},
+{
+"id": "mu-karoline-grossmann-geb-dietz",
+"motivo": "misma_direccion_y_nombre",
+"existente": "wp-6a7f3c41d0",
+"n": "Karoline Grossmann, geb. Dietz",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/karoline-grossmann-geb-dietz/",
+"bd": "04.10.1879"
+},
+{
+"id": "mu-karoline-guttentag-geb-emanuel",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12374059445",
+"n": "Karoline Guttentag, geb. Emanuel",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/karoline-guttentag-geb-emanuel/",
+"bd": "17.12.1866"
+},
+{
+"id": "mu-klara-strauss-geb-marx",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n2307374077",
+"n": "Klara Strauß, geb. Marx",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/klara-strauss-geb-marx/",
+"bd": "18.04.1875"
+},
+{
+"id": "mu-konrad-dobriner",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12461266505",
+"n": "Konrad Dobriner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/konrad-dobriner/",
+"bd": "14.10.1902"
+},
+{
+"id": "mu-kurt-stettner",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13175430136",
+"n": "Kurt Stettner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/kurt-stettner/",
+"bd": "04.06.1923"
+},
+{
+"id": "mu-kurt-tobias-kaphan",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011645913",
+"n": "Kurt Tobias Kaphan",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/kurt-tobias-kaphan/",
+"bd": "27.12.1925"
+},
+{
+"id": "mu-laura-dobriner-geb-drey",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n10717571951",
+"n": "Laura Dobriner, geb. Drey",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/laura-dobriner-geb-drey/",
+"bd": "23.11.1871"
+},
+{
+"id": "mu-lea-hebenstreit-geb-bauer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915130798",
+"n": "Lea Hebenstreit, geb. Bauer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/lea-hebenstreit-geb-bauer/",
+"bd": "18.04.1866"
+},
+{
+"id": "mu-leo-neumetzger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12376245006",
+"n": "Leo Neumetzger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/leo-neumetzger/",
+"bd": "08.08.1924"
+},
+{
+"id": "mu-leonhard-ambrunn",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875938677",
+"n": "Leonhard Ambrunn",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/leonhard-ambrunn/",
+"bd": "06.04.1910"
+},
+{
+"id": "mu-leonie-metzger-geb-roth",
+"motivo": "nombre_30m",
+"existente": "n13004808555",
+"n": "Leoni Metzger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/leonie-metzger-geb-roth/",
+"bd": "11.05.1882"
+},
+{
+"id": "mu-leopold-bissinger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011645822",
+"n": "Leopold Bissinger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/leopold-bissinger/",
+"bd": "21.04.1859"
+},
+{
+"id": "mu-leopold-lehmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13141235161",
+"n": "Leopold Lehmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/leopold-lehmann/",
+"bd": "12.12.1876"
+},
+{
+"id": "mu-leopold-monschein",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13175430134",
+"n": "Leopold Monschein",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/leopold-monschein/",
+"bd": "16.07.1854"
+},
+{
+"id": "mu-leopold-schaeffer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13123268153",
+"n": "Leopold Schäffer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/leopold-schaeffer/",
+"bd": "27.02.1913"
+},
+{
+"id": "mu-leopold-weimersheimer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13175430130",
+"n": "Leopold Weimersheimer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/leopold-weimersheimer/",
+"bd": "08.01.1896"
+},
+{
+"id": "mu-leopold-weiss",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n697334740",
+"n": "Leopold Weiss",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/leopold-weiss/",
+"bd": "27.02.1899"
+},
+{
+"id": "mu-lieselotte-hermine-levi",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359861",
+"n": "Lieselotte Hermine Levi",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/lieselotte-hermine-levi/",
+"bd": "09.07.1924"
+},
+{
+"id": "mu-lilli-lehmann-geb-ortweiler",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13141235167",
+"n": "Lilli Lehmann, geb. Ortweiler",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/lilli-lehmann-geb-ortweiler/",
+"bd": "13.08.1886"
+},
+{
+"id": "mu-lina-ambrunn",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875938672",
+"n": "Lina Ambrunn",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/lina-ambrunn/",
+"bd": "07.06.1906"
+},
+{
+"id": "mu-lina-triest-geb-westheimer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011645909",
+"n": "Lina Triest, geb. Westheimer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/lina-triest-geb-westheimer/",
+"bd": "08.01.1899"
+},
+{
+"id": "mu-liselotte-frei",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875938683",
+"n": "Liselotte Frei",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/liselotte-frei/",
+"bd": "27.06.1920"
+},
+{
+"id": "mu-lotte-bechhoefer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13141235165",
+"n": "Lotte Bechhöfer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/lotte-bechhoefer/",
+"bd": "17.05.1936"
+},
+{
+"id": "mu-louis-wertheimer",
+"motivo": "mismo_anio_apellido_inicial",
+"existente": "n13004808569",
+"n": "Loius Wertheimer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/louis-wertheimer/",
+"bd": "04.09.1873"
+},
+{
+"id": "mu-louise-levy-geb-mayer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12374059441",
+"n": "Louise Levy, geb- Mayer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/louise-levy-geb-mayer/",
+"bd": "04.01.1878"
+},
+{
+"id": "mu-louise-mannheimer-geb-hamburger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12374059439",
+"n": "Louise Mannheimer, geb. Hamburger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/louise-mannheimer-geb-hamburger/",
+"bd": "10.11.1889"
+},
+{
+"id": "mu-lucie-lassally",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13141235169",
+"n": "Lucie Lassally",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/lucie-lassally/",
+"bd": "19.02.1886"
+},
+{
+"id": "mu-ludwig-benjamin",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q136812771",
+"n": "Ludwig Benjamin",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ludwig-benjamin/",
+"bd": null
+},
+{
+"id": "mu-ludwig-breisacher",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875946893",
+"n": "Ludwig Breisacher",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ludwig-breisacher/",
+"bd": "07.08.1904"
+},
+{
+"id": "mu-ludwig-gerdts",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13306430265",
+"n": "Ludwig Gerdts",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ludwig-gerdts/",
+"bd": "18.08.1885"
+},
+{
+"id": "mu-ludwig-hamberger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12914991855",
+"n": "Ludwig Hamberger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ludwig-hamberger/",
+"bd": "05.01.1880"
+},
+{
+"id": "mu-ludwig-loeb",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q136812707",
+"n": "Ludwig Löb",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ludwig-loeb/",
+"bd": "18.02.1878"
+},
+{
+"id": "mu-luise-frei-geb-wildberg",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875938682",
+"n": "Luise Frei, geb. Wildberg",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/luise-frei-geb-wildberg/",
+"bd": "30.12.1890"
+},
+{
+"id": "mu-luise-karolina-wolff-geb-wallach",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134360125",
+"n": "Luise Karolina Wolff, geb. Wallach",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/luise-karolina-wolff-geb-wallach/",
+"bd": "17.02.1900"
+},
+{
+"id": "mu-maier-max-altmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359815",
+"n": "Maier Max Altmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/maier-max-altmann/",
+"bd": "27.02.1920"
+},
+{
+"id": "mu-malia-gordin-geb-schapiro",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915196495",
+"n": "Malia Gordin, geb. Schapiro",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/malia-gordin-geb-schapiro/",
+"bd": "10.02.1876"
+},
+{
+"id": "mu-margarete-abeles-geb-lewy",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12844532254",
+"n": "Margarete Abeles, geb. Lewy",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/margarete-abeles-geb-lewy/",
+"bd": "09.09.1898"
+},
+{
+"id": "mu-margarete-baldauf-geb-strauss",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13123270250",
+"n": "Margarete Baldauf, geb. Strauß",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/margarete-baldauf-geb-strauss/",
+"bd": "12.01.1894"
+},
+{
+"id": "mu-margarete-jochsberger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875938670",
+"n": "Margarete Jochsberger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/margarete-jochsberger/",
+"bd": "02.09.1913"
+},
+{
+"id": "mu-margarita-pindrik",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808544",
+"n": "Margarita Pindrik",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/margarita-pindrik/",
+"bd": "20.09.1916"
+},
+{
+"id": "mu-margot-ellen-triest",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011645907",
+"n": "Margot Ellen Triest",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/margot-ellen-triest/",
+"bd": "19.04.1929"
+},
+{
+"id": "mu-maria-aub-geb-kupfer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875886203",
+"n": "Maria Aub, geb. Kupfer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/maria-aub-geb-kupfer/",
+"bd": "21.04.1877"
+},
+{
+"id": "mu-maria-gerstle-geb-simlacher",
+"motivo": "misma_direccion_y_nombre",
+"existente": "wp-03dd108a11",
+"n": "Maria Gerstle, geb. Simlacher",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/maria-gerstle-geb-simlacher/",
+"bd": null
+},
+{
+"id": "mu-maria-gruenberg-geb-haslberger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q142178785",
+"n": "Maria Grünberg, geb. Haslberger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/maria-gruenberg-geb-haslberger/",
+"bd": null
+},
+{
+"id": "mu-maria-klopfer-geb-bachmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011644376",
+"n": "Maria Klopfer, geb. Bachmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/maria-klopfer-geb-bachmann/",
+"bd": "23.08.1888"
+},
+{
+"id": "mu-maria-schafranek-geb-loewy",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12844412698",
+"n": "Maria Schafranek, geb. Löwy",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/maria-schafranek-geb-loewy/",
+"bd": "22.04.1866"
+},
+{
+"id": "mu-marie-kraft-geb-kantor",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915152719",
+"n": "Marie Kraft, geb. Kantor",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/marie-kraft-geb-kantor/",
+"bd": "09.01.1852"
+},
+{
+"id": "mu-marie-lefkovitsch-geb-toller",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12871418419",
+"n": "Marie Lefkovitsch, geb. Toller",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/marie-lefkovitsch-geb-toller/",
+"bd": "28.01.1858"
+},
+{
+"id": "mu-marie-leimberg-geb-rubinstein",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342141406",
+"n": "Marie Leimberg",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/marie-leimberg-geb-rubinstein/",
+"bd": "28.05.1878"
+},
+{
+"id": "mu-marie-luise-kohn",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875919876",
+"n": "Marie Luise Kohn",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/marie-luise-kohn/",
+"bd": "25.01.1904"
+},
+{
+"id": "mu-marie-sturmband-geb-sturmband",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12376235499",
+"n": "Marie Sturmband, geb. Sturmband",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/marie-sturmband-geb-sturmband/",
+"bd": "09.03.1876"
+},
+{
+"id": "mu-marjam-finkel-geb-goldfarb",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q136806728",
+"n": "Marjam Finkel",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/marjam-finkel-geb-goldfarb/",
+"bd": "06.07.1882"
+},
+{
+"id": "mu-mark-altmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359818",
+"n": "Mark Altmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/mark-altmann/",
+"bd": "23.07.1939"
+},
+{
+"id": "mu-markus-cohen",
+"motivo": "mismo_anio_apellido_inicial",
+"existente": "n10717571954",
+"n": "Markus Cohen",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/markus-cohen/",
+"bd": "12.06.1861"
+},
+{
+"id": "mu-markus-leimberg",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342141405",
+"n": "Markus Leimberg",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/markus-leimberg/",
+"bd": "28.07.1878"
+},
+{
+"id": "mu-martha-loeb-geb-benjamin",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q136807265",
+"n": "Martha Löb",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/martha-loeb-geb-benjamin/",
+"bd": "21.07.1890"
+},
+{
+"id": "mu-martha-mai-geb-lippmann",
+"motivo": "nombre_30m",
+"existente": "n12875938679",
+"n": "Martha Mai, geb. Lippmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/martha-mai-geb-lippmann/",
+"bd": "29.05.1888"
+},
+{
+"id": "mu-martha-maier-geb-wolff",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342141404",
+"n": "Martha Maier, geb. Wolff",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/martha-maier-geb-wolff/",
+"bd": "14.06.1910"
+},
+{
+"id": "mu-martin-siegfried-weiss",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13123268156",
+"n": "Martin Siegfried Weiß",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/martin-siegfried-weiss/",
+"bd": "17.03.1878"
+},
+{
+"id": "mu-mathilde-breisacher-geb-model",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875946896",
+"n": "Mathilde Breisacher, geb. Model",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/mathilde-breisacher-geb-model/",
+"bd": "13.04.1872"
+},
+{
+"id": "mu-mathilde-kohn-geb-herzfelder",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915170032",
+"n": "Mathilde Kohn, geb. Herzfelder",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/mathilde-kohn-geb-herzfelder/",
+"bd": "11.04.1866"
+},
+{
+"id": "mu-max-abeles",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12844412700",
+"n": "Max Abeles",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/max-abeles/",
+"bd": "21.09.1865"
+},
+{
+"id": "mu-max-ansorge",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13175385317",
+"n": "Max Ansorge",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/max-ansorge/",
+"bd": "29.10.1893"
+},
+{
+"id": "mu-max-bayersdorfer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808587",
+"n": "Max Bayersdorfer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/max-bayersdorfer/",
+"bd": "26.11.1868"
+},
+{
+"id": "mu-max-brueck",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875371627",
+"n": "Max Brück",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/max-brueck/",
+"bd": "12.04.1884"
+},
+{
+"id": "mu-max-grossmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "wp-229c848b70",
+"n": "Max Grossmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/max-grossmann/",
+"bd": "11.04.1878"
+},
+{
+"id": "mu-max-gruenzeug",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342160576",
+"n": "Max Grünzeug",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/max-gruenzeug/",
+"bd": "24.02.1903"
+},
+{
+"id": "mu-max-haymann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808582",
+"n": "Max Haymann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/max-haymann/",
+"bd": "07.11.1885"
+},
+{
+"id": "mu-max-kohn",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12374059443",
+"n": "Max Kohn",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/max-kohn/",
+"bd": "12.06.1871"
+},
+{
+"id": "mu-max-michels",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13123280915",
+"n": "Max Michels",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/max-michels/",
+"bd": "03.01.1880"
+},
+{
+"id": "mu-max-oettinger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875932485",
+"n": "Max Oettinger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/max-oettinger/",
+"bd": "09.04.1922"
+},
+{
+"id": "mu-max-sax",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n2880053052",
+"n": "Max Sax",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/max-sax/",
+"bd": "07.09.1873"
+},
+{
+"id": "mu-max-wolf",
+"motivo": "nombre_30m",
+"existente": "n13175430126",
+"n": "Max Wolf",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/max-wolf/",
+"bd": "24.03.1914"
+},
+{
+"id": "mu-maximilian-moritz",
+"motivo": "nombre_30m",
+"existente": "n12376247964",
+"n": "Maximilian Moritz",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/maximilian-moritz/",
+"bd": "26.10.1882"
+},
+{
+"id": "mu-maximiliane-rosenfeld-geb-pappenheimer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q140610201",
+"n": "Maximiliane Rosenfeld, geb. Pappenheimer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/maximiliane-rosenfeld-geb-pappenheimer/",
+"bd": "29.09.1886"
+},
+{
+"id": "mu-meilech-hirsch-grosser",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13340521551",
+"n": "Meilech Hirsch Grosser",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/meilech-hirsch-grosser/",
+"bd": "28.04.1880"
+},
+{
+"id": "mu-melanie-breisacher",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875946894",
+"n": "Melanie Breisacher",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/melanie-breisacher/",
+"bd": "12.10.1903"
+},
+{
+"id": "mu-melanie-katz",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875946900",
+"n": "Melanie Katz",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/melanie-katz/",
+"bd": "15.06.1873"
+},
+{
+"id": "mu-michael-lewin",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875968703",
+"n": "Michael Lewin",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/michael-lewin/",
+"bd": "21.06.1938"
+},
+{
+"id": "mu-mina-mayer-geb-gutmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13175430128",
+"n": "Mina Mayer, geb. Gutmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/mina-mayer-geb-gutmann/",
+"bd": "10.03.1870"
+},
+{
+"id": "mu-miriam-gruenbaum",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359850",
+"n": "Miriam Grünbaum",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/miriam-gruenbaum/",
+"bd": "08.01.1939"
+},
+{
+"id": "mu-molly-minna-jochsberger-geb-besels",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875938675",
+"n": "Molly  Minna Jochsberger, geb. Besels",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/molly-minna-jochsberger-geb-besels/",
+"bd": "16.09.1882"
+},
+{
+"id": "mu-moritz-bauer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342105299",
+"n": "Moritz Bauer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/moritz-bauer/",
+"bd": "16.07.1876"
+},
+{
+"id": "mu-moritz-gundelfinger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342089999",
+"n": "Moritz Gundelfinger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/moritz-gundelfinger/",
+"bd": "29.09.1877"
+},
+{
+"id": "mu-moritz-neuburger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004691371",
+"n": "Moritz Neuburger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/moritz-neuburger/",
+"bd": "06.04.1883"
+},
+{
+"id": "mu-moritz-rosenfeld",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q140610279",
+"n": "Moritz Rosenfeld",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/moritz-rosenfeld/",
+"bd": "10.11.1879"
+},
+{
+"id": "mu-moritz-triest",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011645911",
+"n": "Moritz Triest",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/moritz-triest/",
+"bd": "29.01.1850"
+},
+{
+"id": "mu-moriz-pistiner",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12376245005",
+"n": "Moriz Pistiner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/moriz-pistiner/",
+"bd": "15.09.1874"
+},
+{
+"id": "mu-moses-wolf-weissbart",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342160578",
+"n": "Moses Wolf Weissbart",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/moses-wolf-weissbart/",
+"bd": "01.01.1894"
+},
+{
+"id": "mu-naftali-herz-groebel",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915130796",
+"n": "Naftali Herz (Hermann) Gröbel",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/naftali-herz-groebel/",
+"bd": "10.04.1877"
+},
+{
+"id": "mu-nahum-gordin",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915196496",
+"n": "Nahum Gordin",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/nahum-gordin/",
+"bd": "25.02.1902"
+},
+{
+"id": "mu-nanette-neuburger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359867",
+"n": "Nanette Neuburger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/nanette-neuburger/",
+"bd": "11.10.1867"
+},
+{
+"id": "mu-natalie-mayer-geb-baer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n1690786753",
+"n": "Natalie Mayer, geb. Bär",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/natalie-mayer-geb-baer/",
+"bd": "11.12.1878"
+},
+{
+"id": "mu-nathan-kohn",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915170031",
+"n": "Nathan Kohn",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/nathan-kohn/",
+"bd": "30.05.1856"
+},
+{
+"id": "mu-nathan-noa-kaiser",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808579",
+"n": "Nathan Noa Kaiser",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/nathan-noa-kaiser/",
+"bd": "12.05.1885"
+},
+{
+"id": "mu-nathan-schuetz",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12871340153",
+"n": "Nathan Schütz",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/nathan-schuetz/",
+"bd": "11.02.1865"
+},
+{
+"id": "mu-nelly-gerdts-geb-wolff",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13306524333",
+"n": "Nelly Gerdts, geb. Wolff",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/nelly-gerdts-geb-wolff/",
+"bd": "19.05.1889"
+},
+{
+"id": "mu-nina-feuchtwanger-geb-lippmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13306556401",
+"n": "Nina Feuchtwanger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/nina-feuchtwanger-geb-lippmann/",
+"bd": "20.04.1888"
+},
+{
+"id": "mu-olga-benario-prestes-geb-benario",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359842",
+"n": "Olga Benario-Prestes, geb. Benario",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/olga-benario-prestes-geb-benario/",
+"bd": "12.02.1908"
+},
+{
+"id": "mu-olga-kohn-geb-schulhoefer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875371622",
+"n": "Olga Kohn, geb. Schulhöfer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/olga-kohn-geb-schulhoefer/",
+"bd": "18.09.1878"
+},
+{
+"id": "mu-oskar-abeles",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12844532252",
+"n": "Oskar Abeles",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/oskar-abeles/",
+"bd": "28.09.1900"
+},
+{
+"id": "mu-oskar-abeles-2",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12844532252",
+"n": "Oskar Abeles",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/oskar-abeles-2/",
+"bd": "23.02.1922"
+},
+{
+"id": "mu-oskar-ernst-steiner",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12376245001",
+"n": "Oskar Ernst Steiner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/oskar-ernst-steiner/",
+"bd": "05.12.1889"
+},
+{
+"id": "mu-oskar-finkel",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q136806735",
+"n": "Oskar Finkel",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/oskar-finkel/",
+"bd": "27.07.1918"
+},
+{
+"id": "mu-otto-abeles",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12844532253",
+"n": "Otto Abeles",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/otto-abeles/",
+"bd": "21.02.1902"
+},
+{
+"id": "mu-otto-berle",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12373969398",
+"n": "Otto Berlè",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/otto-berle/",
+"bd": "21.08.1884"
+},
+{
+"id": "mu-otto-binder",
+"motivo": "nombre_30m",
+"existente": "n12614219967",
+"n": "Otto Binder",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/otto-binder/",
+"bd": "27.10.1904"
+},
+{
+"id": "mu-otto-karl-weis",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n5805071374",
+"n": "Otto Karl Weis",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/otto-karl-weis/",
+"bd": "24.09.1877"
+},
+{
+"id": "mu-otto-max-wilhelm-benario",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n1690786759",
+"n": "Otto Max Wilhelm Benario",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/otto-max-wilhelm-benario/",
+"bd": "27.01.1901"
+},
+{
+"id": "mu-otto-wolfsheimer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12376235497",
+"n": "Otto Wolfsheimer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/otto-wolfsheimer/",
+"bd": "31.05.1885"
+},
+{
+"id": "mu-paul-klein",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134360033",
+"n": "Paul Klein",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/paul-klein/",
+"bd": "21.05.1888"
+},
+{
+"id": "mu-paula-busia-gaber-geb-schor",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342090000",
+"n": "Paula Busia Gaber, geb. Schor",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/paula-busia-gaber-geb-schor/",
+"bd": "07.11.1891"
+},
+{
+"id": "mu-paula-buxbaum-geb-fleischmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875946897",
+"n": "Paula Buxbaum, geb. Fleischmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/paula-buxbaum-geb-fleischmann/",
+"bd": "11.12.1864"
+},
+{
+"id": "mu-paula-kaiser-geb-bechhoefer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808576",
+"n": "Paula Kaiser",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/paula-kaiser-geb-bechhoefer/",
+"bd": "06.03.1893"
+},
+{
+"id": "mu-paula-levy-geb-selling",
+"motivo": "mismo_anio_apellido_inicial",
+"existente": "n12875932484",
+"n": "Paula Levy, geb. Selling",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/paula-levy-geb-selling/",
+"bd": "08.11.1891"
+},
+{
+"id": "mu-paula-wirth-geb-lipcowitz",
+"motivo": "nombre_30m",
+"existente": "n13175430121",
+"n": "Paula Wirth, geb. Lipcowitz",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/paula-wirth-geb-lipcowitz/",
+"bd": "11.07.1884"
+},
+{
+"id": "mu-paula-wolf-geb-schoenwalter",
+"motivo": "nombre_30m",
+"existente": "n13175430125",
+"n": "Paula Wolf, geb. Schönwalter",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/paula-wolf-geb-schoenwalter/",
+"bd": "17.11.1878"
+},
+{
+"id": "mu-philipp-trost",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915130800",
+"n": "Philipp Trost",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/philipp-trost/",
+"bd": "04.03.1884"
+},
+{
+"id": "mu-raphael-rudolph-adler",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13175430129",
+"n": "Raphael Rudolph Adler",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/raphael-rudolph-adler/",
+"bd": "12.01.1918"
+},
+{
+"id": "mu-recha-cohn-geb-gruenspan",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011645904",
+"n": "Recha Cohn, geb. Grünspan",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/recha-cohn-geb-gruenspan/",
+"bd": "20.05.1914"
+},
+{
+"id": "mu-regina-mayer-geb-henle",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13141235160",
+"n": "Regina Mayer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/regina-mayer-geb-henle/",
+"bd": "23.12.1887"
+},
+{
+"id": "mu-regina-rebekka-meerowicz-geb-wainschel",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12871830502",
+"n": "Regina Rebekka Meerowicz, geb. Wainschel",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/regina-rebekka-meerowicz-geb-wainschel/",
+"bd": "14.11.1894"
+},
+{
+"id": "mu-regina-rifka-keller-geb-weissmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915147624",
+"n": "Regina \"Rifka\" Keller, geb. Weissmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/regina-rifka-keller-geb-weissmann/",
+"bd": "06.05.1876"
+},
+{
+"id": "mu-regina-roedelheimer-geb-stiefel",
+"motivo": "mismo_nombre_300m",
+"existente": "n13306430267",
+"n": "Regina Rödelheimer, geb. Stiefel",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/regina-roedelheimer-geb-stiefel/",
+"bd": "18.05.1872"
+},
+{
+"id": "mu-richard-oskar-wolff",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134360126",
+"n": "Richard Oskar Wolff",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/richard-oskar-wolff/",
+"bd": "06.03.1930"
+},
+{
+"id": "mu-richard-reiss",
+"motivo": "nombre_30m",
+"existente": "n1690786790",
+"n": "Richard Reiß",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/richard-reiss/",
+"bd": "11.06.1890"
+},
+{
+"id": "mu-rosa-bechhoefer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13141235164",
+"n": "Rosa Bechhöfer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/rosa-bechhoefer/",
+"bd": "07.07.1898"
+},
+{
+"id": "mu-rosa-blumenfeld-geb-fechenbach",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808571",
+"n": "Rosa Blumenfeld",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/rosa-blumenfeld-geb-fechenbach/",
+"bd": "11.01.1897"
+},
+{
+"id": "mu-rosa-cohen-geb-mittelberger",
+"motivo": "mismo_anio_apellido_inicial",
+"existente": "n10717571949",
+"n": "Rosa Cohen, geb. Mittelberger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/rosa-cohen-geb-mittelberger/",
+"bd": "24.07.1875"
+},
+{
+"id": "mu-rosa-guenther",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359855",
+"n": "Rosa Günther",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/rosa-guenther/",
+"bd": "22.02.1886"
+},
+{
+"id": "mu-rosa-krasnopolski",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808564",
+"n": "Rosa Krasnopolski",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/rosa-krasnopolski/",
+"bd": "01.08.1923"
+},
+{
+"id": "mu-rosa-leonora-rosner",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359876",
+"n": "Rosa Leonora Rosner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/rosa-leonora-rosner/",
+"bd": "13.08.1909"
+},
+{
+"id": "mu-rosa-levinger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13123283058",
+"n": "Rosa Levinger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/rosa-levinger/",
+"bd": "25.07.1877"
+},
+{
+"id": "mu-rosa-mittereder-geb-loewi",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134360130",
+"n": "Rosa Mittereder, geb. Loewi",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/rosa-mittereder-geb-loewi/",
+"bd": "25.03.1891"
+},
+{
+"id": "mu-rosa-pindrik-geb-grossmeyer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808556",
+"n": "Rosa Pindrik",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/rosa-pindrik-geb-grossmeyer/",
+"bd": "27.01.1883"
+},
+{
+"id": "mu-rosa-schwarz",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808596",
+"n": "Rosa Schwarz",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/rosa-schwarz/",
+"bd": "28.05.1885"
+},
+{
+"id": "mu-rudolf-blumenfeld",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808568",
+"n": "Rudolf Blumenfeld",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/rudolf-blumenfeld/",
+"bd": "17.11.1880"
+},
+{
+"id": "mu-rudolf-lewin",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875968702",
+"n": "Rudolf Lewin",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/rudolf-lewin/",
+"bd": "25.11.1908"
+},
+{
+"id": "mu-ruth-goldman-geb-ambrunn",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13011686620",
+"n": "Ruth Goldman, geb. Ambrunn",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ruth-goldman-geb-ambrunn/",
+"bd": null
+},
+{
+"id": "mu-ruth-loeb",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q136812664",
+"n": "Ruth Löb",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/ruth-loeb/",
+"bd": "24.01.1928"
+},
+{
+"id": "mu-salomon-grosser",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13342092629",
+"n": "Salomon Grosser",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/salomon-grosser/",
+"bd": "28.06.1906"
+},
+{
+"id": "mu-salomon-mayer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13140777038",
+"n": "Salomon Mayer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/salomon-mayer/",
+"bd": "02.07.1880"
+},
+{
+"id": "mu-saly-kaufmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915157425",
+"n": "Saly Kaufmann",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/saly-kaufmann/",
+"bd": "13.09.1881"
+},
+{
+"id": "mu-samuel-rosner",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359877",
+"n": "Samuel Rosner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/samuel-rosner/",
+"bd": "02.02.1920"
+},
+{
+"id": "mu-scheindel-altmann-geb-altbach",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359819",
+"n": "Scheindel Altmann, geb. Altbach",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/scheindel-altmann-geb-altbach/",
+"bd": "27.05.1904"
+},
+{
+"id": "mu-seldy-sarsky-geb-hurwitz",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13123280912",
+"n": "Seldy Sarsky, geb. Hurwitz",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/seldy-sarsky-geb-hurwitz/",
+"bd": "06.11.1856"
+},
+{
+"id": "mu-selma-bayersdorfer-geb-sondhelm",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808590",
+"n": "Selma Bayersdorfer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/selma-bayersdorfer-geb-sondhelm/",
+"bd": "22.12.1883"
+},
+{
+"id": "mu-selma-bella-weinstock-geb-hammelbacher",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808575",
+"n": "Selma Bella Weinstock",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/selma-bella-weinstock-geb-hammelbacher/",
+"bd": "27.12.1896"
+},
+{
+"id": "mu-selma-neuhaeuser",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808543",
+"n": "Selma Neuhäuser",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/selma-neuhaeuser/",
+"bd": "30.08.1885"
+},
+{
+"id": "mu-sidonie-monschein-geb-kohn",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13175430135",
+"n": "Sidonie Monschein, geb. Kohn",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/sidonie-monschein-geb-kohn/",
+"bd": "18.05.1871"
+},
+{
+"id": "mu-siegfried-adler",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13014890258",
+"n": "Siegfried Adler",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/siegfried-adler/",
+"bd": "27.03.1875"
+},
+{
+"id": "mu-siegfried-adler-2",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808548",
+"n": "Siegfried Adler",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/siegfried-adler-2/",
+"bd": "08.10.1875"
+},
+{
+"id": "mu-siegfried-eppstein",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915157426",
+"n": "Siegfried Eppstein",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/siegfried-eppstein/",
+"bd": "02.10.1895"
+},
+{
+"id": "mu-siegfried-finkel",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q136806733",
+"n": "Siegfried Finkel",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/siegfried-finkel/",
+"bd": "03.10.1915"
+},
+{
+"id": "mu-sigmund-fleischer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875858958",
+"n": "Sigmund Fleischer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/sigmund-fleischer/",
+"bd": "24.12.1889"
+},
+{
+"id": "mu-silvia-sara-aberbach",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808554",
+"n": "Silvia Sara Aberbach",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/silvia-sara-aberbach/",
+"bd": "07.09.1890"
+},
+{
+"id": "mu-simon-berger",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n1690786797",
+"n": "Simon Berger",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/simon-berger/",
+"bd": "16.08.1896"
+},
+{
+"id": "mu-sofie-gutmann-geb-marx",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n2307374091",
+"n": "Sofie Gutmann, geb. Marx",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/sofie-gutmann-geb-marx/",
+"bd": "16.05.1878"
+},
+{
+"id": "mu-sophie-heidecker-geb-weissmann",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808591",
+"n": "Sophie Heidecker",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/sophie-heidecker-geb-weissmann/",
+"bd": "19.05.1878"
+},
+{
+"id": "mu-sophie-sommer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12376245003",
+"n": "Sophie (Sofie) Sommer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/sophie-sommer/",
+"bd": "12.04.1923"
+},
+{
+"id": "mu-sophie-stettner",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13175430132",
+"n": "Sophie Stettner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/sophie-stettner/",
+"bd": "04.08.1927"
+},
+{
+"id": "mu-srul-wainschel",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12871418420",
+"n": "Srul Wainschel",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/srul-wainschel/",
+"bd": "16.09.1858"
+},
+{
+"id": "mu-stephan-kuenstler",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808561",
+"n": "Stephan Künstler",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/stephan-kuenstler/",
+"bd": "09.10.1869"
+},
+{
+"id": "mu-stephan-mueller",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13004808552",
+"n": "Stephan Müller",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/stephan-mueller/",
+"bd": null
+},
+{
+"id": "mu-stephanie-pauline-held-geb-edelstein",
+"motivo": "misma_fecha_y_apellido",
+"existente": "n13011632856",
+"n": "Stephanie Pauline Held, geb. Edelstein",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/stephanie-pauline-held-geb-edelstein/",
+"bd": "06.12.1871"
+},
+{
+"id": "mu-susi-bechhoefer",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13141235163",
+"n": "Susi Bechhöfer",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/susi-bechhoefer/",
+"bd": "17.05.1936"
+},
+{
+"id": "mu-thekla-tauszky-geb-kiesel",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13123270255",
+"n": "Thekla Tausky, geb. Kiesel",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/thekla-tauszky-geb-kiesel/",
+"bd": "15.06.1895"
+},
+{
+"id": "mu-therese-hughes-geb-leitner",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q140663698",
+"n": "Therese Hughes, geb. Leitner",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/therese-hughes-geb-leitner/",
+"bd": "23.01.1872"
+},
+{
+"id": "mu-thilde-veit",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875886201",
+"n": "Thilde Veit",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/thilde-veit/",
+"bd": null
+},
+{
+"id": "mu-viktoria-klimm",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359999",
+"n": "Viktoria Klimm",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/viktoria-klimm/",
+"bd": "21.12.1885"
+},
+{
+"id": "mu-walter-abeles",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12844532255",
+"n": "Walter Abeles",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/walter-abeles/",
+"bd": "01.01.1927"
+},
+{
+"id": "mu-walter-klingenbeck",
+"motivo": "mismo_nombre_300m",
+"existente": "n13564229256",
+"n": "Walter Klingenbeck",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/walter-klingenbeck/",
+"bd": "30.03.1924"
+},
+{
+"id": "mu-werner-brueck",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12875932482",
+"n": "Werner Brück",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/werner-brueck/",
+"bd": "28.07.1922"
+},
+{
+"id": "mu-wilhelm-mamma",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n1690786801",
+"n": "Wilhelm Mamma",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/wilhelm-mamma/",
+"bd": "27.02.1902"
+},
+{
+"id": "mu-wilhelm-olschewski",
+"motivo": "nombre_30m",
+"existente": "n12614219965",
+"n": "Wilhelm Olschewski",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/wilhelm-olschewski/",
+"bd": "18.08.1871"
+},
+{
+"id": "mu-wilhelm-rothschild",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12914991860",
+"n": "Wilhelm Rothschild",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/wilhelm-rothschild/",
+"bd": "27.04.1867"
+},
+{
+"id": "mu-wilhelm-samson",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n13014890256",
+"n": "Wilhelm Samson",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/wilhelm-samson/",
+"bd": "25.12.1877"
+},
+{
+"id": "mu-wilhelm-stern",
+"motivo": "misma_direccion_y_nombre",
+"existente": "Q134359885",
+"n": "Wilhelm Stern",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/wilhelm-stern/",
+"bd": "29.05.1909"
+},
+{
+"id": "mu-willy-olschewski",
+"motivo": "nombre_30m",
+"existente": "n12614219966",
+"n": "Willy Olschewski",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/willy-olschewski/",
+"bd": "07.02.1902"
+},
+{
+"id": "mu-wolf-strauss",
+"motivo": "misma_direccion_y_nombre",
+"existente": "wp-4d531e6a3e",
+"n": "Wolf Strauß",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/wolf-strauss/",
+"bd": "22.12.1888"
+},
+{
+"id": "mu-wolfgang-gordin",
+"motivo": "misma_direccion_y_nombre",
+"existente": "n12915196497",
+"n": "Wolfgang Gordin",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/wolfgang-gordin/",
+"bd": "23.02.1907"
+},
+{
+"id": "mu-wolfgang-reiss",
+"motivo": "nombre_30m",
+"existente": "n1690786809",
+"n": "Wolfgang Reiß",
+"lb": "https://www.stolpersteine-muenchen.de/stolperstein/wolfgang-reiss/",
+"bd": "26.12.1932"
+}
+]

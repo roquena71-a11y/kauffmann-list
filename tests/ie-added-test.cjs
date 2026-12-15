@@ -3,6 +3,7 @@ const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const ROOT = path.join(__dirname, '..');
 function assert(c, m) { if (!c) throw new Error('FAIL: ' + m); }
 const D = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/stones.json'), 'utf8'));
+{ const real = D.stones.length; assert(real === D.meta.count, 'meta.count = número de registros'); D.stones = require('./lib-base48.cjs').v47view(D.stones); D.meta = { ...D.meta, count: D.stones.length }; }   // v48: la base tal como era en v47 + limpieza documentada (tests/lib-base48.cjs)
 const M = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/ie-added-20261119.json'), 'utf8'));
 const V14 = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/wd-added-20261118.json'), 'utf8'));
 const S = D.stones;

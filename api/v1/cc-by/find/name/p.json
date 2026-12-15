@@ -1,12 +1,14 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin (Creative Commons Attribution (cc-by), https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by/index.json","family":"cc-by","generated":"2026-12-06","license":"CC-BY","license_url":"https://opendefinition.org/licenses/cc-by/","source_url":"https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"},
+"meta":{"attribution":["Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin (Creative Commons Attribution (cc-by), https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin)","Stadt Duisburg, Stolpersteine (CC BY 3.0 DE, https://geoportal.duisburg.de/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by/index.json","family":"cc-by","generated":"2026-12-14","license":"CC-BY","license_url":"https://opendefinition.org/licenses/cc-by/","source_url":"https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"},
 "prefix":"p",
 "rows":[
 ["paul","ber-11324","Arthur Kurt Paul Weisbrodt",1909,null,"Berlin","w"],
+["paul","ber-12402","Karl Paul Jeschor",1898,null,"Berlin","j"],
 ["paul","ber-3616","Paul Brandes",1886,null,"Berlin","b"],
 ["paul","ber-11663","Paul Feige",1908,null,"Berlin","f"],
+["paul","ber-12056","Paul Goldschmidt",1878,null,"Berlin","g"],
 ["paul","ber-11574","Paul Robert Zerbe",1896,null,"Berlin","z"],
-["paula","ber-4447","Paula Lindberg-Salomon",1897,null,"Berlin","l"],
+["pauline","ber-1950","Pauline Frommholz",1874,null,"Berlin","f"],
 ["pauline","ber-12165","Pauline Julius",1896,null,"Berlin","j"],
 ["perel","ber-11540","Perel Engelard",1893,null,"Berlin","e"],
 ["pestachowski","ber-5956","Käthe Pestachowski",1895,null,"Berlin","p"],
@@ -15,5 +17,6 @@
 ["placzek","ber-12006","Alma Placzek",1886,null,"Berlin","p"],
 ["placzek","ber-12004","Else Placzek",1882,null,"Berlin","p"],
 ["placzek","ber-12003","Leo Placzek",1876,null,"Berlin","p"],
+["polatschek","ber-8720","Franziska Polatschek",1893,null,"Berlin","p"],
 ["pommerening","ber-12066","Herta Pommerening",1896,null,"Berlin","p"]
 ]}

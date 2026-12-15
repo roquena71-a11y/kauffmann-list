@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"bei",
 "rows":[
 ["bei","st-Q98097577","die Zwangsarbeiter bei Noleiko",null,1943,"Hamburg","no"],
@@ -44,6 +44,7 @@
 ["bein","st-n872666124","Ursula Lore Bein",1925,1943,"Hamburg","bei"],
 ["beinhacker","st-n2801260006","Arnold Beinhacker",1892,null,"Wiener Neustadt","bei"],
 ["beinhacker","st-n2801260015","Margarethe Beinhacker",1893,null,"Wiener Neustadt","bei"],
+["beinkoles","osm47-n13287064480","Ludvik Beinkoles",1854,1943,null,"bei"],
 ["beiralas","st-n13198040621","Šmuelis Beiralas",1883,1942,"Alytus","bei"],
 ["beisel","st-Q135296385","Johann Michael Beisel",1876,1941,"Frankfurt am Main","bei"],
 ["beiser","wd-Q132136506","Klara Beiser",1874,1942,"Berlin","bei"],

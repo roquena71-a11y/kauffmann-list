@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":92,
+"count":91,
 "country":"DE",
 "label":"Göttingen",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -34,7 +34,6 @@
 ["st-n5403946534","Gerda Silbergleit",1881,null,"Göttingen","sil"],
 ["st-n5403946529","Gertrud Tana Hahn",1893,null,"Göttingen","hah"],
 ["st-n7044261481","Gustav Eisenstein",1871,1934,"Göttingen","ei"],
-["st-Q130564405","Hans Hermann Fränkel",1916,null,"Göttingen","fra"],
 ["wd-Q70478","Hans Hermann Frankel",1888,1977,"Göttingen","fra"],
 ["wd-Q105458387","Hedwig Steinberg",1867,1940,"Göttingen","stei"],
 ["st-n7044300790","Helene Gräfenberg",1889,null,"Göttingen","gra"],

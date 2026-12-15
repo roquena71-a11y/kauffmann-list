@@ -1,0 +1,12 @@
+{
+ "registros": 101491,
+ "pares_candidatos": 243,
+ "por_tipo": {
+  "nombre": 210,
+  "fecha": 33
+ },
+ "revisados_distintos": 243,
+ "sin_revisar": 0,
+ "pendientes": [],
+ "veredicto": "APROBADO"
+}

@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"sk",
 "rows":[
 ["st-n13432887346","Alf Skaara",1914,"Flekkefjord",58.29617,6.66142,"sk"],
@@ -32,5 +32,10 @@
 ["wd-Q105457315","Cäcilie Skotzki",1879,"Berlin",52.52111,13.34532,"sk"],
 ["wd-Q105457318","Helene Skotzki",1877,"Berlin",52.52149,13.34521,"sk"],
 ["st-n10555330295","Wilhelm Skurski",1897,"Ahlen",51.75934,7.92108,"sk"],
+["osm47-n12953587023","Bedřiška Skutecka",1887,null,49.56139,16.07507,"sk"],
+["osm47-n12953587024","Filip Skutecký",1922,null,49.56139,16.07506,"sk"],
+["osm47-n12953587020","Karel Skutecký",1910,null,49.56139,16.07507,"sk"],
+["osm47-n12953587022","Mořic Skutecký",1876,null,49.56139,16.07507,"sk"],
+["osm47-n12953587021","Rudolf Skutecký",1910,null,49.56139,16.07507,"sk"],
 ["wd-Q132138278","Rosa Skutsch",1857,"Berlin",52.50412,13.32566,"sk"]
 ]}

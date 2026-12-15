@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"lee",
 "rows":[
 ["leeb","st-n2532107237","Rosa Leeb",1921,1941,"Salzburg","lee"],
@@ -42,7 +42,6 @@
 ["leeser","st-n3890712090","Arnold Leeser",1886,null,"Duisburg","lee"],
 ["leeser","st-n2320433398","August Leeser",1904,null,"Riga","lee"],
 ["leeser","wd-Q105361374","Helene Leeser",1868,1943,"Hildesheim","lee"],
-["leeser","wd-Q105103058","Helga Becker-Leeser",1928,2018,"Dülmen","bec"],
 ["leeser","st-n3529538085","Henriette Leeser",1888,null,"Rinteln","lee"],
 ["leeser","st-n2689799184","Herbert Leeser",1909,1941,"Bremerhaven","lee"],
 ["leeser","st-n2798858636","Hermann Leeser",1890,1938,"Dülmen","lee"],

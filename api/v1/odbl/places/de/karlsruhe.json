@@ -2,7 +2,7 @@
 "count":305,
 "country":"DE",
 "label":"Karlsruhe",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -203,7 +203,7 @@
 ["st-n2270286725","Leo Metzger",1880,"memorial","Am Stadtgarten 3, Karlsruhe",48.99639,8.40358],
 ["st-n2270772950","Leopold Alexander Schneider",1895,"memorial","August-Dürr-Straße 9, Karlsruhe",49.00334,8.39681],
 ["st-n2270772951","Leopold Friedmann",1869,"memorial","Kriegsstraße 88, Karlsruhe",49.0058,8.40717],
-["wd-Q1819813","Leopold Rückert",1881,"memorial","Ettlingerstraße 45, Karlsruhe",48.99723,8.40446],
+["wd-Q1819813","Leopold Rückert",1881,"memorial","Ettlinger Straße 45, Karlsruhe",48.99723,8.40446],
 ["st-n2270384567","Leopold Schwarz",1874,"memorial","Kaiserstraße 103",49.00933,8.40764],
 ["st-n8851442430","Leopold Traub",1871,"memorial","Krummestraße 15, Karlsruhe",49.00756,8.49732],
 ["st-n12780083257","Leopold Würzburger",1883,"memorial","Karlstraße 22, Karlsruhe",49.00748,8.39464],

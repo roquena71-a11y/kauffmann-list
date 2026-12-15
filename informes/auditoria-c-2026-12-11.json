@@ -1,0 +1,1220 @@
+{
+ "semilla": 20261210,
+ "altas": 1758,
+ "muestra": 120,
+ "por_fuente": {
+  "berlin": 14,
+  "duisburg": 9,
+  "essen": 10,
+  "madrid": 11,
+  "osm47": 28,
+  "wd47": 6,
+  "wp47": 27,
+  "wpgeo47": 15
+ },
+ "verificadas": 120,
+ "filas": [
+  {
+   "id": "ber-9816",
+   "src": "berlin",
+   "cc": "DE",
+   "n": "Lilly Blumberg-Strom",
+   "a": "Dortmunder Str. 10, 10555 Berlin",
+   "geo": null,
+   "ok": true,
+   "detalle": "berlin: fila ber-9816 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "ber-2354",
+   "src": "berlin",
+   "cc": "DE",
+   "n": "Gertrud Schwarzer",
+   "a": "Kleine Andreasstraße 8/9, 0 Berlin",
+   "geo": null,
+   "ok": true,
+   "detalle": "berlin: fila ber-2354 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "ber-12056",
+   "src": "berlin",
+   "cc": "DE",
+   "n": "Paul Goldschmidt",
+   "a": "Greifswalder Straße 50, 10405 Berlin",
+   "geo": null,
+   "ok": true,
+   "detalle": "berlin: fila ber-12056 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "ber-12401",
+   "src": "berlin",
+   "cc": "DE",
+   "n": "Arthur Lissack",
+   "a": "Schöneberger Ufer (ehem. Nr. 44) 89, 10785 Berlin",
+   "geo": null,
+   "ok": true,
+   "detalle": "berlin: fila ber-12401 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "ber-12387",
+   "src": "berlin",
+   "cc": "DE",
+   "n": "Nathan Michael Holzer",
+   "a": "Greifenhagener Straße 32, 10437 Berlin",
+   "geo": null,
+   "ok": true,
+   "detalle": "berlin: fila ber-12387 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "ber-11864",
+   "src": "berlin",
+   "cc": "DE",
+   "n": "Toni Taube Tauba Rosenzweig",
+   "a": "An der Spandauer Brücke 10, 10178 Berlin",
+   "geo": null,
+   "ok": true,
+   "detalle": "berlin: fila ber-11864 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "ber-7472",
+   "src": "berlin",
+   "cc": "DE",
+   "n": "Helene (Hela) Teitelbaum",
+   "a": "Linienstraße 56, 10119 Berlin",
+   "geo": null,
+   "ok": true,
+   "detalle": "berlin: fila ber-7472 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "ber-11583",
+   "src": "berlin",
+   "cc": "DE",
+   "n": "Susi Reitzes",
+   "a": "Winterfeldtstraße 84, 10777 Berlin",
+   "geo": null,
+   "ok": true,
+   "detalle": "berlin: fila ber-11583 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "ber-12347",
+   "src": "berlin",
+   "cc": "DE",
+   "n": "David Dagobert Schlesinger",
+   "a": "Weichselstraße 52, 12045 Berlin",
+   "geo": null,
+   "ok": true,
+   "detalle": "berlin: fila ber-12347 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "ber-12108",
+   "src": "berlin",
+   "cc": "DE",
+   "n": "Alfred Smedresman",
+   "a": "Leibnizstraße 61, 10629 Berlin",
+   "geo": null,
+   "ok": true,
+   "detalle": "berlin: fila ber-12108 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "du-18809",
+   "src": "duisburg",
+   "cc": "DE",
+   "n": "Reinhold Meisels",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "duisburg: fila du-18809 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "du-18745",
+   "src": "duisburg",
+   "cc": "DE",
+   "n": "Dina Daub, geb. Daniel",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "duisburg: fila du-18745 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "du-18811",
+   "src": "duisburg",
+   "cc": "DE",
+   "n": "Berta Meisels",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "duisburg: fila du-18811 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "du-18807",
+   "src": "duisburg",
+   "cc": "DE",
+   "n": "Jakob Meisels",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "duisburg: fila du-18807 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "du-26187",
+   "src": "duisburg",
+   "cc": "DE",
+   "n": "Oskar Neumann",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "duisburg: fila du-26187 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "du-19421",
+   "src": "duisburg",
+   "cc": "DE",
+   "n": "Berta Hillmann, geb. Rosenbaum",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "duisburg: fila du-19421 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "du-18810",
+   "src": "duisburg",
+   "cc": "DE",
+   "n": "Werner Meisels",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "duisburg: fila du-18810 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "du-18605",
+   "src": "duisburg",
+   "cc": "DE",
+   "n": "Alwin Kolski",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "duisburg: fila du-18605 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "du-18808",
+   "src": "duisburg",
+   "cc": "DE",
+   "n": "Ida Meisels",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "duisburg: fila du-18808 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "es-50",
+   "src": "essen",
+   "cc": "DE",
+   "n": "Ilse Kamp",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "essen: fila es-50 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "es-55",
+   "src": "essen",
+   "cc": "DE",
+   "n": "Amalie Loewenstein",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "essen: fila es-55 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "es-111",
+   "src": "essen",
+   "cc": "DE",
+   "n": "Erna Meyer geb. Herz",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "essen: fila es-111 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "es-48",
+   "src": "essen",
+   "cc": "DE",
+   "n": "Benno Kier",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "essen: fila es-48 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "es-87",
+   "src": "essen",
+   "cc": "DE",
+   "n": "Margarethe Isaack geb. Kamp",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "essen: fila es-87 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "es-123",
+   "src": "essen",
+   "cc": "DE",
+   "n": "Sophie Löwinsohn geb. Leffmann",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "essen: fila es-123 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "es-142",
+   "src": "essen",
+   "cc": "DE",
+   "n": "Heinz Kamp",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "essen: fila es-142 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "es-248",
+   "src": "essen",
+   "cc": "DE",
+   "n": "Maria Naujokat geb. Winterstein",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "essen: fila es-248 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "es-124",
+   "src": "essen",
+   "cc": "DE",
+   "n": "Elfriede Stern geb. Aaron",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "essen: fila es-124 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "es-162",
+   "src": "essen",
+   "cc": "DE",
+   "n": "Israel Rosenberg",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "essen: fila es-162 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "md-40",
+   "src": "madrid",
+   "cc": "ES",
+   "n": "Mariano Tost Planet",
+   "a": "Calle Mallorca, 4, Madrid",
+   "geo": null,
+   "ok": true,
+   "detalle": "madrid: fila md-40 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "md-50",
+   "src": "madrid",
+   "cc": "ES",
+   "n": "Manuel Cuadros Blanco",
+   "a": "Calle Salitre, 42, Madrid",
+   "geo": null,
+   "ok": true,
+   "detalle": "madrid: fila md-50 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "md-10",
+   "src": "madrid",
+   "cc": "ES",
+   "n": "Enrique Martínez Barona",
+   "a": "Calle Ave María, 43, Madrid",
+   "geo": null,
+   "ok": true,
+   "detalle": "madrid: fila md-10 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "md-94",
+   "src": "madrid",
+   "cc": "ES",
+   "n": "Fidel Hernández Barrigón",
+   "a": "Calle Pedro Rogel, 7, Madrid",
+   "geo": null,
+   "ok": true,
+   "detalle": "madrid: fila md-94 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "md-66",
+   "src": "madrid",
+   "cc": "ES",
+   "n": "Alonso Martínez Romero",
+   "a": "Calle Menorca, 10, Madrid",
+   "geo": null,
+   "ok": true,
+   "detalle": "madrid: fila md-66 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "md-79",
+   "src": "madrid",
+   "cc": "ES",
+   "n": "José Luis Álvarez Ridaura",
+   "a": "Calle Cartagena, 9, Madrid",
+   "geo": null,
+   "ok": true,
+   "detalle": "madrid: fila md-79 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "md-36",
+   "src": "madrid",
+   "cc": "ES",
+   "n": "Francisco Amado Covisa",
+   "a": "Calle Toledo, 94, Madrid",
+   "geo": null,
+   "ok": true,
+   "detalle": "madrid: fila md-36 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "md-45",
+   "src": "madrid",
+   "cc": "ES",
+   "n": "Antonio Paredes Martinez",
+   "a": "Calle Embajadores, 4, Madrid",
+   "geo": null,
+   "ok": true,
+   "detalle": "madrid: fila md-45 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "md-30",
+   "src": "madrid",
+   "cc": "ES",
+   "n": "Doroteo Gordo Alonso",
+   "a": "Calle Gran Via, 9, Madrid",
+   "geo": null,
+   "ok": true,
+   "detalle": "madrid: fila md-30 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "md-44",
+   "src": "madrid",
+   "cc": "ES",
+   "n": "Pedro Pallares Ferrer",
+   "a": "Calle Santa Ana, 25, Madrid",
+   "geo": null,
+   "ok": true,
+   "detalle": "madrid: fila md-44 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "n13580679452",
+   "src": "osm47",
+   "cc": "NL",
+   "n": "Philipp Andriesse",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 13580679452: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "n9455721278",
+   "src": "osm47",
+   "cc": "IT",
+   "n": "Alessandro Schiffer",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 9455721278: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "n13753500175",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "Gertruda Weingbergová",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 13753500175: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "n12361278794",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "Lev Steiner",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 12361278794: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "n13683098222",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "František Schulhof",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 13683098222: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "n13729366539",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "Marie Kopnerová",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 13729366539: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "n13065169018",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "Pavel Lederer",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 13065169018: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "n12973581142",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "Greta Müllerová",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 12973581142: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "n12741947134",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "FRANTIŠEK ASCHERMANN",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 12741947134: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "n14092675058",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "Otto Pergamenter",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 14092675058: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "Q142398734",
+   "src": "wd47",
+   "cc": "DE",
+   "n": "Hans Wagner",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "Wikidata Q142398734: nombre y P625 (0.0 m)"
+  },
+  {
+   "id": "Q142436642",
+   "src": "wd47",
+   "cc": "DE",
+   "n": "Jonny Brandt",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "Wikidata Q142436642: nombre y P625 (0.0 m)"
+  },
+  {
+   "id": "Q142394540",
+   "src": "wd47",
+   "cc": "IT",
+   "n": "dedicated to Emanuele Cavaglione",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "Wikidata Q142394540: nombre y P625 (0.0 m)"
+  },
+  {
+   "id": "Q142398708",
+   "src": "wd47",
+   "cc": "DE",
+   "n": "Dr. Siegfried Baruch",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "Wikidata Q142398708: nombre y P625 (0.0 m)"
+  },
+  {
+   "id": "Q142414843",
+   "src": "wd47",
+   "cc": "DE",
+   "n": "Maria Schumacher",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "Wikidata Q142414843: nombre y P625 (0.0 m)"
+  },
+  {
+   "id": "Q142434340",
+   "src": "wd47",
+   "cc": "DE",
+   "n": "Ernst Hoffmann",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "Wikidata Q142434340: nombre y P625 (0.0 m)"
+  },
+  {
+   "id": "wp-061c5085bf",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Rosetta Mathilde Gootdorp",
+   "a": "Meidoornstraat 11 (locatie steen), òf Meidoornstraat 4",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 71888928: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "wp-8664b9b41c",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Corry Groenteman",
+   "a": "Danie Theronstraat 26 I",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 71888759: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "wp-a1d24d3fb0",
+   "src": "wp47",
+   "cc": "CZ",
+   "n": "Alice Steiner",
+   "a": "Husova 986/89",
+   "geo": null,
+   "ok": true,
+   "detalle": "Wikipedia de oldid 271982557: nombre, calle y coordenadas"
+  },
+  {
+   "id": "wp-9158b831ee",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Leendert Menist",
+   "a": "Uiterwaardenstraat 146, Rivierenbuurt",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 71567545: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "wp-8d0a48a13a",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Joseph Root",
+   "a": "Transvaalkade 113 boven",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 71888759: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "wp-9c6d904e30",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Fanny Perel Tak-Kanarek",
+   "a": "Nieuwe Achtergracht 14 II",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 72232222: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "wp-3f686663d9",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Elizabeth Haringman-Cohen",
+   "a": "Hunzestraat 65 II, Rivierenbuurt",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 71567545: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "wp-3950da13f1",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Anna Joëls-van Emden",
+   "a": "President Steynplantsoen 15 huis",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 71888759: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "wp-0660e4cd87",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Sophie de Paauw-Heilbron",
+   "a": "Ben Viljoenstraat 13 II",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 71888759: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "wp-29a73fce2e",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Mommie Schwarz",
+   "a": "Sarphatipark 42, Nieuwe Pijp",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 71567545: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "wp-f4a92f1390",
+   "src": "wpgeo47",
+   "cc": "CZ",
+   "n": "Milada Fuchsová",
+   "a": null,
+   "geo": "osm-node:n13344673086",
+   "ok": true,
+   "detalle": "Wikipedia cs oldid 26203722: nombre y calle (posición de osm-node:n13344673086 comprobada aparte)"
+  },
+  {
+   "id": "wp-260c1699b1",
+   "src": "wpgeo47",
+   "cc": "DE",
+   "n": "Sonja Jaffe",
+   "a": "Krausnickstraße 24",
+   "geo": "nominatim-address",
+   "ok": true,
+   "detalle": "Wikipedia de oldid 272942070: nombre y calle; posición Nominatim (0 m)"
+  },
+  {
+   "id": "wp-a83561aa8d",
+   "src": "wpgeo47",
+   "cc": "CZ",
+   "n": "Hana Ecksteinová roz. Pollaková",
+   "a": null,
+   "geo": "osm-node:n9763659758",
+   "ok": true,
+   "detalle": "Wikipedia cs oldid 26091954: nombre y calle (posición de osm-node:n9763659758 comprobada aparte)"
+  },
+  {
+   "id": "wp-620ba1c99c",
+   "src": "wpgeo47",
+   "cc": "FR",
+   "n": "Antoine Silberstein",
+   "a": "96, cours de la République, Le Havre",
+   "geo": "osm-node:n13112610338",
+   "ok": true,
+   "detalle": "Wikipedia de oldid 257169473: nombre y calle (posición de osm-node:n13112610338 comprobada aparte)"
+  },
+  {
+   "id": "wp-1d614de0de",
+   "src": "wpgeo47",
+   "cc": "CZ",
+   "n": "Gertruda Müllerová",
+   "a": null,
+   "geo": "osm-node:n9817998155",
+   "ok": true,
+   "detalle": "Wikipedia cs oldid 26091954: nombre y calle (posición de osm-node:n9817998155 comprobada aparte)"
+  },
+  {
+   "id": "wp-a9817f24b7",
+   "src": "wpgeo47",
+   "cc": "CZ",
+   "n": "Bohumil Bondy",
+   "a": null,
+   "geo": "osm-node:n9873820926",
+   "ok": true,
+   "detalle": "Wikipedia cs oldid 26091954: nombre y calle (posición de osm-node:n9873820926 comprobada aparte)"
+  },
+  {
+   "id": "wp-200f3674b2",
+   "src": "wpgeo47",
+   "cc": "DE",
+   "n": "Josef Jaffe",
+   "a": "Krausnickstraße 24",
+   "geo": "nominatim-address",
+   "ok": true,
+   "detalle": "Wikipedia de oldid 272942070: nombre y calle; posición Nominatim (0 m)"
+  },
+  {
+   "id": "wp-7066ee6573",
+   "src": "wpgeo47",
+   "cc": "CZ",
+   "n": "Emilie Rindová",
+   "a": null,
+   "geo": "osm-node:n9817203474",
+   "ok": true,
+   "detalle": "Wikipedia cs oldid 26091954: nombre y calle (posición de osm-node:n9817203474 comprobada aparte)"
+  },
+  {
+   "id": "wp-140dc2a315",
+   "src": "wpgeo47",
+   "cc": "HR",
+   "n": "Mario Sasson",
+   "a": "Gajeva 2",
+   "geo": "nominatim-address",
+   "ok": true,
+   "detalle": "Wikipedia de oldid 266860196: nombre y calle; posición Nominatim (0 m)"
+  },
+  {
+   "id": "wp-a15220c720",
+   "src": "wpgeo47",
+   "cc": "CZ",
+   "n": "Kamila Bondyová",
+   "a": null,
+   "geo": "osm-node:n9873820925",
+   "ok": true,
+   "detalle": "Wikipedia cs oldid 26091954: nombre y calle (posición de osm-node:n9873820925 comprobada aparte)"
+  },
+  {
+   "id": "md-108",
+   "src": "madrid",
+   "cc": "ES",
+   "n": "Esteban Milla Padilla",
+   "a": "Calle Luchana, 28, Madrid",
+   "geo": null,
+   "ok": true,
+   "detalle": "madrid: fila md-108 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "wp-4f6dd51a9b",
+   "src": "wpgeo47",
+   "cc": "CZ",
+   "n": "Jana Tellerová",
+   "a": null,
+   "geo": "osm-node:n9763588358",
+   "ok": true,
+   "detalle": "Wikipedia cs oldid 26091954: nombre y calle (posición de osm-node:n9763588358 comprobada aparte)"
+  },
+  {
+   "id": "n12361298834",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "Gertruda Steinerová",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 12361298834: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "wp-9457963bc0",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Philip Leonard Meerloo",
+   "a": "Albrecht Dürerstraat 37 huis, Rivierenbuurt",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 71567545: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "wp-a41742f51a",
+   "src": "wpgeo47",
+   "cc": "HR",
+   "n": "Davida Meisela",
+   "a": "Vladimira Nazora 2, Karlovac",
+   "geo": "nominatim-address",
+   "ok": true,
+   "detalle": "Wikipedia de oldid 264332812: nombre y calle; posición Nominatim (0 m)"
+  },
+  {
+   "id": "n13270223026",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "Pavel Simon",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 13270223026: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "n14465964803",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "Otto Weinstein",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 14465964803: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "wp-6e262e5b3d",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Sophia Benninga-Zadoks",
+   "a": "Molenstraat 25/27",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 72309371: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "n12762877022",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "Greta Picková",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 12762877022: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "wp-d06bf62bce",
+   "src": "wpgeo47",
+   "cc": "HR",
+   "n": "Štefan Nikolić",
+   "a": "Heinzelova ulica 66",
+   "geo": "nominatim-address",
+   "ok": true,
+   "detalle": "Wikipedia de oldid 266860196: nombre y calle; posición Nominatim (0 m)"
+  },
+  {
+   "id": "wp-2f4c7d0dbf",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Isaac Appelboom",
+   "a": "Swammerdamstraat 53 huis",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 71888759: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "ber-12128",
+   "src": "berlin",
+   "cc": "DE",
+   "n": "Johanna Rosenthal",
+   "a": "Calvinstraße 20, 10557 Berlin",
+   "geo": null,
+   "ok": true,
+   "detalle": "berlin: fila ber-12128 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "wp-f04f2bd93b",
+   "src": "wp47",
+   "cc": "AT",
+   "n": "Amalie Rechnitzer",
+   "a": "Iglaseegasse 22",
+   "geo": null,
+   "ok": true,
+   "detalle": "Wikipedia de oldid 272408827: nombre, calle y coordenadas"
+  },
+  {
+   "id": "n13682186979",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "Rudolf Fantl",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 13682186979: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "n12784286414",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "Hermina Altschulová",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 12784286414: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "n13542798751",
+   "src": "osm47",
+   "cc": "HU",
+   "n": "Kelemen József",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 13542798751: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "wp-bc59820c5b",
+   "src": "wpgeo47",
+   "cc": "CZ",
+   "n": "Luisa Jerusalemová",
+   "a": null,
+   "geo": "osm-node:n9840948622",
+   "ok": true,
+   "detalle": "Wikipedia cs oldid 26091954: nombre y calle (posición de osm-node:n9840948622 comprobada aparte)"
+  },
+  {
+   "id": "n12776102994",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "JULIUS WEISS",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 12776102994: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "wp-4b3fa00490",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Johanna Valensa-Sealtiël",
+   "a": "Krugerstraat 13 I",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 71888759: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "n12595596255",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "Alfréd Huth",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 12595596255: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "n12776312437",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "IRENA POLLAKOVÁ",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 12776312437: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "wp-59142dcfd5",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Barend van West",
+   "a": "Zandstraat 11 II",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 72232222: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "wp-9296e65efa",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Rika Muller",
+   "a": "Govert Flinckstraat 246 II, Oude Pijp",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 71567545: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "wp-368f080512",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Rudolf Jacob",
+   "a": "Merwedeplein 47 II, Rivierenbuurt",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 71567545: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "wp-b484dca21e",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Robert Walter Pinto",
+   "a": "Transvaalplein 6 boven",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 71888759: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "wp-c671e79c37",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Judith de Raaij-Blocq",
+   "a": "Meerhuizenstraat 1 II, Rivierenbuurt",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 71567545: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "n13147039543",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "Marta Frenklová",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 13147039543: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "ber-11358",
+   "src": "berlin",
+   "cc": "DE",
+   "n": "Anneliese Richards",
+   "a": "Barbarossastraße 52, 10781 Berlin",
+   "geo": null,
+   "ok": true,
+   "detalle": "berlin: fila ber-11358 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "n13504176468",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "František Wieneov",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 13504176468: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "wp-a8141cb906",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Mathilda Viool",
+   "a": "Gerard Doustraat 178 huis, Oude Pijp",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 71567545: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "wp-bd28774c41",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Sonja Polak-Diamant",
+   "a": "Hygiëaplein 19 III, Stadionbuurt",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 71567545: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "n13926228123",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "Antonín Neumann",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 13926228123: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "wp-48b7fa1c13",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Maurits van Praag",
+   "a": "Amsteldijk 48hs, Rivierenbuurt",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 71567545: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "n13314628878",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "Helena Horzelová",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 13314628878: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "wp-e2580fb452",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Joseph Isaac",
+   "a": "Ruyschstraat 3 I",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 71888759: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "wp-061607dc77",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Carel Muijs",
+   "a": "Transvaalstraat 64 I",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 71888759: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "ber-12130",
+   "src": "berlin",
+   "cc": "DE",
+   "n": "Moritz Tomski",
+   "a": "Wallstraße 25, 10179 Berlin",
+   "geo": null,
+   "ok": true,
+   "detalle": "berlin: fila ber-12130 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "wp-1446415d25",
+   "src": "wp47",
+   "cc": "CZ",
+   "n": "Rudolf Kafka",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "Wikipedia cs oldid 26463012: nombre, calle y coordenadas"
+  },
+  {
+   "id": "n13860568424",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "Anna Spitzerová",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 13860568424: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "wp-172747e031",
+   "src": "wp47",
+   "cc": "NL",
+   "n": "Levie van West",
+   "a": "Zandstraat 11 II",
+   "geo": "pdok-bag",
+   "ok": true,
+   "detalle": "Wikipedia nl oldid 72232222: nombre y calle; posición BAG/PDOK (0 m)"
+  },
+  {
+   "id": "wp-6af66fc446",
+   "src": "wpgeo47",
+   "cc": "DK",
+   "n": "Poul Seidenfaden",
+   "a": "Haderslevvej 25",
+   "geo": "nominatim-address",
+   "ok": true,
+   "detalle": "Wikipedia de oldid 265371102: nombre y calle; posición Nominatim (0 m)"
+  },
+  {
+   "id": "n14181439591",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "Mojmír Sedláček",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 14181439591: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "n14077225867",
+   "src": "osm47",
+   "cc": "CZ",
+   "n": "Vladimír Miloš",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 14077225867: nombre y posición (0.0 m)"
+  },
+  {
+   "id": "ber-1950",
+   "src": "berlin",
+   "cc": "DE",
+   "n": "Pauline Frommholz",
+   "a": "Kreuzbergstr. 72, 0 Berlin",
+   "geo": null,
+   "ok": true,
+   "detalle": "berlin: fila ber-1950 con el mismo nombre y posición (0.0 m)"
+  },
+  {
+   "id": "n14470236604",
+   "src": "osm47",
+   "cc": "DE",
+   "n": "Hildegard Zabner",
+   "a": null,
+   "geo": null,
+   "ok": true,
+   "detalle": "OSM nodo 14470236604: nombre y posición (0.0 m)"
+  }
+ ],
+ "fallos": [],
+ "veredicto": "APROBADO"
+}

@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"kal",
 "rows":[
 ["kalakowska","st-n13909120164","Janina Kalakowska",1944,1945,"Frankfurt am Main","kal"],
@@ -95,10 +95,10 @@
 ["kalter","st-Q125893856","Alexander Kalter",1931,null,"Leipzig","kal"],
 ["kalter","st-n10245660075","Alfons Kalter",1879,null,"Grünstadt","kal"],
 ["kalter","st-n9519183773","Alfons Kalter",1879,1934,"Frankenthal (Pfalz)","kal"],
-["kalter","st-n8362447913","Baruch & Helene Kalter",1866,null,"Leipzig","kal"],
 ["kalter","st-Q127163193","Baruch Kalter",1866,null,"Leipzig","kal"],
 ["kalter","st-n12063530777","Erna Kalter",1907,null,"Leipzig","kal"],
 ["kalter","st-Q125893855","Feiga Kalter",1898,null,"Leipzig","kal"],
+["kalter","st-n8362447913","Helene Kalter",1866,null,"Leipzig","kal"],
 ["kalter","st-n12063675141","Isidor Kalter",1892,1942,"Leipzig","kal"],
 ["kalter","st-Q125893849","Jakob Kalter",1896,1942,"Leipzig","kal"],
 ["kalter","st-n12063675142","Jetti Kalter",1898,null,"Leipzig","kal"],

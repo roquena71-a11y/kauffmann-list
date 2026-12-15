@@ -1,0 +1,110 @@
+OK 5 links for Elfriede Löpert (es)
+OK audits A/B/C name parsing, anon/collective, gb encoding, safeUrl, no OSM/WD
+OK dedupe: 1 groups, 1 merged records, 70895 visible of 70896; all 47 records from audit C visible; Isestraße 69: 26
+OK wd-added: 12 coincidencias de reglas R1-R5 resueltas por revisión manual; 1244 registros nuevos (88 con coordenadas de Wikidata, 1156 geocodificados a nivel de casa); todos con Qid, todos placas de persona (P547 humano o nombre sin patrón de edificio/empresa), en Alemania, 1244 comprobados contra el bbox de su municipio, sin duplicados (nombre+dirección y nombre a <=100 m), base de 64576 intacta
+OK ie-added: 6 placas en Dublin, IE, osm+wd, base de 65820 intacta, excluido n12723562419
+OK se-added: 6 placas (Malmö 3, Estocolmo 3), SE, base de 65826 intacta, excluido n13892986434
+OK jefiro-added: Jersey 20, Finlandia 7, Rumanía 2; base 65832 intacta; 2 exclusiones con motivo
+OK v20-added: 6220 placas en 21 países, +29 de las 1.480, base v19 intacta, ids/Qid únicos, 27 países en total
+OK: v21 added berlin 386 koeln 1248 sin colisión con stones.json; máx hav() 24.9240 m koeln-562
+OK: v22 Batch 1 (13 sources, 1172 stones, zero id collisions, max hav()=23.6005m on xa-164)
+v20r2-data-check: 6236 placas nuevas; 0 fallos
+(1) placas con c = Wien/Praha/Bratislava dentro de su caja: 601
+(2) placas fronterizas comprobadas contra el límite OSM: 313 | LU 146 FR 1171
+(3) fechas b/d de las placas v20 comprobadas: 6150
+(4) excepciones >25 m: CSV 294, máximo 46.6 m
+v20r4-checks: OK
+OK sidewalk: 41 placas fuera de edificios (14 con posición de dibujo ajustada, 27 ya en la acera), columna 3D y chincheta 2D a >= 0,5 m de toda fachada, desplazamientos <= 25 m, origen intacto
+OK plaque-text (unidad): 103527 placas, 92102 con inscripción (texto = ficha en mayúsculas, 92102), 11425 en blanco; línea del nombre literal en 86030 (sin línea de nombre: 6072); ajuste sin perder palabras (no caben ni a la letra mínima y quedan lisas: 5); marcado HTML/wiki limpio en 111 inscripciones de 111 placas (37 con <br>), sin perder palabras; v33 barrido: 555972 textos de una línea (40 limpiados), 134117 trozos de fecha de data/bio (33 con marcado), 4038 historias (10 limpiadas), sin marcado ni palabras perdidas; contraste letras/cara 6.83:1
+OK counter propio (on, DNT/GPC, sin cookies, solo sección), sw v48 + SHELL, labels, focus contrast 9.98:1
+OK actualizaciones (v48: ?v en 12 archivos, red primero para HTML y datos, recarga al activar), sin 64.576, textos del teléfono
+OK versión única v48: index.html (12 archivos ?v), 2d/index.html (4 archivos ?v), sw.js y 43 huellas al día
+OK v40-legal estático: páginas, responsable, pie, ficha, SW, sitemap
+ciclo-calidad-test: 0 fallos
+OK lector Wien: distrito ≠ calle, código postal del distrito (4 casos)
+OK lector Leipzig: calles reales, sin casa exacta -> sin colocar (14 casos)
+OK v38 split check: fuentes sin cambios (sha256 de 28 archivos), 1125 teselas y 64 trozos de ids idénticos al regenerarlos, 103526 puntos/entradas de búsqueda coherentes
+Ran 77 tests in 8.753s
+
+OK
+· 68 enlaces propios comprobados
+· openapi-spec-validator: válido
+· 175 rutas de ejemplo del OpenAPI existen
+· cc-by: 285 personas (0 sin nombre, memoriales anónimos), 84 archivos find, find/ 0.1 MB, mayor archivo 17 KB (api/v1/cc-by/find/city/de/berlin.json); fallos meta/esquema/fila: 0/0/0
+· cc-by-4: 111 personas (0 sin nombre, memoriales anónimos), 88 archivos find, find/ 0.1 MB, mayor archivo 6 KB (api/v1/cc-by-4/find/city/it/firenze.json); fallos meta/esquema/fila: 0/0/0
+· cc-by-sa: 9933 personas (0 sin nombre, memoriales anónimos), 622 archivos find, find/ 3.6 MB, mayor archivo 178 KB (api/v1/cc-by-sa/find/name/s.json); fallos meta/esquema/fila: 0/0/0
+· cc-by-sa-odbl: 7080 personas (0 sin nombre, memoriales anónimos), 407 archivos find, find/ 2.8 MB, mayor archivo 144 KB (api/v1/cc-by-sa-odbl/find/name/s.json); fallos meta/esquema/fila: 0/0/0
+· cc0: 118254 personas (3 sin nombre, memoriales anónimos), 1640 archivos find, find/ 35.2 MB, mayor archivo 363 KB (api/v1/cc0/find/city/cz/konzentrationslager-theresienstadt~3.json); fallos meta/esquema/fila: 0/0/0
+· cc0-opendata: 195 personas (0 sin nombre, memoriales anónimos), 135 archivos find, find/ 0.2 MB, mayor archivo 5 KB (api/v1/cc0-opendata/find/year/death/1944.json); fallos meta/esquema/fila: 0/0/0
+· dl-de-by: 0 personas (0 sin nombre, memoriales anónimos), 2 archivos find, find/ 0.0 MB, mayor archivo 2 KB (api/v1/dl-de-by/find/index.json); fallos meta/esquema/fila: 0/0/0
+· dl-de-by-odbl: 0 personas (0 sin nombre, memoriales anónimos), 2 archivos find, find/ 0.0 MB, mayor archivo 2 KB (api/v1/dl-de-by-odbl/find/index.json); fallos meta/esquema/fila: 0/0/0
+· dl-de-zero: 361 personas (0 sin nombre, memoriales anónimos), 146 archivos find, find/ 0.3 MB, mayor archivo 10 KB (api/v1/dl-de-zero/find/city/de/krefeld.json); fallos meta/esquema/fila: 0/0/0
+· odbl: 62309 personas (16 sin nombre, memoriales anónimos), 2446 archivos find, find/ 21.6 MB, mayor archivo 259 KB (api/v1/odbl/find/year/death/1941.json); fallos meta/esquema/fila: 0/0/0
+· 5572 archivos find validados contra el esquema del OpenAPI; 814858 filas comparadas con la ficha
+· odbl: 10434 permalinks #s= comprobados contra data/stones.json (0 sin placa)
+ai-door-check: 0 errores
+v37-auditoria-check: 0 errores
+ai-sim: 20/20 correctas, 0 fallos, 0 avisos del simulador (seed 1, 54 archivos distintos descargados)
+ai-sim: 20/20 correctas, 0 fallos, 0 avisos del simulador (seed 2, 53 archivos distintos descargados)
+OK: ninguna columna dibujada (1,2 m + 0,5 m de holgura) toca un edificio
+OK: ninguna columna ni chincheta dibujada (holgura >= 0,5 m) toca un edificio en 9255 placas (países nuevos + muestra de Alemania)
+OK: el mapa 2D dibuja las 41 chinchetas fuera de los edificios (zoom 19, +0,5 m)
+OK: el mapa 2D tiene altura visible en 390x844/360x800 y en el escritorio (Leaflet renderizado)
+OK [sin alineación]: 1634 placas nuevas visibles en su posición esperada (dla/dlo del archivo o alineación)
+OK [sin alineación]: 1634 placas nuevas llevan cc=DE
+[con alineación] v20 stones compared: 70896 (en su posición alineada de data/align-v24.json: 70105; idénticas a b142fa48: 791)
+[con alineación] v21 total: 103527 (nuevas=1634)
+OK [con alineación]: las 72.110 placas de v20 se dibujan en su posición esperada (b142fa48 o, si está alineada, data/align-v24.json)
+OK [con alineación]: 1634 placas nuevas visibles en su posición esperada (dla/dlo del archivo o alineación)
+OK [con alineación]: 1634 placas nuevas llevan cc=DE
+OK: v21-v20-render-compare
+v20 dibujadas en este cliente (con alineación): 102000 visibles
+  near buildings=1027366 highways=624894 ts=2026-11-18T21:21:02Z enriched=157443 w4490370={'highway': 'residential', 'name': 'Solinger Straße', 'surface': 'sett', 'width': '11', 'sidewalk:both': 'separate'}
+nuevas comprobadas: 1526 (visibles sin alias 1526; v20 visibles 102000)
+OK: ninguna placa nueva comparte el punto de dibujo con otra
+OK: ningún centro nuevo dentro de un edificio
+OK: huella de columna 1,2 m y chincheta a ≥0,5 m de toda fachada
+OK: ninguna nueva sobre la calzada (o documentada)
+OK: ≥1,55 m entre nuevas y grupos de v20 dibujados
+OK: ≥1,55 m entre grupos nuevos distintos
+OK: ninguna nueva a >25 m sin excepción documentada
+OK: malla intra-grupo de paso 1,85 m en todos los grupos de 2 o más
+OK: v21-new-render-placement
+[sin alineación = v28] Checked 1172 Batch-1 stones: pin_fail=0 (expected at aligned position: 0, pinned to file: 1172)
+OK [sin alineación = v28]: all 73,950 existing stones and all 1172 Batch-1 stones render at their expected position
+[con alineación] Compared existing 73,950 stones: moved=0 ang_only=0 (expected at aligned position: 71621)
+[con alineación] Checked 1172 Batch-1 stones: pin_fail=0 (expected at aligned position: 1170, pinned to file: 2)
+OK [con alineación]: all 73,950 existing stones and all 1172 Batch-1 stones render at their expected position
+OK: sin alineación todo idéntico a 990ddc10; con alineación cada placa en su posición de data/align-v24.json o, si no está, la de antes
+  dumped v22: n=103527 blocked=0 errs=0 t=24.1s
+Checked 1172 Batch-1 rendered stones (vs 102354 existing visible):
+  stacked=0 inside=0 col<0.5=0 road=0 gap_old=0 gap_new=0 over25=0 grid_fail=0
+OK: v22-new-render-placement passed with 0 violations
+histograma del error de ángulo fila↔tramo OSM de su calle (29744 grupos alineados con calle; 3 sin calle a <=30 m para la prueba):
+   v29 <2°: 99.97 %  <5°: 99.98 %  <10°: 99.98 %   ·   v28 <2°: 12.66 %  <5°: 23.53 %
+reglas: apiladas=0 separación<1,55=0 edificio<0,5=0 calzada=0 >25m=0 cuadrícula=0 filas_no_paralelas=0 chincheta2D<0,5=0 · excepciones documentadas usadas (placas sin mover): {'25m': 265, 'calzada': 30, 'edif': 12}
+   informativo (vía más cercana de cualquier tipo, p. ej. en esquinas): v29 <2° 82.90 %  <10° 86.79 %
+OK v24-align-check: 103526 placas visibles, 72790 alineadas en 29747 grupos, 0 reglas incumplidas (183s)
+OK: fila de países en el teléfono (6 + «Más países» plegable en vertical, con scroll propio al abrir; degradado «hay más» en horizontal bajo)
+OK: ficha de Hassall con aviso «las fuentes no coinciden» (es/de/en), enlaces a ambos lados, ruta con la coordenada de origen, axe 0
+OK: atribución visible y axe 0 en 7 tamaños con la ficha cerrada y abierta
+(esperando calma para medir presupuestos: carga 4.42, núcleos 8)
+presupuestos medidos con carga 2.16 (espera 60 s)
+OK v23 UX: 412x915/360x780/1366x800 initial view (z=3.50), sheet collapse (tap/drag/keys), compass (36x36, axe 0), deferred 3D
+OK v23 load & zoom budget (412x915 gzip 4G 20Mbps 2xCPU): fcp=204ms dcl=1306ms overview=1790ms overlays=3567ms vis=3991ms street_zoom=6ms/1333ms
+OK v40 panel: close X, panel collapse, inert/Tab, Escape, empty-map, re-click, tip hide, rotate clicks ignored, planted shaft 0-17 m, lift +1 m, two-finger twist, unshifted horizontal wheel rotate, vertical wheel does not rotate, ctrl+wheel zoom, left-drag pans, in 1280x800 / 1920x1080 / 412x915
+OK v41 giro: unshifted horizontal pixel wheel rotates (0.3 °/px), does not pan; vertical wheel does not rotate; ctrl+wheel zooms
+OK v43 logo: portada con la marca (WebP 39 KB, alt vacío, texto real «Lista Kauffmann»), sin solapes en 412×915/1280×800/320×568/667×375; iconos 192/512/maskable/180/32 + SVG, manifest y SHELL al día; sin peticiones externas
+OK v44 logo cabecera: marca WebP 11 KB en la cabecera (alt vacío, título HTML «Lista Kauffmann»), 28–40 px sin solapes en 412×915/1280×800/320×568/667×375; SHELL al día
+OK v38 regen: 1192 archivos de data/v38 idénticos byte a byte a los regenerados desde la carga completa
+OK v38 paridad: las 103.527 placas idénticas campo a campo (posición de dibujo, rumbo, fusiones, fotos) con cada tesela sola
+OK v38 tiles UI: vista inicial, 14 búsquedas y 8 fichas idénticas a la carga completa; columnas en zoom de calle; sin conexión con y sin mapa guardado
+OK v40-legal navegador: axe 0, capturas en /workspace/v24-data/preview-v40-legal
+OK source: GOLD z5=#c6a15b z12=#e0bc62 z17=#e8b628 z18.5=#f0c238; LIGHT polar=35 intensity=0.5
+OK v24 plaque+contrast (412x915): day col=[159, 125, 55, 603] bldg=[149, 145, 134, 115846] ratio=1.22 chroma=0.41/0.06; night col=[156, 122, 54, 615] bldg=[56, 62, 71, 76769]; street16.5=65/504ms n=3; close18.5=2/21ms n=9; heap={'used_mb': 251.3, 'total_mb': 326.4, 'limit_mb': 4192}; plaque_feats={'shaft': 3, 'rim': 3, 'face': 3, 'grooves': 3}; groove_sync pan srcRim/srcGr=91/91 z18.2 nFace/nGr=8/8
+OK v25-corner-check: esquinas redondas y canto del marco 0,08 m ±1 cm en todo el contorno (maxzoom placas 22, fuste 20); surcos visibles sobre la cara
+OK v25-plaque-text: perezoso (no en la carga ni a z19); z20,2 nada; z20,8 nombre (4 placas); z21,2 inscripción (4; girado 100°: 4; inclinado 35°/girado 30° a z20,6: 4); z21,6 cámara a la altura de las placas → nada; texto = i en mayúsculas, gira con la placa y cabe en la cara; surcos ocultos solo bajo texto; 11425 placas sin i siempre lisas; se ve en planta (16294 píxeles cambian, 16294 más oscuros) e inclinado 35° (3022 / 2964, modo name, cara 79 px); marcado HTML/wiki limpio en ficha y placa (4 casos); contraste 6.83:1; contador bloqueado (0)
+OK v33-markup-render: 124 placas con marcado en los datos; 124 fichas 3D abiertas (cabecera, placa, línea de fechas, datos, historia) sin marcado; 40 listas 3D y 40 listas 2D sin marcado; 103527 ventanas 2D sin marcado; Rosenbaum: «Nacimiento: 1908 · deportiert 1942 · ermordet 1943 in Auschwitz SEGÚN LA INSCRIP»; datos de origen sin cambiar; contador bloqueado (0)
+OK v34-photos-dates: 1608 fotos añadidas (solo donde no había img; 0 sustituidas; la/lo sin cambiar); aviso en 299 fotos nuevas (299 registros, 287 archivos), 0 en fotos ya publicadas, contraste 10.97:1; 2383 fechas con «otra fuente» en 2299 placas, 0 en silencio; Anna Mayer «1870 OTRA FUENTE: 1876-01-09 (WIKIDATA O OPENSTREETMAP)»; crédito «Foto: Jeepster4000 · CC BY-SA 4.0»; 21898 fotos publicadas sin archivo en Commons, igual que antes; contador bloqueado (0)
+FAIL v26-nombres:
+  - C2 teléfono z20,2 p42: {'ids': [], 'drawn': 0, 'mode': None, 'textures': 0, 'skipped': '', 'quads': [], 'backend': 'webgl', 'inView': ['n12825380212', 'n12825380214', 'n12825380213', 'n12825380215']}

@@ -1,13 +1,13 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
 "count":4,
 "kind":"birth",
-"meta":{"attribution":["Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin (Creative Commons Attribution (cc-by), https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by/index.json","family":"cc-by","generated":"2026-12-06","license":"CC-BY","license_url":"https://opendefinition.org/licenses/cc-by/","source_url":"https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"},
+"meta":{"attribution":["Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin (Creative Commons Attribution (cc-by), https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin)","Stadt Duisburg, Stolpersteine (CC BY 3.0 DE, https://geoportal.duisburg.de/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by/index.json","family":"cc-by","generated":"2026-12-14","license":"CC-BY","license_url":"https://opendefinition.org/licenses/cc-by/","source_url":"https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"},
 "page":1,
 "pages":1,
 "rows":[
 ["ber-12101","Antonie Bie",1875,null,"Berlin","b"],
 ["ber-12008","Helene Aron",1875,null,"Berlin","a"],
-["ber-7376","Lucie Hirsch",1875,null,"Berlin","h"],
+["ber-2392","Johanna Katz",1875,null,"Berlin","k"],
 ["ber-11330","Simon Langdorf",1875,null,"Berlin","l"]
 ],
 "year":1875}

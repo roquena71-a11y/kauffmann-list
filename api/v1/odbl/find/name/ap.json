@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"ap",
 "rows":[
 ["apel","st-n8067017391","Dr. Hermann Apel",1883,1939,"Reinbek","ap"],
@@ -22,6 +22,7 @@
 ["apfelbaum","st-n12453758149","Paula Apfelbaum-Olonetzky",1906,null,"Stuttgart","ap"],
 ["apfelbaum","st-n13706587276","Willi Apfelbaum",1915,null,"Hamburg","ap"],
 ["apisdorf","wd-Q132138149","Regina Apisdorf",1890,null,"Berlin","ap"],
+["apnost","osm47-n13294717579","Apnošt Lindner",1913,1942,null,"lin"],
 ["apolant","wd-Q104209813","Ella Apolant",1871,1944,"Bad Kissingen","ap"],
 ["apolant","wd-Q104209817","Janette Apolant",1863,1942,"Bad Nenndorf","ap"],
 ["apollonia","st-n11121838088","Anna Apollonia Kreis",1912,1941,"Offenbach a.M.","kr"],
@@ -81,7 +82,6 @@
 ["apt","st-Q136734833","Hermann Apt",1894,1943,"Arnsberg","ap"],
 ["apt","st-n3288872559","Ilse Apt",1926,null,"Arnsberg","ap"],
 ["apt","st-n3288872560","Jakob Apt",1892,null,"Arnsberg","ap"],
-["apteker","st-Q97481076","Anna Apteker",1868,1943,"Hamburg","ap"],
 ["apteker","st-n898048057","Anna Apteker",1868,null,"Hamburg","ap"],
 ["apteker","st-n898048135","Charles Apteker",1941,null,"Hamburg","ap"],
 ["apteker","st-n898048115","Editha Apteker",1902,1943,"Hamburg","ap"],

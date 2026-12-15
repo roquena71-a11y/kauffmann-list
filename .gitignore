@@ -39,3 +39,12 @@ __pycache__/
 /ESTADO-v19.md
 /INFORME-v19.md
 /pendiente-v19.csv
+_v48/wp-raw/
+_v48/opendata/raw/
+_v48/pbf/
+_v48/__pycache__/
+_v48/socios/raw/
+_v48/cache/socios-nominatim.jsonl
+_v48/socios/__pycache__/
+_v48/socios/scratch*
+_v48/socios/log/run-all-*.log

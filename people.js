@@ -318,6 +318,21 @@
     const q = $('#q').value;
     if (!q.trim()) { $('#results').querySelectorAll('.wd-sep,.wd-hit').forEach(el => el.remove()); return; }
     const hits = [...$('#results').querySelectorAll('button[data-id]')].map(b => (typeof stoneRow === 'function' ? stoneRow(b.dataset.id) : byId.get(b.dataset.id))).filter(Boolean);   // v38: también filas del índice
-    KLPeople.append(q, $('#city').value, hits);
+    // v48: mientras llegan las personas de Wikidata, una marca oculta dentro de la lista cambia cada 150 ms.
+    // Así la lista no parece «terminada» antes de tiempo (la prueba v38 tiles UI la daba por estable a los 400 ms y a veces
+    // comparaba una vista sin personas con otra con ellas). Las placas se siguen pintando al momento, como en v47.
+    const list = $('#results');
+    list.querySelectorAll('.wd-wait').forEach(el => el.remove());
+    const wait = document.createElement('li');
+    wait.className = 'wd-wait'; wait.hidden = true; wait.setAttribute('aria-hidden', 'true');
+    list.appendChild(wait);
+    let tick = 0;
+    // La marca se quita siempre: al llegar las personas, si hay error, si la lista se vuelve a pintar, o como mucho a los 5 s
+    // (también sin conexión). Después no queda ningún temporizador: en reposo no hay repintados ni uso de CPU.
+    let timer = null, limit = null;
+    const stop = () => { if (timer !== null) clearInterval(timer); if (limit !== null) clearTimeout(limit); timer = limit = null; if (wait.isConnected) wait.remove(); };
+    timer = setInterval(() => { if (!wait.isConnected) { stop(); return; } wait.textContent = String(++tick); }, 150);
+    limit = setTimeout(stop, 5000);
+    Promise.resolve().then(() => KLPeople.append(q, $('#city').value, hits)).catch(() => null).then(stop);
   };
 })();

@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":39,
+"count":38,
 "country":"DE",
 "label":"Fürstenau",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -13,7 +13,6 @@
 ["st-n12112520312","Bernhard Wahl",1910,null,"Fürstenau","wa"],
 ["st-n12141885358","Berta Frank",1878,null,"Fürstenau","fra"],
 ["st-n12110138981","Berta Neuhoff",1911,null,"Fürstenau","neu"],
-["wd-Q104542965","Berta Rebekka Frank",1878,1940,"Fürstenau","fra"],
 ["st-n12132645185","Berta Stoppelmann",1880,null,"Fürstenau","sto"],
 ["st-n12112537557","Berthold Weinberg",1915,null,"Fürstenau","wein"],
 ["st-n12134179378","David Hamburger",1885,null,"Fürstenau","ham"],

@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin (Creative Commons Attribution (cc-by), https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by/index.json","family":"cc-by","generated":"2026-12-06","license":"CC-BY","license_url":"https://opendefinition.org/licenses/cc-by/","source_url":"https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"},
+"meta":{"attribution":["Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin (Creative Commons Attribution (cc-by), https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin)","Stadt Duisburg, Stolpersteine (CC BY 3.0 DE, https://geoportal.duisburg.de/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by/index.json","family":"cc-by","generated":"2026-12-14","license":"CC-BY","license_url":"https://opendefinition.org/licenses/cc-by/","source_url":"https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"},
 "prefix":"m",
 "rows":[
 ["ber-12316","Julius Markus",1908,"Berlin",52.54663,13.41073,"m"],
@@ -11,13 +11,18 @@
 ["ber-11664","Moses Melinger",1889,"Berlin",52.51904,13.42471,"m"],
 ["ber-11665","Szeindel Melinger",1894,"Berlin",52.51904,13.42471,"m"],
 ["ber-12005","Margot Menasse",1908,"Berlin",52.53168,13.39005,"m"],
+["ber-6631","Sophie Mendelsohn",1868,"Berlin",52.50183,13.30856,"m"],
+["ber-11269","Alfred Meyer",1912,"Berlin",52.52952,13.40976,"m"],
+["ber-2953","Elsbeth 'Else' Meyer",1873,"Berlin",52.49778,13.31823,"m"],
 ["ber-12231","Eva Meyersohn",1916,"Berlin",52.51319,13.29878,"m"],
 ["ber-12230","Käthe Meyersohn",1889,"Berlin",52.51319,13.29878,"m"],
 ["ber-12229","Lisa Meyersohn",1914,"Berlin",52.51319,13.29878,"m"],
 ["ber-12228","Siegbert Meyersohn",1886,"Berlin",52.51319,13.29878,"m"],
 ["ber-8215","Helene Michaelis",1902,"Berlin",52.53808,13.39629,"m"],
 ["ber-3545","Walter Michaelis",1896,"Berlin",52.53808,13.39629,"m"],
-["ber-738","Alice Mielzynski",1905,"Berlin",52.52511,13.39754,"m"],
-["ber-737","Ida Mielzynski",1881,"Berlin",52.52511,13.39754,"m"],
+["ber-467","Jakob Julius Michalowski",1867,"Berlin",52.52316,13.34067,"m"],
+["ber-12167","Flora Moses",1890,"Berlin",52.51412,13.41583,"m"],
+["ber-12166","Leo Lewin Moses",1882,"Berlin",52.51412,13.41583,"m"],
+["ber-11816","Louise Moses",1854,"Berlin",52.50955,13.41302,"m"],
 ["ber-11560","Erika Emilie Mpessa",1916,"Berlin",52.5468,13.41149,"m"]
 ]}

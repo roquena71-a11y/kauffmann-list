@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"ki",
 "rows":[
 ["wd-Q132144032","Libe Lena Kibak",1889,"Berlin",52.53486,13.41686,"ki"],
@@ -28,7 +28,7 @@
 ["st-Q125988541","Arthur Kieschnick",1907,"Naunhof",51.27608,12.58961,"ki"],
 ["st-n2532107225","Klara Kiesler",1871,"Salzburg",47.79682,13.04936,"ki"],
 ["st-n2532107229","Ludwig Kiesler",1865,"Salzburg",47.79682,13.04934,"ki"],
-["st-n2986343150","Stolpersteine, MaxFried, Hedwig Fried, Eva Fried und Bertha Ruth Kiewe",1914,"Roßlau",51.88954,12.24495,"ki"],
+["st-n2986343150","Max Fried & Bertha Ruth Kiewe",1914,"Roßlau",51.88954,12.24495,"ki"],
 ["st-Q136720625","Ida Kiewy",1868,"Hamburg",53.56647,9.9921,"ki"],
 ["st-n13236220798","Heinrich Kilgus",1920,"Gernsbach",48.757,8.34729,"ki"],
 ["wd-Q29110303","Götz Kilian",1891,"Berlin",52.46042,13.59504,"ki"],
@@ -129,6 +129,7 @@
 ["st-n11991746461","Dr. Bruno Kisch",1890,"Lindenthal",50.92805,6.92851,"ki"],
 ["st-n3361729413","Erna Kisch",1891,"Freiberg",50.91773,13.34309,"ki"],
 ["st-n678349700","Erna Kisch",1891,"Hamburg",53.55971,10.04851,"ki"],
+["osm47-n12361370503","Irma Kischová",1894,null,50.07631,14.42329,"ki"],
 ["st-n14144432819","Pál Kiss",1907,"Berlin",52.49776,13.29327,"ki"],
 ["st-Q131608130","Carola Kissinger",1883,"Bad Kissingen",50.20185,10.08075,"ki"],
 ["st-Q131608135","Else Kissinger",1879,"Bad Kissingen",50.20185,10.08075,"ki"],

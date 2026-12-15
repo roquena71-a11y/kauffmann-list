@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":39,
+"count":38,
 "country":"DE",
 "label":"Waldshut-Tiengen",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -16,7 +16,6 @@
 ["st-Q138024221","Erny Abraham",1898,1942,"Waldshut-Tiengen","ab"],
 ["st-Q138024235","Fanny Guggenheim",1889,1942,"Waldshut-Tiengen","gu"],
 ["st-n11774292025","Fanny Guggenheim",1881,null,"Waldshut-Tiengen","gu"],
-["st-Q138024233","Fanny Guggenheim-Hauser",1881,null,"Waldshut-Tiengen","gu"],
 ["st-Q138024229","Ferdinand Schlesinger",1875,null,"Waldshut-Tiengen","schl"],
 ["st-Q138024236","Fritz Birk",1894,null,"Waldshut-Tiengen","bi"],
 ["st-Q138028815","Gottlieb Reinhardt",1920,1944,"Waldshut-Tiengen","rei"],

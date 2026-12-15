@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":44,
+"count":43,
 "country":"DE",
 "label":"Ehrenberg (Rhön)",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -37,7 +37,6 @@
 ["st-n13458850472","Lina Weinberg",1894,"memorial","Schafsteiner Str. 1, 36115 Ehrenberg (Rhön)",50.49992,10.00317],
 ["st-n13458108890","Max Buchsbaum",1883,"memorial",null,50.50174,10.0044],
 ["wd-Q104421163","Max Buchsbaum",1880,"memorial","Forsthausstraße 2, 36115 Ehrenberg (Rhön)",50.50084,10.00502],
-["st-Q132859816","Max Buchsbaum (1883)",1883,"memorial","Rhönstraße 6, 36115 Ehrenberg (Rhön)",50.50174,10.00441],
 ["wd-Q104421164","Meta Buchsbaum",1883,"memorial","Forsthausstraße 2, 36115 Ehrenberg (Rhön)",50.50084,10.00501],
 ["st-n13458850461","Moses Sklarezewski",1874,"memorial","Rhönstraße 26, 36115 Ehrenberg (Rhön)",50.5007,10.00454],
 ["st-n13458140509","Nathan Nordhäuser",1880,"memorial","Rhönstraße 26, 36115 Ehrenberg (Rhön)",50.5007,10.00455],

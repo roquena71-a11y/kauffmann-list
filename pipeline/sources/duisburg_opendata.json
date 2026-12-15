@@ -1,0 +1,56 @@
+{
+  "id": "duisburg_opendata",
+  "name": "Stolpersteine Duisburg (Stadt Duisburg, Geoportal OpenData)",
+  "description": "Capa Stolpersteine del Geoportal Duisburg (CC BY 3.0 DE); una persona por punto.",
+  "phase": 1,
+  "enabled": true,
+  "publish_allowed": true,
+  "adapter": "generic_tabular",
+  "license": "CC-BY-3.0-DE",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/de/",
+  "attribution": "Stadt Duisburg, Stolpersteine (Geoportal Duisburg, OpenData, CC BY 3.0 DE)",
+  "homepage": "https://geoportal.duisburg.de/",
+  "license_family": "cc-by",
+  "id_prefix": "du",
+  "priority": 20,
+  "input": {
+    "path": "data/duisburg-added-20261210.json",
+    "format": "json",
+    "records_path": "stones",
+    "retrieved": "2026-12-10"
+  },
+  "mapping": {
+    "name": "n",
+    "places": [
+      {
+        "role": "memorial",
+        "label": "a",
+        "locality": "c",
+        "lat": "la",
+        "lon": "lo",
+        "country": "cc"
+      }
+    ],
+    "record_id": {
+      "column": "id",
+      "strip_prefix": "du-"
+    },
+    "memorials": [
+      {
+        "type": "stolperstein",
+        "memorial_id": "id",
+        "address": "a",
+        "locality": "c",
+        "country": "cc",
+        "lat": "la",
+        "lon": "lo"
+      }
+    ],
+    "links": [
+      {
+        "type": "local_biography",
+        "url": "lb"
+      }
+    ]
+  }
+}

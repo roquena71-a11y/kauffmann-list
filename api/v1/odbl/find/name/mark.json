@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"mark",
 "rows":[
 ["mark","wd-Q105366996","Adele Mark",1874,1944,"Magdeburg","mar"],
@@ -21,6 +21,7 @@
 ["marker","wd-Q105366247","Frieda Maerker",1875,1944,"Zerbst","mar"],
 ["marker","st-n13484766646","Martha Maerker",1865,1942,null,"mar"],
 ["marketa","st-n2820087190","Markéta Auerbachová",null,null,"Praha","au"],
+["marketa","osm47-n12951684457","Markéta Brady Metzlová",1907,1942,null,"met"],
 ["marketa","st-n12362249150","Markéta Hermanová roz. Hahndelová",1908,1944,"Praha","hah"],
 ["marketa","st-n12362249148","Markéta Hermanová roz. Kleinová",1890,1943,"Praha","kl"],
 ["marketa","st-n13113051523","Markéta Österreicherová",null,1943,"Pardubice","os"],
@@ -174,5 +175,6 @@
 ["markuse","st-n3394957583","Joseph Markuse",1890,1942,"Köln","mar"],
 ["markuse","st-Q136720925","Kurt Markuse",1855,1943,"Zehdenick","mar"],
 ["markusova","wd-Q105563225","Amálie Markusová",1871,null,"Kutná Hora","mar"],
-["markusova","wd-Q105563241","Berta Markusová",1887,1944,"Praha","mar"]
+["markusova","wd-Q105563241","Berta Markusová",1887,1944,"Praha","mar"],
+["markusova","osm47-n12956340234","Eva Markusová",1881,1942,null,"mar"]
 ]}

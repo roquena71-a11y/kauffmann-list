@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":172,
+"count":171,
 "country":"DE",
 "label":"Offenbach a.M.",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -172,7 +172,6 @@
 ["st-n911925629","Valentin Unkelbach",1904,"memorial","Senefelder Straße 120, Offenbach a.M., DE",50.0906,8.76266],
 ["st-n6462370489","WALTER FERDINAND LORCH",1914,"memorial","August- Bebel-Ring 19, Offenbach a.M., DE",50.10422,8.74491],
 ["st-n11121937979","Walter Katz",1913,"memorial","Kaiserstraße 82, Offenbach a.M., DE",50.10752,8.75759],
-["st-n11187835313","Walter Katz",1913,"memorial","Kaiserstraße 82, Offenbach a.M., DE",50.10752,8.75759],
 ["st-n1506522136","Werner Stern",1924,"memorial","Luisenstraße 77, Offenbach a.M., DE",50.10492,8.75612],
 ["st-n11054791157","Wilhelm Neuhaus",1876,"memorial","Mainländer Straße 5, Offenbach a.M., DE",50.0932,8.74975],
 ["st-n6468534079","Wilhelm Reuß",1912,"memorial","Ziegelstraße 45, Offenbach a.M., DE",50.10556,8.76891],

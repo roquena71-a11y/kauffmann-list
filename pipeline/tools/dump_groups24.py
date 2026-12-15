@@ -19,7 +19,7 @@ async def main(base, out, raw):
             await route.continue_()
         await pg.route('**/*', rh)
         t0 = time.time()
-        await pg.goto(base.rstrip('/') + '/index.html?intro=0&lang=es' + ('&alignoff=1' if raw else ''), wait_until='load', timeout=120000)
+        await pg.goto(base.rstrip('/') + '/index.html?tiles=0&intro=0&lang=es' + ('&alignoff=1' if raw else ''), wait_until='load', timeout=120000)
         await pg.wait_for_function("typeof DATA!=='undefined' && DATA.length>75000 && window.KLGroups && DATA.every(s=>s._dla!==undefined || s._aliasOf)", timeout=600000)
         if not raw:
             await pg.wait_for_function("window.KLAlign && KLAlign.ready", timeout=120000)

@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":71,
+"count":70,
 "country":"DE",
 "label":"Lüneburg",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -44,7 +44,6 @@
 ["wd-Q105361784","Hirsch Lengel",1873,"memorial","Salzbrückerstraße 69",53.24667,10.40167],
 ["st-n11360203386","Horst Münzer",1934,"memorial","Hinter der Sülzmauer 2",53.24668,10.40044],
 ["st-n10814705181","Hulda Schickler",1869,"memorial","Große Bäckerstraße 23",53.24914,10.40894],
-["wd-Q105353806","Hulda Schickler",1869,"memorial","Große Bäckerstraße 23, 21335 Lüneburg",53.24899,10.40888],
 ["st-n11341663619","Inge Roxin",1939,"memorial","Rotehahnstraße 4",53.25088,10.41121],
 ["st-n3731017640","Jakob Lengel",1907,"memorial","Salzbrückerstraße 69",53.2467,10.40166],
 ["st-n11341663620","Jürgen Endewardt",1941,"memorial","Georg-Böhm-Straße 4",53.25054,10.43446],

@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":41,
+"count":39,
 "country":"DE",
 "label":"Königstein im Taunus",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -37,7 +37,6 @@
 ["st-Q136187160","Moses Heinz Steinberg",1929,"memorial","Neugasse 1, 61462 Königstein im Taunus",50.18326,8.46359],
 ["st-Q136187172","Rebekka Wetzler",1886,"memorial","Ölmühlweg 19, 61462 Königstein im Taunus",50.18702,8.45843],
 ["st-Q136187179","Rosa Cahn",1901,"memorial","Thewaltstraße 11, 61462 Königstein im Taunus",50.18028,8.47066],
-["wd-Q104421375","Rosa Cahn",1860,"memorial","Klosterstraße 2, 61462 Königstein im Taunus",50.18405,8.46637],
 ["st-n12734089223","Rosa 'Röschen' Cahn",1860,"memorial",null,50.18406,8.46632],
 ["st-Q136187156","Sally Cahn",1894,"memorial","Neugasse 1, 61462 Königstein im Taunus",50.18326,8.46359],
 ["st-Q136187165","Selma Kahn",1890,"memorial","Ölmühlweg 5, 61462 Königstein im Taunus",50.18613,8.46241],
@@ -45,7 +44,6 @@
 ["st-Q136187169","Siegfriede Marx",1886,"memorial","Ölmühlweg 12, 61462 Königstein im Taunus",50.18694,8.46087],
 ["st-Q136187153","Sybilla Steinberg",1898,"memorial","Limburger Str. 9, 61462 Königstein im Taunus",50.18572,8.46701],
 ["st-n12734089226","Werner Bernhard Hess",1935,"memorial",null,50.18407,8.46634],
-["wd-Q104702288","Werner Hess",1935,"memorial","Klosterstraße 2, 61462 Königstein im Taunus",50.18405,8.46637],
 ["st-Q136187144","Wilhelm Gemmer",1880,"memorial","Kirchstraße 12, 61462 Königstein im Taunus",50.1833,8.46546]
 ],
 "slug":"konigstein-im-taunus"}

@@ -74,7 +74,18 @@ async def main():
           delete out.warned; out.replaced = out.replaced.slice(0, 5); out.moved = out.moved.slice(0, 5); out.warnedExisting = out.warnedExisting.slice(0, 5);
           out.silent = out.silent.slice(0, 5); out.primaryNotInsc = out.primaryNotInsc.slice(0, 5);
           return out; }""")
-        ok(r['added'] == 1621, f'fotos añadidas visibles: {r["added"]} ≠ 1621')
+        # v48: de las 1621 fotos añadidas, las de placas retiradas por la limpieza documentada (_v48/limpieza/retiradas-*.json,
+        # menos las restauradas) ya no pueden verse; cualquier otra diferencia sigue siendo un fallo.
+        _L = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '_v48', 'limpieza'); _doc = set()
+        for _f in ('retiradas-2026-12-10.json', 'retiradas-2026-12-11.json'):
+            if os.path.exists(os.path.join(_L, _f)):
+                _doc |= {str(x['registro']['id']) for x in json.load(open(os.path.join(_L, _f), encoding='utf-8')) if x.get('registro')}
+        _fr = os.path.join(_L, 'restauradas-2026-12-13.json')
+        if os.path.exists(_fr):
+            _doc -= {str(x['registro']['id']) for x in json.load(open(_fr, encoding='utf-8')) if x.get('registro')}
+        _ph = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data', 'photos-added-v25.json'), encoding='utf-8'))['photos']
+        _exp = 1621 - sum(1 for k in _ph if str(k) in _doc)
+        ok(r['added'] == _exp, f'fotos añadidas visibles: {r["added"]} ≠ {_exp} (1621 menos las de placas retiradas documentadas)')
         ok(r['preHad'] == 0 and not r['replaced'], f'se sustituyó una foto publicada: {r["replaced"]} (sidecar con img previa: {r["preHad"]})')
         ok(not r['moved'], f'la/lo de origen cambiados: {r["moved"]}')
         ok(r['warnedPhotoIds'] == 299, f'fotos añadidas con aviso según el nombre: {r["warnedPhotoIds"]} ≠ 299')

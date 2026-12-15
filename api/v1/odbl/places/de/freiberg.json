@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":22,
+"count":21,
 "country":"DE",
 "label":"Freiberg",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -17,7 +17,6 @@
 ["st-n2476364238","Hans-Günter Wunderlich",1917,"memorial","Burgstraße 22, 09599 Freiberg",50.9185,13.34234],
 ["st-n2541792330","Hildegard Heymann",1907,"memorial","Heinrich-Heine-Straße 12, Freiberg",50.91834,13.33576],
 ["st-n3361722694","Ida Dux",1869,"memorial",null,50.91268,13.35081],
-["wd-Q104448359","Ida Duxová",1869,"memorial","Silberhofstraße 24, 09599 Freiberg",50.91275,13.35074],
 ["st-n2476364237","Ida Wunderlich",1887,"memorial","Burgstraße 22, 09599 Freiberg",50.9185,13.34234],
 ["st-n2355081853","Max Freud",1883,"memorial","Lange Straße 41, 09599 Freiberg",50.91175,13.34692],
 ["st-n2472279683","Max Pinkus",1887,"memorial","Poststraße 16, Freiberg",50.91454,13.34698],

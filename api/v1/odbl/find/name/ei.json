@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"ei",
 "rows":[
 ["eibl","st-Q134931409","Johann Eibl",1895,1942,"Regensburg","ei"],
@@ -144,7 +144,6 @@
 ["eil","st-n954766809","Johanna Eil",1902,1944,"Baden-Baden","ei"],
 ["eilers","st-n3506571861","Helene Eilers",1911,1942,"Nienburg/Weser","ei"],
 ["eilers","st-Q123022115","Liselotte Eilers",1924,1944,"Bremen","ei"],
-["eilken","st-Q61955225","Fritz Eilken",1903,null,"Hamburg","ei"],
 ["eilken","st-n2891917166","Fritz Eilken",1903,null,"Hamburg","ei"],
 ["eimer","wd-Q132138612","Judes Eimer",1895,null,"Berlin","ei"],
 ["eimer","wd-Q132143971","Leser Eimer",1886,null,"Berlin","ei"],
@@ -223,7 +222,6 @@
 ["eisemann","st-n11599322005","ILSE EISEMANN-ZUCKERMANN",1903,1943,"Amsterdam","ei"],
 ["eisemann","st-Q135288896","Ilse Sophie Eisemann",1903,1943,"Hamburg","ei"],
 ["eisemann","st-Q138035856","Jette Eisemann",1889,null,"Bad Salzungen","ei"],
-["eisemann","st-n9067472543","Jette Eisemann, geg. Hauschild",1889,null,"Bad Salzungen","hau"],
 ["eisemann","st-Q132859601","Johanna Eisemann",1895,1941,"Egelsbach","ei"],
 ["eisemann","wd-Q132137879","Karl Eisemann",1895,1942,"Berlin","ei"],
 ["eisemann","st-Q132859605","Manfred Eisemann",1923,1941,"Egelsbach","ei"],

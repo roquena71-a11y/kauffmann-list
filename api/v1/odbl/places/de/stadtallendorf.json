@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":41,
+"count":40,
 "country":"DE",
 "label":"Stadtallendorf",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -44,7 +44,6 @@
 ["st-Q135117141","Sarah Stern",1885,"memorial","Mittelstraße 14, 35260 Stadtallendorf",50.8366,9.01624],
 ["st-n13805985338","Selma Ransenberg",1907,"memorial","Hahnengasse 2, 35260 Stadtallendorf",50.83633,9.01536],
 ["st-n13805985340","Selma Ransenberg",1896,"memorial",null,50.83632,9.01537],
-["st-Q135117106","Selma Ransenberg (Jg. 1907)",1907,"memorial","Hahnengasse 2, 35260 Stadtallendorf",50.83633,9.01536],
 ["st-n14235877305","Siegfried Schaumberg",1888,"memorial",null,50.7686,8.96103],
 ["st-n13805985339","Walter Ransenberg",1903,"memorial","Hahnengasse 2, 35260 Stadtallendorf",50.83632,9.01537]
 ],

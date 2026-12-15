@@ -1,0 +1,771 @@
+[
+{
+"motivo": "duplicado de n12358160591 (auditoría B v48: misma persona en dos fuentes (osm / berlin), 6 m)",
+"archivo": "data/berlin-added-20261121.json",
+"registro": {
+"id": "ber-2039",
+"la": 52.499339524131,
+"lo": 13.425747632541,
+"n": "Hanne Schnurmacher",
+"a": "Oranienstraße 207, 10999 Berlin",
+"c": "Berlin",
+"cd": "Kreuzberg",
+"b": "1869",
+"lb": "https://www.stolpersteine-berlin.de/biografie/2039",
+"cc": "DE",
+"src": "berlin",
+"lic": "cc-by"
+}
+},
+{
+"motivo": "duplicado de n13167439403 (auditoría B v48: misma persona en dos fuentes (osm / berlin), 7 m)",
+"archivo": "data/berlin-added-20261121.json",
+"registro": {
+"id": "ber-3179",
+"la": 52.494197,
+"lo": 13.3336096,
+"n": "Ben (Benni) Spanier",
+"a": "Prager Str. 10, 10779 Berlin",
+"c": "Berlin",
+"cd": "Wilmersdorf",
+"b": "1887",
+"lb": "https://www.stolpersteine-berlin.de/biografie/3179",
+"cc": "DE",
+"src": "berlin",
+"lic": "cc-by",
+"dla": 52.49419903,
+"dlo": 13.33361117
+}
+},
+{
+"motivo": "duplicado de n13097191327 (auditoría B v48: misma persona en dos fuentes (osm / berlin), 33 m)",
+"archivo": "data/berlin-added-20261121.json",
+"registro": {
+"id": "ber-3771",
+"la": 52.51545,
+"lo": 13.27609,
+"n": "Hildegard Peril",
+"a": "Ahornallee 10, 14050 Berlin",
+"c": "Berlin",
+"cd": "Charlottenburg",
+"b": "1900",
+"lb": "https://www.stolpersteine-berlin.de/biografie/3771",
+"cc": "DE",
+"src": "berlin",
+"lic": "cc-by",
+"dla": 52.51545252,
+"dlo": 13.27607583
+}
+},
+{
+"motivo": "duplicado de n14142337219 (auditoría B v48: misma persona en dos fuentes (osm / berlin), 18 m)",
+"archivo": "data/berlin-added-20261121.json",
+"registro": {
+"id": "ber-7341",
+"la": 52.49324,
+"lo": 13.29506,
+"n": "Margarete Holländer",
+"a": "Seesener Straße 50, 10711 Berlin",
+"c": "Berlin",
+"cd": "Halensee",
+"b": "1884",
+"lb": "https://www.stolpersteine-berlin.de/biografie/7341",
+"cc": "DE",
+"src": "berlin",
+"lic": "cc-by",
+"dla": 52.49320865,
+"dlo": 13.29510192
+}
+},
+{
+"motivo": "duplicado de n12467128542 (auditoría B v48: misma persona en dos fuentes (osm / berlin), 31 m)",
+"archivo": "data/berlin-added-20261121.json",
+"registro": {
+"id": "ber-8894",
+"la": 52.48055,
+"lo": 13.34456,
+"n": "Natalie Grodzenski",
+"a": "Martin-Luther-Str. 122, 10825 Berlin",
+"c": "Berlin",
+"cd": "Schöneberg",
+"b": "1882",
+"lb": "https://www.stolpersteine-berlin.de/biografie/8894",
+"cc": "DE",
+"src": "berlin",
+"lic": "cc-by",
+"dla": 52.48055018,
+"dlo": 13.3445305
+}
+},
+{
+"motivo": "duplicado de n13884284612 (auditoría B v48: misma persona en dos fuentes (osm / berlin), 8 m)",
+"archivo": "data/berlin-added-20261121.json",
+"registro": {
+"id": "ber-11405",
+"la": 52.4648658,
+"lo": 13.5168631,
+"n": "Elfriede Laznik",
+"a": "Griechische Allee 13, 12459 Berlin",
+"c": "Berlin",
+"cd": "Oberschöneweide",
+"b": "1905",
+"lb": "https://www.stolpersteine-berlin.de/biografie/11405",
+"cc": "DE",
+"src": "berlin",
+"lic": "cc-by",
+"dla": 52.46479927,
+"dlo": 13.51683773
+}
+},
+{
+"motivo": "duplicado de n13426865520 (auditoría B v48: misma persona en dos fuentes (osm / madrid), 9 m)",
+"archivo": "data/madrid-added-20261210.json",
+"registro": {
+"id": "md-100",
+"la": 40.436094,
+"lo": -3.703911,
+"n": "Karl Frommkecht Grosshau",
+"a": "Calle Viriato, 1, Madrid",
+"c": "Madrid",
+"cd": "Chamberi",
+"cc": "ES",
+"src": "madrid",
+"lic": "CC-BY-4.0"
+}
+},
+{
+"motivo": "duplicado de n1769772596 (auditoría B v48: misma persona en dos fuentes (osm / berlin), 35 m)",
+"archivo": "data/berlin-added-20261121.json",
+"registro": {
+"id": "ber-571",
+"la": 52.5256266,
+"lo": 13.4192964,
+"n": "Leopold Rosshändler",
+"a": "Mollstr. 33, 10178 Berlin",
+"c": "Berlin",
+"cd": "Prenzlauer Berg",
+"b": "1930",
+"lb": "https://www.stolpersteine-berlin.de/biografie/571",
+"cc": "DE",
+"src": "berlin",
+"lic": "cc-by",
+"dla": 52.52564141,
+"dlo": 13.41931312
+}
+},
+{
+"motivo": "duplicado de n13105781242 (auditoría B v48: DUP (revisión manual): Sura/Sarah Finkelsztein/Finkelztein: grafías de la misma persona (OSM / Wikipedia), 14 m)",
+"archivo": "data/wpgeo47-added-20261206.json",
+"registro": {
+"id": "wp-a38599acd7",
+"la": 48.8899168,
+"lo": 2.4518349,
+"src": "wpgeo47",
+"n": "Sarah Finkelztein",
+"a": "1, place du Maréchal Foch, Noisy-le-Sec",
+"img": "Stolperstein für Sarah Finkelztein (Noisy-le-Sec).jpg",
+"wp": "de:Liste der Stolpersteine in der Île-de-France",
+"lb": "https://de.wikipedia.org/w/index.php?title=Liste_der_Stolpersteine_in_der_%C3%8Ele-de-France&oldid=272917881",
+"geo": "nominatim-address",
+"cc": "FR",
+"lic": "CC-BY-SA-4.0+ODbL-1.0",
+"dla": 48.88987284,
+"dlo": 2.45192136
+}
+},
+{
+"motivo": "duplicado de n503863039 (auditoría B v48: misma persona en dos fuentes (osm / essen), 3 m)",
+"archivo": "data/essen-added-20261210.json",
+"registro": {
+"id": "es-250",
+"la": 51.4567386459866,
+"lo": 7.019110540527859,
+"n": "Rosa Lilienfeld",
+"b": "1879",
+"c": "Essen",
+"cd": "Ostviertel",
+"laid": "01.07.2005",
+"lb": "https://geschichte.essen.de/historischesportal_namen/stolpersteine_1/stolpersteine_detailseite_1011805.de.html",
+"cc": "DE",
+"src": "essen",
+"lic": "dl-de/by-2-0"
+}
+},
+{
+"motivo": "duplicado de n3956715714 (auditoría B v48: misma persona en dos fuentes (osm / duisburg), 2 m)",
+"archivo": "data/duisburg-added-20261210.json",
+"registro": {
+"id": "du-18849",
+"la": 51.43169986149903,
+"lo": 6.762662168124924,
+"n": "Juluis Elkan",
+"c": "Duisburg",
+"cc": "DE",
+"src": "duisburg",
+"lic": "CC-BY-3.0-DE",
+"dla": 51.43168176,
+"dlo": 6.76264178
+}
+},
+{
+"motivo": "duplicado de n13378895292 (auditoría B v48: DUP (misma fecha de nacimiento 1869-03-04 y apellido, 80 m, fuentes osm / wd))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q132148485",
+"la": 52.4964551,
+"lo": 13.4157389,
+"src": "wd",
+"wd": "Q132148485",
+"i": "HIER WOHNTE AMALIE HAASE GEB. ROSENBAUM JG. 1869 DEPORTIERT ERMORDET AM 2.11.1942 IN THERESIENSTADT",
+"a": "Admiralstraße 14, 10999 Berlin-Kreuzberg",
+"c": "Berlin",
+"img": "Stolperstein.Kreuzberg.Kohlfurter Straße 20.Amalie Haase.3642.jpg",
+"p": "Q104684995",
+"b": "1869-03-04",
+"d": "1942-11-02",
+"gb": [
+"1068769"
+],
+"n": "Amalie Haase",
+"sub": "Kreuzberg",
+"dla": 52.496438,
+"dlo": 13.4156909
+}
+},
+{
+"motivo": "duplicado de n13672741464 (auditoría B v48: DUP (misma fecha de nacimiento 1872-05-25 y apellido, 259 m, fuentes osm / wd))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q44114211",
+"la": 52.4970592,
+"lo": 13.3221672,
+"src": "wd",
+"wd": "Q44114211",
+"i": "HIER WOHNTE ELLEN BENAS GEB. ROTHSCHILD JG. 1872 DEPORTIERT 3.10.1942 THERESIENSTADT ERMORDET 21.9.1943",
+"a": "Ludwigkirchstr. 12, Charlottenburg-Wilmersdorf",
+"c": "Berlin",
+"img": "Stolperstein Ludwigkirchstr 12 (Wilmd) Ellen Benas.jpg",
+"p": "Q104248581",
+"b": "1872-05-25",
+"d": "1943-09-18",
+"gb": [
+"1042869"
+],
+"n": "Ellen Benas",
+"sub": "Charlottenburg-Wilmersdorf",
+"dla": 52.4971191,
+"dlo": 13.322203
+}
+},
+{
+"motivo": "duplicado de n13267362138 (auditoría B v48: DUP (misma fecha de nacimiento 1871-07-13 y apellido, 41 m, fuentes osm / wd))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q44112229",
+"la": 52.4906248,
+"lo": 13.3166351,
+"src": "wd",
+"wd": "Q44112229",
+"i": "HIER WOHNTE DR.ELISABETH ASCHENHEIM JG.1871 FLUCHT IN DEN TOD 7.1.1943 VOR DEPORTATION",
+"a": "Sächsische Str. 44, Charlottenburg-Wilmersdorf",
+"c": "Berlin",
+"img": "Stolperstein Sächsische Str 44 (Wilmd) Elisabeth Aschenheim.jpg",
+"p": "Q133250083",
+"b": "1871-07-13",
+"d": "1943-01-07",
+"gb": [
+"1048556"
+],
+"yv": [
+"11459619"
+],
+"n": "Else Aschenheim",
+"sub": "Charlottenburg-Wilmersdorf"
+}
+},
+{
+"motivo": "duplicado de n13672604513 (auditoría B v48: DUP (misma fecha de nacimiento 1874-10-04 y apellido, 238 m, fuentes osm / wd))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q132854685",
+"la": 52.49713,
+"lo": 13.32152,
+"src": "wd",
+"wd": "Q132854685",
+"i": "HIER WOHNTE ELSE SALOMON JG. 1874 DEPORTIERT 8.7.1942 THERESIENSTADT ERMORDET 27.2.1944",
+"a": "Ludwigkirchstr. 10, 10719 Berlin-Wilmersdorf",
+"c": "Berlin",
+"img": "Stolperstein Ludwigkirchstr 10a (Wilmd) Else Salomon.jpg",
+"p": "Q105464435",
+"b": "1874-10-04",
+"d": "1944-02-27",
+"gb": [
+"1147865"
+],
+"n": "Else Salomon",
+"sub": "Wilmersdorf",
+"dla": 52.49724,
+"dlo": 13.3215752
+}
+},
+{
+"motivo": "duplicado de n12621440122 (auditoría B v48: DUP (misma fecha de nacimiento 1867-09-19 y apellido, 24 m, fuentes osm+wd / wd))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q132854589",
+"la": 52.5057579,
+"lo": 13.3497206,
+"src": "wd",
+"wd": "Q132854589",
+"i": "HIER WOHNTE CLARA EUGENIE BOEHM GEB. GERNSHEIM JG. 1867 DEPORTIERT 10.9.1942 THERESIENSTADT ERMORDET 27.9.1942",
+"a": "Landgrafenstraße 11, 10787 Berlin-Mitte",
+"c": "Berlin",
+"img": "Stolperstein Landgrafenstr 14 (Tierg) Clara Eugenie Boehm.jpg",
+"p": "Q104409572",
+"b": "1867-09-19",
+"d": "1942-09-27",
+"gb": [
+"1035571"
+],
+"n": "Eugenie Boehm",
+"sub": "Mitte",
+"dla": 52.5057384,
+"dlo": 13.3497356
+}
+},
+{
+"motivo": "duplicado de n13667651192 (auditoría B v48: DUP (misma fecha de nacimiento 1895-10-20 y apellido, 216 m, fuentes osm / wd))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q132854679",
+"la": 52.4974212,
+"lo": 13.3206283,
+"src": "wd",
+"wd": "Q132854679",
+"i": "HIER WOHNTE FRITZ ROTHSCHILD JG. 1895 DEPORTIERT 30.6.1943 THERESIENSTADT ERMORDET IN AUSCHWITZ",
+"a": "Ludwigkirchstr. 7, 10719 Berlin-Wilmersdorf",
+"c": "Berlin",
+"img": "Stolperstein Ludwigkirchstr 7 (Wilmd) Fritz Rothschild.jpg",
+"p": "Q105388772",
+"b": "1895-10-20",
+"d": "1940",
+"gb": [
+"1145431"
+],
+"n": "Fritz Rothschild",
+"sub": "Wilmersdorf",
+"dla": 52.4976105,
+"dlo": 13.3207059
+}
+},
+{
+"motivo": "duplicado de n13672688698 (auditoría B v48: DUP (misma fecha de nacimiento 1902-04-13 y apellido, 244 m, fuentes osm / wd))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q44163395",
+"la": 52.4970943,
+"lo": 13.3217979,
+"src": "wd",
+"wd": "Q44163395",
+"i": "HIER WOHNTE HANS RUDOLF GROWALD JG. 1902 DEPORTIERT 18.10.1941 ŁODZ/LITZMANNSTADT 1942 CHELMNO/KULMHOF ERMORDET",
+"a": "Ludwigkirchstr. 11, Charlottenburg-Wilmersdorf",
+"c": "Berlin",
+"img": "Stolperstein Ludwigkirchstr 11 (Wilmd) Hans Rudolf Growald.jpg",
+"p": "Q130537223",
+"b": "1902-04-13",
+"d": "1942-05-13",
+"n": "Hans Rudolf Growald",
+"sub": "Charlottenburg-Wilmersdorf",
+"dla": 52.4971993,
+"dlo": 13.3219403
+}
+},
+{
+"motivo": "duplicado de n13737197347 (auditoría B v48: DUP (misma fecha de nacimiento 1872-03-10 y apellido, 99 m, fuentes osm / wd))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q132148822",
+"la": 52.4962529,
+"lo": 13.3989197,
+"src": "wd",
+"wd": "Q132148822",
+"i": "HIER WOHNTE LESSER WEINBERG JG. 1872 DEPORTIERT 24.9.1942 THERESIENSTADT ERMORDET 22.2.1943",
+"a": "Johanniterstr. 3, 10961 Berlin-Kreuzberg",
+"c": "Berlin",
+"img": "Stolperstein Johanniterstr ggü 21 (Kreuz) Lesser Weinberg.jpg",
+"p": "Q105462869",
+"b": "1872-03-10",
+"d": "1943-02-22",
+"gb": [
+"1177443"
+],
+"n": "Lesser Weinberg",
+"sub": "Kreuzberg"
+}
+},
+{
+"motivo": "duplicado de n13667651193 (auditoría B v48: DUP (misma fecha de nacimiento 1894-02-06 y apellido, 217 m, fuentes osm / wd))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q132854678",
+"la": 52.4974212,
+"lo": 13.3206283,
+"src": "wd",
+"wd": "Q132854678",
+"i": "HIER WOHNTE LILLI ROTHSCHILD GEB. HELFFT JG. 1894 DEPORTIERT 30.6.1943 THERESIENSTADT ERMORDET IN AUSCHWITZ",
+"a": "Ludwigkirchstr. 7, 10719 Berlin-Wilmersdorf",
+"c": "Berlin",
+"img": "Stolperstein Ludwigkirchstr 7 (Wilmd) Lilli Rothschild.jpg",
+"p": "Q105388822",
+"b": "1894-02-06",
+"d": "1940",
+"gb": [
+"1145326"
+],
+"n": "Lilly Rothschild",
+"sub": "Wilmersdorf",
+"dla": 52.4976105,
+"dlo": 13.3207059
+}
+},
+{
+"motivo": "duplicado de n13058448036 (auditoría B v48: DUP (misma fecha de nacimiento 1871-03-23 y apellido, 3 m, fuentes osm / wd))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q108886360",
+"la": 52.437027,
+"lo": 13.545877,
+"src": "wd",
+"wd": "Q108886360",
+"i": "HIER WOHNTE MARGARETHE BAERWALD GEB. GRÜNBERG JG. 1871 DEPORTIERT 1942 ERMORDET IN THERESIENSTADT",
+"a": "Dörpfeldstraße 23, 12489 Berlin",
+"c": "Berlin",
+"img": "Stolperstein Dörpfeldstr 23 (Adler) Margarethe Baerwald.jpg",
+"p": "Q132135690",
+"b": "1871-03-23",
+"d": "1943-03-06",
+"gb": [
+"1046673"
+],
+"n": "Marta Baerwald",
+"dla": 52.4370449,
+"dlo": 13.5458633
+}
+},
+{
+"motivo": "duplicado de n13737197346 (auditoría B v48: DUP (misma fecha de nacimiento 1875-03-04 y apellido, 101 m, fuentes osm / wd))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q132148821",
+"la": 52.4962529,
+"lo": 13.3989197,
+"src": "wd",
+"wd": "Q132148821",
+"i": "HIER WOHNTE MARTHA WEINBERG GEB. LITTMANN JG. 1875 DEPORTIERT 24.9.1942 THERESIENSTADT ERMORDET 16.8.1944",
+"a": "Johanniterstr. 3, 10961 Berlin-Kreuzberg",
+"c": "Berlin",
+"img": "Stolperstein Johanniterstr ggü 21 (Kreuz) Martha Weinberg.jpg",
+"p": "Q105461085",
+"b": "1875-03-04",
+"d": "1944-08-16",
+"gb": [
+"1177351"
+],
+"n": "Martha Weinberg",
+"sub": "Kreuzberg"
+}
+},
+{
+"motivo": "duplicado de n13672604517 (auditoría B v48: DUP (misma fecha de nacimiento 1902-03-04 y apellido, 237 m, fuentes wd / osm))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q44161119",
+"la": 52.49713,
+"lo": 13.32152,
+"src": "wd",
+"wd": "Q44161119",
+"i": "Hier wohnte Paul Maximilian Eppstein Jg. 1902 deportiert 26.1.1943 Theresienstadt ermordet 28.9.1944",
+"a": "Ludwigkirchstraße 10 a, 10719 Berlin",
+"c": "Berlin",
+"img": "Stolperstein Ludwigkirchstr 10a (Wilmd) Paul Maximilian Eppstein.jpg",
+"p": "Q133250195",
+"b": "1902-03-04",
+"d": "1944-09-27",
+"gb": [
+"1018037"
+],
+"n": "Paul Eppstein",
+"dla": 52.4972046,
+"dlo": 13.3215703
+}
+},
+{
+"motivo": "duplicado de n2282776036 (auditoría B v48: DUP (misma fecha de nacimiento 1888-02-14 y apellido, 205 m, fuentes osm / wd))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q43674929",
+"la": 52.4453946,
+"lo": 13.3104307,
+"src": "wd",
+"wd": "Q43674929",
+"i": "Hier wohnte Dr. Robert Remak Jg. 1888 verhaftet 1938 Sachsenhausen Flucht 1939 Holland interniert Westerbork deportiert 1942 ermordet in Auschwitz",
+"a": "Manteuffelstraße 22 a, 12203 Berlin",
+"c": "Berlin",
+"img": "Stolperstein Manteuffelstr 22a (Lifel) Robert Remak.jpg",
+"p": "Q76220",
+"b": "1888-02-14",
+"d": "1942-11-13",
+"gb": [
+"1133580"
+],
+"n": "Robert Remak"
+}
+},
+{
+"motivo": "duplicado de n13190359584 (auditoría B v48: DUP (misma fecha de nacimiento 1868-11-23 y apellido, 8 m, fuentes wd / osm))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q44206846",
+"la": 52.4929797,
+"lo": 13.3301105,
+"src": "wd",
+"wd": "Q44206846",
+"i": "HIER WOHNTE ROSALIE PIECK GEB. LICHTENBERG JG. 1868 DEPORTIERT 17.8.1942 THERESIENSTADT 1942 TREBLINKA ERMORDET",
+"a": "Trautenaustr. 20, Charlottenburg-Wilmersdorf",
+"c": "Berlin",
+"img": "Stolperstein Trautenaustr 20-21 (Wilmd) Rosalie Pieck.jpg",
+"p": "Q105455644",
+"b": "1868-11-23",
+"d": "1940",
+"gb": [
+"1132970"
+],
+"n": "Rosa Pieck",
+"sub": "Charlottenburg-Wilmersdorf",
+"dla": 52.4930314,
+"dlo": 13.3301312
+}
+},
+{
+"motivo": "duplicado de n13947798155 (auditoría B v48: DUP (misma fecha de nacimiento 1870-06-29 y apellido, 12 m, fuentes osm / wd))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q132148567",
+"la": 52.50273,
+"lo": 13.43929,
+"src": "wd",
+"wd": "Q132148567",
+"i": "HIER WOHNTE FANNY SCHEFFLER JG. 1870 DEPORTIERT ERMORDET AM 15.9.1942 IN THERESIENSTADT",
+"a": "Köpenicker Str. 8 A, Berlin-Kreuzberg",
+"c": "Berlin",
+"img": "Stolperstein Köpenicker Str 8a (Kreuz) Fanny Scheffler.jpg",
+"p": "Q105390375",
+"b": "1870-06-29",
+"d": "1942-09-15",
+"gb": [
+"1150854"
+],
+"n": "Selma Scheffler",
+"sub": "Kreuzberg",
+"dla": 52.5026577,
+"dlo": 13.4391904
+}
+},
+{
+"motivo": "duplicado de n5997220877 (auditoría B v48: DUP (misma fecha de nacimiento 1866-08-14 y apellido, 0 m, fuentes wd / osm))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q134876390",
+"la": 51.4816805,
+"lo": 7.1372625,
+"src": "wd",
+"wd": "Q134876390",
+"i": "HIER WOHNTE JULIE OPPENHEIM JG. 1866 DEPORTIERT 1942 THERESIENSTADT ERMORDET 20.12.1942 TREBLINKA",
+"a": "Voedestraße 19",
+"c": "Bochum",
+"img": "Stolperstein Bochum Voedestraße 19 Julie Oppenheim.jpg",
+"p": "Q105454997",
+"b": "1866-08-14",
+"d": "1940",
+"gb": [
+"941012"
+],
+"n": "Julchen Oppenheim"
+}
+},
+{
+"motivo": "duplicado de n5997220878 (auditoría B v48: DUP (misma fecha de nacimiento 1870-09-09 y apellido, 0 m, fuentes osm / wd))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q134876391",
+"la": 51.4816907,
+"lo": 7.137262,
+"src": "wd",
+"wd": "Q134876391",
+"i": "HOER WOHNTE ROSA ´RÖSE´OPPENHEIM JG. 1870 DEPORTIERT 1942 THERESIENSTADT 1942 TREBLINKA ERMORDET",
+"a": "Voedestraße 19",
+"c": "Bochum",
+"img": "Stolperstein Bochum Voedestraße 19 Rosa Oppenheim.jpg",
+"p": "Q105455012",
+"b": "1870-09-09",
+"d": "1940",
+"n": "Röschen Oppenheim"
+}
+},
+{
+"motivo": "duplicado de n929873740 (auditoría B v48: DUP (misma fecha de nacimiento 1859-01-09 y apellido, 3 m, fuentes osm / wd))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q135294931",
+"la": 50.157506,
+"lo": 8.645962,
+"src": "wd",
+"wd": "Q135294931",
+"i": "HIER WOHNTE FANNY STEINER JG. 1859 DEPORTIERT 1942 THERESIENSTADT TOT 2.3.1943",
+"a": "Habelstraße 8, 60439 Frankfurt am Main",
+"c": "Frankfurt am Main",
+"img": "Stolperstein Fanny Steiner, 1, Habelstraße 8, Heddernheim, Frankfurt am Main.jpg",
+"p": "Q105458441",
+"b": "1859-01-09",
+"d": "1943-03-02",
+"gb": [
+"974694"
+],
+"n": "Franziska Steiner",
+"dla": 50.157528,
+"dlo": 8.645978
+}
+},
+{
+"motivo": "duplicado de n926669832 (auditoría B v48: DUP (misma fecha de nacimiento 1881-09-05 y apellido, 11 m, fuentes osm / wd))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q135284797",
+"la": 50.155636,
+"lo": 8.75373,
+"src": "wd",
+"wd": "Q135284797",
+"i": "HIER WOHNTE JETTCHEN HESS GEB. STRAUSS JG. 1881 DEPORTIERT 1942 THERESIENSTADT ERMORDET 1942",
+"a": "Am Berger Spielhaus 5, 60388 Frankfurt am Main",
+"c": "Frankfurt am Main",
+"img": "Stolperstein Jettchen Hess, 1, Am Berger Spielhaus 5, Bergen-Enkheim, Frankfurt am Main.jpg",
+"p": "Q104702248",
+"b": "1881-09-05",
+"d": "1942-11-20",
+"n": "Henriette Hess",
+"dla": 50.1555787,
+"dlo": 8.7535381
+}
+},
+{
+"motivo": "duplicado de n2576272907 (auditoría B v48: DUP (misma fecha de nacimiento 1934-05-15 y apellido, 12 m, fuentes wd / osm))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q137946817",
+"la": 50.11333,
+"lo": 8.687719,
+"src": "wd",
+"wd": "Q137946817",
+"i": "HIER WOHNTE MIRJAM ZUNTZ JG. 1934 DEPORTIERT 1942 THERESIENSTADT AUSCHWITZ ERMORDET",
+"a": "Kurt-Schumacher-Straße 35, 60311 Frankfurt am Main",
+"c": "Frankfurt am Main",
+"img": "Stolperst kurt schumacher strasse 35 zuntz mirjam 400x400.jpg",
+"p": "Q105462784",
+"b": "1934-05-15",
+"d": "1940",
+"n": "Maryam Zuntz"
+}
+},
+{
+"motivo": "duplicado de n929933994 (auditoría B v48: DUP (misma fecha de nacimiento 1867-02-14 y apellido, 50 m, fuentes osm / wd))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q135294750",
+"la": 50.101739,
+"lo": 8.548422,
+"src": "wd",
+"wd": "Q135294750",
+"i": "HIER WOHNTE ROSA ADLER GEB. BLUM JG. 1867 DEPORTIERT 1942 THERESIENSTADT TOT 17.1.1943",
+"a": "Emmerich-Josef-Straße 21, 65929 Frankfurt am Main",
+"c": "Frankfurt am Main",
+"img": "Stolperstein Emmerich Josef Straße 21b Rosa Adler.jpg",
+"p": "Q104208218",
+"b": "1867-02-14",
+"d": "1943-01-17",
+"gb": [
+"828870"
+],
+"n": "Rosalie Adler",
+"dla": 50.1017519,
+"dlo": 8.5484507
+}
+},
+{
+"motivo": "duplicado de n927805976 (auditoría B v48: DUP (misma fecha de nacimiento 1874-11-27 y apellido, 65 m, fuentes osm / wd))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q137954344",
+"la": 50.121305,
+"lo": 8.622156,
+"src": "wd",
+"wd": "Q137954344",
+"i": "HIER WOHNTE ROSA ROSENTHAL GEB. ODENHEIMER JG. 1874 DEPORTIERT 1942 THERESIENSTADT TOT 29.9.1942",
+"a": "Rödelheimer Landstraße 130, 60487 Frankfurt am Main",
+"c": "Frankfurt am Main",
+"img": "Stolperstein Rödelheimer Landstraße 130 Rosa Rosenthal.jpg",
+"p": "Q105388575",
+"b": "1874-11-27",
+"d": "1942-09-29",
+"gb": [
+"954141"
+],
+"n": "Rosalie Rosenthal"
+}
+},
+{
+"motivo": "duplicado de n3256729518 (auditoría B v48: DUP (misma fecha de nacimiento 1879-08-12 y apellido, 117 m, fuentes osm+wd / wd))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q101887817",
+"la": 50.935796,
+"lo": 6.906318,
+"src": "wd",
+"wd": "Q101887817",
+"i": "Hier wohnte Albert Bendix Jg. 1879 Flucht 1939 Holland Flucht in den Tod 15.5.1940. Zandvoort",
+"a": "Hültzstraße 24, Köln",
+"c": "Köln",
+"img": "Stolpersteine Köln Hültzstraße 24 21.jpg",
+"p": "Q33192483",
+"b": "1879-08-12",
+"d": "1940-05-15",
+"gb": [
+"463736"
+],
+"n": "Albert Bendix"
+}
+},
+{
+"motivo": "duplicado de n3764257318 (auditoría B v48: DUP (misma fecha de nacimiento 1880-01-16 y apellido, 0 m, fuentes osm / wd))",
+"archivo": "data/stones.json",
+"registro": {
+"id": "Q101490419",
+"la": 51.6869389,
+"lo": 7.4672194,
+"src": "wd",
+"wd": "Q101490419",
+"i": "Hier wohnte Moritz Heumann Jg. 1880 deportiert Theresienstadt Auschwitz ermordet 11.10.1944",
+"a": "Kreisstraße 80, 59379 Selm",
+"c": "Selm",
+"img": "Stolperstein Selm Kreisstraße 80 Moritz Heumann.JPG",
+"p": "Q104702008",
+"b": "1880-01-16",
+"d": "1940",
+"gb": [
+"863201"
+],
+"n": "Moses Heumann",
+"dla": 51.6869418,
+"dlo": 7.4672323
+}
+}
+]

@@ -1,5 +1,5 @@
 {"columns":["stone_id","name","address","locality","lat","lon","jg","person_id"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"ga",
 "rows":[
 ["n12825457804","Martha Gabali","Händelallee 15, 10557 Berlin","Berlin",52.515636,13.34228,"1886","wd-Q104652651"],
@@ -223,7 +223,6 @@
 ["n9733522797","Alma Gast","Mühlinger Straße 10, 39122 Magdeburg","Magdeburg",52.096149,11.648347,"1894","st-n9733522797"],
 ["n14068991051","Ilse Gaetcke","Winterhuder Weg 27, Hamburg","Hamburg",53.574479,10.021811,"1909","st-n14068991051"],
 ["n12825753523","Richard Gatermann","Kornpfad 9, 22159 Hamburg","Hamburg",53.631638,10.140635,"1906","st-n12825753523"],
-["Q54833092","Kurt Gäth","Langenhorner Chaussee 560, 22419 Hamburg","Hamburg",53.671978,10.002722,"1919","st-Q54833092"],
 ["Q132150389","Anneliese Gattel","Prinzenallee 58, 13359 Berlin-Wedding","Berlin",52.557972,13.385207,"1890","wd-Q132138796"],
 ["Q132147727","Ella Gattel","Prinzenallee 58","Berlin",52.558277,13.384488,"1884","wd-Q104652845"],
 ["Q132854567","Ella Gattel","Nazarethkirchstraße 49, 13347 Berlin-Wedding","Berlin",52.54841,13.35953,"1883","wd-Q133250158"],

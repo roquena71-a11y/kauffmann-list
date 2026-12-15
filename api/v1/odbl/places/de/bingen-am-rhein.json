@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":24,
+"count":23,
 "country":"DE",
 "label":"Bingen am Rhein",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -17,7 +17,6 @@
 ["st-n4765181278","Emanuel Rosenthal",1888,"memorial","Schmittstraße 9, Bingen am Rhein",49.96711,7.89473],
 ["st-n2929791427","Felix Bermann",1884,"memorial","Burgstraße, 55411 Bingen am Rhein",49.94965,7.91258],
 ["st-n4765181276","Ida Dehmel",1870,"memorial","Basilikastraße 3, Bingen am Rhein",49.9673,7.893],
-["wd-Q1386709","Ida Dehmel",1870,"memorial","Basilikastraße 3, 55411 Bingen am Rhein",49.96738,7.89381],
 ["st-n4765045158","Irma Marx",1898,"memorial","Schmittstraße 33, Bingen am Rhein",49.96631,7.89417],
 ["st-n2923841104","Jenny Kaufmann",1874,"memorial","Saarlandstraße, 55411 Bingen am Rhein",49.95047,7.91061],
 ["st-n4765045160","Juliane Rosam",1874,"memorial","Schmittstraße 35, Bingen am Rhein",49.96627,7.89417],

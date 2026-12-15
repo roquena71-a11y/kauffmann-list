@@ -1,0 +1,22 @@
+DE-HH fail 0 overpass-api.de HTTP Error 502: Bad Gateway
+DE-HH fail 1 maps.mail.ru HTTP Error 504: Gateway Timeout
+DE-HH fail 2 overpass.private.coffee Expecting value: line 1 column 1 (char 0)
+DE-HH fail 3 overpass-api.de HTTP Error 502: Bad Gateway
+DE-HH fail 4 maps.mail.ru HTTP Error 504: Gateway Time-out
+DE-HH fail 5 overpass.private.coffee Expecting value: line 1 column 1 (char 0)
+DE-HH fail 6 overpass-api.de <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+DE-HH fail 7 maps.mail.ru HTTP Error 504: Gateway Timeout
+DE-HH GIVE UP
+DE-BE fail 0 overpass-api.de HTTP Error 504: Gateway Timeout
+DE-BE fail 1 maps.mail.ru HTTP Error 504: Gateway Time-out
+DE-BE fail 2 overpass.private.coffee Expecting value: line 1 column 1 (char 0)
+DE-BE fail 3 overpass-api.de <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+DE-BE fail 4 maps.mail.ru HTTP Error 504: Gateway Timeout
+DE-BE fail 5 overpass.private.coffee Expecting value: line 1 column 1 (char 0)
+DE-BE 7864 2026-12-10T22:02:51Z overpass-api.de
+DE-HB fail 0 overpass-api.de <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+DE-HB fail 1 maps.mail.ru HTTP Error 504: Gateway Timeout
+DE-HB fail 2 overpass.private.coffee Expecting value: line 1 column 1 (char 0)
+DE-HB fail 3 overpass-api.de <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+DE-HB fail 4 maps.mail.ru HTTP Error 504: Gateway Timeout
+DE-HB fail 5 overpass.private.coffee Expecting value: line 1 column 1 (char 0)

@@ -1,0 +1,1 @@
+{"overview (puntos, 412x915 gzip 4G 20 Mbps CPU×2)": "1437 ms (límite 8500)", "overlays": "3115 ms (límite 11500)", "FCP": "188 ms", "DCL": "1129 ms", "zoom de calle": "5 ms / 1097 ms", "datos": "101.488 placas", "prueba": "tests/v23-ux-and-perf-check.py, contador bloqueado; log informes/perf-2026-12-11.log"}

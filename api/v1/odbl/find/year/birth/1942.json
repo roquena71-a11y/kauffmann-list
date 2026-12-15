@@ -1,7 +1,7 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":88,
+"count":90,
 "kind":"birth",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -43,6 +43,7 @@
 ["wd-Q104250684","Henriette Gitta Berkowitz",1942,1943,"Leipzig","berk"],
 ["st-n14065005284","Jan Kluba",1942,1943,"Hamburg","kl"],
 ["st-n4590594040","Jenny Aussen",1942,1942,"Zutphen","au"],
+["osm47-n13055800190","Jiřina Franklová",1942,1944,null,"fra"],
 ["st-n13652235520","Joel Cronheim",1942,null,"Berlin","cr"],
 ["wd-Q132137389","Joel Hartog",1942,1943,"Berlin","har"],
 ["wd-Q132548225","Jona Hirsch",1942,null,"Berlin","hirsch"],
@@ -91,6 +92,7 @@
 ["st-n676840646","Uri Gerson",1942,null,"Hamburg","ge"],
 ["st-Q131553943","Ursula Siegel",1942,1943,"Stuttgart","sie"],
 ["wd-Q133164170","Ursula Weiss",1942,1943,"Berlin","weis"],
+["osm47-n13055800189","Viktorie Franklová",1942,1944,null,"fra"],
 ["wd-Q132143832","Zilla Fuld-Traumann",1942,1942,"Berlin","fu"],
 ["wd-Q105360005","Zilla Krone",1942,1940,"Berlin","kr"]
 ],

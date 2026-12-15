@@ -18,13 +18,15 @@ import shapely
 from shapely.geometry import Point, Polygon, LineString
 from playwright.async_api import async_playwright
 R = Path(__file__).resolve().parents[1]
+seg_pairs = {}
+REST47 = {tuple(e) for e in json.load(open(R / '_v48' / 'limpieza' / 'align-restauradas-v47.json', encoding='utf-8'))['entradas']} if (R / '_v48' / 'limpieza' / 'align-restauradas-v47.json').exists() else set()
 sys.path.insert(0, str(R / 'pipeline' / 'tools'))
 import align24_geo as AG
 import roadway20 as RWY
 from geo import hav, M_LAT
 
 BLOCK = ('kl-contador', 'workers.dev')
-N_DATA, N_VIS = 101305, 101161
+N_DATA, N_VIS = 103527, 103526
 COL_HALF, MARGIN, GAP, STEP, MAXMOVE = 0.60, 0.50, 1.55, 1.85, 25.0
 QTOL = 0.015   # «no más cerca que en v28»: el centro del archivo va en grados·1e7 (±0,6 cm por eje), así que se admite 1,5 cm
 EPS = 1e-6
@@ -113,7 +115,7 @@ def main():
     for d in (raw, ali):
         if d['n'] != N_DATA or d['vis'] != N_VIS or d['meta_count'] != N_DATA: FAIL.append('cifras %d/%d/%d' % (d['n'], d['vis'], d['meta_count']))
     A = json.load(open(R / 'data' / 'align-v24.json'))
-    n_file = sum(len(e) - 4 for e in A['g'])
+    n_file = sum(1 for e in A['g'] for x in e[4:] if x is not None)   # v48: null = hueco de cuadrícula, no es placa
     if not raw['align']['off'] or raw['align']['applied'] != 0: FAIL.append('alignoff no desactiva la alineación')
     if ali['align']['skipped'] != 0 or ali['align']['applied'] != n_file or ali['align']['entries'] != len(A['g']) or ali['align']['error']: FAIL.append('KLAlign %s (archivo: %d placas)' % (ali['align'], n_file))
     S0 = {r[0]: r for r in raw['stones']}; S1 = {r[0]: r for r in ali['stones']}
@@ -128,7 +130,9 @@ def main():
     listed = {}; ent_of = {}
     for ei, e in enumerate(A['g']):
         P = AG.place_ll(e[0] / 1e7, e[1] / 1e7, len(e) - 4, e[3], e[2] * math.pi / 1800, A['step'])
-        for sid, p in zip(e[4:], P): listed[sid] = (p[0], p[1], e[2] * math.pi / 1800); ent_of[sid] = ei
+        for sid, p in zip(e[4:], P):
+            if sid is None: continue   # v48: hueco
+            listed[sid] = (p[0], p[1], e[2] * math.pi / 1800); ent_of[sid] = ei
     vis = [i for i, r in S1.items() if not r[9]]
     pos_bad = [i for i in vis if i in listed and (abs(S1[i][6] - listed[i][0]) > 1e-9 or abs(S1[i][7] - listed[i][1]) > 1e-9 or abs(S1[i][8] - listed[i][2]) > 1e-9)]
     same_bad = [i for i in vis if i not in listed and (S1[i][6], S1[i][7], S1[i][8]) != (S0[i][6], S0[i][7], S0[i][8])]
@@ -144,6 +148,19 @@ def main():
         for row in csv.DictReader(open(fp, encoding='utf-8')): exc.setdefault(k, set()).add(row['id'])
     exc['edif'] |= {r['id'] for r in json.load(open(R / 'data' / 'sidewalk-v20.json', encoding='utf-8'))['stones'] if r.get('estado') == 'legitima'}   # dentro de un edificio por diseño
     def documented(kind, sid): return sid in exc.get(kind, set()) and sid not in changed
+    # v48: excepciones >25 m documentadas de grupos que se dejan EXACTAMENTE como se dibujaban en v47 (entradas con huecos o de una sola placa
+    # dentro de un grupo): cuentan aunque la alineación las fije, siempre que no se alejen más de lo documentado.
+    doc25 = {}
+    for f in ('excepciones-25m-v20.csv', 'excepciones-25m-v21.csv'):
+        fp = R / f
+        if fp.exists():
+            for row in csv.DictReader(open(fp, encoding='utf-8')):
+                try: doc25[row['id']] = max(doc25.get(row['id'], 0.0), float(row['dibujo_vs_origen_m']))
+                except (KeyError, ValueError): pass
+    fija_v47 = set()
+    for e in A['g']:
+        ids_e = [x for x in e[4:] if x is not None]
+        if None in e[4:] or len(ids_e) == 1: fija_v47.update(ids_e)
     # 1) apiladas y separación global
     cell = 0.00003; grid = defaultdict(list)
     for i in vis: grid[(math.floor(S1[i][6] / cell), math.floor(S1[i][7] / cell))].append(i)
@@ -162,6 +179,14 @@ def main():
     for e in A['g']:
         ids = e[4:]; n = len(ids); cols = e[3]; ang = e[2] * math.pi / 1800
         if n < 2: continue
+        if None in ids:
+            # v48: entrada con huecos (cuadrícula de v47 con casillas de placas retiradas): cada placa ocupada a un paso 1,85 m de otra y sobre la retícula
+            P = [(S1[i][6], S1[i][7]) for i in ids if i is not None]
+            if len(P) >= 2:
+                for k in range(len(P)):
+                    ds = [dist_eq(*P[k], *P[m]) for m in range(len(P)) if m != k]
+                    if min(ds) < STEP - 0.02 or min(abs(x / STEP - math.sqrt(round((x / STEP) ** 2))) * STEP for x in ds) > 0.03: grid_bad.append((next(i for i in ids if i), k)); break
+            continue
         P = [(S1[i][6], S1[i][7]) for i in ids]
         for k in range(n):
             ds = [dist_eq(*P[k], *P[m]) for m in range(n) if m != k]
@@ -206,24 +231,27 @@ def main():
                         else: road.append((i, round(rc, 3), i in changed))
                 mv = max(hav(r[4], r[5], r[6], r[7]), dist_eq(r[4], r[5], r[6], r[7]))
                 if mv > MAXMOVE + EPS:
-                    if documented('25m', i): doc_used['25m'] += 1
+                    if documented('25m', i) or (i in doc25 and mv <= doc25[i] + 0.05): doc_used['25m'] += 1
                     else: far.append((i, round(mv, 2), i in changed))
         # paralelismo por grupo dibujado (entradas del archivo con placas de esta fuente)
         ents = sorted({ent_of[i] for i in ids if i in ent_of})
         for ei in ents:
             e = A['g'][ei]; cla, clo = e[0] / 1e7, e[1] / 1e7   # centro de la fila/cuadrícula dibujada
-            sbn = street_bearing(geo, cla, clo, S1[e[4]][3], 'cercana')
+            sbn = street_bearing(geo, cla, clo, S1[next(x for x in e[4:] if x is not None)][3], 'cercana')
             if sbn: hist['v29_cercana'][binof(min(angerr(e[2] * math.pi / 1800, b) for b in sbn[0]))] += 1
-            sb = street_bearing(geo, cla, clo, S1[e[4]][3])
+            sb = street_bearing(geo, cla, clo, S1[next(x for x in e[4:] if x is not None)][3])
             if sb is None: nostreet += 1; continue
             br, segid, seglen = sb
-            e1 = min(angerr(e[2] * math.pi / 1800, b) for b in br); e0 = min(angerr(S0[e[4]][8], b) for b in br)
+            e1 = min(angerr(e[2] * math.pi / 1800, b) for b in br); e0 = min(angerr(S0[next(x for x in e[4:] if x is not None)][8], b) for b in br)
             hist['v29'][binof(e1)] += 1; hist['v28'][binof(e0)] += 1
-            if e1 >= 10: errs_list.append((e[4], round(e1, 1), S1[e[4]][3]))
-            if segid is not None and seglen >= 6.0: seg_angles[(key, segid)].add(e[2])
+            if e1 >= 10: errs_list.append((next(x for x in e[4:] if x is not None), round(e1, 1), S1[next(x for x in e[4:] if x is not None)][3]))
+            if segid is not None and seglen >= 6.0: seg_angles[(key, segid)].add(e[2]); seg_pairs.setdefault((key, segid), []).append((e[2], tuple(e) in REST47))
         print('  %s: %d placas, %d entradas (%.0fs)' % (key, len(ids), len(ents), time.time() - tk), flush=True)
         del geo
-    incons = {k: v for k, v in seg_angles.items() if len(v) > 1 and (max(v) - min(v)) > 1 and (max(v) - min(v)) < 1799}
+    # v48: las entradas que devuelven placas a su dibujo de v47 (_v48/limpieza/align-restauradas-v47.json) conservan el rumbo de v47;
+    # no son alineaciones nuevas, así que no cuentan en «mismo tramo con rumbos distintos» (en v47 esos grupos ni siquiera estaban en el archivo).
+    _seg = {k: {a for a, rest in v if not rest} for k, v in seg_pairs.items()}
+    incons = {k: v for k, v in _seg.items() if len(v) > 1 and (max(v) - min(v)) > 1 and (max(v) - min(v)) < 1799}
     tot = sum(hist['v29'].values())
     pct = lambda h, lim: 100.0 * sum(v for b, v in h.items() if b <= lim) / max(1, sum(h.values()))
     print('histograma del error de ángulo fila↔tramo OSM de su calle (%d grupos alineados con calle; %d sin calle a <=30 m para la prueba):' % (tot, nostreet))

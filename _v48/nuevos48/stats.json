@@ -1,0 +1,50 @@
+{
+ "stats": {
+  "osm": {
+   "retirado_en_limpieza": 4
+  },
+  "osmrec": {
+   "nombre_30m": 665,
+   "mismo_id": 553,
+   "mismo_nombre_300m": 22
+  },
+  "wd": {
+   "retirado_en_limpieza": 233
+  },
+  "opendata": {
+   "retirado_en_limpieza": 10,
+   "coincide_con_retirada:misma_direccion_y_nombre": 1
+  },
+  "wp": {
+   "errata_80m": 2,
+   "mismo_nombre_300m": 4,
+   "coincide_con_retirada:misma_direccion_y_nombre": 1,
+   "nombre_30m": 2,
+   "no_persona_o_grupo": 1,
+   "NUEVO": 1
+  },
+  "wpgeo": {
+   "misma_direccion_y_nombre": 4,
+   "NUEVO": 2,
+   "mismo_nombre_300m": 2,
+   "coincide_con_retirada:nombre_30m": 1
+  },
+  "wpcorr": {
+   "NUEVO": 1
+  },
+  "wdgeo": {
+   "misma_direccion_y_nombre": 505,
+   "nombre_30m": 215,
+   "NUEVO": 39,
+   "mismo_nombre_300m": 16,
+   "nombre_contenido_300m": 5
+  }
+ },
+ "por_pais": {
+  "DE": 36,
+  "NL": 3,
+  "MD": 2,
+  "IT": 1,
+  "BA": 1
+ }
+}

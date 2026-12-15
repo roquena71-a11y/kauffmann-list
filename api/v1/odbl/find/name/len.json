@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"len",
 "rows":[
 ["lena","st-n11707942878","Helena 'Lena' Stock",1885,null,"Fliesteden","sto"],
@@ -35,7 +35,6 @@
 ["lene","wd-Q132137642","Lene Casper",1879,1942,"Berlin","ca"],
 ["lene","st-n2453062171","Lene Guggenheim",1907,null,"Konstanz","gu"],
 ["lenel","st-n13540545018","Berta Lenel",1882,null,"Freiburg im Breisgau","len"],
-["lenel","st-Q132183960","Luise Lenel",1857,1940,"Freiburg im Breisgau","len"],
 ["lenel","st-n13540541651","Luise Lenel",1857,1940,"Freiburg im Breisgau","len"],
 ["lenel","st-n13540492287","Prof. Dr. Otto Lenel",1849,1935,"Freiburg im Breisgau","len"],
 ["lengel","wd-Q105361782","Beila Lengel",1872,1940,"Lüneburg","len"],

@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":413,
+"count":412,
 "country":"DE",
 "label":"Bonn",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -325,7 +325,6 @@
 ["wd-Q105463585","Nathan Scheuer",1877,"memorial","Rheinaustraße 127, 53225 Bonn",50.73893,7.11389],
 ["st-n830374044","Nettchen Kahn",1901,"memorial","Weiherstraße 16, 53111 Bonn",50.73744,7.09316],
 ["st-n13254617158","Nina Baryschnikowa",1923,"memorial","Kirschallee 3, 53115 Bonn",50.72198,7.09196],
-["st-Q136564154","Ottilie Levy",1877,"memorial","Estermannstraße 100, 53117 Bonn",50.76056,7.08285],
 ["st-n8866206446","Ottilie Levy",1877,"memorial","Estermannstraße 100, 53117 Bonn",50.76056,7.08285],
 ["wd-Q31271351","Otto Renois",1892,"memorial","Jagdweg 45, 53115 Bonn",50.72008,7.092],
 ["st-Q136643964","Otto Weitkunat",1894,"memorial","Buchholzstraße 34 , 53127 Bonn",50.69783,7.08463],

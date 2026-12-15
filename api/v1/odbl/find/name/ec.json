@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"ec",
 "rows":[
 ["echave","st-n13431429687","Jesús Velasco Echave",null,1944,"Madrid","ec"],
@@ -17,6 +17,7 @@
 ["eckert","st-n12806271498","Albert Eckert",1873,1940,"Ludwigsburg","ec"],
 ["eckert","st-n12517162147","Eva Eckert",1944,1944,"Stuttgart","ec"],
 ["eckert","st-n2605812587","Frieda Eckert",1901,1943,"Frankfurt am Main","ec"],
+["eckler","st-Q99227693","Irma Eckler",1913,null,"Hamburg","ec"],
 ["eckmann","st-n12543287779","Johanna Eckmann",1889,null,"Heusenstamm","ec"],
 ["eckmann","wd-Q104449857","Karoline Eckmann",1862,1942,"Ansbach","ec"],
 ["eckmann","st-n12543287781","Moritz Eckmann",1888,null,"Heusenstamm","ec"],
@@ -39,7 +40,6 @@
 ["eckstein","st-n2524390403","Felicitas Eckstein",1891,null,"Pforzheim","ec"],
 ["eckstein","wd-Q135485271","Frieda Eckstein",1893,null,"Ilsenburg (Harz)","ec"],
 ["eckstein","wd-Q55881239","Friederika Eckstein",1897,1943,"Vöhringen","ec"],
-["eckstein","st-Q142028732","Friederike Eckstein",1897,1943,"Vöhringen","ec"],
 ["eckstein","wd-Q55881247","Friedrich Eckstein",1930,1944,"Vöhringen","ec"],
 ["eckstein","wd-Q55881253","Gertrud Eckstein",1937,null,"Vöhringen","ec"],
 ["eckstein","st-n3327350799","Hedwig Eckstein",1900,1942,"Raesfeld","ec"],

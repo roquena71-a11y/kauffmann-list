@@ -1,5 +1,5 @@
 {"columns":["stone_id","name","address","locality","lat","lon","jg","person_id"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"mu",
 "rows":[
 ["n5204055215","Martha Muchow","Bundesstraße 74, Hamburg","Hamburg",53.570654,9.9723,"1892","wd-Q98852"],
@@ -31,7 +31,6 @@
 ["n12438783883","Louis Mühlfelder",null,null,51.536253,7.676772,"1858","st-n12438783883"],
 ["n8195418459","Max Mühlfelder","B1 9, Mannheim","Mannheim",49.485879,8.463382,null,null],
 ["n1782917567","Olga Mühlfelder","Stummrigestraße 47, 37671 Höxter","Höxter",51.770821,9.379684,"1877","st-n1782917567"],
-["Q101533922","Sofie Mühlfelder","Ludgerusstraße 4, 46399 Bocholt","Bocholt",51.839922,6.606775,"1875","wd-Q105374458"],
 ["n14218826642","Rolf Mühlhahn","Gottlieber Straße 10, 78462 Konstanz","Konstanz",47.662092,9.168766,"1940","st-n14218826642"],
 ["n5098623578","Katharina Mühlhaus",null,"Witten",51.438923,7.379822,"1903","st-n5098623578"],
 ["n3230143821","Siegmund Mühlhaus",null,"Witten",51.438924,7.379823,"1926","st-n3230143821"],
@@ -101,7 +100,6 @@
 ["n1988564316","Else Müller",null,null,51.330491,6.554088,"1894","st-n1988564316"],
 ["n11983041641","Emil Müller","Albert-Schweitzer-Straße 54, 06114 Halle","Halle",51.502179,11.971525,"1880","st-n11983041641"],
 ["n3295719603","Emma Anna Müller (geb. Singer)","Otzenstrasse 3","Hamburg",53.55501,9.961856,"1878","st-n3295719603"],
-["Q113115947","Erna Müller","Brennerstraße 58, 20099 Hamburg","Hamburg",53.5566,10.017064,"1898","st-Q113115947"],
 ["n1516428724","Erna Müller","Brennerstraße 58, Hamburg","Hamburg",53.5566,10.017063,"1898","st-n1516428724"],
 ["n793689335","Erna Müller","Gluckstraße 12, 53115 Bonn","Bonn",50.733195,7.090159,"1873","st-n793689335"],
 ["n3235035463","Ernst Heinrich Mueller","Weyertal 57","Köln",50.924458,6.926536,null,null],
@@ -206,10 +204,8 @@
 ["n846249778","Leopold Müller","Holzgasse 31, 53721 Siegburg","Siegburg",50.798104,7.210204,"1877","st-n846249778"],
 ["Q134777780","Lilli Müller","Friedrich-Ebert-Straße 12, 61130 Nidderau","Nidderau",50.222851,8.880559,"1903","st-Q134777780"],
 ["n1680107617","Lina Emma Heyn geb. Müller","Hallerplatz, Hamburg","Hamburg",53.571283,9.985688,null,null],
-["Q132183773","Lina Müller","Katharinenstraße 15, Freiburg im Breisgau","Freiburg im Breisgau",48.000619,7.849535,"1901","st-Q132183773"],
 ["n14056413830","Liselotte Ellen Müller","Schützenstraße 9, Ludwigshafen am Rhein","Ludwigshafen am Rhein",49.474612,8.44812,"1927",null],
 ["Q125947667","Louis Müller","Louis-Müller-Straße 28, 08223 Falkenstein/Vogtland","Falkenstein/Vogtland",50.479603,12.375128,"1885","st-Q125947667"],
-["Q63190087","Louise Müller","Cäcilienstraße 6, 22301 Hamburg","Hamburg",53.586769,10.004297,"1872","wd-Q106340605"],
 ["n13597711123","Lucie Müller",null,null,51.006045,10.161345,"1907","st-n13597711123"],
 ["n13913263319","Ludolf Müller",null,null,51.378624,10.132204,null,null],
 ["n7490600980","Ludwig Müller","Rosengasse 4, Würzburg","Würzburg",49.788642,9.928548,"1908","st-n7490600980"],
@@ -218,7 +214,6 @@
 ["n13596661891","Manfred Müller",null,null,51.005608,10.162083,"1922","st-n13596661891"],
 ["n13680563234","Margarete Müller","Bahnhofstraße 3, 99310 Arnstadt","Arnstadt",50.836988,10.948479,"1905","st-n13680563234"],
 ["Q132203126","Margarethe Müller","Großheidestraße 35, 22303 Hamburg","Hamburg",53.587238,10.02416,"1897","st-Q132203126"],
-["Q50414364","Margarethe Müller","Lagerhaus G, Dessauer Straße, 20457 Hamburg","Hamburg",53.524642,10.009622,"1899","wd-Q105570652"],
 ["Q56678118","Margarethe Müller","Oslebshauser Heerstraße 1, Bremen","Bremen",53.12618,8.747494,"1884","st-Q56678118"],
 ["n13078776976","Margarethe Müller","Dessauer Straße Lagerhaus G, Hamburg","Hamburg",53.52465,10.00963,"1899","wd-Q105570652"],
 ["n13680563227","Margot Müller","Bahnhofstraße 5, 99310 Arnstadt","Arnstadt",50.837194,10.948592,"1908","st-n13680563227"],
@@ -262,7 +257,6 @@
 ["n14056413833","Richard Müller","Schützenstraße 9, Ludwigshafen am Rhein","Ludwigshafen am Rhein",49.474639,8.448116,"1884","st-n14056413833"],
 ["n9750185358","Richard Müller","Wittelsbachstraße 10, Ludwigshafen am Rhein","Ludwigshafen am Rhein",49.471758,8.451539,null,null],
 ["n1704796337","Rita Henny Müller","Beim Schlump, Hamburg","Hamburg",53.569916,9.97522,null,null],
-["Q99743959","Rita Müller","Beim Schlump 28, 20144 Hamburg","Hamburg",53.569928,9.975219,"1929","wd-Q105374647"],
 ["n10205498869","Robert Müller","Hofstattstraße 72, Völklingen","Völklingen",49.253449,6.85163,"1897","st-n10205498869"],
 ["n13680563230","Rosa Müller","Bahnhofstraße 3, 99310 Arnstadt","Arnstadt",50.836999,10.948487,"1883","st-n13680563230"],
 ["n2282236080","Rosalie Stern geb. Müller","Zülpicher Platz 4, Köln","Köln",50.930957,6.940262,"1884","st-n2282236080"],
@@ -397,6 +391,5 @@
 ["Q126114810","Tyla Muszkatblat","Gustav-Freytag-Straße 1, 09111 Chemnitz","Chemnitz",50.82543,12.92123,null,"st-Q126114810"],
 ["n12941361559","Anna Muth",null,"Frankfurt-Innenstadt II",50.113688,8.643612,"1899","st-n12941361559"],
 ["n12941361558","Ernst Muth",null,"Frankfurt-Innenstadt II",50.113686,8.643612,"1897","st-n12941361558"],
-["n12760336024","Eugen Muth","Mühlgasse 10, Oedheim","Oedheim",49.239708,9.252861,"1910","st-n12760336024"],
-["Q131925053","Stolperstein dedicated to Ernst Muth","Emser Brücke (Emserstraße 16)","Frankfurt-Innenstadt II",50.114252,8.643605,"1897","wd-Q131922283"]
+["n12760336024","Eugen Muth","Mühlgasse 10, Oedheim","Oedheim",49.239708,9.252861,"1910","st-n12760336024"]
 ]}

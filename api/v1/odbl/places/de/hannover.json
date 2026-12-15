@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":506,
+"count":505,
 "country":"DE",
 "label":"Hannover",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -475,7 +475,6 @@
 ["wd-Q109576924","Siegfried Jacobs",1898,"memorial","simrockstraße 9, 30171 Hannover",52.36233,9.75739],
 ["wd-Q105365685","Siegfried Loewenthal",1867,"memorial","Harnischstraße 7, 30163 Hannover",52.39064,9.74608],
 ["wd-Q127325115","Siegfried Sander",1881,"memorial","Friedenstraße 12, 30175 Hannover",52.3781,9.75816],
-["st-n9882792249","Siegmund Edelstein",1870,"memorial","Volgersweg 14, 30175 Hannover",52.37862,9.74941],
 ["wd-Q123162614","Siegmund Edelstein",1870,"memorial","Volgersweg 14, Hannover",52.3787,9.74958],
 ["wd-Q126811903","Sigmund Kohn",1877,"memorial","Alemannstraße 18, 30165 Hannover",52.37148,9.71336],
 ["wd-Q142142785","Simon Pesses",1893,"memorial","Heisenstraße 1, Hannover",52.38784,9.72099],

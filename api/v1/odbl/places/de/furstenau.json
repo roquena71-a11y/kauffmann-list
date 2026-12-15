@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":39,
+"count":38,
 "country":"DE",
 "label":"Fürstenau",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -13,7 +13,6 @@
 ["st-n12112520312","Bernhard Wahl",1910,"memorial","An den Schanzen 2 2, 49584 Fürstenau",52.51807,7.67793],
 ["st-n12141885358","Berta Frank",1878,"memorial","Schwarzer https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Fürstenau#/media/Datei:Fürstenau-Schwarzer_Weg3-Stolperstein_für_Berta_Frank.jpgWeg 3, 49584 Fürstenau",52.51735,7.66746],
 ["st-n12110138981","Berta Neuhoff",1911,"memorial","Buten Porten 5, 49584 Fürstenau",52.51773,7.67911],
-["wd-Q104542965","Berta Rebekka Frank",1878,"memorial","Schwarzer Weg 3, 49584 Fürstenau",52.51736,7.66749],
 ["st-n12132645185","Berta Stoppelmann",1880,"memorial","Große Straße 16, 49584 Fürstenau",52.51692,7.67573],
 ["st-n12112537557","Berthold Weinberg",1915,"memorial","Sankt-Georg-Straße 12, 49584 Fürstenau",52.51763,7.67571],
 ["st-n12134179378","David Hamburger",1885,"memorial","Schorfteichstraße 1, 49584 Fürstenau",52.51901,7.67386],

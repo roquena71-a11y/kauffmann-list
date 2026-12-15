@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":19,
+"count":18,
 "country":"DE",
 "label":"Wiesenfeld",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -12,7 +12,6 @@
 ["st-n13996021924","David Bamberger",1889,"memorial","Lohrer Straße 4, Wiesenfeld, Karlstadt",49.99273,9.6809],
 ["st-n13996030114","Emilie Rosenberger",1880,"memorial",null,49.99234,9.68152],
 ["st-n13996111064","Ernestine Baum",1881,"memorial","Karlstadter Straße 16, Wiesenfeld, Karlstadt",49.99112,9.68265],
-["st-Q131743613","Ida Hanauer",1917,"memorial","Lohrer Straße 2, Wiesenfeld, Karlstadt",49.993,9.68093],
 ["st-n13996111096","Ida Hanauer",1917,"memorial",null,49.99328,9.68237],
 ["st-n13996111099","Jette Bamberger",1895,"memorial","Lohrer Straße 4, Wiesenfeld, Karlstadt",49.99273,9.68093],
 ["st-n13996028714","Julius Baumann",1894,"memorial","Kirchberg 2, Wiesenfeld, Karlstadt",49.99164,9.68011],

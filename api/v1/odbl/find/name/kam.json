@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"kam",
 "rows":[
 ["kamann","wd-Q132136123","Fanny Kamann",1875,null,"Berlin","kam"],
@@ -11,6 +11,7 @@
 ["kamerase","wd-Q132144415","Siegfried Kamerase",1880,null,"Berlin","kam"],
 ["kamila","wd-Q105518748","Kamila Katzová",null,null,"Praha","kat"],
 ["kamila","wd-Q105559616","Kamila Lüftschitzová",1874,null,"Humpolec","lu"],
+["kamila","osm47-n13858338881","Kamila Metzgerová",1886,1942,null,"met"],
 ["kamill","st-n9191663467","Kamill Delfosse",1899,null,"Lahr/Schwarzwald","de"],
 ["kamilla","st-n8911909062","Kamilla Kramer",1879,1938,"Wien","kr"],
 ["kamilla","st-Q137511912","Kamilla Löwy",1872,null,"Ostrov","lowy"],

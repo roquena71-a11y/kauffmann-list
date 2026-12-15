@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":312,
+"count":311,
 "country":"DE",
 "label":"Darmstadt",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -135,7 +135,6 @@
 ["wd-Q105355104","Helene Katzmann",1876,1942,"Darmstadt","kat"],
 ["wd-Q105371447","Helene Marxsohn",1900,null,"Darmstadt","mar"],
 ["st-Q134878379","Hella Landau",1909,1942,"Darmstadt","lan"],
-["st-Q134878005","Henny Reiss",1912,null,"Darmstadt","rei"],
 ["wd-Q104684939","Henriette Haas",1869,1943,"Darmstadt","haa"],
 ["st-n9169835773","Henriette Ollendorff",1883,null,"Darmstadt","ol"],
 ["st-n9422786044","Herbert Adler",1927,1942,"Darmstadt","ad"],

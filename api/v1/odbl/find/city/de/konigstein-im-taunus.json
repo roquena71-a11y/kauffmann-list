@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":41,
+"count":39,
 "country":"DE",
 "label":"Königstein im Taunus",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -37,7 +37,6 @@
 ["st-Q136187160","Moses Heinz Steinberg",1929,1941,"Königstein im Taunus","stei"],
 ["st-Q136187172","Rebekka Wetzler",1886,1942,"Königstein im Taunus","wet"],
 ["st-Q136187179","Rosa Cahn",1901,1941,"Königstein im Taunus","ca"],
-["wd-Q104421375","Rosa Cahn",1860,1943,"Königstein im Taunus","ca"],
 ["st-n12734089223","Rosa 'Röschen' Cahn",1860,1943,"Königstein im Taunus","ca"],
 ["st-Q136187156","Sally Cahn",1894,null,"Königstein im Taunus","ca"],
 ["st-Q136187165","Selma Kahn",1890,1942,"Königstein im Taunus","kah"],
@@ -45,7 +44,6 @@
 ["st-Q136187169","Siegfriede Marx",1886,null,"Königstein im Taunus","mar"],
 ["st-Q136187153","Sybilla Steinberg",1898,null,"Königstein im Taunus","stei"],
 ["st-n12734089226","Werner Bernhard Hess",1935,null,"Königstein im Taunus","hes"],
-["wd-Q104702288","Werner Hess",1935,1940,"Königstein im Taunus","hes"],
 ["st-Q136187144","Wilhelm Gemmer",1880,null,"Königstein im Taunus","ge"]
 ],
 "slug":"konigstein-im-taunus"}

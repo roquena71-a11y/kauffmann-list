@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"marx",
 "rows":[
 ["marx","st-n13910866730","Adolf Marx",1892,1941,null,"mar"],
@@ -29,7 +29,6 @@
 ["marx","st-n9545780354","Berta Marx",1895,null,"Gernsbach","mar"],
 ["marx","st-n2950249177","Bertha 'Berthel' Marx",1870,1943,"Heidelberg","mar"],
 ["marx","st-Q133188434","Bertha Marx",1889,null,"Nauheim","mar"],
-["marx","st-Q135238783","Bertha Marx",1870,1943,"Heidelberg","mar"],
 ["marx","st-n10183317730","Bertha Marx",1882,null,"Enger","mar"],
 ["marx","wd-Q105367230","Bertha Marx",1882,1944,"Frankenberg (Eder)","mar"],
 ["marx","st-n14246283114","Berthold Marx",1901,1942,"Berlin","mar"],

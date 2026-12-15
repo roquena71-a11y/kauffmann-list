@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":993,
+"count":992,
 "country":"DE",
 "label":"Köln",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -50,7 +50,6 @@
 ["st-n655332636","Alfred Spier",1924,null,"Köln","sp"],
 ["st-n3411824460","Alice Behrens",1884,null,"Köln","beh"],
 ["st-n3234781373","Alice Else Lazarus",1895,null,"Köln","laz"],
-["wd-Q19834390","Alice Haubrich-Gottschalk",1892,1944,"Köln","hau"],
 ["st-n2347165495","Alice Mayer",1909,null,"Köln","may"],
 ["st-n5471843330","Alice Rosenberg",1902,null,"Köln","rosenb"],
 ["st-n2341643014","Alice Scheyer",1884,null,"Köln","sche"],

@@ -1,0 +1,46 @@
+{
+  "id": "muenchen_permiso",
+  "name": "Initiative Stolpersteine für München e.V. (permiso escrito; solo mapa)",
+  "description": "Placas de la Initiative Stolpersteine für München e.V., con su permiso escrito. Solo nombre, dirección, coordenada de su mapa, año de nacimiento, fecha de colocación y enlace a su ficha; no se copian biografías. Solo piedras con estado «Stolperstein verlegt». Cada posición verificada calle+número (tools/ciclo_calidad.py).",
+  "phase": 2,
+  "enabled": false,
+  "publish_allowed": false,
+  "adapter": "generic_tabular",
+  "license": "LicenseRef-permiso-escrito",
+  "license_url": "https://www.stolpersteine-muenchen.de/muenchen/alle-stolpersteine/",
+  "attribution": "Initiative Stolpersteine für München e.V. (stolpersteine-muenchen.de), mit Erlaubnis / con permiso",
+  "homepage": "https://www.stolpersteine-muenchen.de/muenchen/alle-stolpersteine/",
+  "license_family": "partners/muenchen_permiso",
+  "id_prefix": "muperm",
+  "priority": 90,
+  "permission": {
+    "organizacion": "Initiative Stolpersteine für München e.V.",
+    "persona": "Terry",
+    "contacto": "initiative@stolpersteine-muenchen.de",
+    "fecha": "2026-12-11",
+    "gmail_id": "1a26423d971f8b9d",
+    "texto": "Unser Erlaubnis habt Ihr.",
+    "ampliacion": "1a264a59984fa55f (2026-12-11: Caro y Roland Meier, datos; Frank Eiberle, fotos en Komoot)"
+  },
+  "input": {
+    "path": "data/muenchen-added-20261213.json",
+    "format": "json",
+    "records_path": "stones"
+  },
+  "mapping": {
+    "name": "n",
+    "record_id": {
+      "column": "id"
+    },
+    "places": [
+      {
+        "role": "memorial",
+        "label": "a",
+        "locality": "c",
+        "lat": "la",
+        "lon": "lo",
+        "country": "cc"
+      }
+    ]
+  }
+}

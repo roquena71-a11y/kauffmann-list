@@ -34,7 +34,16 @@ def marked_ids():
     for f in glob.glob(os.path.join(ROOT, 'data', 'bio', 'text', '*.json')):
         t = (json.load(open(f, encoding='utf-8')) or {}).get('text')
         if isinstance(t, str) and MK.search(t): ids.add(os.path.basename(f)[:-5])
-    return sorted(ids)
+    # v48: las placas retiradas por la limpieza documentada (_v48/limpieza/retiradas-*.json, menos las restauradas) ya no están
+    # en el mapa; su biografía puede seguir en data/bio. Cualquier otra placa que falte sigue siendo un fallo.
+    L = os.path.join(ROOT, '_v48', 'limpieza'); doc = set()
+    for f in ('retiradas-2026-12-10.json', 'retiradas-2026-12-11.json'):
+        if os.path.exists(os.path.join(L, f)):
+            doc |= {str(x['registro']['id']) for x in json.load(open(os.path.join(L, f), encoding='utf-8')) if x.get('registro')}
+    fr = os.path.join(L, 'restauradas-2026-12-13.json')
+    if os.path.exists(fr):
+        doc -= {str(x['registro']['id']) for x in json.load(open(fr, encoding='utf-8')) if x.get('registro')}
+    return sorted(i for i in ids if str(i) not in doc)
 
 async def main():
     ids = marked_ids(); fails = []

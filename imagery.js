@@ -372,7 +372,6 @@
     if (!on) {
       for (const id of hiddenIds) if (m.getLayer(id)) { try { m.setLayoutProperty(id, 'visibility', 'visible'); } catch (e) {} }
       hiddenIds = [];
-      const bg = m.getStyle().layers.find(l => l.type === 'background');
       return;
     }
     hiddenIds = [];

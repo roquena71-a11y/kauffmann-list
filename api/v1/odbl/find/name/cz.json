@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"cz",
 "rows":[
 ["czaczkes","st-Q111907058","Gregor Czaczkes",1923,1943,"Hamburg","cz"],
@@ -27,7 +27,6 @@
 ["czeniek","wd-Q106399785","Lina Czeniek",1886,null,"Hamburg","cz"],
 ["czerkus","wd-Q1596990","Heinrich Czerkus",1894,1945,"Dortmund","cz"],
 ["czerna","st-n3006530782","Czerna Bienstein",1876,1941,"Hünfeld","bi"],
-["czerna","st-Q132855564","Czerna Sophie Bienstein",1876,1941,"Hünfeld","bi"],
 ["czerner","st-Q140043106","Anna Czerner",1893,null,"Cottbus","cz"],
 ["czerner","st-Q140043116","Edith Czerner",1925,null,"Cottbus","cz"],
 ["czerner","st-Q140043114","Harri Czerner",1923,null,"Cottbus","cz"],
@@ -43,7 +42,6 @@
 ["czeslawa","st-n10860733087","Czeslawa Jaglinski",1909,null,"Tangstedt","jag"],
 ["czeslawa","st-n10860733088","Czeslawa Jaglinski",1944,1945,"Tangstedt","jag"],
 ["czettritz","st-n8242489210","Freiherr Wolfgang von Czettritz",1897,null,"Lübeck","cz"],
-["czettritz","st-Q104405215","Wolfgang Freiherr von Czettritz",1897,1943,"Lübeck","cz"],
 ["czilli","st-n5982613945","Czilli Wallschütz",1875,1940,"Hamburg","wa"],
 ["czipe","st-Q67087367","Minna Czipe Rimberg",1883,1941,"Hamburg","ri"],
 ["czipis","st-n7164883597","Frima Czipis",1901,null,"Koekelberg","cz"],

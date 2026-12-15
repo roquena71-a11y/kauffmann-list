@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"sk",
 "rows":[
 ["skaara","st-n13432887346","Alf Skaara",1914,1944,"Flekkefjord","sk"],
@@ -34,5 +34,10 @@
 ["skotzki","wd-Q105457318","Helene Skotzki",1877,1943,"Berlin","sk"],
 ["skotzki","wd-Q132144111","Skotzki Berta",1868,null,"Berlin","bert"],
 ["skurski","st-n10555330295","Wilhelm Skurski",1897,null,"Ahlen","sk"],
+["skutecka","osm47-n12953587023","Bedřiška Skutecka",1887,1942,null,"sk"],
+["skutecky","osm47-n12953587024","Filip Skutecký",1922,1942,null,"sk"],
+["skutecky","osm47-n12953587020","Karel Skutecký",1910,1942,null,"sk"],
+["skutecky","osm47-n12953587022","Mořic Skutecký",1876,1942,null,"sk"],
+["skutecky","osm47-n12953587021","Rudolf Skutecký",1910,1942,null,"sk"],
 ["skutsch","wd-Q132138278","Rosa Skutsch",1857,1942,"Berlin","sk"]
 ]}

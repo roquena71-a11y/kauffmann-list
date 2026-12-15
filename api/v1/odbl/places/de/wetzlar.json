@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":26,
+"count":25,
 "country":"DE",
 "label":"Wetzlar",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -19,7 +19,6 @@
 ["st-n9653439141","Josef Lyon",1883,"memorial","Liebfrauenberg 1, 35578 Wetzlar",50.55445,8.5017],
 ["st-n9643723233","Klara Schloss",1882,"memorial","Lahnstraße 28, 35578 Wetzlar",50.55525,8.49996],
 ["st-n9646895605","Liesa Wetzstein",1922,"memorial","Karl-Kellner-Ring 41, 35578 Wetzlar",50.55944,8.49953],
-["st-Q44532251","Lina Sara Wollmann",1912,"memorial","Brodschirm 8, 35578 Wetzlar",50.55471,8.50159],
 ["st-n9643723234","Lina Wollmann",1912,"memorial","Brodschirm 8-10, 35578 Wetzlar",50.55471,8.50159],
 ["st-n9646895610","Manfred Moses",1935,"memorial","Langgasse 15, 35578 Wetzlar",50.55639,8.49741],
 ["st-n9653439139","Martha Levy",1905,"memorial","Gewandsgasse 12, 35578 Wetzlar",50.55456,8.50234],

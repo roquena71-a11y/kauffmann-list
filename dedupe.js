@@ -28,7 +28,7 @@
   // Núcleo común: quita el marcado sin tocar espacios ni párrafos (también para textos largos: historia, dirección).
   function cleanMarkup(t) {
     let x = String(t == null ? '' : t);
-    if (!/[<&'\[\]]/.test(x)) return x;
+    if (!/[<&'[\]]/.test(x)) return x;
     x = x.replace(/<br\s*\/?>/gi, '\n');
     if (/<b>/i.test(x) && !/<\/b>/i.test(x)) x = x.replace(/<b>/gi, '\n');
     x = x.replace(/<\/?[a-z][a-z0-9]*(?:\s[^<>]*)?\/?>/gi, (m, off, all) => {
@@ -36,7 +36,7 @@
       return (/\S/.test(a) && /\S/.test(b)) ? ' ' : '';
     });
     x = x.replace(/'''''([^'\n]+?)'''''/g, '$1').replace(/'''([^'\n]+?)'''/g, '$1');
-    x = x.replace(/\[\[([^\[\]|\n]*)\|([^\[\]\n]*)\]\]/g, '$2').replace(/\[\[([^\[\]|\n]*)\]\]/g, '$1');
+    x = x.replace(/\[\[([^[\]|\n]*)\|([^[\]\n]*)\]\]/g, '$2').replace(/\[\[([^[\]|\n]*)\]\]/g, '$1');
     x = x.replace(/\[\[|\]\]/g, '');   // restos sueltos de enlaces wiki (p. ej. «Kaufingerstraße]]»): solo los corchetes
     x = x.replace(/&(#x[0-9a-f]+|#[0-9]+|[a-z]+);/gi, (m, e) => {
       if (e[0] === '#') { const c = e[1] === 'x' || e[1] === 'X' ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10); return c > 0 && c < 0x110000 ? String.fromCodePoint(c) : m; }
@@ -46,13 +46,13 @@
   }
   function inscDisplay(t) {
     const raw = String(t == null ? '' : t);
-    if (!/[<&'\[\]]/.test(raw)) return raw;
+    if (!/[<&'[\]]/.test(raw)) return raw;
     return cleanMarkup(raw).replace(/[ \t]*\n[ \t]*/g, '\n').replace(/\n{2,}/g, '\n').replace(/[ \t]{2,}/g, ' ').trim();
   }
   // Una sola línea (línea de fechas «según la inscripción», dirección, listas): los saltos pasan a espacio.
   function inscInline(t) {
     const raw = String(t == null ? '' : t);
-    if (!/[<&'\[\]\n]/.test(raw)) return raw;
+    if (!/[<&'[\]\n]/.test(raw)) return raw;
     return inscDisplay(raw).replace(/\s*\n\s*/g, ' ');
   }
 

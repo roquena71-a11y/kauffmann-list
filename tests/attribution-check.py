@@ -28,7 +28,7 @@ async def main():
             await pg.wait_for_timeout(2500)
             for state in ('cerrada', 'abierta'):
                 if state == 'abierta':
-                    await pg.fill('#q', 'Moses'); await pg.wait_for_timeout(1200)
+                    await pg.fill('#q', 'Moses'); await pg.wait_for_selector('#results button', timeout=30000); await pg.wait_for_timeout(1200)   # espera a que haya resultados (sin carrera con la carga de la máquina), no solo 1,2 s fijos
                     await pg.evaluate("document.querySelector('#results button').click()");   # v20: clic por JS (con 27 países la fila de países ocupa más y el primer resultado queda bajo la hoja); lo que se prueba es la atribución
                     await pg.wait_for_selector('#detail:not([hidden])', timeout=20000); await pg.wait_for_timeout(1500)
                 r = await pg.evaluate(PROBE); ax = await run_axe(pg)

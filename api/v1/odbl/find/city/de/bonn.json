@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":413,
+"count":412,
 "country":"DE",
 "label":"Bonn",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -325,7 +325,6 @@
 ["wd-Q105463585","Nathan Scheuer",1877,1944,"Bonn","sche"],
 ["st-n830374044","Nettchen Kahn",1901,1942,"Bonn","kah"],
 ["st-n13254617158","Nina Baryschnikowa",1923,1944,"Bonn","bar"],
-["st-Q136564154","Ottilie Levy",1877,null,"Bonn","levy"],
 ["st-n8866206446","Ottilie Levy",1877,null,"Bonn","levy"],
 ["wd-Q31271351","Otto Renois",1892,1933,"Bonn","ren"],
 ["st-Q136643964","Otto Weitkunat",1894,1942,"Bonn","weit"],

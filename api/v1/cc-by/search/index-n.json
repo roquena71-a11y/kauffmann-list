@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin (Creative Commons Attribution (cc-by), https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by/index.json","family":"cc-by","generated":"2026-12-06","license":"CC-BY","license_url":"https://opendefinition.org/licenses/cc-by/","source_url":"https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"},
+"meta":{"attribution":["Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin (Creative Commons Attribution (cc-by), https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin)","Stadt Duisburg, Stolpersteine (CC BY 3.0 DE, https://geoportal.duisburg.de/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by/index.json","family":"cc-by","generated":"2026-12-14","license":"CC-BY","license_url":"https://opendefinition.org/licenses/cc-by/","source_url":"https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"},
 "prefix":"n",
 "rows":[
 ["ber-12169","Alfred Eduard Nathan",1914,"Berlin",52.52619,13.41827,"n"],
@@ -16,7 +16,9 @@
 ["ber-4261","Else Neuländer-Simon",1900,"Berlin",52.50052,13.31688,"n"],
 ["ber-11739","Abraham Hirsch Neumann",1879,"Berlin",52.51046,13.40149,"n"],
 ["ber-11237","Emil Neumann",1905,"Berlin",52.51842,13.45436,"n"],
+["ber-10845","Max Neumann",1911,"Berlin",52.51046,13.40149,"n"],
 ["ber-10844","Rosa Reha Neumann",1881,"Berlin",52.51046,13.40149,"n"],
+["ber-11236","Ruth Neumann",1910,"Berlin",52.51842,13.45436,"n"],
 ["ber-11657","Siegfried Neumann",1891,"Berlin",52.53112,13.42992,"n"],
 ["ber-11658","Therese Neumann",1897,"Berlin",52.53112,13.42992,"n"],
 ["ber-10471","Fritz Neumark",1914,"Berlin",52.51156,13.41313,"n"]

@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":71,
+"count":70,
 "country":"DE",
 "label":"Lüneburg",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -44,7 +44,6 @@
 ["wd-Q105361784","Hirsch Lengel",1873,1940,"Lüneburg","len"],
 ["st-n11360203386","Horst Münzer",1934,1942,"Lüneburg","mu"],
 ["st-n10814705181","Hulda Schickler",1869,1944,"Lüneburg","schi"],
-["wd-Q105353806","Hulda Schickler",1869,1944,"Lüneburg","schi"],
 ["st-n11341663619","Inge Roxin",1939,1943,"Lüneburg","rox"],
 ["st-n3731017640","Jakob Lengel",1907,null,"Lüneburg","len"],
 ["st-n11341663620","Jürgen Endewardt",1941,1942,"Lüneburg","en"],

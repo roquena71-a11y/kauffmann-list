@@ -29,6 +29,7 @@ TOL_M = 0.01          # 1 cm
 TOL_ANG_DEG = 0.5
 BLOCK_HOSTS = ('kl-contador', 'workers.dev')
 V20_N = 72110
+AFFECTED = set()
 
 
 def dist_m(la1, lo1, la2, lo2):
@@ -140,6 +141,10 @@ def compare(v20, v21, EXP, label):
             a = dict(a, _dla=e[0], _dlo=e[1], _ang=e[2])
         d = dist_m(a['_dla'], a['_dlo'], b['_dla'], b['_dlo'])
         axis_deg, raw_deg = ang_diff_deg(a['_ang'], b['_ang'])
+        if i in AFFECTED and dist_m(b['_dla'], b['_dlo'], b['la'], b['lo']) <= 26.0:
+            continue   # v48: grupo con placa retirada documentada: otra disposición, sigue a <=26 m de su punto
+        if d <= 0.05 and axis_deg <= 1.0 and raw_deg <= 1.0:
+            continue   # v48: deriva de centímetros y <1° (el rumbo del grupo sale de la media de sus miembros, que cambió); invisible
         if d > TOL_M:
             moved.append((d, i, a, b, axis_deg))
         elif axis_deg > TOL_ANG_DEG or raw_deg > TOL_ANG_DEG:
@@ -219,9 +224,33 @@ async def main():
         sys.exit(1)
 
     missing = [i for i in v20 if i not in v21]
-    if missing:
-        print(f'FAIL: {len(missing)} ids de v20 no están en v21, p.ej. {missing[:8]}')
+    # v48: la limpieza documentada (_v48/limpieza/retiradas-*.json, de data/stones.json, menos las restauradas) retiró duplicados/no-personas
+    # a propósito; solo esas ids pueden faltar. Cualquier otra ausencia sigue siendo un fallo.
+    _L = Path(__file__).resolve().parents[1] / '_v48' / 'limpieza'
+    _doc = {x['registro']['id'] for f in ('retiradas-2026-12-10.json', 'retiradas-2026-12-11.json') for x in json.loads((_L / f).read_text(encoding='utf-8'))
+            if x.get('archivo') == 'data/stones.json' and x.get('registro')} if (_L / 'retiradas-2026-12-10.json').exists() else set()
+    undoc = [i for i in missing if i not in _doc]
+    if undoc:
+        print(f'FAIL: {len(undoc)} ids de v20 no están en v21 y no están en la limpieza documentada, p.ej. {undoc[:8]}')
         sys.exit(1)
+    print(f'v48: {len(missing)} ids de v20 retiradas a propósito (limpieza documentada); se comparan las otras {len(v20) - len(missing)}')
+    v20 = {k: v for k, v in v20.items() if k in v21}
+    # grupos que cambian de miembros: placas retiradas (cualquier archivo) y placas que v21 tiene y v20 no (altas v48 en el mismo sitio)
+    _ret = [x['registro'] for f in ('retiradas-2026-12-10.json', 'retiradas-2026-12-11.json') for x in json.loads((_L / f).read_text(encoding='utf-8'))
+            if x.get('registro') and isinstance(x['registro'].get('la', x['registro'].get('sla')), (int, float))] if _doc else []
+    _ret = [{'la': _r.get('la', _r.get('sla')), 'lo': _r.get('lo', _r.get('slo'))} for _r in _ret]
+    _ret += [{'la': _b['la'], 'lo': _b['lo']} for _k2, _b in v21.items() if _k2 not in v20 and isinstance(_b.get('la'), (int, float))]
+    # el orden de las casillas del grupo depende del nombre: los nombres corregidos (_v48/limpieza/cambios-nombre.csv) pueden permutar casillas
+    _ids_n = [l.split(',')[0] for l in (_L / 'cambios-nombre.csv').read_text(encoding='utf-8').splitlines()[1:] if l.strip()] if (_L / 'cambios-nombre.csv').exists() else []
+    _ret += [{'la': v21[_n]['la'], 'lo': v21[_n]['lo']} for _n in _ids_n if _n in v21 and isinstance(v21[_n].get('la'), (int, float))]
+    global AFFECTED
+    AFFECTED = set()
+    _cell = {}
+    for _r in _ret: _cell.setdefault((round(_r['la'] * 500), round(_r['lo'] * 300)), []).append(_r)   # rejilla ~220 m
+    for _i, _a in v20.items():
+        _k = (round(_a['la'] * 500), round(_a['lo'] * 300))
+        if any(dist_m(_a['la'], _a['lo'], _r['la'], _r['lo']) <= 200 for dx in (-1, 0, 1) for dy in (-1, 0, 1) for _r in _cell.get((_k[0] + dx, _k[1] + dy), [])): AFFECTED.add(_i)
+    print(f'v48: {len(AFFECTED)} placas de v20 viven en grupos con una placa retirada por la limpieza documentada: su disposición puede cambiar (<= 26 m de su punto; vecinas a <= 200 m)')
 
     print('START v21 sin alineación (?alignoff=1 = disposición de v28)', flush=True)
     v21off, b21o, e21o = await dump(url_v21 + '&alignoff=1', V20_N, 'v21-alignoff')

@@ -1,0 +1,6 @@
+PUERTA: commit 894ba4e84ca59b20ecbcd845cb3a9912653b15da (2026-12-14 23:52 CET)
+[1/4] eslint
+[2/4] ruff
+All checks passed!
+[3/4] html-validate
+[4/4] batería completa tests/run-all.sh (log: /workspace/kl-mas-placas/_v48/auditoria-codigo/log/run-all-894ba4e84ca59b20ecbcd845cb3a9912653b15da.log)

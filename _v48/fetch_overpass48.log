@@ -1,0 +1,152 @@
+IT 561 nodos https://overpass-api.de/api/interpreter
+CZ https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+CZ 2186 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+RS https://overpass-api.de/api/interpreter ERR HTTP Error 502: Bad Gateway
+RS https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+RS https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+RS https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+RS https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+RS https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+RS https://overpass-api.de/api/interpreter ERR HTTP Error 502: Bad Gateway
+RS 0 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+BA https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+BA 1 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+HR 33 nodos https://overpass-api.de/api/interpreter
+MD https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+MD 0 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+AT https://overpass-api.de/api/interpreter ERR HTTP Error 502: Bad Gateway
+AT 1502 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+BE https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+BE 239 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+LU https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+LU https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+LU https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+LU https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+LU 150 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+CH https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+CH https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+CH 38 nodos https://overpass-api.de/api/interpreter
+SK https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+SK https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+SK https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+SK https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Timeout
+SK https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+SK https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+SK https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Timeout
+SK 83 nodos https://overpass-api.de/api/interpreter
+HU https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+HU https://overpass-api.de/api/interpreter ERR HTTP Error 502: Bad Gateway
+HU https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+HU https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Timeout
+HU 371 nodos https://overpass-api.de/api/interpreter
+SI 6 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+PL 53 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+DK https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Timeout
+DK https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+DK https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+DK 19 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+NO https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Timeout
+NO https://overpass-api.de/api/interpreter ERR HTTP Error 502: Bad Gateway
+NO https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+NO https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+NO https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+NO https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+NO https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+NO https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+NO FALLÓ
+SE 7 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+FI 8 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+ES https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Timeout
+ES https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+ES https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+ES https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+ES https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+ES https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+ES https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Timeout
+ES https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+ES FALLÓ
+PT https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+PT https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+PT https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+PT https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Timeout
+PT https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+PT https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+PT https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Timeout
+PT 0 nodos https://overpass-api.de/api/interpreter
+FR 1394 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+GB https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+GB https://overpass-api.de/api/interpreter ERR The read operation timed out
+GB https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+GB https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+GB 3 nodos https://overpass-api.de/api/interpreter
+IE 8 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+IS 0 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+ME https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Timeout
+ME 0 nodos https://overpass-api.de/api/interpreter
+MK 1 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+AL https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+AL https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+AL https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+AL https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+AL 0 nodos https://overpass-api.de/api/interpreter
+GR https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Timeout
+GR https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+GR https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+GR https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+GR 7 nodos https://overpass-api.de/api/interpreter
+BG 0 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+RO https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Timeout
+RO https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+RO https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+RO 0 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+LT https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR <urlopen error _ssl.c:1012: The handshake operation timed out>
+LT https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+LT https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+LT https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Timeout
+LT https://overpass-api.de/api/interpreter ERR HTTP Error 502: Bad Gateway
+LT https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+LT https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+LT https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+LT FALLÓ
+LV 4 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+EE https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+EE https://overpass-api.de/api/interpreter ERR HTTP Error 502: Bad Gateway
+EE https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+EE 0 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+LI 2 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+MC https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+MC https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+MC https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+MC 0 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+AD https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+AD https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+AD https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+AD 8 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+MT 0 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+CY https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Timeout
+CY https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+CY https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+CY https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+CY https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+CY 0 nodos https://overpass.kumi.systems/api/interpreter
+XK 1 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+UA 88 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+BY https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Timeout
+BY https://overpass-api.de/api/interpreter ERR HTTP Error 502: Bad Gateway
+BY https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+BY https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+BY https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+BY https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+BY https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+BY https://overpass-api.de/api/interpreter ERR HTTP Error 502: Bad Gateway
+BY FALLÓ
+TR 0 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+RU https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Timeout
+RU https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+RU https://overpass.kumi.systems/api/interpreter ERR Expecting value: line 1 column 1 (char 0)
+RU 47 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+SM 0 nodos https://maps.mail.ru/osm/tools/overpass/api/interpreter
+VA https://maps.mail.ru/osm/tools/overpass/api/interpreter ERR HTTP Error 504: Gateway Time-out
+VA https://overpass-api.de/api/interpreter ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+VA 0 nodos https://overpass.kumi.systems/api/interpreter
+TERMINADO

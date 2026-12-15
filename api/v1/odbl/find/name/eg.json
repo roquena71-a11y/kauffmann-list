@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"eg",
 "rows":[
 ["ege","wd-Q23060560","Albrecht Ege",1878,1943,"Frankfurt a.M.","eg"],
@@ -16,7 +16,6 @@
 ["eger","st-Q135224741","Minna Eger",1891,null,"Frankfurt am Main","eg"],
 ["eger","st-n10102809529","Robert Eger",1893,1943,"Dresden","eg"],
 ["eger","st-n10171742728","Robert Eger",1893,1943,"Dresden","eg"],
-["eger","st-Q126964216","Robert Eger (Arbeit)",1893,1943,"Dresden","eg"],
 ["eger","wd-Q104449923","Rosa Eger",1868,1942,"Dresden","eg"],
 ["eggarter","st-n10768060589","Charlotte Eggarter",1895,1983,"Baden-Baden","eg"],
 ["eggensperger","st-n12816588051","Gerhard Eggensperger",1940,1941,"Stuttgart","eg"],
@@ -25,7 +24,6 @@
 ["eggers","st-n2791939550","Edith Eggers",1908,null,"Hamburg","eg"],
 ["eggers","st-n2962175954","Heinrich Eggers",1896,1945,"Celle","eg"],
 ["eggers","st-Q131521994","Hermann Eggers",1896,null,"Verden (Aller)","eg"],
-["eggers","st-Q98113659","Waldemar Eggers",1904,1942,"Hamburg","eg"],
 ["eggers","st-n1091824363","Waldemar Eggers",1904,1942,"Hamburg","eg"],
 ["eggersh","st-n14255934873","Elisabeth Eggersh",1901,1934,"Schwerin","eg"],
 ["eggerstedt","wd-Q1239552","Otto Eggerstedt",1886,1933,"Hamburg","eg"],
@@ -79,6 +77,5 @@
 ["egon","wd-Q55881250","Karl Egon Eckstein",1932,1943,"Vöhringen","ec"],
 ["egon","st-Q137368097","Karl Egon Fuchs",1932,1940,"Konstanz","fu"],
 ["egon","st-Q96239275","Kurt Egon Wiener",1903,null,"Hamburg","wi"],
-["egon","wd-Q132136128","Ralph Egon Marcus",1928,1943,"Berlin","mar"],
-["egonstrasse","st-Q132183821","Julius Heilbrunner, Egonstraße 48",1874,null,"Freiburg im Breisgau","ju"]
+["egon","wd-Q132136128","Ralph Egon Marcus",1928,1943,"Berlin","mar"]
 ]}

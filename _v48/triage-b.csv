@@ -1,0 +1,268 @@
+tipo,clave,id_a,id_b,nombre_a,nombre_b,metros,revisado,clase
+nombre,,n10107007377,n10107007378,Dr. Max Schlösser,Emma Schlösser,0,misma fuente (osm): la fuente registra dos piedras distintas,familia
+nombre,,n10107007378,n10106955951,Emma Schlösser,Emmy Schlösser,145,misma fuente (osm): la fuente registra dos piedras distintas,dup_mismo_nombre
+nombre,,n13913330294,n13913330293,Gerhard Loewenthal,Gertrud Loewenthal,1,misma fuente (osm): la fuente registra dos piedras distintas,familia
+nombre,,n13913330300,n13913353301,Erna Wertheim,Senta Wertheim,0,misma fuente (osm): la fuente registra dos piedras distintas,familia
+nombre,,n660488913,n660488916,Martha Schnog geb. Jülich,Martha Schön,60,misma fuente (osm): la fuente registra dos piedras distintas,dup_mismo_nombre
+nombre,,koeln-3265,koeln-3264,"Rommi "" 164 ""","Rommi "" 163 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,n13677139987,n13675106557,Marie Stavenhagen,Martin Stavenhagen,1,misma fuente (osm): la fuente registra dos piedras distintas,familia
+nombre,,wp-151ff1c7e6,wp-abcbbc6eec,Meta Goldschmidt,Herta Goldschmidt,0,misma fuente (wp47): la fuente registra dos piedras distintas,familia
+nombre,,n14170313980,n14170313982,Arthur Michelsohn,Martha Michelsohn,1,misma fuente (osm): la fuente registra dos piedras distintas,familia
+nombre,,n12466135748,n12466135749,Lotte Schindler,Otto Schindler,1,misma fuente (osm): la fuente registra dos piedras distintas,familia
+nombre,,Q132853933,n13947655670,Blima Gutmann,Lina Gutmann,18,"distintas (revisión manual): Blima ≠ Lina; la inscripción de OSM nombra a Lina, el ítem Wikidata de Blima no trae inscripción; sin prueba de que sean la misma persona",familia
+nombre,,n9950943147,n9950943146,Erna Lichtenstein geb. Tenzer,Gerda Lichtenstein,0,misma fuente (osm): la fuente registra dos piedras distintas,familia
+nombre,,n2266428228,n2266428231,Fritz de Haas,Moritz de Haas,0,misma fuente (osm): la fuente registra dos piedras distintas,familia
+nombre,,Q76431731,Q76431684,Unbekannt (16.3.1945),Unbekannt (17.2.1945),0,misma fuente (wd): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,Q76431731,Q76431644,Unbekannt (16.3.1945),Unbekannt (8.10.1944),0,misma fuente (wd): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,Q76431731,Q76431773,Unbekannt (16.3.1945),Unbekannt (9.4.1945),0,misma fuente (wd): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,Q76431684,Q76431644,Unbekannt (17.2.1945),Unbekannt (8.10.1944),0,misma fuente (wd): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,Q76431684,Q76431773,Unbekannt (17.2.1945),Unbekannt (9.4.1945),0,misma fuente (wd): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,Q76431644,Q76431773,Unbekannt (8.10.1944),Unbekannt (9.4.1945),0,misma fuente (wd): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,Q126121860,Q126121877,Elsa Hauptmann,Helga Hauptmann,0,misma fuente (wd): la fuente registra dos piedras distintas,familia
+nombre,,n13458108890,n13458137181,Max Buchsbaum,Meta Buchsbaum,109,misma fuente (osm): la fuente registra dos piedras distintas,familia
+nombre,,wp-89e22bd02a,wp-0048f340a9,Karl Seligmann,Klara Seligmann,0,misma fuente (wpgeo47): la fuente registra dos piedras distintas,familia
+nombre,,n644657603,n644657605,Martha Loewenstein,Sara Loewenstein,2,misma fuente (osm): la fuente registra dos piedras distintas,familia
+nombre,,n6510761413,n6510761412,Rosa Spickermann,Rosa-Franziska Spickermann,1,misma fuente (osm): la fuente registra dos piedras distintas,dup_mismo_nombre
+nombre,,n927805976,Q137954344,Rosa Rosenthal,Rosalie Rosenthal,66,"la inscripción de n927805976 nombra a rosa, no a rosalie: dos personas",dup_mismo_nombre
+nombre,,n13046448322,n13909120161,Schuhfabrik J. & C. A. Schneider,Zwangsarbeiterlager der 'arisierten' Schuhfabrik J.C.A. Schneider,72,"distintas (revisión manual): dos placas de lugar (fábrica y campo de trabajos forzados), ninguna es una persona; marcadas no-persona",grupo
+nombre,,wp-113714e3c1,wp-35dd1bab6b,Ester Gingold,Peter Gingold,0,misma fuente (wp47): la fuente registra dos piedras distintas,revisar
+nombre,,wp-7bdf637e55,wp-8ed1c61bcb,Bertha Landsberg,Bernhard Landsberg,0,misma fuente (wp47): la fuente registra dos piedras distintas,familia
+nombre,,n13614671853,n13614668416,Fajga Stahl,Kind von Fajga und Oskar Stahl,1,distintas (revisión manual): «Kind von Fajga und Oskar Stahl» es otra persona (el hijo/la hija),grupo
+nombre,,n13614668416,n13614672814,Kind von Fajga und Oskar Stahl,Oskar Stahl,1,distintas (revisión manual): «Kind von Fajga und Oskar Stahl» es otra persona (el hijo/la hija),grupo
+nombre,,n14210487043,n14210487044,Auguste Löwenstein,Auguste Löwenstein-Simon,0,misma fuente (osm): la fuente registra dos piedras distintas,dup_mismo_nombre
+nombre,,n12728852672,Q134694411,Erich Marcus,"Erich Marcus, Junior",2,jun./sen./II distinto: dos personas,dup_mismo_nombre
+nombre,,n12728852675,Q134694330,Erich Marcus,"Erich Marcus, Senior",2,jun./sen./II distinto: dos personas,dup_mismo_nombre
+nombre,,wp-8994b42759,wp-af5eefee23,Max Buchsbaum,Meta Buchsbaum,0,misma fuente (wp47): la fuente registra dos piedras distintas,familia
+nombre,,n13484177491,n13484177492,Erster Zwilling Huczak,Zweiter Zwilling Huczak,0,misma fuente (osm): la fuente registra dos piedras distintas,familia
+nombre,,n673078470,n673078471,Hans Siegbert Leser,Siegbert Leser,1,misma fuente (osm): la fuente registra dos piedras distintas,dup_contenido
+nombre,,n11669700854,n11669700852,"Flora Oppenheimer, geb. Beer",Franz Oppenheimer,0,misma fuente (osm): la fuente registra dos piedras distintas,familia
+nombre,,n13686271520,n13686271524,Martin Zade-Oppen,Prof. Dr. Martin Zade,0,misma fuente (osm): la fuente registra dos piedras distintas,dup_mismo_nombre
+nombre,,n8468833532,n8468833530,Karl Wertheimer,"Klara Wertheimer, geb. Strauss",0,misma fuente (osm): la fuente registra dos piedras distintas,familia
+nombre,,n8764021075,n8764021074,Max Ledermann,"Mina Ledermann, geb. Ascher",0,misma fuente (osm): la fuente registra dos piedras distintas,familia
+nombre,,wp-3898367bec,wp-964115d6bd,Sara Heilbrunn,Oskar Heilbrunn,0,misma fuente (wp47): la fuente registra dos piedras distintas,familia
+nombre,,Q130742245,Q98962569,Joel Harry Stern,Joel Harry Stern,34,misma fuente (wd): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,Q134931056,Q134931082,Anna Dreyfuß,Fanny Dreyfuß,0,misma fuente (wd): la fuente registra dos piedras distintas,familia
+nombre,,n660488922,n660489120,Adolf Buchheimer,Rolf Buchheimer,0,misma fuente (osm): la fuente registra dos piedras distintas,familia
+nombre,,koeln-837,koeln-835,"Romm "" 157 ""","Romm "" 158 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-837,koeln-838,"Romm "" 157 ""","Romm "" 156 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-835,koeln-838,"Romm "" 158 ""","Romm "" 156 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-836,koeln-840,"Rommni "" 159 ""","Rommni "" 155 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-2740,koeln-2741,Alfried Eggener,Frieda Eggener,0,misma fuente (koeln): la fuente registra dos piedras distintas,revisar
+nombre,,koeln-2505,koeln-2509,Jonas Königshöfer,Josef Königshöfer,0,misma fuente (koeln): la fuente registra dos piedras distintas,familia
+nombre,,n3060674439,n3060674440,Dr. Walter Blank,Hans Walter Blank,1,misma fuente (osm): la fuente registra dos piedras distintas,dup_contenido
+nombre,,koeln-1306,koeln-1309,"Romm "" 106 ""","Romm "" 109 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1306,koeln-1313,"Romm "" 106 ""","Romm "" 44 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1306,koeln-1314,"Romm "" 106 ""","Romm "" 105 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1306,koeln-1315,"Romm "" 106 ""","Romm "" 98 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1307,koeln-1308,"Rommni "" 50 ""","Rommni ""110 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1307,koeln-1310,"Rommni "" 50 ""","Rommni "" 169 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1307,koeln-1312,"Rommni "" 50 ""","Rommni "" 19 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1307,koeln-1316,"Rommni "" 50 ""","Rommni "" 111 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1307,koeln-1317,"Rommni "" 50 ""","Rommni "" 52 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1308,koeln-1310,"Rommni ""110 ""","Rommni "" 169 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1308,koeln-1312,"Rommni ""110 ""","Rommni "" 19 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1308,koeln-1316,"Rommni ""110 ""","Rommni "" 111 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1308,koeln-1317,"Rommni ""110 ""","Rommni "" 52 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1309,koeln-1313,"Romm "" 109 ""","Romm "" 44 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1309,koeln-1314,"Romm "" 109 ""","Romm "" 105 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1309,koeln-1315,"Romm "" 109 ""","Romm "" 98 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1310,koeln-1312,"Rommni "" 169 ""","Rommni "" 19 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1310,koeln-1316,"Rommni "" 169 ""","Rommni "" 111 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1310,koeln-1317,"Rommni "" 169 ""","Rommni "" 52 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1312,koeln-1316,"Rommni "" 19 ""","Rommni "" 111 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1312,koeln-1317,"Rommni "" 19 ""","Rommni "" 52 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1313,koeln-1314,"Romm "" 44 ""","Romm "" 105 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1313,koeln-1315,"Romm "" 44 ""","Romm "" 98 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1314,koeln-1315,"Romm "" 105 ""","Romm "" 98 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1316,koeln-1317,"Rommni "" 111 ""","Rommni "" 52 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-3291,koeln-3293,"Sinteza "" 77 ""","Sinteza "" 133 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-3291,koeln-3289,"Sinteza "" 77 ""","Sinteza "" 134 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-3291,koeln-3290,"Sinteza "" 77 ""","Sinteza "" 135 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-3293,koeln-3289,"Sinteza "" 133 ""","Sinteza "" 134 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-3293,koeln-3290,"Sinteza "" 133 ""","Sinteza "" 135 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-3289,koeln-3290,"Sinteza "" 134 ""","Sinteza "" 135 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,Q125884938,n11897046358,Fritz Meyerstein,Moritz Meyerstein,0,"ítems Wikidata distintos (Q125884938, Q125884806): dos personas",familia
+nombre,,n8718073087,n8718073094,Alfons Blumenfeld,Alfons Blumenfeld-Gerausch,0,misma fuente (osm): la fuente registra dos piedras distintas,dup_mismo_nombre
+nombre,,n8194155189,n8194155188,Wilhelm Hartnagel,Wilhelmine Hartnagel,1,misma fuente (osm): la fuente registra dos piedras distintas,dup_mismo_nombre
+nombre,,n8194057106,n8194057107,Kurt Freudenthaler,Käte Freudenthaler,6,misma fuente (osm): la fuente registra dos piedras distintas,familia
+nombre,,n8195389578,n8195389577,Siegfried Löb jun.,Siegfried Löb sen.,5,misma fuente (osm): la fuente registra dos piedras distintas,dup_mismo_nombre
+nombre,,Q140736945,Q140736946,Julius Wagner,Julius Wagner jun.,0,misma fuente (wd): la fuente registra dos piedras distintas,dup_mismo_nombre
+nombre,,Q134520704,Q134520706,Johanna Simon,Johanna Simon II,0,misma fuente (wd): la fuente registra dos piedras distintas,dup_mismo_nombre
+nombre,,Q141639638,Q141639632,Gustav Keller,Gustav Richard Keller,0,misma fuente (wd): la fuente registra dos piedras distintas,dup_mismo_nombre
+nombre,,Q134777724,Q134777725,Ernst Ballin-Oppenheimer,Hertha Ballin-Oppenheimer,0,misma fuente (wd): la fuente registra dos piedras distintas,familia
+nombre,,Q134777726,Q134777725,Helmut Ballin-Oppenheimer,Hertha Ballin-Oppenheimer,0,misma fuente (wd): la fuente registra dos piedras distintas,familia
+nombre,,Q135722627,Q135722643,Erich Louis Landau,Louis Landau,0,misma fuente (wd): la fuente registra dos piedras distintas,dup_contenido
+nombre,,Q135721314,Q135721315,Wilhelm Bloch,Wilhelmine Bloch,0,misma fuente (wd): la fuente registra dos piedras distintas,dup_mismo_nombre
+nombre,,wp-a5862850ad,wp-058bdcfebc,Frau Heilmann,Herr Heilmann,0,misma fuente (wp47): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,n14235940507,Q135114874,Moritz Katz,Moritz Katz II,34,jun./sen./II distinto: dos personas,dup_mismo_nombre
+nombre,,n8729402153,n8729402147,Rolf Simons,Rudolf Simons,1,misma fuente (osm): la fuente registra dos piedras distintas,revisar
+nombre,,Q139679521,Q139679539,Albert Michel,Berta Michel,0,misma fuente (wd): la fuente registra dos piedras distintas,familia
+nombre,,Q139718616,Q139718646,Georg Rabow,Heinrich Georg Rabow,0,misma fuente (wd): la fuente registra dos piedras distintas,dup_contenido
+nombre,,Q139718589,Q139718576,Erich Stern,Heinrich Stern,0,misma fuente (wd): la fuente registra dos piedras distintas,revisar
+nombre,,koeln-2071,koeln-2072,"Sinteza "" 128 ""","Sinteza ""129""",0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-2073,koeln-2074,"Sinto ""127""","Sinto ""148""",0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,n13596735211,n13596735209,Berta Katzenstein,Erna Katzenstein,1,misma fuente (osm): la fuente registra dos piedras distintas,familia
+nombre,,n13596735211,n13596735210,Berta Katzenstein,Herbert Katzenstein,1,misma fuente (osm): la fuente registra dos piedras distintas,familia
+nombre,,n13596735209,n13596735204,Erna Katzenstein,Werner Katzenstein,125,misma fuente (osm): la fuente registra dos piedras distintas,familia
+nombre,,n12945972201,n12945977803,August Meyer,Edgar August Meyer,1,misma fuente (osm): la fuente registra dos piedras distintas,dup_contenido
+nombre,,n8764021080,n8764021077,Max Gutmann,Max Thomas Gutmann,0,misma fuente (osm): la fuente registra dos piedras distintas,dup_mismo_nombre
+nombre,,koeln-719,koeln-718,"Sinteza "" 82 ""","Sinteza "" 80 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-719,koeln-721,"Sinteza "" 82 ""","Sinteza "" 95 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-720,koeln-722,"Sinto "" 79 ""","Sinto "" 88 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-718,koeln-721,"Sinteza "" 80 ""","Sinteza "" 95 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,Q141639399,Q141639398,Frieda Amalia John,Frieda John,0,misma fuente (wd): la fuente registra dos piedras distintas,dup_mismo_nombre
+nombre,,n9541636758,n9541636756,Harry 'Helmut' Meyer,Helmut W. Meyer,0,misma fuente (osm): la fuente registra dos piedras distintas,dup_contenido
+nombre,,n9879062338,Q130729151,... Katz,… Katz,0,"ítems Wikidata distintos (Q130729143, Q130729151): dos personas",dup_sufijo_lugar
+nombre,,Q141639394,Q141639392,Edmond Myrtil Herrmann,Myrtil Herrmann,0,misma fuente (wd): la fuente registra dos piedras distintas,dup_contenido
+nombre,,Q141639415,Q141639419,Karl Wilhelm Pfordt,Wilhelm Pfordt,0,misma fuente (wd): la fuente registra dos piedras distintas,dup_contenido
+nombre,,n2949182059,n2949182060,Klara Gertler,Laura Gertler,1,misma fuente (osm): la fuente registra dos piedras distintas,revisar
+nombre,,n12705433346,n12705433347,Kapolyi Vilmos,Kapolyi Vilmosné,1,misma fuente (osm): la fuente registra dos piedras distintas,dup_mismo_nombre
+nombre,,Q44179944,Q44179957,Marie Sachnowitz,Martin Sachnowitz,0,misma fuente (wd): la fuente registra dos piedras distintas,familia
+nombre,,Q44180057,Q44180088,Mina Levinsohn,Mina Michle Levinsohn f. Fischer,0,misma fuente (wd): la fuente registra dos piedras distintas,dup_mismo_nombre
+nombre,,Q44181378,Q44181385,Simon Goldwasser,Sigmund Goldwasser,3,misma fuente (wd): la fuente registra dos piedras distintas,familia
+nombre,,koeln-204,koeln-207,"Sinto "" 74 ""","Sinto "" 83 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-204,koeln-200,"Sinto "" 74 ""","Sinto "" 84 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-204,koeln-201,"Sinto "" 74 ""","Sinto "" 92 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-204,koeln-202,"Sinto "" 74 ""","Sinto "" 145 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-204,koeln-203,"Sinto "" 74 ""","Sinto "" 87 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-204,koeln-205,"Sinto "" 74 ""","Sinto "" 78 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-204,koeln-206,"Sinto "" 74 ""","Sinto "" 62 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-204,koeln-208,"Sinto "" 74 ""","Sinto "" 75 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-207,koeln-200,"Sinto "" 83 ""","Sinto "" 84 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-207,koeln-201,"Sinto "" 83 ""","Sinto "" 92 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-207,koeln-202,"Sinto "" 83 ""","Sinto "" 145 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-207,koeln-203,"Sinto "" 83 ""","Sinto "" 87 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-207,koeln-205,"Sinto "" 83 ""","Sinto "" 78 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-207,koeln-206,"Sinto "" 83 ""","Sinto "" 62 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-207,koeln-208,"Sinto "" 83 ""","Sinto "" 75 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1229,koeln-1228,"Sinto "" 93 ""","Sinto "" 94 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1229,koeln-1230,"Sinto "" 93 ""","Sinto "" 85 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1229,koeln-1231,"Sinto "" 93 ""","Sinto "" 89 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1228,koeln-1230,"Sinto "" 94 ""","Sinto "" 85 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1228,koeln-1231,"Sinto "" 94 ""","Sinto "" 89 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1230,koeln-1231,"Sinto "" 85 ""","Sinto "" 89 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-199,koeln-209,"Sinteza "" 86 ""","Sinteza "" 81 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-199,koeln-210,"Sinteza "" 86 ""","Sinteza "" 38 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-200,koeln-201,"Sinto "" 84 ""","Sinto "" 92 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-200,koeln-202,"Sinto "" 84 ""","Sinto "" 145 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-200,koeln-203,"Sinto "" 84 ""","Sinto "" 87 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-200,koeln-205,"Sinto "" 84 ""","Sinto "" 78 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-200,koeln-206,"Sinto "" 84 ""","Sinto "" 62 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-200,koeln-208,"Sinto "" 84 ""","Sinto "" 75 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-201,koeln-202,"Sinto "" 92 ""","Sinto "" 145 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-201,koeln-203,"Sinto "" 92 ""","Sinto "" 87 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-201,koeln-205,"Sinto "" 92 ""","Sinto "" 78 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-201,koeln-206,"Sinto "" 92 ""","Sinto "" 62 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-201,koeln-208,"Sinto "" 92 ""","Sinto "" 75 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-202,koeln-203,"Sinto "" 145 ""","Sinto "" 87 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-202,koeln-205,"Sinto "" 145 ""","Sinto "" 78 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-202,koeln-206,"Sinto "" 145 ""","Sinto "" 62 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-202,koeln-208,"Sinto "" 145 ""","Sinto "" 75 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-203,koeln-205,"Sinto "" 87 ""","Sinto "" 78 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-203,koeln-206,"Sinto "" 87 ""","Sinto "" 62 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-203,koeln-208,"Sinto "" 87 ""","Sinto "" 75 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-205,koeln-206,"Sinto "" 78 ""","Sinto "" 62 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-205,koeln-208,"Sinto "" 78 ""","Sinto "" 75 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-206,koeln-208,"Sinto "" 62 ""","Sinto "" 75 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-209,koeln-210,"Sinteza "" 81 ""","Sinteza "" 38 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-408,koeln-411,Josephine Apfel,Joseph Apfel,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_mismo_nombre
+nombre,,koeln-2195,koeln-2196,"Romm "" 112 ""","Romm "" 104 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-2195,koeln-2197,"Romm "" 112 ""","Romm "" 101 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-2195,koeln-2190,"Romm "" 112 ""","Romm "" 102 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-2195,koeln-2192,"Romm "" 112 ""","Romm "" 100 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-2195,koeln-2193,"Romm "" 112 ""","Romm "" 114 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-2196,koeln-2197,"Romm "" 104 ""","Romm "" 101 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-2196,koeln-2190,"Romm "" 104 ""","Romm "" 102 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-2196,koeln-2192,"Romm "" 104 ""","Romm "" 100 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-2196,koeln-2193,"Romm "" 104 ""","Romm "" 114 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-2197,koeln-2190,"Romm "" 101 ""","Romm "" 102 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-2197,koeln-2192,"Romm "" 101 ""","Romm "" 100 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-2197,koeln-2193,"Romm "" 101 ""","Romm "" 114 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-2190,koeln-2192,"Romm "" 102 ""","Romm "" 100 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-2190,koeln-2193,"Romm "" 102 ""","Romm "" 114 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-2191,koeln-2194,"Rommni "" 99 ""","Rommni "" 113 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-2192,koeln-2193,"Romm "" 100 ""","Romm "" 114 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-3165,koeln-3162,"Romm "" 47 ""","Romm "" 31 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-3165,koeln-3161,"Romm "" 47 ""","Romm "" 115 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-3162,koeln-3161,"Romm "" 31 ""","Romm "" 115 """,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_sufijo_lugar
+nombre,,koeln-1127,koeln-1132,Adolf Salomon,Rudolf Salomon,0,misma fuente (koeln): la fuente registra dos piedras distintas,familia
+nombre,,koeln-3001,koeln-3005,Hermann Josef Lippmann,Josef Lippmann,0,misma fuente (koeln): la fuente registra dos piedras distintas,dup_contenido
+nombre,,mg-35_4,mg-35_5,Frieda Rosenzweig,Friedemann Rosenzweig,0,misma fuente (moenchengladbach): la fuente registra dos piedras distintas,revisar
+nombre,,mg-3_1,mg-3_3,Julie Frenkel,Julius Frenkel,0,misma fuente (moenchengladbach): la fuente registra dos piedras distintas,familia
+nombre,,mg-81_1,mg-81_4,Max Reinemann,Irma Reinemann,0,misma fuente (moenchengladbach): la fuente registra dos piedras distintas,familia
+nombre,,wp-8b2284fc68,wp-7c4ab6d97d,Alexander Kusin,Alexandra Kusin,0,misma fuente (wp47): la fuente registra dos piedras distintas,revisar
+nombre,,wp-dceee14480,wp-fed099684d,Galina Schtscholkina,Lija Schtscholkina,0,misma fuente (wp47): la fuente registra dos piedras distintas,familia
+nombre,,wp-d579308c02,wp-6e032cb1ce,Emma Buchheim,Max Buchheim,0,misma fuente (wp47): la fuente registra dos piedras distintas,familia
+nombre,,wp-4c9bb17df3,wp-41b7c247c3,Fred Spiegel,Alfred Spiegel,0,misma fuente (wp47): la fuente registra dos piedras distintas,revisar
+nombre,,wp-0bb52f9078,wp-d7093f5164,Helga Katzenstein,Edgar Katzenstein,0,misma fuente (wp47): la fuente registra dos piedras distintas,familia
+nombre,,wp-da11235574,wp-b7a2ad1981,Erna Heimann,Ernst Heimann,0,misma fuente (wp47): la fuente registra dos piedras distintas,familia
+nombre,,wp-1cc85e54d4,wp-2a74c6e7d4,Herta Hirschberg,Hermann Hirschberg,0,misma fuente (wp47): la fuente registra dos piedras distintas,familia
+nombre,,wp-9d2ca61bae,wp-0a389593b9,Klara Vicktor,Karl Vicktor,0,misma fuente (wp47): la fuente registra dos piedras distintas,familia
+nombre,,wp-15507b8725,wp-bac203fc85,Hilde Vicktor,Ilse Vicktor,0,misma fuente (wp47): la fuente registra dos piedras distintas,familia
+nombre,,wp-ead9a30b25,wp-5e38ed7bd4,Albert Lieber,Berta Lieber,0,misma fuente (wp47): la fuente registra dos piedras distintas,familia
+nombre,,wp-68d7decb5a,wp-06f15641ae,Bernhard Spies,Gerhard Spies,0,misma fuente (wp47): la fuente registra dos piedras distintas,revisar
+nombre,,wp-4d9239dd02,wp-0944a7cc68,Jesua Israel,Ieshua Israel,0,misma fuente (wp47): la fuente registra dos piedras distintas,familia
+nombre,,wp-1920f61df7,wp-256b8e8ed9,Ella Herschberg,Eva Herschberg,0,misma fuente (wpgeo47): la fuente registra dos piedras distintas,familia
+nombre,,wp-53c21b610c,wp-256b8e8ed9,Erna Herschberg,Eva Herschberg,0,misma fuente (wpgeo47): la fuente registra dos piedras distintas,familia
+nombre,,wp-9875414150,wp-e4736f91a9,Beate Frankfurther,Eva Frankfurther,0,misma fuente (wpgeo47): la fuente registra dos piedras distintas,familia
+nombre,,wp-816fc194bf,wp-05fb895394,Louis Mezger,Luise Mezger,0,misma fuente (wpgeo47): la fuente registra dos piedras distintas,revisar
+nombre,,wp-4c76ce9be7,wp-3e09361aac,Gert Wollenberger,Meta Wollenberger,0,misma fuente (wpgeo47): la fuente registra dos piedras distintas,familia
+nombre,,wp-f4dcb2c317,wp-f46312673a,Alma Bachmann,Max Bachmann,0,misma fuente (wpgeo47): la fuente registra dos piedras distintas,familia
+nombre,,wp-f5c2487ce1,wp-bad711b4b8,Ina Löwenstein,Anna Löwenstein,0,misma fuente (wpgeo47): la fuente registra dos piedras distintas,familia
+nombre,,wp-bba0acaccd,wp-e4fa685e33,Alois Peeraer,Alfons Peeraer,0,misma fuente (wpgeo47): la fuente registra dos piedras distintas,familia
+fecha,1920-03-25,n6060206937,n6060206936,Alfred Mainzer,Herbert Mainzer,0,,familia
+fecha,1870-09-09,n5997220878,Q134876391,Rosa ´Röse´ Oppenheim,Röschen Oppenheim,0,,familia
+fecha,1896-07-21,n12517135778,n12517135776,Alfred Auerbach,Hans Auerbach,1,,familia
+fecha,1869-03-04,n13378895292,Q132148485,Amalie Haase,Amalie Haase,81,,dup_sufijo_lugar
+fecha,1891-06-13,n12574533347,n12574533346,Bianca Blumenthal,Ilse Blumenthal,0,,familia
+fecha,1867-09-19,n12621440122,Q132854589,Clara Eugenie Boehm,Eugenie Boehm,25,,dup_contenido
+fecha,1871-07-13,n13267362138,Q44112229,Elisabeth Aschenheim,Else Aschenheim,42,,familia
+fecha,1867-12-18,n12465462945,n12465462946,Elise Kronenberg,Leopold Kronenberg,1,,familia
+fecha,1872-05-25,n13672741464,Q44114211,Ellen Benas,Ellen Benas,259,,dup_sufijo_lugar
+fecha,1874-10-04,n13672604513,Q132854685,Else Salomon,Else Salomon,239,,dup_sufijo_lugar
+fecha,1870-06-29,n13947798155,Q132148567,Fanny Scheffler,Selma Scheffler,13,,familia
+fecha,1895-10-20,n13667651192,Q132854679,Fritz Rothschild,Fritz Rothschild,217,,dup_sufijo_lugar
+fecha,1938-08-27,n14128372102,n14128372101,Gittel Schwersenz,Zilla Schwersenz,0,,familia
+fecha,1923-12-30,n11627093835,n11627093833,Hanna Zadek,Ruth Zadek,0,,familia
+fecha,1902-04-13,n13672688698,Q44163395,Hans Rudolf Growald,Hans Rudolf Growald,244,,dup_sufijo_lugar
+fecha,1907-06-20,n12135675605,n12135675604,Hansi Alexander,Lola Alexander,0,,familia
+fecha,1917-06-04,n13270984522,n13270984521,Helmut Rosenthal,Werner Horst Rosenthal,0,,familia
+fecha,1923-01-26,n14074743574,n14074743575,Ilse Sachs,Margarete Sachs,0,,familia
+fecha,1924-12-04,n7721699039,n7721699038,Johanna E. Behrendt,Peter Behrendt,1,,grupo
+fecha,1886-05-15,n12539020791,n12539020792,Julius Schlome,Paul Schlome,1,,familia
+fecha,1872-03-10,n13737197347,Q132148822,Lesser Weinberg,Lesser Weinberg,100,,dup_sufijo_lugar
+fecha,1894-02-06,n13667651193,Q132854678,Lilli Rothschild,Lilly Rothschild,217,,dup_mismo_nombre
+fecha,1871-03-23,n13058448036,Q108886360,Margarethe Baerwald,Marta Baerwald,4,,familia
+fecha,1875-03-04,n13737197346,Q132148821,Martha Weinberg,Martha Weinberg,101,,dup_sufijo_lugar
+fecha,1902-03-04,Q44161119,n13672604517,Paul Eppstein,Paul Maximilian Eppstein,238,,dup_mismo_nombre
+fecha,1888-02-14,n2282776036,Q43674929,Robert Remak,Robert Remak,205,,dup_sufijo_lugar
+fecha,1868-11-23,Q44206846,n13190359584,Rosa Pieck,Rosalie Pieck,8,,dup_mismo_nombre
+fecha,1866-08-14,Q134876390,n5997220877,Julchen Oppenheim,Julie Oppenheim,0,,familia
+fecha,1897-06-20,n4185241512,n4185241513,Emil Steilberger,Ernst Steilberger,0,,familia
+fecha,1859-01-09,n929873740,Q135294931,Fanny Steiner,Franziska Steiner,3,,familia
+fecha,1881-09-05,n926669832,Q135284797,Jettchen Heß,Henriette Hess,12,,familia
+fecha,1867-02-14,n929933994,Q135294750,Rosa Adler,Rosalie Adler,50,,dup_mismo_nombre
+fecha,1927-10-07,n11899117825,n11899117824,Alfred Selka,Dorle Selka,0,,familia
+fecha,1895-09-15,n2602817368,n2602817488,Erna May geb. Gottlieb,Jakob May,1,,familia
+fecha,1937-10-15,n928125639,n928125652,Gerd Reutlinger,Rolf Reutlinger,2,,familia
+fecha,1923-11-05,Q137946256,Q137946379,Helene Sonnenblick,Leo Sonnenblick,0,,familia
+fecha,1934-05-15,Q137946817,n2576272907,Maryam Zuntz,Miriam Zuntz,13,,familia
+fecha,1905-04-28,n2576272908,n2576272909,Rosa von Halle,Siegfried von Halle,2,,familia
+fecha,1910-06-18,n3679180525,n3679190225,Anton Wohinz,Anton Wohinz,65,,dup_sufijo_lugar
+fecha,1914-03-08,Q99658847,Q99673956,Edgar Rosenbaum,Edgar Rosenbaum,114,,dup_sufijo_lugar
+fecha,1882-03-20,n1680909355,n1680909367,Elsa Blumenthal,Meta Blumenthal,0,,familia
+fecha,1876-04-14,Q114869553,Q114869562,Martha Beit,Rosa Beit,0,,familia
+fecha,1879-08-12,n3256729518,Q101887817,Albert Bendix,Albert Bendix,118,,dup_sufijo_lugar
+fecha,1915-08-27,n3510916059,n3510916062,Edmund K.W. Ranzenberg,Isaak Ranzenberg,0,,familia
+fecha,1880-01-22,n3784470589,n3784508300,Salomon Levenbach,Salomon Levenbach,77,,dup_sufijo_lugar
+fecha,1872-10-12,n12749802698,n12749802699,Gertrud Bernstein,Karl-Heinz Bernstein,0,,familia
+fecha,1877-03-01,n2965986657,n2965986659,Hedwig Heimann,Selma Heimann,0,,familia
+fecha,1923-07-05,n2486161649,n2486161675,Klara Stein,Sally Stein,1,,familia
+fecha,1913-10-03,n13333707976,n13333707974,Hans Sondermann,Kurt Sondermann,0,,familia
+fecha,1880-01-16,n3764257318,Q101490419,Moritz Heumann,Moses Heumann,0,,familia
+fecha,1937-11-27,n848211848,n848211877,Abraham Berenz,Manasse Berenz,1,,familia
+fecha,1868-12-19,n7254997976,n7254997975,Dr. Helmut Erlanger,Martin Erlanger,2,,familia
+fecha,1893-04-25,n7463941752,n7463941751,"Berta Gross, geb. Otennsoser",Walter Gross,1,,familia
+fecha,1903-12-26,Q137777534,Q137777560,Barbara Levinger,Hermann Levinger,0,,familia
+fecha,1920-03-23,n4586511156,n4587523471,Joël van Gelder,Roosje van Gelder,107,,familia
+fecha,1914-09-08,mo-462,mo-463,Ernst-Wilhelm Isaacson,Heinz Josef Isaacson,0,,familia

@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"leh",
 "rows":[
 ["lehembre","st-n13530491226","Floris Lehembre",1920,1942,"Lille","leh"],
@@ -19,7 +19,6 @@
 ["lehmann","wd-Q132135417","Bela Lehmann",1939,1943,"Berlin","leh"],
 ["lehmann","wd-Q105361449","Berta Lehmann",1864,1942,"Verden (Aller)","leh"],
 ["lehmann","wd-Q105361454","Berta Lehmann",1874,1940,"Ansbach","leh"],
-["lehmann","wd-Q104805480","Bertha Jacobson-Lehmann",1897,1944,"Hamburg","jac"],
 ["lehmann","st-Q131361212","Bertha Lina Lehmann",1890,null,"Rinteln","leh"],
 ["lehmann","st-Q134442768","Berthold Lehmann",1889,null,"Weiterstadt","leh"],
 ["lehmann","wd-Q133249839","Berthold Lehmann",1878,null,"Berlin","leh"],
@@ -29,6 +28,7 @@
 ["lehmann","wd-Q105464188","Charlotte Lehmann",1863,1942,"Berlin","leh"],
 ["lehmann","st-n13052262461","Christine Lehmann",1920,1944,"Differdange","leh"],
 ["lehmann","wd-Q114727495","Clara Lehmann",1874,1942,"Hamburg","leh"],
+["lehmann","st-Q100872221","Claus Lehmann",1901,1945,"Hamburg","leh"],
 ["lehmann","st-Q134442770","David Lehmann",1853,null,"Weiterstadt","leh"],
 ["lehmann","st-n5223370549","David Lehmann",1872,1941,"Warendorf","leh"],
 ["lehmann","st-n7973636491","David Lehmann",1892,1933,"Rinteln","leh"],

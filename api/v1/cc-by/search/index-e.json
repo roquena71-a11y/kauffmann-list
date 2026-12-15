@@ -1,10 +1,10 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin (Creative Commons Attribution (cc-by), https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by/index.json","family":"cc-by","generated":"2026-12-06","license":"CC-BY","license_url":"https://opendefinition.org/licenses/cc-by/","source_url":"https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"},
+"meta":{"attribution":["Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin (Creative Commons Attribution (cc-by), https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin)","Stadt Duisburg, Stolpersteine (CC BY 3.0 DE, https://geoportal.duisburg.de/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by/index.json","family":"cc-by","generated":"2026-12-14","license":"CC-BY","license_url":"https://opendefinition.org/licenses/cc-by/","source_url":"https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"},
 "prefix":"e",
 "rows":[
 ["ber-11387","Gertrud Ebstein",1890,"Berlin",52.52119,13.33099,"e"],
 ["ber-11386","Leo Loebel Ebstein",1887,"Berlin",52.52121,13.33094,"e"],
+["ber-11823","Lewin Elsbeth",1890,"Berlin",52.50921,13.30981,"e"],
 ["ber-11540","Perel Engelard",1893,"Berlin",52.52553,13.41699,"e"],
-["ber-11539","Wolf Engelard",1890,"Berlin",52.52552,13.41704,"e"],
-["ber-6881","Sara Enke",1896,"Berlin",52.5196,13.42349,"e"]
+["ber-11539","Wolf Engelard",1890,"Berlin",52.52552,13.41704,"e"]
 ]}

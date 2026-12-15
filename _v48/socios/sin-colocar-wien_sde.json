@@ -1,0 +1,4564 @@
+[
+{
+"id": "sde-101-1",
+"motivo": "direccion_no_encontrada",
+"n": "Cili Klüger, geb. Siegmann",
+"a": "Eduard Suessgasse 16, 1150 Wien",
+"sla": 48.195766,
+"slo": 16.31945,
+"geo": {
+"calle": "Eduard Suessgasse",
+"no": "16"
+}
+},
+{
+"id": "sde-101-2",
+"motivo": "direccion_no_encontrada",
+"n": "David Klüger",
+"a": "Eduard Suessgasse 16, 1150 Wien",
+"sla": 48.195766,
+"slo": 16.31945,
+"geo": {
+"calle": "Eduard Suessgasse",
+"no": "16"
+}
+},
+{
+"id": "sde-1042-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Abraham Chaim Halpern",
+"a": "Rueppgasse 37, 1020 Wien",
+"sla": 48.225076,
+"slo": 16.388,
+"geo": {
+"calle": "Rueppgasse",
+"no": "37"
+}
+},
+{
+"id": "sde-1042-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Leibisch Morgenstern",
+"a": "Rueppgasse 37, 1020 Wien",
+"sla": 48.225076,
+"slo": 16.388,
+"geo": {
+"calle": "Rueppgasse",
+"no": "37"
+}
+},
+{
+"id": "sde-1047-1",
+"motivo": "auditoria_C:inverso_calle_Leopoldsgasse",
+"n": "Chawe Reiss",
+"a": "Untere Augartenstraße 36, 1020 Wien",
+"sla": 48.221733,
+"slo": 16.374372
+},
+{
+"id": "sde-1047-2",
+"motivo": "auditoria_C:inverso_calle_Leopoldsgasse",
+"n": "Elias Reiss",
+"a": "Untere Augartenstraße 36, 1020 Wien",
+"sla": 48.221733,
+"slo": 16.374372
+},
+{
+"id": "sde-1047-3",
+"motivo": "auditoria_C:inverso_calle_Leopoldsgasse",
+"n": "Chaje Breine Krakauer, geb. Schwadron",
+"a": "Untere Augartenstraße 36, 1020 Wien",
+"sla": 48.221733,
+"slo": 16.374372
+},
+{
+"id": "sde-1047-4",
+"motivo": "auditoria_C:inverso_calle_Leopoldsgasse",
+"n": "Chaim Juda Krakauer",
+"a": "Untere Augartenstraße 36, 1020 Wien",
+"sla": 48.221733,
+"slo": 16.374372
+},
+{
+"id": "sde-1064-1",
+"motivo": "discrepancia_2273m",
+"n": "Feige Dukes, geb. Ringler",
+"a": "Schelleingasse 6, 1040 Wien",
+"sla": 48.2083,
+"slo": 16.3725,
+"geo": {
+"m": 2273.0,
+"osm": "w83012535",
+"calle": "Schelleingasse",
+"no": "6"
+}
+},
+{
+"id": "sde-1064-2",
+"motivo": "discrepancia_2273m",
+"n": "Simon Dukes",
+"a": "Schelleingasse 6, 1040 Wien",
+"sla": 48.2083,
+"slo": 16.3725,
+"geo": {
+"m": 2273.0,
+"osm": "w83012535",
+"calle": "Schelleingasse",
+"no": "6"
+}
+},
+{
+"id": "sde-1066-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Franz Popper",
+"a": "Theresianumgasse 21A, 1040 Wien",
+"sla": 48.19167,
+"slo": 16.374315,
+"geo": {
+"calle": "Theresianumgasse",
+"no": "21A"
+}
+},
+{
+"id": "sde-1069-1",
+"motivo": "direccion_no_encontrada",
+"n": "Felix Breuer",
+"a": "Sechschimmelgasse 6-8, 1090 Wien",
+"sla": 48.225357,
+"slo": 16.353566,
+"geo": {
+"calle": "Sechschimmelgasse",
+"no": "6-8"
+}
+},
+{
+"id": "sde-1069-2",
+"motivo": "direccion_no_encontrada",
+"n": "Marie Breuer, geb. Geduldiger",
+"a": "Sechschimmelgasse 6-8, 1090 Wien",
+"sla": 48.225357,
+"slo": 16.353566,
+"geo": {
+"calle": "Sechschimmelgasse",
+"no": "6-8"
+}
+},
+{
+"id": "sde-1075-1",
+"motivo": "discrepancia_212m",
+"n": "Selma Körner",
+"a": "Heinestraße 31, 1020 Wien",
+"sla": 48.218494,
+"slo": 16.389108,
+"geo": {
+"m": 212.4,
+"osm": "n1097251451",
+"calle": "Heinestraße",
+"no": "31"
+}
+},
+{
+"id": "sde-1075-2",
+"motivo": "discrepancia_212m",
+"n": "Marianne Körner",
+"a": "Heinestraße 31, 1020 Wien",
+"sla": 48.218494,
+"slo": 16.389108,
+"geo": {
+"m": 212.4,
+"osm": "n1097251451",
+"calle": "Heinestraße",
+"no": "31"
+}
+},
+{
+"id": "sde-1077-1",
+"motivo": "discrepancia_1235m",
+"n": "Johanna Kauf, geb. Steiner",
+"a": "Zirkusgasse 28, 1020 Wien",
+"sla": 48.2083,
+"slo": 16.3725,
+"geo": {
+"m": 1235.1,
+"osm": "w159492104",
+"calle": "Zirkusgasse",
+"no": "28"
+}
+},
+{
+"id": "sde-1077-2",
+"motivo": "discrepancia_1235m",
+"n": "Friedrich Kauf",
+"a": "Zirkusgasse 28, 1020 Wien",
+"sla": 48.2083,
+"slo": 16.3725,
+"geo": {
+"m": 1235.1,
+"osm": "w159492104",
+"calle": "Zirkusgasse",
+"no": "28"
+}
+},
+{
+"id": "sde-1077-3",
+"motivo": "discrepancia_1235m",
+"n": "Siegmund Kauf",
+"a": "Zirkusgasse 28, 1020 Wien",
+"sla": 48.2083,
+"slo": 16.3725,
+"geo": {
+"m": 1235.1,
+"osm": "w159492104",
+"calle": "Zirkusgasse",
+"no": "28"
+}
+},
+{
+"id": "sde-109-1",
+"motivo": "discrepancia_83m",
+"n": "Hermine Dirmhirn",
+"a": "Nietzscheplatz 2, 1160 Wien",
+"sla": 48.221529,
+"slo": 16.306508,
+"geo": {
+"m": 82.6,
+"osm": "n7485740212",
+"calle": "Nietzscheplatz",
+"no": "2"
+}
+},
+{
+"id": "sde-109-2",
+"motivo": "discrepancia_83m",
+"n": "Lothar Dirmhirn",
+"a": "Nietzscheplatz 2, 1160 Wien",
+"sla": 48.221529,
+"slo": 16.306508,
+"geo": {
+"m": 82.6,
+"osm": "n7485740212",
+"calle": "Nietzscheplatz",
+"no": "2"
+}
+},
+{
+"id": "sde-140-1",
+"motivo": "auditoria_B:dudoso_con_n8381358188_2m",
+"n": "Bianca Leitersdorf, geb. Adler",
+"a": "Türkenschanzstraße 25, 1180 Wien",
+"sla": 48.233281,
+"slo": 16.336107
+},
+{
+"id": "sde-140-2",
+"motivo": "auditoria_B:dudoso_con_n8381358189_1m",
+"n": "Moritz Leitersdorf",
+"a": "Türkenschanzstraße 25, 1180 Wien",
+"sla": 48.233281,
+"slo": 16.336107
+},
+{
+"id": "sde-146-1",
+"motivo": "sin_numero",
+"n": "Hermine Blum",
+"a": "Hoßplatz, 1210 Wien",
+"sla": 48.255093,
+"slo": 16.407606
+},
+{
+"id": "sde-146-2",
+"motivo": "sin_numero",
+"n": "Hermann Szamuel",
+"a": "Hoßplatz, 1210 Wien",
+"sla": 48.255093,
+"slo": 16.407606
+},
+{
+"id": "sde-146-3",
+"motivo": "sin_numero",
+"n": "Ernst Weihs",
+"a": "Hoßplatz, 1210 Wien",
+"sla": 48.255093,
+"slo": 16.407606
+},
+{
+"id": "sde-148-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Emma Fridezko",
+"a": "Czerninplatz 4, 1020 Wien",
+"sla": 48.214501,
+"slo": 16.387645,
+"geo": {
+"calle": "Czerninplatz",
+"no": "4"
+}
+},
+{
+"id": "sde-148-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Menasche Gold",
+"a": "Czerninplatz 4, 1020 Wien",
+"sla": 48.214501,
+"slo": 16.387645,
+"geo": {
+"calle": "Czerninplatz",
+"no": "4"
+}
+},
+{
+"id": "sde-148-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Chane Irom",
+"a": "Czerninplatz 4, 1020 Wien",
+"sla": 48.214501,
+"slo": 16.387645,
+"geo": {
+"calle": "Czerninplatz",
+"no": "4"
+}
+},
+{
+"id": "sde-148-4",
+"motivo": "sin_geocodigo_casa",
+"n": "Gittel Kohn",
+"a": "Czerninplatz 4, 1020 Wien",
+"sla": 48.214501,
+"slo": 16.387645,
+"geo": {
+"calle": "Czerninplatz",
+"no": "4"
+}
+},
+{
+"id": "sde-148-5",
+"motivo": "sin_geocodigo_casa",
+"n": "Schmiel Hersch Kohn",
+"a": "Czerninplatz 4, 1020 Wien",
+"sla": 48.214501,
+"slo": 16.387645,
+"geo": {
+"calle": "Czerninplatz",
+"no": "4"
+}
+},
+{
+"id": "sde-148-6",
+"motivo": "sin_geocodigo_casa",
+"n": "Hermine Kramm",
+"a": "Czerninplatz 4, 1020 Wien",
+"sla": 48.214501,
+"slo": 16.387645,
+"geo": {
+"calle": "Czerninplatz",
+"no": "4"
+}
+},
+{
+"id": "sde-148-7",
+"motivo": "sin_geocodigo_casa",
+"n": "Sofie Kramm",
+"a": "Czerninplatz 4, 1020 Wien",
+"sla": 48.214501,
+"slo": 16.387645,
+"geo": {
+"calle": "Czerninplatz",
+"no": "4"
+}
+},
+{
+"id": "sde-148-8",
+"motivo": "sin_geocodigo_casa",
+"n": "Gusta Türkel",
+"a": "Czerninplatz 4, 1020 Wien",
+"sla": 48.214501,
+"slo": 16.387645,
+"geo": {
+"calle": "Czerninplatz",
+"no": "4"
+}
+},
+{
+"id": "sde-149-1",
+"motivo": "varias_personas",
+"n": "Dr. Marianne Schmidl; Ethnologin",
+"a": "Eichendorffgasse 7, 1190 Wien"
+},
+{
+"id": "sde-152-1",
+"motivo": "direccion_no_encontrada",
+"n": "Moritz Kollmann",
+"a": "Hohenauerstraße 3, 1190 Wien",
+"sla": 48.244954,
+"slo": 16.347351,
+"geo": {
+"calle": "Hohenauerstraße",
+"no": "3"
+}
+},
+{
+"id": "sde-152-2",
+"motivo": "direccion_no_encontrada",
+"n": "Herbert Fantl",
+"a": "Hohenauerstraße 3, 1190 Wien",
+"sla": 48.244954,
+"slo": 16.347351,
+"geo": {
+"calle": "Hohenauerstraße",
+"no": "3"
+}
+},
+{
+"id": "sde-152-3",
+"motivo": "direccion_no_encontrada",
+"n": "Irene Fantl, geb. Kollmann",
+"a": "Hohenauerstraße 3, 1190 Wien",
+"sla": 48.244954,
+"slo": 16.347351,
+"geo": {
+"calle": "Hohenauerstraße",
+"no": "3"
+}
+},
+{
+"id": "sde-152-4",
+"motivo": "direccion_no_encontrada",
+"n": "Franz Fantl",
+"a": "Hohenauerstraße 3, 1190 Wien",
+"sla": 48.244954,
+"slo": 16.347351,
+"geo": {
+"calle": "Hohenauerstraße",
+"no": "3"
+}
+},
+{
+"id": "sde-168-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Etelka Bettelheim",
+"a": "Seegasse 22, 1090 Wien",
+"sla": 48.223274,
+"slo": 16.365021,
+"geo": {
+"calle": "Seegasse",
+"no": "22"
+}
+},
+{
+"id": "sde-168-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Karl Bettelheim",
+"a": "Seegasse 22, 1090 Wien",
+"sla": 48.223274,
+"slo": 16.365021,
+"geo": {
+"calle": "Seegasse",
+"no": "22"
+}
+},
+{
+"id": "sde-197-1",
+"motivo": "discrepancia_26m",
+"n": "Dr. Heinrich Ehrenhaft",
+"a": "Porzellangasse 43, 1090 Wien",
+"sla": 48.223209,
+"slo": 16.360732,
+"geo": {
+"m": 25.5,
+"osm": "n1495986348",
+"calle": "Porzellangasse",
+"no": "43"
+}
+},
+{
+"id": "sde-197-2",
+"motivo": "discrepancia_26m",
+"n": "Moritz Nasch",
+"a": "Porzellangasse 43, 1090 Wien",
+"sla": 48.223209,
+"slo": 16.360732,
+"geo": {
+"m": 25.5,
+"osm": "n1495986348",
+"calle": "Porzellangasse",
+"no": "43"
+}
+},
+{
+"id": "sde-197-3",
+"motivo": "discrepancia_26m",
+"n": "Melanie Löff, geb. Grossmann",
+"a": "Porzellangasse 43, 1090 Wien",
+"sla": 48.223209,
+"slo": 16.360732,
+"geo": {
+"m": 25.5,
+"osm": "n1495986348",
+"calle": "Porzellangasse",
+"no": "43"
+}
+},
+{
+"id": "sde-197-4",
+"motivo": "discrepancia_26m",
+"n": "Theodor Löff",
+"a": "Porzellangasse 43, 1090 Wien",
+"sla": 48.223209,
+"slo": 16.360732,
+"geo": {
+"m": 25.5,
+"osm": "n1495986348",
+"calle": "Porzellangasse",
+"no": "43"
+}
+},
+{
+"id": "sde-197-5",
+"motivo": "discrepancia_26m",
+"n": "Maurice Kark",
+"a": "Porzellangasse 43, 1090 Wien",
+"sla": 48.223209,
+"slo": 16.360732,
+"geo": {
+"m": 25.5,
+"osm": "n1495986348",
+"calle": "Porzellangasse",
+"no": "43"
+}
+},
+{
+"id": "sde-197-6",
+"motivo": "discrepancia_26m",
+"n": "Josefine Runes, geb. Marczak",
+"a": "Porzellangasse 43, 1090 Wien",
+"sla": 48.223209,
+"slo": 16.360732,
+"geo": {
+"m": 25.5,
+"osm": "n1495986348",
+"calle": "Porzellangasse",
+"no": "43"
+}
+},
+{
+"id": "sde-197-7",
+"motivo": "discrepancia_26m",
+"n": "Wilhelm Ungar",
+"a": "Porzellangasse 43, 1090 Wien",
+"sla": 48.223209,
+"slo": 16.360732,
+"geo": {
+"m": 25.5,
+"osm": "n1495986348",
+"calle": "Porzellangasse",
+"no": "43"
+}
+},
+{
+"id": "sde-200-1",
+"motivo": "auditoria_C:inverso_calle_Kolingasse",
+"n": "Siegfried Elias",
+"a": "Liechtensteinstraße 2, 1090 Wien",
+"sla": 48.215864,
+"slo": 16.36398
+},
+{
+"id": "sde-200-2",
+"motivo": "auditoria_C:inverso_calle_Kolingasse",
+"n": "Therese Schwarz, geb. Tausky",
+"a": "Liechtensteinstraße 2, 1090 Wien",
+"sla": 48.215864,
+"slo": 16.36398
+},
+{
+"id": "sde-205-1",
+"motivo": "auditoria_C:inverso_calle_Fechtergasse",
+"n": "Flora Felsenburg",
+"a": "Liechtensteinstraße 56, 1090 Wien",
+"sla": 48.225915,
+"slo": 16.357036
+},
+{
+"id": "sde-205-2",
+"motivo": "auditoria_C:inverso_calle_Fechtergasse",
+"n": "Jetti Ite Beile Sontag, geb. Frenkel",
+"a": "Liechtensteinstraße 56, 1090 Wien",
+"sla": 48.225915,
+"slo": 16.357036
+},
+{
+"id": "sde-205-3",
+"motivo": "auditoria_C:inverso_calle_Fechtergasse",
+"n": "Maurice Sontag",
+"a": "Liechtensteinstraße 56, 1090 Wien",
+"sla": 48.225915,
+"slo": 16.357036
+},
+{
+"id": "sde-21-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Ernst Kirchweger",
+"a": "Philharmonikerstraße 2-4, 1010 Wien",
+"sla": 48.203829,
+"slo": 16.369908,
+"geo": {
+"calle": "Philharmonikerstraße",
+"no": "2-4"
+}
+},
+{
+"id": "sde-225-1",
+"motivo": "discrepancia_42m",
+"n": "Jolan Heilpern",
+"a": "Porzellangasse 38, 1090 Wien",
+"sla": 48.22288,
+"slo": 16.36136,
+"geo": {
+"m": 42.5,
+"osm": "n1466973182",
+"calle": "Porzellangasse",
+"no": "38"
+}
+},
+{
+"id": "sde-225-2",
+"motivo": "discrepancia_42m",
+"n": "Jakob Heilpern",
+"a": "Porzellangasse 38, 1090 Wien",
+"sla": 48.22288,
+"slo": 16.36136,
+"geo": {
+"m": 42.5,
+"osm": "n1466973182",
+"calle": "Porzellangasse",
+"no": "38"
+}
+},
+{
+"id": "sde-225-3",
+"motivo": "discrepancia_42m",
+"n": "Balbina Schifter, geb. Blass",
+"a": "Porzellangasse 38, 1090 Wien",
+"sla": 48.22288,
+"slo": 16.36136,
+"geo": {
+"m": 42.5,
+"osm": "n1466973182",
+"calle": "Porzellangasse",
+"no": "38"
+}
+},
+{
+"id": "sde-237-8",
+"motivo": "varias_personas",
+"n": "Dr. Wilhelm Schieber; Apotheker",
+"a": "Wipplingerstraße 13, 1010 Wien"
+},
+{
+"id": "sde-24-1",
+"motivo": "auditoria_C:inverso_calle_Fleischmarkt",
+"n": "Paula Szirmay, geb. Hochmuth",
+"a": "Rotenturmstraße 21, 1010 Wien",
+"sla": 48.210956,
+"slo": 16.374985
+},
+{
+"id": "sde-24-2",
+"motivo": "auditoria_C:inverso_calle_Fleischmarkt",
+"n": "Hermine Lazar, geb. Hochmuth",
+"a": "Rotenturmstraße 21, 1010 Wien",
+"sla": 48.210956,
+"slo": 16.374985
+},
+{
+"id": "sde-24-3",
+"motivo": "auditoria_C:inverso_calle_Fleischmarkt",
+"n": "Arnold Deutsch",
+"a": "Rotenturmstraße 21, 1010 Wien",
+"sla": 48.210956,
+"slo": 16.374985
+},
+{
+"id": "sde-24-4",
+"motivo": "auditoria_C:inverso_calle_Fleischmarkt",
+"n": "Hermine Deutsch, geb. Pater",
+"a": "Rotenturmstraße 21, 1010 Wien",
+"sla": 48.210956,
+"slo": 16.374985
+},
+{
+"id": "sde-248-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Josefine Bernstein",
+"a": "Ferdinandstraße 14, 1020 Wien",
+"sla": 48.213046,
+"slo": 16.383273,
+"geo": {
+"calle": "Ferdinandstraße",
+"no": "14"
+}
+},
+{
+"id": "sde-248-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Edia Lachs",
+"a": "Ferdinandstraße 14, 1020 Wien",
+"sla": 48.213046,
+"slo": 16.383273,
+"geo": {
+"calle": "Ferdinandstraße",
+"no": "14"
+}
+},
+{
+"id": "sde-248-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Mordko Lachs",
+"a": "Ferdinandstraße 14, 1020 Wien",
+"sla": 48.213046,
+"slo": 16.383273,
+"geo": {
+"calle": "Ferdinandstraße",
+"no": "14"
+}
+},
+{
+"id": "sde-248-4",
+"motivo": "sin_geocodigo_casa",
+"n": "Zita Rosenbaum, geb. Bernstein",
+"a": "Ferdinandstraße 14, 1020 Wien",
+"sla": 48.213046,
+"slo": 16.383273,
+"geo": {
+"calle": "Ferdinandstraße",
+"no": "14"
+}
+},
+{
+"id": "sde-248-5",
+"motivo": "sin_geocodigo_casa",
+"n": "Agnes Löbl, geb. Fischl",
+"a": "Ferdinandstraße 14, 1020 Wien",
+"sla": 48.213046,
+"slo": 16.383273,
+"geo": {
+"calle": "Ferdinandstraße",
+"no": "14"
+}
+},
+{
+"id": "sde-248-6",
+"motivo": "sin_geocodigo_casa",
+"n": "Clara Menkes, geb. Löbl",
+"a": "Ferdinandstraße 14, 1020 Wien",
+"sla": 48.213046,
+"slo": 16.383273,
+"geo": {
+"calle": "Ferdinandstraße",
+"no": "14"
+}
+},
+{
+"id": "sde-248-7",
+"motivo": "sin_geocodigo_casa",
+"n": "Trude Menkes",
+"a": "Ferdinandstraße 14, 1020 Wien",
+"sla": 48.213046,
+"slo": 16.383273,
+"geo": {
+"calle": "Ferdinandstraße",
+"no": "14"
+}
+},
+{
+"id": "sde-249-1",
+"motivo": "auditoria_C:inverso_calle_Aspernbrückengasse",
+"n": "Gertrud Weingarten",
+"a": "Ferdinandstraße 11, 1020 Wien",
+"sla": 48.213224,
+"slo": 16.38356
+},
+{
+"id": "sde-249-2",
+"motivo": "auditoria_C:inverso_calle_Aspernbrückengasse",
+"n": "Stefanie Telheim, geb. Korolanyi",
+"a": "Ferdinandstraße 11, 1020 Wien",
+"sla": 48.213224,
+"slo": 16.38356
+},
+{
+"id": "sde-249-3",
+"motivo": "auditoria_C:inverso_calle_Aspernbrückengasse",
+"n": "Sali Rosa Korolanyi",
+"a": "Ferdinandstraße 11, 1020 Wien",
+"sla": 48.213224,
+"slo": 16.38356
+},
+{
+"id": "sde-249-4",
+"motivo": "auditoria_C:inverso_calle_Aspernbrückengasse",
+"n": "Emma Strauss, geb. Somogyi",
+"a": "Ferdinandstraße 11, 1020 Wien",
+"sla": 48.213224,
+"slo": 16.38356
+},
+{
+"id": "sde-327-1",
+"motivo": "sin_numero",
+"n": "Leo Hindler",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-10",
+"motivo": "sin_numero",
+"n": "Adolf Wurzel",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-11",
+"motivo": "sin_numero",
+"n": "Hans Albin",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-12",
+"motivo": "sin_numero",
+"n": "Bertha Schönblüh",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-13",
+"motivo": "sin_numero",
+"n": "Karoline Schindler",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-14",
+"motivo": "sin_numero",
+"n": "Jakob Kramer",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-15",
+"motivo": "sin_numero",
+"n": "Salomon Werner",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-16",
+"motivo": "sin_numero",
+"n": "Hermine Pokorny",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-17",
+"motivo": "sin_numero",
+"n": "Katharina Greger",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-18",
+"motivo": "sin_numero",
+"n": "Wilhelm Schapira",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-19",
+"motivo": "sin_numero",
+"n": "Jakob Guttmann",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-2",
+"motivo": "sin_numero",
+"n": "Ottilie Hindler",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-20",
+"motivo": "sin_numero",
+"n": "Valerie Friedmann",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-21",
+"motivo": "sin_numero",
+"n": "Moritz Hirsch",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-22",
+"motivo": "sin_numero",
+"n": "Fanny Fröhlich",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-24",
+"motivo": "sin_numero",
+"n": "Klara Fröhlich",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-25",
+"motivo": "sin_numero",
+"n": "Lotti Baumgarten",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-26",
+"motivo": "sin_numero",
+"n": "Katharina Skall",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-27",
+"motivo": "sin_numero",
+"n": "Otto Skall",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-28",
+"motivo": "sin_numero",
+"n": "Irma Skall",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-29",
+"motivo": "sin_numero",
+"n": "Ludwig Drucker",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-3",
+"motivo": "sin_numero",
+"n": "Erna Aufrichtig",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-30",
+"motivo": "sin_numero",
+"n": "Hanni Weisz",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-31",
+"motivo": "sin_numero",
+"n": "Rosa Rubin",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-32",
+"motivo": "sin_numero",
+"n": "Judis Rubin",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-33",
+"motivo": "sin_numero",
+"n": "Gotthold Friedländer",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-34",
+"motivo": "sin_numero",
+"n": "Emma Hittel",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-35",
+"motivo": "sin_numero",
+"n": "Malwine Samuely",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-36",
+"motivo": "sin_numero",
+"n": "Herbert Samuely",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-37",
+"motivo": "sin_numero",
+"n": "Arthur Robitschek",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-38",
+"motivo": "sin_numero",
+"n": "Arabella Robitschek",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-39",
+"motivo": "sin_numero",
+"n": "Gerda Robitschek",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-4",
+"motivo": "sin_numero",
+"n": "Fritz Hindler",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-40",
+"motivo": "sin_numero",
+"n": "Albert Wertheim",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-41",
+"motivo": "sin_numero",
+"n": "Juda Meisl",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-42",
+"motivo": "sin_numero",
+"n": "Agnes Meisl",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-43",
+"motivo": "sin_numero",
+"n": "Erich Meisl",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-44",
+"motivo": "sin_numero",
+"n": "Rause Meisl",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-45",
+"motivo": "sin_numero",
+"n": "Anna Glück",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-46",
+"motivo": "sin_numero",
+"n": "Jakob Glück",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-47",
+"motivo": "sin_numero",
+"n": "Grete Glück",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-48",
+"motivo": "sin_numero",
+"n": "Adolf Glück",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-49",
+"motivo": "sin_numero",
+"n": "Ernst Kohn",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-5",
+"motivo": "sin_numero",
+"n": "Johanna Weiss",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-50",
+"motivo": "sin_numero",
+"n": "Stefanie Brecher",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-51",
+"motivo": "sin_numero",
+"n": "Hermann Grünwald",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-52",
+"motivo": "sin_numero",
+"n": "Sally Goldberg",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-53",
+"motivo": "sin_numero",
+"n": "Minna Dirnfeld",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-54",
+"motivo": "sin_numero",
+"n": "Annie Dirnfeld",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-55",
+"motivo": "sin_numero",
+"n": "Berta Ungier",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-56",
+"motivo": "sin_numero",
+"n": "Manfred Rössler",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-57",
+"motivo": "sin_numero",
+"n": "Moses Jägendorf",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-58",
+"motivo": "sin_numero",
+"n": "Fromit (Frimcie) Jägendorf",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-59",
+"motivo": "sin_numero",
+"n": "Abraham Rottenberg",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-6",
+"motivo": "sin_numero",
+"n": "Heinz Reicher",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-60",
+"motivo": "sin_numero",
+"n": "Luba Rifka Rottenberg",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-61",
+"motivo": "sin_numero",
+"n": "Elise Quartner",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-62",
+"motivo": "sin_numero",
+"n": "Gusti Quartner",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-63",
+"motivo": "sin_numero",
+"n": "Edwin Garfinkel",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-64",
+"motivo": "sin_numero",
+"n": "Frieda Garfinkel",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-65",
+"motivo": "sin_numero",
+"n": "Luise Rothkopf",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-66",
+"motivo": "sin_numero",
+"n": "Josef Tiroler",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-67",
+"motivo": "sin_numero",
+"n": "Fritz Schiller",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-68",
+"motivo": "sin_numero",
+"n": "Hermine Schechner",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-69",
+"motivo": "sin_numero",
+"n": "Anna Kanitz",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-7",
+"motivo": "sin_numero",
+"n": "Gustav Flandarak",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-70",
+"motivo": "sin_numero",
+"n": "Vera Kanitz",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-71",
+"motivo": "sin_numero",
+"n": "Friedrich Ruff",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-72",
+"motivo": "sin_numero",
+"n": "Othmar Ruff",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-73",
+"motivo": "sin_numero",
+"n": "Markus Gröger",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-74",
+"motivo": "sin_numero",
+"n": "Flora Rosenthal",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-75",
+"motivo": "sin_numero",
+"n": "Rudolf Holewa",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-76",
+"motivo": "sin_numero",
+"n": "Olga Bellak",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-77",
+"motivo": "sin_numero",
+"n": "Ferdinand Brod",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-78",
+"motivo": "sin_numero",
+"n": "Linda Brod",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-79",
+"motivo": "sin_numero",
+"n": "Frida Fransmann",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-8",
+"motivo": "sin_numero",
+"n": "Lana Feldmann",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-80",
+"motivo": "sin_numero",
+"n": "Kurt Ehrenhaft",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-81",
+"motivo": "sin_numero",
+"n": "Fanny Beck",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-82",
+"motivo": "sin_numero",
+"n": "Abraham Becher",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-83",
+"motivo": "sin_numero",
+"n": "Leo Becher",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-84",
+"motivo": "sin_numero",
+"n": "Sara Becher",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-327-9",
+"motivo": "sin_numero",
+"n": "Sofie Eisler",
+"a": "Volkertplatz, 1020 Wien",
+"sla": 48.223014,
+"slo": 16.385172
+},
+{
+"id": "sde-336-1",
+"motivo": "auditoria_C:inverso_calle_Obere Donaustraße",
+"n": "Siegfried Gorlitzer",
+"a": "Untere Augartenstraße 1-3, 1020 Wien",
+"sla": 48.219687,
+"slo": 16.371281
+},
+{
+"id": "sde-336-2",
+"motivo": "auditoria_C:inverso_calle_Obere Donaustraße",
+"n": "Olga Schauder, geb. Goldberg",
+"a": "Untere Augartenstraße 1-3, 1020 Wien",
+"sla": 48.219687,
+"slo": 16.371281
+},
+{
+"id": "sde-336-3",
+"motivo": "auditoria_C:inverso_calle_Obere Donaustraße",
+"n": "Josef Schauder",
+"a": "Untere Augartenstraße 1-3, 1020 Wien",
+"sla": 48.219687,
+"slo": 16.371281
+},
+{
+"id": "sde-337-1",
+"motivo": "auditoria_C:inverso_calle_Ferdinandstraße",
+"n": "Moriz Kellermann",
+"a": "Tempelgasse 5A, 1020 Wien",
+"sla": 48.213503,
+"slo": 16.385143
+},
+{
+"id": "sde-337-2",
+"motivo": "auditoria_C:inverso_calle_Ferdinandstraße",
+"n": "Rosalie Kellermann",
+"a": "Tempelgasse 5A, 1020 Wien",
+"sla": 48.213503,
+"slo": 16.385143
+},
+{
+"id": "sde-337-3",
+"motivo": "auditoria_C:inverso_calle_Ferdinandstraße",
+"n": "Berta Woticky",
+"a": "Tempelgasse 5A, 1020 Wien",
+"sla": 48.213503,
+"slo": 16.385143
+},
+{
+"id": "sde-337-4",
+"motivo": "auditoria_C:inverso_calle_Ferdinandstraße",
+"n": "Michael Oxenberg",
+"a": "Tempelgasse 5A, 1020 Wien",
+"sla": 48.213503,
+"slo": 16.385143
+},
+{
+"id": "sde-337-5",
+"motivo": "auditoria_C:inverso_calle_Ferdinandstraße",
+"n": "Sara Beila Liebermann",
+"a": "Tempelgasse 5A, 1020 Wien",
+"sla": 48.213503,
+"slo": 16.385143
+},
+{
+"id": "sde-338-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Max Edelstein",
+"a": "Tempelgasse 3-5, 1020 Wien",
+"sla": 48.213988,
+"slo": 16.384968,
+"geo": {
+"calle": "Tempelgasse",
+"no": "3-5"
+}
+},
+{
+"id": "sde-338-10",
+"motivo": "sin_geocodigo_casa",
+"n": "Debora Schechner",
+"a": "Tempelgasse 3-5, 1020 Wien",
+"sla": 48.213988,
+"slo": 16.384968,
+"geo": {
+"calle": "Tempelgasse",
+"no": "3-5"
+}
+},
+{
+"id": "sde-338-11",
+"motivo": "sin_geocodigo_casa",
+"n": "Siegfried Mayer",
+"a": "Tempelgasse 3-5, 1020 Wien",
+"sla": 48.213988,
+"slo": 16.384968,
+"geo": {
+"calle": "Tempelgasse",
+"no": "3-5"
+}
+},
+{
+"id": "sde-338-12",
+"motivo": "sin_geocodigo_casa",
+"n": "Gisela Birnbaum",
+"a": "Tempelgasse 3-5, 1020 Wien",
+"sla": 48.213988,
+"slo": 16.384968,
+"geo": {
+"calle": "Tempelgasse",
+"no": "3-5"
+}
+},
+{
+"id": "sde-338-13",
+"motivo": "sin_geocodigo_casa",
+"n": "Julie Singer, geb. Steiner",
+"a": "Tempelgasse 3-5, 1020 Wien",
+"sla": 48.213988,
+"slo": 16.384968,
+"geo": {
+"calle": "Tempelgasse",
+"no": "3-5"
+}
+},
+{
+"id": "sde-338-14",
+"motivo": "sin_geocodigo_casa",
+"n": "Martha Wahringer",
+"a": "Tempelgasse 3-5, 1020 Wien",
+"sla": 48.213988,
+"slo": 16.384968,
+"geo": {
+"calle": "Tempelgasse",
+"no": "3-5"
+}
+},
+{
+"id": "sde-338-15",
+"motivo": "sin_geocodigo_casa",
+"n": "Valerie Pollitzer, geb. Singer",
+"a": "Tempelgasse 3-5, 1020 Wien",
+"sla": 48.213988,
+"slo": 16.384968,
+"geo": {
+"calle": "Tempelgasse",
+"no": "3-5"
+}
+},
+{
+"id": "sde-338-16",
+"motivo": "sin_geocodigo_casa",
+"n": "Leopold Pollitzer",
+"a": "Tempelgasse 3-5, 1020 Wien",
+"sla": 48.213988,
+"slo": 16.384968,
+"geo": {
+"calle": "Tempelgasse",
+"no": "3-5"
+}
+},
+{
+"id": "sde-338-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Anna (Chane) Gefner, geb. Edelstein",
+"a": "Tempelgasse 3-5, 1020 Wien",
+"sla": 48.213988,
+"slo": 16.384968,
+"geo": {
+"calle": "Tempelgasse",
+"no": "3-5"
+}
+},
+{
+"id": "sde-338-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Ernestine Kahn, geb. Aufrichtig",
+"a": "Tempelgasse 3-5, 1020 Wien",
+"sla": 48.213988,
+"slo": 16.384968,
+"geo": {
+"calle": "Tempelgasse",
+"no": "3-5"
+}
+},
+{
+"id": "sde-338-4",
+"motivo": "sin_geocodigo_casa",
+"n": "Egon Aufrichtig",
+"a": "Tempelgasse 3-5, 1020 Wien",
+"sla": 48.213988,
+"slo": 16.384968,
+"geo": {
+"calle": "Tempelgasse",
+"no": "3-5"
+}
+},
+{
+"id": "sde-338-5",
+"motivo": "sin_geocodigo_casa",
+"n": "Rosa Stern, geb. Bermann",
+"a": "Tempelgasse 3-5, 1020 Wien",
+"sla": 48.213988,
+"slo": 16.384968,
+"geo": {
+"calle": "Tempelgasse",
+"no": "3-5"
+}
+},
+{
+"id": "sde-338-6",
+"motivo": "sin_geocodigo_casa",
+"n": "Frieda Egert",
+"a": "Tempelgasse 3-5, 1020 Wien",
+"sla": 48.213988,
+"slo": 16.384968,
+"geo": {
+"calle": "Tempelgasse",
+"no": "3-5"
+}
+},
+{
+"id": "sde-338-7",
+"motivo": "sin_geocodigo_casa",
+"n": "Betty Kohut",
+"a": "Tempelgasse 3-5, 1020 Wien",
+"sla": 48.213988,
+"slo": 16.384968,
+"geo": {
+"calle": "Tempelgasse",
+"no": "3-5"
+}
+},
+{
+"id": "sde-338-8",
+"motivo": "sin_geocodigo_casa",
+"n": "Regina Kohut",
+"a": "Tempelgasse 3-5, 1020 Wien",
+"sla": 48.213988,
+"slo": 16.384968,
+"geo": {
+"calle": "Tempelgasse",
+"no": "3-5"
+}
+},
+{
+"id": "sde-338-9",
+"motivo": "sin_geocodigo_casa",
+"n": "Schloime Schechner",
+"a": "Tempelgasse 3-5, 1020 Wien",
+"sla": 48.213988,
+"slo": 16.384968,
+"geo": {
+"calle": "Tempelgasse",
+"no": "3-5"
+}
+},
+{
+"id": "sde-349-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Markus Fleischner",
+"a": "Taborstraße 14, 1020 Wien",
+"sla": 48.21462,
+"slo": 16.3803,
+"geo": {
+"calle": "Taborstraße",
+"no": "14"
+}
+},
+{
+"id": "sde-350-1",
+"motivo": "sin_numero",
+"n": "Salomon Spitzer",
+"a": "Taborstraße/Ecke Karmeliterkirche, 1020 Wien",
+"sla": 48.215737,
+"slo": 16.380144
+},
+{
+"id": "sde-350-2",
+"motivo": "sin_numero",
+"n": "Melanie Weinberg",
+"a": "Taborstraße/Ecke Karmeliterkirche, 1020 Wien",
+"sla": 48.215737,
+"slo": 16.380144
+},
+{
+"id": "sde-350-3",
+"motivo": "sin_numero",
+"n": "Regine Stepper",
+"a": "Taborstraße/Ecke Karmeliterkirche, 1020 Wien",
+"sla": 48.215737,
+"slo": 16.380144
+},
+{
+"id": "sde-350-4",
+"motivo": "sin_numero",
+"n": "Bella Stepper",
+"a": "Taborstraße/Ecke Karmeliterkirche, 1020 Wien",
+"sla": 48.215737,
+"slo": 16.380144
+},
+{
+"id": "sde-350-5",
+"motivo": "sin_numero",
+"n": "Arthur Ackermann",
+"a": "Taborstraße/Ecke Karmeliterkirche, 1020 Wien",
+"sla": 48.215737,
+"slo": 16.380144
+},
+{
+"id": "sde-350-6",
+"motivo": "sin_numero",
+"n": "Friederike Ackermann",
+"a": "Taborstraße/Ecke Karmeliterkirche, 1020 Wien",
+"sla": 48.215737,
+"slo": 16.380144
+},
+{
+"id": "sde-350-7",
+"motivo": "sin_numero",
+"n": "Samuel Ackermann",
+"a": "Taborstraße/Ecke Karmeliterkirche, 1020 Wien",
+"sla": 48.215737,
+"slo": 16.380144
+},
+{
+"id": "sde-350-8",
+"motivo": "sin_numero",
+"n": "Margarete Körner",
+"a": "Taborstraße/Ecke Karmeliterkirche, 1020 Wien",
+"sla": 48.215737,
+"slo": 16.380144
+},
+{
+"id": "sde-375-1",
+"motivo": "discrepancia_41m",
+"n": "Adele Presser",
+"a": "Schmelzgasse 9, 1020 Wien",
+"sla": 48.215971,
+"slo": 16.382198,
+"geo": {
+"m": 40.6,
+"osm": "n5146879958",
+"calle": "Schmelzgasse",
+"no": "9"
+}
+},
+{
+"id": "sde-375-2",
+"motivo": "discrepancia_41m",
+"n": "Harry Teitel",
+"a": "Schmelzgasse 9, 1020 Wien",
+"sla": 48.215971,
+"slo": 16.382198,
+"geo": {
+"m": 40.6,
+"osm": "n5146879958",
+"calle": "Schmelzgasse",
+"no": "9"
+}
+},
+{
+"id": "sde-375-3",
+"motivo": "discrepancia_41m",
+"n": "Freida Steinbock",
+"a": "Schmelzgasse 9, 1020 Wien",
+"sla": 48.215971,
+"slo": 16.382198,
+"geo": {
+"m": 40.6,
+"osm": "n5146879958",
+"calle": "Schmelzgasse",
+"no": "9"
+}
+},
+{
+"id": "sde-375-4",
+"motivo": "discrepancia_41m",
+"n": "Bernhard Steinbock",
+"a": "Schmelzgasse 9, 1020 Wien",
+"sla": 48.215971,
+"slo": 16.382198,
+"geo": {
+"m": 40.6,
+"osm": "n5146879958",
+"calle": "Schmelzgasse",
+"no": "9"
+}
+},
+{
+"id": "sde-375-5",
+"motivo": "discrepancia_41m",
+"n": "Samuel Feldstein",
+"a": "Schmelzgasse 9, 1020 Wien",
+"sla": 48.215971,
+"slo": 16.382198,
+"geo": {
+"m": 40.6,
+"osm": "n5146879958",
+"calle": "Schmelzgasse",
+"no": "9"
+}
+},
+{
+"id": "sde-375-6",
+"motivo": "discrepancia_41m",
+"n": "Irma Silbermann",
+"a": "Schmelzgasse 9, 1020 Wien",
+"sla": 48.215971,
+"slo": 16.382198,
+"geo": {
+"m": 40.6,
+"osm": "n5146879958",
+"calle": "Schmelzgasse",
+"no": "9"
+}
+},
+{
+"id": "sde-375-7",
+"motivo": "discrepancia_41m",
+"n": "Olga Grünbaum",
+"a": "Schmelzgasse 9, 1020 Wien",
+"sla": 48.215971,
+"slo": 16.382198,
+"geo": {
+"m": 40.6,
+"osm": "n5146879958",
+"calle": "Schmelzgasse",
+"no": "9"
+}
+},
+{
+"id": "sde-375-8",
+"motivo": "discrepancia_41m",
+"n": "Rachella Finzi",
+"a": "Schmelzgasse 9, 1020 Wien",
+"sla": 48.215971,
+"slo": 16.382198,
+"geo": {
+"m": 40.6,
+"osm": "n5146879958",
+"calle": "Schmelzgasse",
+"no": "9"
+}
+},
+{
+"id": "sde-375-9",
+"motivo": "discrepancia_41m",
+"n": "Ignaz Goldberger",
+"a": "Schmelzgasse 9, 1020 Wien",
+"sla": 48.215971,
+"slo": 16.382198,
+"geo": {
+"m": 40.6,
+"osm": "n5146879958",
+"calle": "Schmelzgasse",
+"no": "9"
+}
+},
+{
+"id": "sde-381-3",
+"motivo": "varias_personas",
+"n": "Edith Landau und Grete Landau",
+"a": "Schwarzingergasse 2, 1020 Wien"
+},
+{
+"id": "sde-383-1",
+"motivo": "auditoria_B:dudoso_con_n9278468285_5m",
+"n": "Chaje Knobloch",
+"a": "Schwarzingergasse 6, 1020 Wien",
+"sla": 48.219383,
+"slo": 16.377389
+},
+{
+"id": "sde-383-2",
+"motivo": "auditoria_B:dudoso_con_n9278468286_5m",
+"n": "Erna Knobloch",
+"a": "Schwarzingergasse 6, 1020 Wien",
+"sla": 48.219383,
+"slo": 16.377389
+},
+{
+"id": "sde-383-3",
+"motivo": "auditoria_B:dudoso_con_n9278468287_5m",
+"n": "Gittel Knobloch",
+"a": "Schwarzingergasse 6, 1020 Wien",
+"sla": 48.219383,
+"slo": 16.377389
+},
+{
+"id": "sde-39-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Stefanie Hoffman, geb. Fion",
+"a": "Blechturmgasse 18, 1040 Wien",
+"sla": 48.18617,
+"slo": 16.366662,
+"geo": {
+"calle": "Blechturmgasse",
+"no": "18"
+}
+},
+{
+"id": "sde-400-1",
+"motivo": "sin_numero",
+"n": "Ernst Bock",
+"a": "Nestroyplatz / 2., Praterstraße 34, 1020 Wien",
+"sla": 48.2146,
+"slo": 16.38437
+},
+{
+"id": "sde-400-2",
+"motivo": "sin_numero",
+"n": "Eugenie Wagner",
+"a": "Nestroyplatz / 2., Praterstraße 34, 1020 Wien",
+"sla": 48.2146,
+"slo": 16.38437
+},
+{
+"id": "sde-400-3",
+"motivo": "sin_numero",
+"n": "Heinrich Wagner",
+"a": "Nestroyplatz / 2., Praterstraße 34, 1020 Wien",
+"sla": 48.2146,
+"slo": 16.38437
+},
+{
+"id": "sde-408-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Cäcilie Löwenthal",
+"a": "Pfeffergasse 3, 1020 Wien",
+"sla": 48.221974,
+"slo": 16.381911,
+"geo": {
+"calle": "Pfeffergasse",
+"no": "3"
+}
+},
+{
+"id": "sde-408-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Rosalie Löwenthal",
+"a": "Pfeffergasse 3, 1020 Wien",
+"sla": 48.221974,
+"slo": 16.381911,
+"geo": {
+"calle": "Pfeffergasse",
+"no": "3"
+}
+},
+{
+"id": "sde-408-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Wilhelm Löwenthal",
+"a": "Pfeffergasse 3, 1020 Wien",
+"sla": 48.221974,
+"slo": 16.381911,
+"geo": {
+"calle": "Pfeffergasse",
+"no": "3"
+}
+},
+{
+"id": "sde-408-4",
+"motivo": "sin_geocodigo_casa",
+"n": "Karl Löwenthal",
+"a": "Pfeffergasse 3, 1020 Wien",
+"sla": 48.221974,
+"slo": 16.381911,
+"geo": {
+"calle": "Pfeffergasse",
+"no": "3"
+}
+},
+{
+"id": "sde-412-1",
+"motivo": "varias_personas",
+"n": "Josefine Höfer, geb. Glaser; (früher: Johanna Löw)",
+"a": "Paffrathgasse 5, 1020 Wien"
+},
+{
+"id": "sde-415-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Sigmund Beres",
+"a": "Odeongasse 6, 1020 Wien",
+"sla": 48.21774,
+"slo": 16.38463,
+"geo": {
+"calle": "Odeongasse",
+"no": "6"
+}
+},
+{
+"id": "sde-415-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Max Beres",
+"a": "Odeongasse 6, 1020 Wien",
+"sla": 48.21774,
+"slo": 16.38463,
+"geo": {
+"calle": "Odeongasse",
+"no": "6"
+}
+},
+{
+"id": "sde-415-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Rosa Beres, geb. Goldenstein",
+"a": "Odeongasse 6, 1020 Wien",
+"sla": 48.21774,
+"slo": 16.38463,
+"geo": {
+"calle": "Odeongasse",
+"no": "6"
+}
+},
+{
+"id": "sde-415-4",
+"motivo": "sin_geocodigo_casa",
+"n": "Julie Platscher",
+"a": "Odeongasse 6, 1020 Wien",
+"sla": 48.21774,
+"slo": 16.38463,
+"geo": {
+"calle": "Odeongasse",
+"no": "6"
+}
+},
+{
+"id": "sde-419-1",
+"motivo": "auditoria_C:inverso_calle_Kleine Pfarrgasse",
+"n": "Lilly Szuran",
+"a": "Obere Augartenstraße 72, 1020 Wien",
+"sla": 48.219247,
+"slo": 16.380159
+},
+{
+"id": "sde-419-2",
+"motivo": "auditoria_C:inverso_calle_Kleine Pfarrgasse",
+"n": "Rosa Schönfeld",
+"a": "Obere Augartenstraße 72, 1020 Wien",
+"sla": 48.219247,
+"slo": 16.380159
+},
+{
+"id": "sde-419-3",
+"motivo": "auditoria_C:inverso_calle_Kleine Pfarrgasse",
+"n": "Heinz Herzfeld",
+"a": "Obere Augartenstraße 72, 1020 Wien",
+"sla": 48.219247,
+"slo": 16.380159
+},
+{
+"id": "sde-419-4",
+"motivo": "auditoria_C:inverso_calle_Kleine Pfarrgasse",
+"n": "Kurt Herzfeld",
+"a": "Obere Augartenstraße 72, 1020 Wien",
+"sla": 48.219247,
+"slo": 16.380159
+},
+{
+"id": "sde-419-5",
+"motivo": "auditoria_C:inverso_calle_Kleine Pfarrgasse",
+"n": "Egon Kant",
+"a": "Obere Augartenstraße 72, 1020 Wien",
+"sla": 48.219247,
+"slo": 16.380159
+},
+{
+"id": "sde-419-6",
+"motivo": "auditoria_C:inverso_calle_Kleine Pfarrgasse",
+"n": "Susanne Steckel",
+"a": "Obere Augartenstraße 72, 1020 Wien",
+"sla": 48.219247,
+"slo": 16.380159
+},
+{
+"id": "sde-419-7",
+"motivo": "auditoria_C:inverso_calle_Kleine Pfarrgasse",
+"n": "Herta Rudich",
+"a": "Obere Augartenstraße 72, 1020 Wien",
+"sla": 48.219247,
+"slo": 16.380159
+},
+{
+"id": "sde-419-8",
+"motivo": "auditoria_C:inverso_calle_Kleine Pfarrgasse",
+"n": "Fritz Deutsch",
+"a": "Obere Augartenstraße 72, 1020 Wien",
+"sla": 48.219247,
+"slo": 16.380159
+},
+{
+"id": "sde-420-1",
+"motivo": "auditoria_C:inverso_calle_Gaußplatz",
+"n": "Lazar Chary",
+"a": "Obere Augartenstraße 2, 1020 Wien",
+"sla": 48.225661,
+"slo": 16.37008
+},
+{
+"id": "sde-420-2",
+"motivo": "auditoria_C:inverso_calle_Gaußplatz",
+"n": "Mindel Chary",
+"a": "Obere Augartenstraße 2, 1020 Wien",
+"sla": 48.225661,
+"slo": 16.37008
+},
+{
+"id": "sde-420-3",
+"motivo": "auditoria_C:inverso_calle_Gaußplatz",
+"n": "Margarete Chary",
+"a": "Obere Augartenstraße 2, 1020 Wien",
+"sla": 48.225661,
+"slo": 16.37008
+},
+{
+"id": "sde-445-1",
+"motivo": "discrepancia_28m",
+"n": "Debora Hauser",
+"a": "Große Sperlgasse 4, 1020 Wien",
+"sla": 48.216491,
+"slo": 16.378743,
+"geo": {
+"m": 28.4,
+"osm": "n10959439142",
+"calle": "Große Sperlgasse",
+"no": "4"
+}
+},
+{
+"id": "sde-445-2",
+"motivo": "discrepancia_28m",
+"n": "Jakob Hauser",
+"a": "Große Sperlgasse 4, 1020 Wien",
+"sla": 48.216491,
+"slo": 16.378743,
+"geo": {
+"m": 28.4,
+"osm": "n10959439142",
+"calle": "Große Sperlgasse",
+"no": "4"
+}
+},
+{
+"id": "sde-445-3",
+"motivo": "discrepancia_28m",
+"n": "Regine Langberg",
+"a": "Große Sperlgasse 4, 1020 Wien",
+"sla": 48.216491,
+"slo": 16.378743,
+"geo": {
+"m": 28.4,
+"osm": "n10959439142",
+"calle": "Große Sperlgasse",
+"no": "4"
+}
+},
+{
+"id": "sde-445-4",
+"motivo": "discrepancia_28m",
+"n": "Karl Mohr",
+"a": "Große Sperlgasse 4, 1020 Wien",
+"sla": 48.216491,
+"slo": 16.378743,
+"geo": {
+"m": 28.4,
+"osm": "n10959439142",
+"calle": "Große Sperlgasse",
+"no": "4"
+}
+},
+{
+"id": "sde-445-5",
+"motivo": "discrepancia_28m",
+"n": "Selma Mohr",
+"a": "Große Sperlgasse 4, 1020 Wien",
+"sla": 48.216491,
+"slo": 16.378743,
+"geo": {
+"m": 28.4,
+"osm": "n10959439142",
+"calle": "Große Sperlgasse",
+"no": "4"
+}
+},
+{
+"id": "sde-445-6",
+"motivo": "discrepancia_28m",
+"n": "Charlotte Preiss, geb. Wachsberger",
+"a": "Große Sperlgasse 4, 1020 Wien",
+"sla": 48.216491,
+"slo": 16.378743,
+"geo": {
+"m": 28.4,
+"osm": "n10959439142",
+"calle": "Große Sperlgasse",
+"no": "4"
+}
+},
+{
+"id": "sde-446-1",
+"motivo": "auditoria_C:inverso_calle_Ludwig-Hirsch-Platz",
+"n": "Edith Silberberg",
+"a": "Große Sperlgasse 8, 1020 Wien",
+"sla": 48.21694,
+"slo": 16.378297
+},
+{
+"id": "sde-446-2",
+"motivo": "auditoria_C:inverso_calle_Ludwig-Hirsch-Platz",
+"n": "Adolf Silberberg",
+"a": "Große Sperlgasse 8, 1020 Wien",
+"sla": 48.21694,
+"slo": 16.378297
+},
+{
+"id": "sde-446-3",
+"motivo": "auditoria_C:inverso_calle_Ludwig-Hirsch-Platz",
+"n": "Vilma Silberberg, geb. Mendl",
+"a": "Große Sperlgasse 8, 1020 Wien",
+"sla": 48.21694,
+"slo": 16.378297
+},
+{
+"id": "sde-461-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Heinz Schäfer",
+"a": "Max-Winter-Platz 1-2, 1020 Wien",
+"sla": 48.220082,
+"slo": 16.399565,
+"geo": {
+"calle": "Max-Winter-Platz",
+"no": "1-2"
+}
+},
+{
+"id": "sde-461-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Herbert Meinbach",
+"a": "Max-Winter-Platz 1-2, 1020 Wien",
+"sla": 48.220082,
+"slo": 16.399565,
+"geo": {
+"calle": "Max-Winter-Platz",
+"no": "1-2"
+}
+},
+{
+"id": "sde-462-1",
+"motivo": "sin_numero",
+"n": "Fischel Katz",
+"a": "Manes-Sperber-Park, 1020 Wien",
+"sla": 48.214082,
+"slo": 16.377963
+},
+{
+"id": "sde-462-2",
+"motivo": "sin_numero",
+"n": "Perl Katz",
+"a": "Manes-Sperber-Park, 1020 Wien",
+"sla": 48.214082,
+"slo": 16.377963
+},
+{
+"id": "sde-462-3",
+"motivo": "sin_numero",
+"n": "Hermine Katz",
+"a": "Manes-Sperber-Park, 1020 Wien",
+"sla": 48.214082,
+"slo": 16.377963
+},
+{
+"id": "sde-462-4",
+"motivo": "sin_numero",
+"n": "Josef Katz",
+"a": "Manes-Sperber-Park, 1020 Wien",
+"sla": 48.214082,
+"slo": 16.377963
+},
+{
+"id": "sde-462-5",
+"motivo": "sin_numero",
+"n": "Jakob Lang",
+"a": "Manes-Sperber-Park, 1020 Wien",
+"sla": 48.214082,
+"slo": 16.377963
+},
+{
+"id": "sde-462-6",
+"motivo": "sin_numero",
+"n": "Gele Sprincie Lang, geb. März",
+"a": "Manes-Sperber-Park, 1020 Wien",
+"sla": 48.214082,
+"slo": 16.377963
+},
+{
+"id": "sde-462-7",
+"motivo": "sin_numero",
+"n": "Max Ehrenreich",
+"a": "Manes-Sperber-Park, 1020 Wien",
+"sla": 48.214082,
+"slo": 16.377963
+},
+{
+"id": "sde-462-8",
+"motivo": "sin_numero",
+"n": "Hermine Ehrenreich",
+"a": "Manes-Sperber-Park, 1020 Wien",
+"sla": 48.214082,
+"slo": 16.377963
+},
+{
+"id": "sde-473-1",
+"motivo": "sin_numero",
+"n": "Tini Kleinmann",
+"a": "Leopoldsgasse/Im Werd, 1020 Wien",
+"sla": 48.218983,
+"slo": 16.376758
+},
+{
+"id": "sde-473-2",
+"motivo": "sin_numero",
+"n": "Herta Kleinmann",
+"a": "Leopoldsgasse/Im Werd, 1020 Wien",
+"sla": 48.218983,
+"slo": 16.376758
+},
+{
+"id": "sde-473-3",
+"motivo": "sin_numero",
+"n": "Sure Mehler-Bergmann",
+"a": "Leopoldsgasse/Im Werd, 1020 Wien",
+"sla": 48.218983,
+"slo": 16.376758
+},
+{
+"id": "sde-473-4",
+"motivo": "sin_numero",
+"n": "Oskar Hirsch",
+"a": "Leopoldsgasse/Im Werd, 1020 Wien",
+"sla": 48.218983,
+"slo": 16.376758
+},
+{
+"id": "sde-473-5",
+"motivo": "sin_numero",
+"n": "Berthold Schwarztuch",
+"a": "Leopoldsgasse/Im Werd, 1020 Wien",
+"sla": 48.218983,
+"slo": 16.376758
+},
+{
+"id": "sde-473-6",
+"motivo": "sin_numero",
+"n": "Josef Herzfeld",
+"a": "Leopoldsgasse/Im Werd, 1020 Wien",
+"sla": 48.218983,
+"slo": 16.376758
+},
+{
+"id": "sde-473-7",
+"motivo": "sin_numero",
+"n": "Oskar Hojtasch",
+"a": "Leopoldsgasse/Im Werd, 1020 Wien",
+"sla": 48.218983,
+"slo": 16.376758
+},
+{
+"id": "sde-473-8",
+"motivo": "sin_numero",
+"n": "Rosa Neumann",
+"a": "Leopoldsgasse/Im Werd, 1020 Wien",
+"sla": 48.218983,
+"slo": 16.376758
+},
+{
+"id": "sde-475-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Betti Himmelreich, geb. Breier",
+"a": "Lessinggasse 8, 1020 Wien",
+"sla": 48.223683,
+"slo": 16.383576,
+"geo": {
+"calle": "Lessinggasse",
+"no": "8"
+}
+},
+{
+"id": "sde-475-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Sandor Himmelreich",
+"a": "Lessinggasse 8, 1020 Wien",
+"sla": 48.223683,
+"slo": 16.383576,
+"geo": {
+"calle": "Lessinggasse",
+"no": "8"
+}
+},
+{
+"id": "sde-475-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Ferdinand Himmelreich",
+"a": "Lessinggasse 8, 1020 Wien",
+"sla": 48.223683,
+"slo": 16.383576,
+"geo": {
+"calle": "Lessinggasse",
+"no": "8"
+}
+},
+{
+"id": "sde-477-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Elsa Böhm, geb. Luka",
+"a": "Lilienbrunngasse 9, 1020 Wien",
+"sla": 48.214186,
+"slo": 16.377727,
+"geo": {
+"calle": "Lilienbrunngasse",
+"no": "9"
+}
+},
+{
+"id": "sde-477-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Otto Böhm",
+"a": "Lilienbrunngasse 9, 1020 Wien",
+"sla": 48.214186,
+"slo": 16.377727,
+"geo": {
+"calle": "Lilienbrunngasse",
+"no": "9"
+}
+},
+{
+"id": "sde-477-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Ernestine Stark",
+"a": "Lilienbrunngasse 9, 1020 Wien",
+"sla": 48.214186,
+"slo": 16.377727,
+"geo": {
+"calle": "Lilienbrunngasse",
+"no": "9"
+}
+},
+{
+"id": "sde-477-4",
+"motivo": "sin_geocodigo_casa",
+"n": "Herbert Stark",
+"a": "Lilienbrunngasse 9, 1020 Wien",
+"sla": 48.214186,
+"slo": 16.377727,
+"geo": {
+"calle": "Lilienbrunngasse",
+"no": "9"
+}
+},
+{
+"id": "sde-477-5",
+"motivo": "sin_geocodigo_casa",
+"n": "Simon Alois Kronfeld",
+"a": "Lilienbrunngasse 9, 1020 Wien",
+"sla": 48.214186,
+"slo": 16.377727,
+"geo": {
+"calle": "Lilienbrunngasse",
+"no": "9"
+}
+},
+{
+"id": "sde-477-6",
+"motivo": "sin_geocodigo_casa",
+"n": "Margarete Neu, geb. Kronfeld",
+"a": "Lilienbrunngasse 9, 1020 Wien",
+"sla": 48.214186,
+"slo": 16.377727,
+"geo": {
+"calle": "Lilienbrunngasse",
+"no": "9"
+}
+},
+{
+"id": "sde-477-7",
+"motivo": "sin_geocodigo_casa",
+"n": "Albin Neu",
+"a": "Lilienbrunngasse 9, 1020 Wien",
+"sla": 48.214186,
+"slo": 16.377727,
+"geo": {
+"calle": "Lilienbrunngasse",
+"no": "9"
+}
+},
+{
+"id": "sde-483-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Frieda Dinger",
+"a": "Krummbaumgasse 2, 1020 Wien",
+"sla": 48.21689,
+"slo": 16.37562,
+"geo": {
+"calle": "Krummbaumgasse",
+"no": "2"
+}
+},
+{
+"id": "sde-483-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Malke Dinger",
+"a": "Krummbaumgasse 2, 1020 Wien",
+"sla": 48.21689,
+"slo": 16.37562,
+"geo": {
+"calle": "Krummbaumgasse",
+"no": "2"
+}
+},
+{
+"id": "sde-486-1",
+"motivo": "sin_numero",
+"n": "Erich Bilgurei",
+"a": "Kleine Sperlgasse/Lilienbrunngasse, 1020 Wien",
+"sla": 48.215773,
+"slo": 16.378719
+},
+{
+"id": "sde-486-2",
+"motivo": "sin_numero",
+"n": "Gertrud Bilgurei",
+"a": "Kleine Sperlgasse/Lilienbrunngasse, 1020 Wien",
+"sla": 48.215773,
+"slo": 16.378719
+},
+{
+"id": "sde-486-3",
+"motivo": "sin_numero",
+"n": "Rosa Bilgurei",
+"a": "Kleine Sperlgasse/Lilienbrunngasse, 1020 Wien",
+"sla": 48.215773,
+"slo": 16.378719
+},
+{
+"id": "sde-486-4",
+"motivo": "sin_numero",
+"n": "Josef Mendel Feingold recte Spiegel",
+"a": "Kleine Sperlgasse/Lilienbrunngasse, 1020 Wien",
+"sla": 48.215773,
+"slo": 16.378719
+},
+{
+"id": "sde-486-5",
+"motivo": "sin_numero",
+"n": "Wilhelmine Hirsch",
+"a": "Kleine Sperlgasse/Lilienbrunngasse, 1020 Wien",
+"sla": 48.215773,
+"slo": 16.378719
+},
+{
+"id": "sde-486-6",
+"motivo": "sin_numero",
+"n": "Michael Salczer",
+"a": "Kleine Sperlgasse/Lilienbrunngasse, 1020 Wien",
+"sla": 48.215773,
+"slo": 16.378719
+},
+{
+"id": "sde-486-7",
+"motivo": "sin_numero",
+"n": "Sidonie Salczer",
+"a": "Kleine Sperlgasse/Lilienbrunngasse, 1020 Wien",
+"sla": 48.215773,
+"slo": 16.378719
+},
+{
+"id": "sde-499-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Adele Jellinek",
+"a": "Heinestraße 30-32, 1020 Wien",
+"sla": 48.219172,
+"slo": 16.387549,
+"geo": {
+"calle": "Heinestraße",
+"no": "30-32"
+}
+},
+{
+"id": "sde-499-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Walter Lindenbaum",
+"a": "Heinestraße 30-32, 1020 Wien",
+"sla": 48.219172,
+"slo": 16.387549,
+"geo": {
+"calle": "Heinestraße",
+"no": "30-32"
+}
+},
+{
+"id": "sde-499-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Thekla Merwin",
+"a": "Heinestraße 30-32, 1020 Wien",
+"sla": 48.219172,
+"slo": 16.387549,
+"geo": {
+"calle": "Heinestraße",
+"no": "30-32"
+}
+},
+{
+"id": "sde-499-4",
+"motivo": "sin_geocodigo_casa",
+"n": "Adolf Unger",
+"a": "Heinestraße 30-32, 1020 Wien",
+"sla": 48.219172,
+"slo": 16.387549,
+"geo": {
+"calle": "Heinestraße",
+"no": "30-32"
+}
+},
+{
+"id": "sde-500-1",
+"motivo": "sin_numero",
+"n": "Rudolf Sonnenschein",
+"a": "Karmelitermarkt/ Leopoldsgasse, 1020 Wien",
+"sla": 48.217344,
+"slo": 16.377512
+},
+{
+"id": "sde-500-2",
+"motivo": "sin_numero",
+"n": "Therese Sonnenschein",
+"a": "Karmelitermarkt/ Leopoldsgasse, 1020 Wien",
+"sla": 48.217344,
+"slo": 16.377512
+},
+{
+"id": "sde-500-3",
+"motivo": "sin_numero",
+"n": "Richard Weihs",
+"a": "Karmelitermarkt/ Leopoldsgasse, 1020 Wien",
+"sla": 48.217344,
+"slo": 16.377512
+},
+{
+"id": "sde-500-4",
+"motivo": "sin_numero",
+"n": "Mathilde Weihs, geb. Sonnenschein",
+"a": "Karmelitermarkt/ Leopoldsgasse, 1020 Wien",
+"sla": 48.217344,
+"slo": 16.377512
+},
+{
+"id": "sde-507-5",
+"motivo": "varias_personas",
+"n": "Josef & Hugo Uszerowicz",
+"a": "Herminengasse 12, 1020 Wien"
+},
+{
+"id": "sde-512-1",
+"motivo": "sin_numero",
+"n": "Leo Engelmann",
+"a": "Karmelitermarkt /Marktamt, 1020 Wien",
+"sla": 48.217724,
+"slo": 16.376848
+},
+{
+"id": "sde-512-10",
+"motivo": "sin_numero",
+"n": "Sioma Lechtmann",
+"a": "Karmelitermarkt /Marktamt, 1020 Wien",
+"sla": 48.217724,
+"slo": 16.376848
+},
+{
+"id": "sde-512-2",
+"motivo": "sin_numero",
+"n": "Moses Fisch",
+"a": "Karmelitermarkt /Marktamt, 1020 Wien",
+"sla": 48.217724,
+"slo": 16.376848
+},
+{
+"id": "sde-512-3",
+"motivo": "sin_numero",
+"n": "Herbert Josef Manowil",
+"a": "Karmelitermarkt /Marktamt, 1020 Wien",
+"sla": 48.217724,
+"slo": 16.376848
+},
+{
+"id": "sde-512-4",
+"motivo": "sin_numero",
+"n": "Leopold Gustav Stockinger",
+"a": "Karmelitermarkt /Marktamt, 1020 Wien",
+"sla": 48.217724,
+"slo": 16.376848
+},
+{
+"id": "sde-512-5",
+"motivo": "sin_numero",
+"n": "Julius Günser",
+"a": "Karmelitermarkt /Marktamt, 1020 Wien",
+"sla": 48.217724,
+"slo": 16.376848
+},
+{
+"id": "sde-512-6",
+"motivo": "sin_numero",
+"n": "Erich Horetzky",
+"a": "Karmelitermarkt /Marktamt, 1020 Wien",
+"sla": 48.217724,
+"slo": 16.376848
+},
+{
+"id": "sde-512-7",
+"motivo": "sin_numero",
+"n": "Franz Storkan",
+"a": "Karmelitermarkt /Marktamt, 1020 Wien",
+"sla": 48.217724,
+"slo": 16.376848
+},
+{
+"id": "sde-512-8",
+"motivo": "sin_numero",
+"n": "Walter Swoboda",
+"a": "Karmelitermarkt /Marktamt, 1020 Wien",
+"sla": 48.217724,
+"slo": 16.376848
+},
+{
+"id": "sde-512-9",
+"motivo": "sin_numero",
+"n": "Heinrich Kämpf",
+"a": "Karmelitermarkt /Marktamt, 1020 Wien",
+"sla": 48.217724,
+"slo": 16.376848
+},
+{
+"id": "sde-52-1",
+"motivo": "auditoria_C:inverso_calle_ninguna",
+"n": "Maria von Newlinski, geborene Beinhacker",
+"a": "Prinz-Eugen-Straße 18, 1040 Wien",
+"sla": 48.195563,
+"slo": 16.376356
+},
+{
+"id": "sde-529-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Saul Horowitz",
+"a": "Franz-Hochedlinger-Gasse 10, 1020 Wien",
+"sla": 48.218802,
+"slo": 16.374012,
+"geo": {
+"calle": "Franz-Hochedlinger-Gasse",
+"no": "10"
+}
+},
+{
+"id": "sde-529-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Klara Horowitz, geb. Hausknecht",
+"a": "Franz-Hochedlinger-Gasse 10, 1020 Wien",
+"sla": 48.218802,
+"slo": 16.374012,
+"geo": {
+"calle": "Franz-Hochedlinger-Gasse",
+"no": "10"
+}
+},
+{
+"id": "sde-529-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Scheindel Bucker",
+"a": "Franz-Hochedlinger-Gasse 10, 1020 Wien",
+"sla": 48.218802,
+"slo": 16.374012,
+"geo": {
+"calle": "Franz-Hochedlinger-Gasse",
+"no": "10"
+}
+},
+{
+"id": "sde-56-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Dr. Irene Langer, geborene Kornhauser",
+"a": "Margaretengürtel 114-118, 1050 Wien",
+"sla": 48.183457,
+"slo": 16.347313,
+"geo": {
+"calle": "Margaretengürtel",
+"no": "114-118"
+}
+},
+{
+"id": "sde-600-1",
+"motivo": "auditoria_C:inverso_calle_Zirkusgasse",
+"n": "Johanna Hofmann",
+"a": "Praterstraße 17, 1020 Wien",
+"sla": 48.213753,
+"slo": 16.382141
+},
+{
+"id": "sde-600-2",
+"motivo": "auditoria_C:inverso_calle_Zirkusgasse",
+"n": "Ciwye Hoffmann",
+"a": "Praterstraße 17, 1020 Wien",
+"sla": 48.213753,
+"slo": 16.382141
+},
+{
+"id": "sde-600-3",
+"motivo": "auditoria_C:inverso_calle_Zirkusgasse",
+"n": "Bernhard Hofmann",
+"a": "Praterstraße 17, 1020 Wien",
+"sla": 48.213753,
+"slo": 16.382141
+},
+{
+"id": "sde-605-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Clara Ruhmann, geb. Klein",
+"a": "Schottenring 32, 1010 Wien",
+"sla": 48.217144,
+"slo": 16.370125,
+"geo": {
+"calle": "Schottenring",
+"no": "32"
+}
+},
+{
+"id": "sde-605-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Anna Maria Sanditz, geb. Ruhmann",
+"a": "Schottenring 32, 1010 Wien",
+"sla": 48.217144,
+"slo": 16.370125,
+"geo": {
+"calle": "Schottenring",
+"no": "32"
+}
+},
+{
+"id": "sde-611-1",
+"motivo": "auditoria_C:inverso_calle_ninguna",
+"n": "Isabella Drucker",
+"a": "Mariahilferstraße 103, 1060 Wien",
+"sla": 48.196827,
+"slo": 16.345427
+},
+{
+"id": "sde-611-2",
+"motivo": "auditoria_C:inverso_calle_ninguna",
+"n": "Fanny Drucker, geb. Podolier",
+"a": "Mariahilferstraße 103, 1060 Wien",
+"sla": 48.196827,
+"slo": 16.345427
+},
+{
+"id": "sde-611-3",
+"motivo": "auditoria_C:inverso_calle_ninguna",
+"n": "Hermann Drucker",
+"a": "Mariahilferstraße 103, 1060 Wien",
+"sla": 48.196827,
+"slo": 16.345427
+},
+{
+"id": "sde-625-1",
+"motivo": "direccion_no_encontrada",
+"n": "Malvine Wagner",
+"a": "Schöllerhofgasse 7-9, 1020 Wien",
+"sla": 48.214066,
+"slo": 16.378547,
+"geo": {
+"calle": "Schöllerhofgasse",
+"no": "7-9"
+}
+},
+{
+"id": "sde-625-10",
+"motivo": "direccion_no_encontrada",
+"n": "Ilse Krausz",
+"a": "Schöllerhofgasse 7-9, 1020 Wien",
+"sla": 48.214066,
+"slo": 16.378547,
+"geo": {
+"calle": "Schöllerhofgasse",
+"no": "7-9"
+}
+},
+{
+"id": "sde-625-2",
+"motivo": "direccion_no_encontrada",
+"n": "Diana Ziegler",
+"a": "Schöllerhofgasse 7-9, 1020 Wien",
+"sla": 48.214066,
+"slo": 16.378547,
+"geo": {
+"calle": "Schöllerhofgasse",
+"no": "7-9"
+}
+},
+{
+"id": "sde-625-3",
+"motivo": "direccion_no_encontrada",
+"n": "Süsskind Ziegler",
+"a": "Schöllerhofgasse 7-9, 1020 Wien",
+"sla": 48.214066,
+"slo": 16.378547,
+"geo": {
+"calle": "Schöllerhofgasse",
+"no": "7-9"
+}
+},
+{
+"id": "sde-625-4",
+"motivo": "direccion_no_encontrada",
+"n": "Franziska Ziegler",
+"a": "Schöllerhofgasse 7-9, 1020 Wien",
+"sla": 48.214066,
+"slo": 16.378547,
+"geo": {
+"calle": "Schöllerhofgasse",
+"no": "7-9"
+}
+},
+{
+"id": "sde-625-5",
+"motivo": "direccion_no_encontrada",
+"n": "Manfred Ziegler",
+"a": "Schöllerhofgasse 7-9, 1020 Wien",
+"sla": 48.214066,
+"slo": 16.378547,
+"geo": {
+"calle": "Schöllerhofgasse",
+"no": "7-9"
+}
+},
+{
+"id": "sde-625-6",
+"motivo": "direccion_no_encontrada",
+"n": "Kurt Ziegler",
+"a": "Schöllerhofgasse 7-9, 1020 Wien",
+"sla": 48.214066,
+"slo": 16.378547,
+"geo": {
+"calle": "Schöllerhofgasse",
+"no": "7-9"
+}
+},
+{
+"id": "sde-625-7",
+"motivo": "direccion_no_encontrada",
+"n": "Emil Krausz",
+"a": "Schöllerhofgasse 7-9, 1020 Wien",
+"sla": 48.214066,
+"slo": 16.378547,
+"geo": {
+"calle": "Schöllerhofgasse",
+"no": "7-9"
+}
+},
+{
+"id": "sde-625-8",
+"motivo": "direccion_no_encontrada",
+"n": "Hilda Krausz",
+"a": "Schöllerhofgasse 7-9, 1020 Wien",
+"sla": 48.214066,
+"slo": 16.378547,
+"geo": {
+"calle": "Schöllerhofgasse",
+"no": "7-9"
+}
+},
+{
+"id": "sde-625-9",
+"motivo": "direccion_no_encontrada",
+"n": "Egon Krausz",
+"a": "Schöllerhofgasse 7-9, 1020 Wien",
+"sla": 48.214066,
+"slo": 16.378547,
+"geo": {
+"calle": "Schöllerhofgasse",
+"no": "7-9"
+}
+},
+{
+"id": "sde-63-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Ernst Friedrich",
+"a": "Blumauergasse 22, 1020 Wien",
+"sla": 48.218214,
+"slo": 16.385234,
+"geo": {
+"calle": "Blumauergasse",
+"no": "22"
+}
+},
+{
+"id": "sde-63-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Margarethe Gold",
+"a": "Blumauergasse 22, 1020 Wien",
+"sla": 48.218214,
+"slo": 16.385234,
+"geo": {
+"calle": "Blumauergasse",
+"no": "22"
+}
+},
+{
+"id": "sde-63-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Rudolf Klopper",
+"a": "Blumauergasse 22, 1020 Wien",
+"sla": 48.218214,
+"slo": 16.385234,
+"geo": {
+"calle": "Blumauergasse",
+"no": "22"
+}
+},
+{
+"id": "sde-63-4",
+"motivo": "sin_geocodigo_casa",
+"n": "Ruchel Süsser",
+"a": "Blumauergasse 22, 1020 Wien",
+"sla": 48.218214,
+"slo": 16.385234,
+"geo": {
+"calle": "Blumauergasse",
+"no": "22"
+}
+},
+{
+"id": "sde-635-1",
+"motivo": "auditoria_C:inverso_calle_Roßauer Gasse",
+"n": "Isidor Bernstein",
+"a": "Türkenstraße 31, 1090 Wien",
+"sla": 48.21847,
+"slo": 16.36569
+},
+{
+"id": "sde-635-2",
+"motivo": "auditoria_C:inverso_calle_Roßauer Gasse",
+"n": "Hildegard Steinitz",
+"a": "Türkenstraße 31, 1090 Wien",
+"sla": 48.21847,
+"slo": 16.36569
+},
+{
+"id": "sde-635-3",
+"motivo": "auditoria_C:inverso_calle_Roßauer Gasse",
+"n": "Rosa Steinitz, geb. Minkus",
+"a": "Türkenstraße 31, 1090 Wien",
+"sla": 48.21847,
+"slo": 16.36569
+},
+{
+"id": "sde-635-4",
+"motivo": "auditoria_C:inverso_calle_Roßauer Gasse",
+"n": "Ferdinand Steinitz",
+"a": "Türkenstraße 31, 1090 Wien",
+"sla": 48.21847,
+"slo": 16.36569
+},
+{
+"id": "sde-64-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Alice Duschnitz, geb. Kleinmann",
+"a": "Böcklinstraße 32-34, 1020 Wien",
+"sla": 48.209301,
+"slo": 16.397967,
+"geo": {
+"calle": "Böcklinstraße",
+"no": "32-34"
+}
+},
+{
+"id": "sde-64-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Robert Duschnitz",
+"a": "Böcklinstraße 32-34, 1020 Wien",
+"sla": 48.209301,
+"slo": 16.397967,
+"geo": {
+"calle": "Böcklinstraße",
+"no": "32-34"
+}
+},
+{
+"id": "sde-641-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Eva Suda",
+"a": "Lerchenfelder Straße 85-89, 1070 Wien",
+"sla": 48.207269,
+"slo": 16.344379,
+"geo": {
+"calle": "Lerchenfelder Straße",
+"no": "85-89"
+}
+},
+{
+"id": "sde-657-3",
+"motivo": "varias_personas",
+"n": "Ester Perlitz; geb. Limonik",
+"a": "Singerstraße 27, 1010 Wien"
+},
+{
+"id": "sde-669-1",
+"motivo": "auditoria_C:inverso_calle_Herbeckstraße",
+"n": "Friederike Pick, geb. Hauser",
+"a": "Eckpergasse 2, 1180 Wien",
+"sla": 48.232603,
+"slo": 16.316259
+},
+{
+"id": "sde-669-2",
+"motivo": "auditoria_C:inverso_calle_Herbeckstraße",
+"n": "Alfred Pick",
+"a": "Eckpergasse 2, 1180 Wien",
+"sla": 48.232603,
+"slo": 16.316259
+},
+{
+"id": "sde-669-3",
+"motivo": "auditoria_C:inverso_calle_Herbeckstraße",
+"n": "Wilhelm Raubitschek",
+"a": "Eckpergasse 2, 1180 Wien",
+"sla": 48.232603,
+"slo": 16.316259
+},
+{
+"id": "sde-678-1",
+"motivo": "discrepancia_67m",
+"n": "Eugenie Herzfelder",
+"a": "Innozenz-Lang-Gasse 1, 1180 Wien",
+"sla": 48.229322,
+"slo": 16.331014,
+"geo": {
+"m": 67.4,
+"osm": "n5321766654",
+"calle": "Innozenz-Lang-Gasse",
+"no": "1"
+}
+},
+{
+"id": "sde-678-2",
+"motivo": "discrepancia_67m",
+"n": "Arhur Klein",
+"a": "Innozenz-Lang-Gasse 1, 1180 Wien",
+"sla": 48.229322,
+"slo": 16.331014,
+"geo": {
+"m": 67.4,
+"osm": "n5321766654",
+"calle": "Innozenz-Lang-Gasse",
+"no": "1"
+}
+},
+{
+"id": "sde-678-3",
+"motivo": "discrepancia_67m",
+"n": "Margarete Frank",
+"a": "Innozenz-Lang-Gasse 1, 1180 Wien",
+"sla": 48.229322,
+"slo": 16.331014,
+"geo": {
+"m": 67.4,
+"osm": "n5321766654",
+"calle": "Innozenz-Lang-Gasse",
+"no": "1"
+}
+},
+{
+"id": "sde-678-4",
+"motivo": "discrepancia_67m",
+"n": "Oskar Reich",
+"a": "Innozenz-Lang-Gasse 1, 1180 Wien",
+"sla": 48.229322,
+"slo": 16.331014,
+"geo": {
+"m": 67.4,
+"osm": "n5321766654",
+"calle": "Innozenz-Lang-Gasse",
+"no": "1"
+}
+},
+{
+"id": "sde-69-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Marie Zwergfeld, geb. Roubitschek",
+"a": "Ahornhof 10, 1100 Wien",
+"sla": 48.17028,
+"slo": 16.34652,
+"geo": {
+"calle": "Ahornhof",
+"no": "10"
+}
+},
+{
+"id": "sde-735-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Julie Wedeles",
+"a": "Schüttaustraße 1-39 (Goethehof), Stg. 21, 1220 Wien",
+"sla": 48.230369,
+"slo": 16.419132,
+"geo": {
+"calle": "Schüttaustraße",
+"no": "1-39"
+}
+},
+{
+"id": "sde-735-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Aranka Wedeles, geb. Winter",
+"a": "Schüttaustraße 1-39 (Goethehof), Stg. 21, 1220 Wien",
+"sla": 48.230369,
+"slo": 16.419132,
+"geo": {
+"calle": "Schüttaustraße",
+"no": "1-39"
+}
+},
+{
+"id": "sde-735-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Karl Salomon Wedeles",
+"a": "Schüttaustraße 1-39 (Goethehof), Stg. 21, 1220 Wien",
+"sla": 48.230369,
+"slo": 16.419132,
+"geo": {
+"calle": "Schüttaustraße",
+"no": "1-39"
+}
+},
+{
+"id": "sde-736-1",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Albert Weiss",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-10",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Barbara Steiner, geb. Keller",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-11",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Siegfried Edel",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-12",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Wilma Penso",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-13",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Sali Fleischmann",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-14",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Josef Fleischmann",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-15",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Regina Rosenberg, geb. Rappaport",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-16",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Elisabeth Popper, geb. Rosenberg",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-17",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Hilda Fröschel, geb.Leissner",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-18",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Max Fröschel",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-19",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Fritz Birnbaum",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-2",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Regine Weiss, geb. Steiner",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-20",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Hedwig Roth, geb. Spiegler",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-21",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Leopold Ländler",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-22",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Ludowika Hedwig Ländler, geb. Reinisch",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-23",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Karl Sequens",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-24",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Moses Scher",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-25",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Wilhelm Scher",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-26",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Pine Scher, geb. Davidsberg",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-3",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Hugo Lampl",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-4",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Ida Pisarewker, geb. Gropper",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-5",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Cirl Finster, geb. Gropper",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-6",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Chaim Finster",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-7",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Rudolf Divadsky",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-8",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Jakob Robitschek",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-736-9",
+"motivo": "auditoria_C:inverso_calle_Münzwardeingasse",
+"n": "Gustav Steiner",
+"a": "Gumpendorfer Straße 69, 1060 Wien",
+"sla": 48.195148,
+"slo": 16.351089
+},
+{
+"id": "sde-74-1",
+"motivo": "direccion_no_encontrada",
+"n": "Erwin Maxa",
+"a": "Raaber Bahngasse 7, 1100 Wien",
+"sla": 48.180633,
+"slo": 16.3784,
+"geo": {
+"calle": "Raaber Bahngasse",
+"no": "7"
+}
+},
+{
+"id": "sde-75-1",
+"motivo": "auditoria_C:inverso_calle_Knöllgasse",
+"n": "Gisela Dlabaja, geb. Jellinek",
+"a": "Troststraße 125, 1100 Wien",
+"sla": 48.172845,
+"slo": 16.353377
+},
+{
+"id": "sde-75-2",
+"motivo": "auditoria_C:inverso_calle_Knöllgasse",
+"n": "Albert Dlabaja",
+"a": "Troststraße 125, 1100 Wien",
+"sla": 48.172845,
+"slo": 16.353377
+},
+{
+"id": "sde-761-1",
+"motivo": "auditoria_C:inverso_calle_Seegasse",
+"n": "Liese Jellinek, geb. Kornfeld",
+"a": "Rossauer Lände 27, 1090 Wien",
+"sla": 48.22321,
+"slo": 16.36697
+},
+{
+"id": "sde-761-2",
+"motivo": "auditoria_C:inverso_calle_Seegasse",
+"n": "Ludwig Jellinek",
+"a": "Rossauer Lände 27, 1090 Wien",
+"sla": 48.22321,
+"slo": 16.36697
+},
+{
+"id": "sde-761-3",
+"motivo": "auditoria_C:inverso_calle_Seegasse",
+"n": "Gerda Jensen Ronis, geb. Jellinek",
+"a": "Rossauer Lände 27, 1090 Wien",
+"sla": 48.22321,
+"slo": 16.36697
+},
+{
+"id": "sde-762-1",
+"motivo": "auditoria_C:inverso_calle_Sechsschimmelgasse",
+"n": "Gisela Danziger, geb. Spitzer",
+"a": "Wilhelm-Exner-Gasse 25, 1090 Wien",
+"sla": 48.22537,
+"slo": 16.35272
+},
+{
+"id": "sde-762-2",
+"motivo": "auditoria_C:inverso_calle_Sechsschimmelgasse",
+"n": "Ladislaus Danziger",
+"a": "Wilhelm-Exner-Gasse 25, 1090 Wien",
+"sla": 48.22537,
+"slo": 16.35272
+},
+{
+"id": "sde-77-1",
+"motivo": "sin_numero",
+"n": "Rosa Mühlstein",
+"a": "Wielandplatz, 1100 Wien",
+"sla": 48.176407,
+"slo": 16.379231
+},
+{
+"id": "sde-774-1",
+"motivo": "auditoria_C:inverso_calle_Karlsplatz",
+"n": "Ernst Königsgarten",
+"a": "Argentinierstraße 2, 1040 Wien",
+"sla": 48.19819,
+"slo": 16.37115
+},
+{
+"id": "sde-78-1",
+"motivo": "sin_numero",
+"n": "Karl Wakar Horvath",
+"a": "Belgradplatz, 1100 Wien",
+"sla": 48.174742,
+"slo": 16.360907
+},
+{
+"id": "sde-78-10",
+"motivo": "sin_numero",
+"n": "Rosa Rigo",
+"a": "Belgradplatz, 1100 Wien",
+"sla": 48.174742,
+"slo": 16.360907
+},
+{
+"id": "sde-78-11",
+"motivo": "sin_numero",
+"n": "Selfi Rigo",
+"a": "Belgradplatz, 1100 Wien",
+"sla": 48.174742,
+"slo": 16.360907
+},
+{
+"id": "sde-78-2",
+"motivo": "sin_numero",
+"n": "Baranka Huber",
+"a": "Belgradplatz, 1100 Wien",
+"sla": 48.174742,
+"slo": 16.360907
+},
+{
+"id": "sde-78-3",
+"motivo": "sin_numero",
+"n": "Sani Huber",
+"a": "Belgradplatz, 1100 Wien",
+"sla": 48.174742,
+"slo": 16.360907
+},
+{
+"id": "sde-78-4",
+"motivo": "sin_numero",
+"n": "Alois Rigo",
+"a": "Belgradplatz, 1100 Wien",
+"sla": 48.174742,
+"slo": 16.360907
+},
+{
+"id": "sde-78-5",
+"motivo": "sin_numero",
+"n": "Johann Nepomuk Rigo",
+"a": "Belgradplatz, 1100 Wien",
+"sla": 48.174742,
+"slo": 16.360907
+},
+{
+"id": "sde-78-6",
+"motivo": "sin_numero",
+"n": "Josef Ossi Rigo",
+"a": "Belgradplatz, 1100 Wien",
+"sla": 48.174742,
+"slo": 16.360907
+},
+{
+"id": "sde-78-7",
+"motivo": "sin_numero",
+"n": "Kurti Rigo",
+"a": "Belgradplatz, 1100 Wien",
+"sla": 48.174742,
+"slo": 16.360907
+},
+{
+"id": "sde-78-8",
+"motivo": "sin_numero",
+"n": "Lulo Rigo",
+"a": "Belgradplatz, 1100 Wien",
+"sla": 48.174742,
+"slo": 16.360907
+},
+{
+"id": "sde-78-9",
+"motivo": "sin_numero",
+"n": "Puri-Lina Rigo",
+"a": "Belgradplatz, 1100 Wien",
+"sla": 48.174742,
+"slo": 16.360907
+},
+{
+"id": "sde-822-1",
+"motivo": "discrepancia_1520m",
+"n": "Margarethe Storch, geb. Gross",
+"a": "Rembrandtstraße 22, 1020 Wien",
+"sla": 48.2083,
+"slo": 16.3725,
+"geo": {
+"m": 1520.0,
+"osm": "w125947281",
+"calle": "Rembrandtstraße",
+"no": "22"
+}
+},
+{
+"id": "sde-822-2",
+"motivo": "discrepancia_1520m",
+"n": "Marie Hoffmann",
+"a": "Rembrandtstraße 22, 1020 Wien",
+"sla": 48.2083,
+"slo": 16.3725,
+"geo": {
+"m": 1520.0,
+"osm": "w125947281",
+"calle": "Rembrandtstraße",
+"no": "22"
+}
+},
+{
+"id": "sde-822-3",
+"motivo": "discrepancia_1520m",
+"n": "Marianne Hirsch",
+"a": "Rembrandtstraße 22, 1020 Wien",
+"sla": 48.2083,
+"slo": 16.3725,
+"geo": {
+"m": 1520.0,
+"osm": "w125947281",
+"calle": "Rembrandtstraße",
+"no": "22"
+}
+},
+{
+"id": "sde-823-2",
+"motivo": "nombre_incompleto",
+"n": "und",
+"a": "Rembrandtstraße 28, 1020 Wien"
+},
+{
+"id": "sde-836-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Isabella Sofie Klein, geb. Zuckermann",
+"a": "Anastasius-Grün-Gasse 22-24, 1180 Wien",
+"sla": 48.29354,
+"slo": 14.29808,
+"geo": {
+"calle": "Anastasius-Grün-Gasse",
+"no": "22-24"
+}
+},
+{
+"id": "sde-836-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Samuel Klein",
+"a": "Anastasius-Grün-Gasse 22-24, 1180 Wien",
+"sla": 48.29354,
+"slo": 14.29808,
+"geo": {
+"calle": "Anastasius-Grün-Gasse",
+"no": "22-24"
+}
+},
+{
+"id": "sde-848-1",
+"motivo": "discrepancia_55m",
+"n": "Leopold Meisl",
+"a": "Franzensbrückenstraße 22, 1020 Wien",
+"sla": 48.21545,
+"slo": 16.39124,
+"geo": {
+"m": 55.2,
+"osm": "w97946871",
+"calle": "Franzensbrückenstraße",
+"no": "22"
+}
+},
+{
+"id": "sde-848-2",
+"motivo": "discrepancia_55m",
+"n": "Erich Meisl",
+"a": "Franzensbrückenstraße 22, 1020 Wien",
+"sla": 48.21545,
+"slo": 16.39124,
+"geo": {
+"m": 55.2,
+"osm": "w97946871",
+"calle": "Franzensbrückenstraße",
+"no": "22"
+}
+},
+{
+"id": "sde-848-3",
+"motivo": "discrepancia_55m",
+"n": "Felicia Bergwerk",
+"a": "Franzensbrückenstraße 22, 1020 Wien",
+"sla": 48.21545,
+"slo": 16.39124,
+"geo": {
+"m": 55.2,
+"osm": "w97946871",
+"calle": "Franzensbrückenstraße",
+"no": "22"
+}
+},
+{
+"id": "sde-848-4",
+"motivo": "discrepancia_55m",
+"n": "Salo Ignaz Bergwerk",
+"a": "Franzensbrückenstraße 22, 1020 Wien",
+"sla": 48.21545,
+"slo": 16.39124,
+"geo": {
+"m": 55.2,
+"osm": "w97946871",
+"calle": "Franzensbrückenstraße",
+"no": "22"
+}
+},
+{
+"id": "sde-853-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Hanna Rinde, geb. Löbel",
+"a": "Lilienbrunngasse 10, 1020 Wien",
+"sla": 48.214045,
+"slo": 16.377847,
+"geo": {
+"calle": "Lilienbrunngasse",
+"no": "10"
+}
+},
+{
+"id": "sde-853-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Gittel Rebarber, geb. Wacher",
+"a": "Lilienbrunngasse 10, 1020 Wien",
+"sla": 48.214045,
+"slo": 16.377847,
+"geo": {
+"calle": "Lilienbrunngasse",
+"no": "10"
+}
+},
+{
+"id": "sde-853-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Josef Rebarber",
+"a": "Lilienbrunngasse 10, 1020 Wien",
+"sla": 48.214045,
+"slo": 16.377847,
+"geo": {
+"calle": "Lilienbrunngasse",
+"no": "10"
+}
+},
+{
+"id": "sde-861-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Josephine Schneier, geb. Byk",
+"a": "Brigittagasse 9, 1200 Wien",
+"sla": 48.23324,
+"slo": 16.37352,
+"geo": {
+"calle": "Brigittagasse",
+"no": "9"
+}
+},
+{
+"id": "sde-861-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Ruth Schneier",
+"a": "Brigittagasse 9, 1200 Wien",
+"sla": 48.23324,
+"slo": 16.37352,
+"geo": {
+"calle": "Brigittagasse",
+"no": "9"
+}
+},
+{
+"id": "sde-861-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Marie Schwarz",
+"a": "Brigittagasse 9, 1200 Wien",
+"sla": 48.23324,
+"slo": 16.37352,
+"geo": {
+"calle": "Brigittagasse",
+"no": "9"
+}
+},
+{
+"id": "sde-866-1",
+"motivo": "auditoria_C:inverso_calle_Zollergasse",
+"n": "David Karl Bendit",
+"a": "Neubaugasse 44, 1070 Wien",
+"sla": 48.20179,
+"slo": 16.34913
+},
+{
+"id": "sde-872-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Frieda Zwick, geb. Uri",
+"a": "Obere Donaustraße 49, 1020 Wien",
+"sla": 48.21412,
+"slo": 16.39012,
+"geo": {
+"calle": "Obere Donaustraße",
+"no": "49"
+}
+},
+{
+"id": "sde-872-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Moses Zwick",
+"a": "Obere Donaustraße 49, 1020 Wien",
+"sla": 48.21412,
+"slo": 16.39012,
+"geo": {
+"calle": "Obere Donaustraße",
+"no": "49"
+}
+},
+{
+"id": "sde-872-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Paul Zwick",
+"a": "Obere Donaustraße 49, 1020 Wien",
+"sla": 48.21412,
+"slo": 16.39012,
+"geo": {
+"calle": "Obere Donaustraße",
+"no": "49"
+}
+},
+{
+"id": "sde-872-4",
+"motivo": "sin_geocodigo_casa",
+"n": "Fanni Zwick",
+"a": "Obere Donaustraße 49, 1020 Wien",
+"sla": 48.21412,
+"slo": 16.39012,
+"geo": {
+"calle": "Obere Donaustraße",
+"no": "49"
+}
+},
+{
+"id": "sde-872-5",
+"motivo": "sin_geocodigo_casa",
+"n": "Blanka Zwick",
+"a": "Obere Donaustraße 49, 1020 Wien",
+"sla": 48.21412,
+"slo": 16.39012,
+"geo": {
+"calle": "Obere Donaustraße",
+"no": "49"
+}
+},
+{
+"id": "sde-872-6",
+"motivo": "sin_geocodigo_casa",
+"n": "Edith Zwick",
+"a": "Obere Donaustraße 49, 1020 Wien",
+"sla": 48.21412,
+"slo": 16.39012,
+"geo": {
+"calle": "Obere Donaustraße",
+"no": "49"
+}
+},
+{
+"id": "sde-874-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Kurt Rozmaryn",
+"a": "Untere Donaustraße 23-25, 1020 Wien",
+"sla": 48.212638,
+"slo": 16.383555,
+"geo": {
+"calle": "Untere Donaustraße",
+"no": "23-25"
+}
+},
+{
+"id": "sde-874-10",
+"motivo": "sin_geocodigo_casa",
+"n": "Margarethe Eibuschitz, geb. Kolliner",
+"a": "Untere Donaustraße 23-25, 1020 Wien",
+"sla": 48.212638,
+"slo": 16.383555,
+"geo": {
+"calle": "Untere Donaustraße",
+"no": "23-25"
+}
+},
+{
+"id": "sde-874-11",
+"motivo": "sin_geocodigo_casa",
+"n": "Gustav Eibuschitz",
+"a": "Untere Donaustraße 23-25, 1020 Wien",
+"sla": 48.212638,
+"slo": 16.383555,
+"geo": {
+"calle": "Untere Donaustraße",
+"no": "23-25"
+}
+},
+{
+"id": "sde-874-12",
+"motivo": "sin_geocodigo_casa",
+"n": "Ida Eisner, geb. Fürstenthal",
+"a": "Untere Donaustraße 23-25, 1020 Wien",
+"sla": 48.212638,
+"slo": 16.383555,
+"geo": {
+"calle": "Untere Donaustraße",
+"no": "23-25"
+}
+},
+{
+"id": "sde-874-13",
+"motivo": "sin_geocodigo_casa",
+"n": "Reche Grünberg, geb. Hoffner",
+"a": "Untere Donaustraße 23-25, 1020 Wien",
+"sla": 48.212638,
+"slo": 16.383555,
+"geo": {
+"calle": "Untere Donaustraße",
+"no": "23-25"
+}
+},
+{
+"id": "sde-874-14",
+"motivo": "sin_geocodigo_casa",
+"n": "Regine Fischmann, geb. Kranzler",
+"a": "Untere Donaustraße 23-25, 1020 Wien",
+"sla": 48.212638,
+"slo": 16.383555,
+"geo": {
+"calle": "Untere Donaustraße",
+"no": "23-25"
+}
+},
+{
+"id": "sde-874-15",
+"motivo": "sin_geocodigo_casa",
+"n": "Melanie Kohn, geb. Fischmann",
+"a": "Untere Donaustraße 23-25, 1020 Wien",
+"sla": 48.212638,
+"slo": 16.383555,
+"geo": {
+"calle": "Untere Donaustraße",
+"no": "23-25"
+}
+},
+{
+"id": "sde-874-16",
+"motivo": "sin_geocodigo_casa",
+"n": "Kurt Wilhelm Kohn",
+"a": "Untere Donaustraße 23-25, 1020 Wien",
+"sla": 48.212638,
+"slo": 16.383555,
+"geo": {
+"calle": "Untere Donaustraße",
+"no": "23-25"
+}
+},
+{
+"id": "sde-874-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Samuel Krakauer",
+"a": "Untere Donaustraße 23-25, 1020 Wien",
+"sla": 48.212638,
+"slo": 16.383555,
+"geo": {
+"calle": "Untere Donaustraße",
+"no": "23-25"
+}
+},
+{
+"id": "sde-874-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Helene Hahn, geb. Krakauer",
+"a": "Untere Donaustraße 23-25, 1020 Wien",
+"sla": 48.212638,
+"slo": 16.383555,
+"geo": {
+"calle": "Untere Donaustraße",
+"no": "23-25"
+}
+},
+{
+"id": "sde-874-4",
+"motivo": "sin_geocodigo_casa",
+"n": "Fanny Hahn, geb. Lichnovsky",
+"a": "Untere Donaustraße 23-25, 1020 Wien",
+"sla": 48.212638,
+"slo": 16.383555,
+"geo": {
+"calle": "Untere Donaustraße",
+"no": "23-25"
+}
+},
+{
+"id": "sde-874-5",
+"motivo": "sin_geocodigo_casa",
+"n": "Amalie Ehrlich",
+"a": "Untere Donaustraße 23-25, 1020 Wien",
+"sla": 48.212638,
+"slo": 16.383555,
+"geo": {
+"calle": "Untere Donaustraße",
+"no": "23-25"
+}
+},
+{
+"id": "sde-874-6",
+"motivo": "sin_geocodigo_casa",
+"n": "Markus Ehrlich",
+"a": "Untere Donaustraße 23-25, 1020 Wien",
+"sla": 48.212638,
+"slo": 16.383555,
+"geo": {
+"calle": "Untere Donaustraße",
+"no": "23-25"
+}
+},
+{
+"id": "sde-874-7",
+"motivo": "sin_geocodigo_casa",
+"n": "Rosa Leimdörfer, geb. Ungar",
+"a": "Untere Donaustraße 23-25, 1020 Wien",
+"sla": 48.212638,
+"slo": 16.383555,
+"geo": {
+"calle": "Untere Donaustraße",
+"no": "23-25"
+}
+},
+{
+"id": "sde-874-8",
+"motivo": "sin_geocodigo_casa",
+"n": "Hanny Löwy, geb. Rosenzweig",
+"a": "Untere Donaustraße 23-25, 1020 Wien",
+"sla": 48.212638,
+"slo": 16.383555,
+"geo": {
+"calle": "Untere Donaustraße",
+"no": "23-25"
+}
+},
+{
+"id": "sde-874-9",
+"motivo": "sin_geocodigo_casa",
+"n": "Leontine Löwy",
+"a": "Untere Donaustraße 23-25, 1020 Wien",
+"sla": 48.212638,
+"slo": 16.383555,
+"geo": {
+"calle": "Untere Donaustraße",
+"no": "23-25"
+}
+},
+{
+"id": "sde-885-1",
+"motivo": "direccion_no_encontrada",
+"n": "Ida Schanzer",
+"a": "Doktor-Karl-Lueger-Platz 2, 1010 Wien",
+"sla": 48.207312,
+"slo": 16.379758,
+"geo": {
+"calle": "Doktor-Karl-Lueger-Platz",
+"no": "2"
+}
+},
+{
+"id": "sde-885-2",
+"motivo": "direccion_no_encontrada",
+"n": "Marianne Schanzer",
+"a": "Doktor-Karl-Lueger-Platz 2, 1010 Wien",
+"sla": 48.207312,
+"slo": 16.379758,
+"geo": {
+"calle": "Doktor-Karl-Lueger-Platz",
+"no": "2"
+}
+},
+{
+"id": "sde-885-3",
+"motivo": "direccion_no_encontrada",
+"n": "Franz Stephan Schanzer",
+"a": "Doktor-Karl-Lueger-Platz 2, 1010 Wien",
+"sla": 48.207312,
+"slo": 16.379758,
+"geo": {
+"calle": "Doktor-Karl-Lueger-Platz",
+"no": "2"
+}
+},
+{
+"id": "sde-891-1",
+"motivo": "discrepancia_2252m",
+"n": "Otto Wagenberg",
+"a": "Pichlergasse 5, 1090 Wien",
+"sla": 48.2083,
+"slo": 16.3725,
+"geo": {
+"m": 2251.7,
+"osm": "n1382659829",
+"calle": "Pichlergasse",
+"no": "5"
+}
+},
+{
+"id": "sde-891-2",
+"motivo": "discrepancia_2252m",
+"n": "Charlotte Wagenberg geb. Büschel",
+"a": "Pichlergasse 5, 1090 Wien",
+"sla": 48.2083,
+"slo": 16.3725,
+"geo": {
+"m": 2251.7,
+"osm": "n1382659829",
+"calle": "Pichlergasse",
+"no": "5"
+}
+},
+{
+"id": "sde-891-3",
+"motivo": "discrepancia_2252m",
+"n": "Heinz Wagenberg",
+"a": "Pichlergasse 5, 1090 Wien",
+"sla": 48.2083,
+"slo": 16.3725,
+"geo": {
+"m": 2251.7,
+"osm": "n1382659829",
+"calle": "Pichlergasse",
+"no": "5"
+}
+},
+{
+"id": "sde-891-4",
+"motivo": "discrepancia_2252m",
+"n": "Franzi (Franziska) Wagenberg",
+"a": "Pichlergasse 5, 1090 Wien",
+"sla": 48.2083,
+"slo": 16.3725,
+"geo": {
+"m": 2251.7,
+"osm": "n1382659829",
+"calle": "Pichlergasse",
+"no": "5"
+}
+},
+{
+"id": "sde-893-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Ernst Roubicek",
+"a": "Hermann-Pacher-Gasse 12, 1190 Wien",
+"sla": 48.24054,
+"slo": 16.32119,
+"geo": {
+"calle": "Hermann-Pacher-Gasse",
+"no": "12"
+}
+},
+{
+"id": "sde-893-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Dr. Marianne Roubicek, geb. Tennenbaum",
+"a": "Hermann-Pacher-Gasse 12, 1190 Wien",
+"sla": 48.24054,
+"slo": 16.32119,
+"geo": {
+"calle": "Hermann-Pacher-Gasse",
+"no": "12"
+}
+},
+{
+"id": "sde-893-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Peter Roubicek",
+"a": "Hermann-Pacher-Gasse 12, 1190 Wien",
+"sla": 48.24054,
+"slo": 16.32119,
+"geo": {
+"calle": "Hermann-Pacher-Gasse",
+"no": "12"
+}
+},
+{
+"id": "sde-893-4",
+"motivo": "sin_geocodigo_casa",
+"n": "George Roubicek",
+"a": "Hermann-Pacher-Gasse 12, 1190 Wien",
+"sla": 48.24054,
+"slo": 16.32119,
+"geo": {
+"calle": "Hermann-Pacher-Gasse",
+"no": "12"
+}
+},
+{
+"id": "sde-894-1",
+"motivo": "auditoria_C:inverso_calle_Würthgasse",
+"n": "Rosa Chavanne, geb. Kantor",
+"a": "Kreindlgasse 26, 1190 Wien",
+"sla": 48.24059,
+"slo": 16.352391
+},
+{
+"id": "sde-894-2",
+"motivo": "auditoria_C:inverso_calle_Würthgasse",
+"n": "Richard Bum",
+"a": "Kreindlgasse 26, 1190 Wien",
+"sla": 48.24059,
+"slo": 16.352391
+},
+{
+"id": "sde-894-3",
+"motivo": "auditoria_C:inverso_calle_Würthgasse",
+"n": "Rudolf Korngrün",
+"a": "Kreindlgasse 26, 1190 Wien",
+"sla": 48.24059,
+"slo": 16.352391
+},
+{
+"id": "sde-901-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Sali (Rosa) Freund, geb. Reich",
+"a": "Hernstorferstraße 13, 1140 Wien",
+"sla": 48.196126,
+"slo": 16.287951,
+"geo": {
+"calle": "Hernstorferstraße",
+"no": "13"
+}
+},
+{
+"id": "sde-901-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Hilda Kuscher, geb. Freund",
+"a": "Hernstorferstraße 13, 1140 Wien",
+"sla": 48.196126,
+"slo": 16.287951,
+"geo": {
+"calle": "Hernstorferstraße",
+"no": "13"
+}
+},
+{
+"id": "sde-901-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Christine (Christl) Freund",
+"a": "Hernstorferstraße 13, 1140 Wien",
+"sla": 48.196126,
+"slo": 16.287951,
+"geo": {
+"calle": "Hernstorferstraße",
+"no": "13"
+}
+},
+{
+"id": "sde-905-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Aron Schwertfinger",
+"a": "Kleine Pfarrgasse 27-29, 1020 Wien",
+"sla": 48.219582,
+"slo": 16.378826,
+"geo": {
+"calle": "Kleine Pfarrgasse",
+"no": "27-29"
+}
+},
+{
+"id": "sde-905-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Eva Schwertfinger, geb. Kaner",
+"a": "Kleine Pfarrgasse 27-29, 1020 Wien",
+"sla": 48.219582,
+"slo": 16.378826,
+"geo": {
+"calle": "Kleine Pfarrgasse",
+"no": "27-29"
+}
+},
+{
+"id": "sde-905-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Isaak Schwertfinger",
+"a": "Kleine Pfarrgasse 27-29, 1020 Wien",
+"sla": 48.219582,
+"slo": 16.378826,
+"geo": {
+"calle": "Kleine Pfarrgasse",
+"no": "27-29"
+}
+},
+{
+"id": "sde-916-1",
+"motivo": "auditoria_C:inverso_calle_Singerstraße",
+"n": "Julius Hirsch",
+"a": "Riemergasse 16, 1010 Wien",
+"sla": 48.206417,
+"slo": 16.375886
+},
+{
+"id": "sde-916-2",
+"motivo": "auditoria_C:inverso_calle_Singerstraße",
+"n": "Johanna Thal",
+"a": "Riemergasse 16, 1010 Wien",
+"sla": 48.206417,
+"slo": 16.375886
+},
+{
+"id": "sde-917-1",
+"motivo": "direccion_no_encontrada",
+"n": "Hanna Rosen, geb. Flandrak",
+"a": "Reichsratstraße 17, 1010 Wien",
+"sla": 48.213786,
+"slo": 16.359002,
+"geo": {
+"calle": "Reichsratstraße",
+"no": "17"
+}
+},
+{
+"id": "sde-924-1",
+"motivo": "discrepancia_1111m",
+"n": "Rachela Lustmann, geb. Guttmann",
+"a": "Stuwerstraße 50, 1020 Wien",
+"sla": 48.218016,
+"slo": 16.390362,
+"geo": {
+"m": 1111.3,
+"osm": "n1679410688",
+"calle": "Stuwerstraße",
+"no": "50"
+}
+},
+{
+"id": "sde-924-2",
+"motivo": "discrepancia_1111m",
+"n": "Tolcze Lustmann",
+"a": "Stuwerstraße 50, 1020 Wien",
+"sla": 48.218016,
+"slo": 16.390362,
+"geo": {
+"m": 1111.3,
+"osm": "n1679410688",
+"calle": "Stuwerstraße",
+"no": "50"
+}
+},
+{
+"id": "sde-926-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Reijzel Gehlberd",
+"a": "Zirkusgasse 41, 1020 Wien",
+"sla": 48.217967,
+"slo": 16.385831,
+"geo": {
+"calle": "Zirkusgasse",
+"no": "41"
+}
+},
+{
+"id": "sde-926-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Berl Gehlberd",
+"a": "Zirkusgasse 41, 1020 Wien",
+"sla": 48.217967,
+"slo": 16.385831,
+"geo": {
+"calle": "Zirkusgasse",
+"no": "41"
+}
+},
+{
+"id": "sde-926-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Alfred Eugen Seidner",
+"a": "Zirkusgasse 41, 1020 Wien",
+"sla": 48.217967,
+"slo": 16.385831,
+"geo": {
+"calle": "Zirkusgasse",
+"no": "41"
+}
+},
+{
+"id": "sde-968-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Wilhelmine Fürth",
+"a": "Hasenauerstraße 32, 1190 Wien",
+"sla": 48.234048,
+"slo": 16.341163,
+"geo": {
+"calle": "Hasenauerstraße",
+"no": "32"
+}
+},
+{
+"id": "sde-968-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Margarethe Fürth, geb. Grünebaum",
+"a": "Hasenauerstraße 32, 1190 Wien",
+"sla": 48.234048,
+"slo": 16.341163,
+"geo": {
+"calle": "Hasenauerstraße",
+"no": "32"
+}
+},
+{
+"id": "sde-968-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Otto Fürth",
+"a": "Hasenauerstraße 32, 1190 Wien",
+"sla": 48.234048,
+"slo": 16.341163,
+"geo": {
+"calle": "Hasenauerstraße",
+"no": "32"
+}
+},
+{
+"id": "sde-977-1",
+"motivo": "sin_geocodigo_casa",
+"n": "Moritz Schick",
+"a": "Gumpendorfer Straße 159, 1060 Wien",
+"sla": 48.190371,
+"slo": 16.33821,
+"geo": {
+"calle": "Gumpendorfer Straße",
+"no": "159"
+}
+},
+{
+"id": "sde-977-2",
+"motivo": "sin_geocodigo_casa",
+"n": "Blanka Schick",
+"a": "Gumpendorfer Straße 159, 1060 Wien",
+"sla": 48.190371,
+"slo": 16.33821,
+"geo": {
+"calle": "Gumpendorfer Straße",
+"no": "159"
+}
+},
+{
+"id": "sde-977-3",
+"motivo": "sin_geocodigo_casa",
+"n": "Emil Schick",
+"a": "Gumpendorfer Straße 159, 1060 Wien",
+"sla": 48.190371,
+"slo": 16.33821,
+"geo": {
+"calle": "Gumpendorfer Straße",
+"no": "159"
+}
+},
+{
+"id": "sde-992-3",
+"motivo": "nombre_incompleto",
+"n": "Hanna",
+"a": "Altmannsdorferstraße 28, 1120 Wien"
+}
+]

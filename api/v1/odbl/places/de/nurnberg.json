@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":162,
+"count":161,
 "country":"DE",
 "label":"Nürnberg",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -105,7 +105,6 @@
 ["wd-Q110446266","Käthe Raphael",1892,"memorial","Theodorstraße 5, Nürnberg",49.45312,11.08902],
 ["st-n2854050821","Klara Katzenberger",1884,"memorial","Praterstraße 23, Nürnberg",49.45247,11.06635],
 ["st-n2854050822","Klara Katzenberger",1892,"memorial","Praterstraße 23, Nürnberg",49.45247,11.06634],
-["st-Q107122844","Klara Katzenberger (1892)",1892,"memorial","Praterstraße 23, Nürnberg",49.45246,11.06634],
 ["st-n10875481820","Kurt Neuburger",1914,"memorial","Lohengrinstraße 13, Nürnberg",49.43609,11.09898],
 ["st-n2854050823","Lehmann Katzenberger",1873,"memorial","Praterstraße 23, Nürnberg",49.45247,11.06634],
 ["st-n5723719917","Lemel Berger",1885,"memorial","Neue Gasse 1, Nürnberg",49.45396,11.08037],

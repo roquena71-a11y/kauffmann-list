@@ -14,6 +14,7 @@ def load(path=None):
         la0, lo0, ang, cols, ids = e[0] / 1e7, e[1] / 1e7, e[2] * math.pi / 1800, e[3], e[4:]
         rows = math.ceil(len(ids) / cols) or 1; cos = math.cos(la0 * math.pi / 180)
         for i, sid in enumerate(ids):
+            if sid is None: continue   # v48: hueco de cuadrícula
             cx = (i % cols) - (cols - 1) / 2; cy = (i // cols) - (rows - 1) / 2
             east = cx * step * math.cos(ang) - cy * step * math.sin(ang)
             north = cx * step * math.sin(ang) + cy * step * math.cos(ang)

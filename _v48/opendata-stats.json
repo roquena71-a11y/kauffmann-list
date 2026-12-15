@@ -1,0 +1,47 @@
+{
+ "aachen": {
+  "filas": 96,
+  "ya_esta:misma_direccion_y_nombre": 74,
+  "nombre_invalido": 8,
+  "ya_esta:nombre_30m": 13,
+  "ya_esta:mismo_nombre_300m": 1
+ },
+ "berlin": {
+  "filas": 11216,
+  "ya_esta:misma_direccion_y_nombre": 10059,
+  "ya_esta:nombre_30m": 544,
+  "ya_esta:mismo_id": 386,
+  "ya_esta:mismo_nombre_300m": 207,
+  "NUEVO": 8,
+  "ya_esta:errata_80m": 6,
+  "ya_esta:nombre_contenido_300m": 5,
+  "nombre_invalido": 1
+ },
+ "essen": {
+  "filas": 462,
+  "ya_esta:mismo_nombre_300m": 34,
+  "ya_esta:nombre_30m": 402,
+  "ya_esta:mismo_id": 25,
+  "NUEVO": 1
+ },
+ "duisburg": {
+  "filas": 304,
+  "ya_esta:mismo_nombre_300m": 24,
+  "ya_esta:nombre_30m": 270,
+  "ya_esta:mismo_id": 9,
+  "NUEVO": 1
+ },
+ "schwalmtal": {
+  "filas": 7,
+  "ya_esta:misma_direccion_y_nombre": 5,
+  "ya_esta:nombre_30m": 2
+ },
+ "madrid": {
+  "filas": 127,
+  "ya_esta:nombre_30m": 65,
+  "ya_esta:mismo_id": 46,
+  "ya_esta:mismo_nombre_300m": 14,
+  "NUEVO": 1,
+  "ya_esta:nombre_contenido_300m": 1
+ }
+}

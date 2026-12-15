@@ -1,0 +1,502 @@
+[
+{
+"id": "abl-1039",
+"motivo": "auditoria_B:dudoso_con_Q127273296_26m",
+"n": "Maria Hinrichsen",
+"a": "Talstr. 10, Leipzig",
+"sla": 51.3351123,
+"slo": 12.386065
+},
+{
+"id": "abl-10626",
+"motivo": "discrepancia_78m",
+"n": "Hirsch Pohorylle",
+"a": "Springerstr. 32, Leipzig",
+"sla": 51.35647,
+"slo": 12.3755931,
+"geo": {
+"m": 77.8,
+"osm": "w35771412",
+"calle": "Springerstr.",
+"no": "32"
+}
+},
+{
+"id": "abl-11430",
+"motivo": "direccion_no_encontrada",
+"n": "Gustav Rogger",
+"a": "Montbé-Str. 27, Leipzig",
+"sla": 51.3549003,
+"slo": 12.3698699,
+"geo": {
+"calle": "Montbé-Str.",
+"no": "27"
+}
+},
+{
+"id": "abl-11432",
+"motivo": "direccion_no_encontrada",
+"n": "Walter Rogger",
+"a": "Montbé-Str. 27, Leipzig",
+"sla": 51.3549003,
+"slo": 12.3698699,
+"geo": {
+"calle": "Montbé-Str.",
+"no": "27"
+}
+},
+{
+"id": "abl-11433",
+"motivo": "direccion_no_encontrada",
+"n": "Johanna Rogger",
+"a": "Montbé-Str. 27, Leipzig",
+"sla": 51.3549003,
+"slo": 12.3698699,
+"geo": {
+"calle": "Montbé-Str.",
+"no": "27"
+}
+},
+{
+"id": "abl-11434",
+"motivo": "direccion_no_encontrada",
+"n": "Ilse Rogger",
+"a": "Montbé-Str. 27, Leipzig",
+"sla": 51.3549003,
+"slo": 12.3698699,
+"geo": {
+"calle": "Montbé-Str.",
+"no": "27"
+}
+},
+{
+"id": "abl-11436",
+"motivo": "direccion_no_encontrada",
+"n": "Paul Hacker",
+"a": "Sedanstr. 6, Leipzig",
+"sla": 51.3464977,
+"slo": 12.3587058,
+"geo": {
+"calle": "Sedanstr.",
+"no": "6"
+}
+},
+{
+"id": "abl-11437",
+"motivo": "direccion_no_encontrada",
+"n": "Marie Hacker",
+"a": "Sedanstr. 6, Leipzig",
+"sla": 51.3464977,
+"slo": 12.3587058,
+"geo": {
+"calle": "Sedanstr.",
+"no": "6"
+}
+},
+{
+"id": "abl-11438",
+"motivo": "direccion_no_encontrada",
+"n": "Senta Hacker",
+"a": "Sedanstr. 6, Leipzig",
+"sla": 51.3464977,
+"slo": 12.3587058,
+"geo": {
+"calle": "Sedanstr.",
+"no": "6"
+}
+},
+{
+"id": "abl-11439",
+"motivo": "direccion_no_encontrada",
+"n": "Elly Hacker",
+"a": "Sedanstr. 6, Leipzig",
+"sla": 51.3464977,
+"slo": 12.3587058,
+"geo": {
+"calle": "Sedanstr.",
+"no": "6"
+}
+},
+{
+"id": "abl-11440",
+"motivo": "direccion_no_encontrada",
+"n": "Ruth Hacker",
+"a": "Sedanstr. 6, Leipzig",
+"sla": 51.3464977,
+"slo": 12.3587058,
+"geo": {
+"calle": "Sedanstr.",
+"no": "6"
+}
+},
+{
+"id": "abl-11562",
+"motivo": "direccion_no_encontrada",
+"n": "Rosa Sperling",
+"a": "Familie Sperling- Leibnizstr. 20, Leipzig",
+"sla": 51.3450638,
+"slo": 12.3641069,
+"geo": {
+"calle": "Familie Sperling- Leibnizstr.",
+"no": "20"
+}
+},
+{
+"id": "abl-11563",
+"motivo": "direccion_no_encontrada",
+"n": "Ester Sperling",
+"a": "Familie Sperling- Leibnizstr. 20, Leipzig",
+"sla": 51.3450638,
+"slo": 12.3641069,
+"geo": {
+"calle": "Familie Sperling- Leibnizstr.",
+"no": "20"
+}
+},
+{
+"id": "abl-11564",
+"motivo": "direccion_no_encontrada",
+"n": "Jetti Sperling",
+"a": "Familie Sperling- Leibnizstr. 20, Leipzig",
+"sla": 51.3450638,
+"slo": 12.3641069,
+"geo": {
+"calle": "Familie Sperling- Leibnizstr.",
+"no": "20"
+}
+},
+{
+"id": "abl-11806",
+"motivo": "sin_direccion",
+"n": "Jonas Steinfeld",
+"a": null,
+"sla": 51.3413756,
+"slo": 12.3768414
+},
+{
+"id": "abl-11807",
+"motivo": "sin_direccion",
+"n": "Peppi Steinfeld",
+"a": null,
+"sla": 51.3413756,
+"slo": 12.3768414
+},
+{
+"id": "abl-11808",
+"motivo": "sin_direccion",
+"n": "Ruth Steinfeld",
+"a": null,
+"sla": 51.3413756,
+"slo": 12.3768414
+},
+{
+"id": "abl-11809",
+"motivo": "sin_direccion",
+"n": "Heinz Steinfeld",
+"a": null,
+"sla": 51.3413756,
+"slo": 12.3768414
+},
+{
+"id": "abl-11810",
+"motivo": "sin_direccion",
+"n": "Evelyn Steinfeld",
+"a": null,
+"sla": 51.3413756,
+"slo": 12.3768414
+},
+{
+"id": "abl-11811",
+"motivo": "sin_direccion",
+"n": "Leib Auerhahn",
+"a": null,
+"sla": 51.3424903,
+"slo": 12.3844285
+},
+{
+"id": "abl-11812",
+"motivo": "sin_direccion",
+"n": "Adele Auerhahn",
+"a": null,
+"sla": 51.3424903,
+"slo": 12.3844285
+},
+{
+"id": "abl-11813",
+"motivo": "sin_direccion",
+"n": "Moses Jakob Auerhahn",
+"a": null,
+"sla": 51.3424903,
+"slo": 12.3844285
+},
+{
+"id": "abl-11814",
+"motivo": "sin_direccion",
+"n": "Josef auerhahn",
+"a": null,
+"sla": 51.3424903,
+"slo": 12.3844285
+},
+{
+"id": "abl-11815",
+"motivo": "sin_direccion",
+"n": "Hilde Auerhahn",
+"a": null,
+"sla": 51.3424903,
+"slo": 12.3844285
+},
+{
+"id": "abl-11818",
+"motivo": "sin_geocodigo_casa",
+"n": "Samuel Eisenberg",
+"a": "Humboldtstr. 12, Leipzig",
+"sla": 51.3459662,
+"slo": 12.3715159,
+"geo": {
+"calle": "Humboldtstr.",
+"no": "12"
+}
+},
+{
+"id": "abl-11819",
+"motivo": "sin_geocodigo_casa",
+"n": "Regina Eisenberg",
+"a": "Humboldtstr. 12, Leipzig",
+"sla": 51.3459662,
+"slo": 12.3715159,
+"geo": {
+"calle": "Humboldtstr.",
+"no": "12"
+}
+},
+{
+"id": "abl-11820",
+"motivo": "sin_geocodigo_casa",
+"n": "Siegmund Eisenberg",
+"a": "Humboldtstr. 12, Leipzig",
+"sla": 51.3459662,
+"slo": 12.3715159,
+"geo": {
+"calle": "Humboldtstr.",
+"no": "12"
+}
+},
+{
+"id": "abl-11883",
+"motivo": "sin_direccion",
+"n": "Elsbeth Wagner",
+"a": null,
+"sla": 51.343526,
+"slo": 12.3788962
+},
+{
+"id": "abl-11884",
+"motivo": "sin_direccion",
+"n": "Kurt Ruder",
+"a": null,
+"sla": 51.343526,
+"slo": 12.3788962
+},
+{
+"id": "abl-11885",
+"motivo": "sin_direccion",
+"n": "Hermann Virsik",
+"a": null,
+"sla": 51.343526,
+"slo": 12.3788962
+},
+{
+"id": "abl-11886",
+"motivo": "direccion_no_encontrada",
+"n": "Abraham Kowalewsky",
+"a": "König-Johann-Str. 12, Leipzig",
+"sla": 51.34424,
+"slo": 12.3613064,
+"geo": {
+"calle": "König-Johann-Str.",
+"no": "12"
+}
+},
+{
+"id": "abl-11887",
+"motivo": "direccion_no_encontrada",
+"n": "Esther Kowalewsky",
+"a": "König-Johann-Str. 12, Leipzig",
+"sla": 51.34424,
+"slo": 12.3613064,
+"geo": {
+"calle": "König-Johann-Str.",
+"no": "12"
+}
+},
+{
+"id": "abl-11888",
+"motivo": "direccion_no_encontrada",
+"n": "Sophie Kowalewsky",
+"a": "König-Johann-Str. 12, Leipzig",
+"sla": 51.34424,
+"slo": 12.3613064,
+"geo": {
+"calle": "König-Johann-Str.",
+"no": "12"
+}
+},
+{
+"id": "abl-11889",
+"motivo": "sin_direccion",
+"n": "Rosa Beermann",
+"a": null,
+"sla": 51.3720409,
+"slo": 12.3226359
+},
+{
+"id": "abl-11890",
+"motivo": "sin_direccion",
+"n": "Elise Beermann",
+"a": null,
+"sla": 51.3720409,
+"slo": 12.3226359
+},
+{
+"id": "abl-1311",
+"motivo": "sin_direccion",
+"n": "Chave Weiss",
+"a": null,
+"sla": 51.3433984,
+"slo": 12.36753
+},
+{
+"id": "abl-3815",
+"motivo": "auditoria_B:dudoso_con_n5874920633_4m",
+"n": "Frieda Bartfeld",
+"a": "Ernst-Pinkert-Str. 9, Leipzig",
+"sla": 51.3497419,
+"slo": 12.3750435
+},
+{
+"id": "abl-3957",
+"motivo": "auditoria_B:dudoso_con_abl-3958_0m",
+"n": "Martha Pergamenter",
+"a": "Karl-Heine-Str. 57, Leipzig",
+"sla": 51.3316053,
+"slo": 12.3349507
+},
+{
+"id": "abl-3958",
+"motivo": "auditoria_B:dudoso_con_abl-3957_0m",
+"n": "Arthur Pergamenter",
+"a": "Karl-Heine-Str. 57, Leipzig",
+"sla": 51.3316053,
+"slo": 12.3349507
+},
+{
+"id": "abl-4001",
+"motivo": "auditoria_B:dudoso_con_Q127391993_32m",
+"n": "Yette Pietkowksi",
+"a": "Löhrstr. 13, Leipzig",
+"sla": 51.3460813,
+"slo": 12.3732565
+},
+{
+"id": "abl-4006",
+"motivo": "nombre_incompleto",
+"n": null,
+"a": null
+},
+{
+"id": "abl-4037",
+"motivo": "sin_direccion",
+"n": "Wolfgang Thume",
+"a": null,
+"sla": 51.3321445,
+"slo": 12.4440485
+},
+{
+"id": "abl-4050",
+"motivo": "sin_direccion",
+"n": "Lewa Pomeranz",
+"a": null,
+"sla": 51.3398127,
+"slo": 12.3853446
+},
+{
+"id": "abl-4051",
+"motivo": "sin_direccion",
+"n": "Dynia Pomeranz",
+"a": null,
+"sla": 51.3398127,
+"slo": 12.3853446
+},
+{
+"id": "abl-4052",
+"motivo": "sin_direccion",
+"n": "Faiga Pomeranz",
+"a": null,
+"sla": 51.3398127,
+"slo": 12.3853446
+},
+{
+"id": "abl-4053",
+"motivo": "sin_direccion",
+"n": "Zetzilie Pomeranz",
+"a": null,
+"sla": 51.3398127,
+"slo": 12.3853446
+},
+{
+"id": "abl-4054",
+"motivo": "sin_direccion",
+"n": "Rosa Pomeranz",
+"a": null,
+"sla": 51.3398127,
+"slo": 12.3853446
+},
+{
+"id": "abl-4705",
+"motivo": "auditoria_B:dudoso_con_Q127327270_27m",
+"n": "Frieda Stern",
+"a": "Jahnallee 5, Leipzig",
+"sla": 51.3428421,
+"slo": 12.3638511
+},
+{
+"id": "abl-5159",
+"motivo": "auditoria_C:inverso_calle_Otto-Schill-Straße",
+"n": "Mirjam Bleiweiss",
+"a": "Dorotheenplatz 1, Leipzig",
+"sla": 51.3380727,
+"slo": 12.3686315
+},
+{
+"id": "abl-5176",
+"motivo": "auditoria_B:dudoso_con_n12071722715_11m",
+"n": "Freida Hilsenrath",
+"a": "Tschaikowskistr. 13, Leipzig",
+"sla": 51.3439474,
+"slo": 12.3611555
+},
+{
+"id": "abl-5729",
+"motivo": "sin_direccion",
+"n": "Kalman Goldfaden",
+"a": null,
+"sla": 51.3460739,
+"slo": 12.3760048
+},
+{
+"id": "abl-8575",
+"motivo": "sin_direccion",
+"n": "Frieda Jonas",
+"a": null,
+"sla": 51.309309,
+"slo": 12.3745993
+},
+{
+"id": "abl-8576",
+"motivo": "sin_direccion",
+"n": "Paul Jonas",
+"a": null,
+"sla": 51.309309,
+"slo": 12.3745993
+}
+]

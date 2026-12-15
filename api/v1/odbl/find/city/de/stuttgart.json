@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":982,
+"count":981,
 "country":"DE",
 "label":"Stuttgart",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -301,7 +301,6 @@
 ["st-n12517162147","Eva Eckert",1944,1944,"Stuttgart","ec"],
 ["st-n1503456576","Eva Stettiner",1914,1942,"Stuttgart","stet"],
 ["st-Q131402624","Ewald Hendel",1927,1940,"Stuttgart","hen"],
-["st-n12900663531","Familie Reinhardt",null,1943,"Stuttgart","rei"],
 ["st-n821196331","Fanny Aufrichtig",1880,null,"Stuttgart","au"],
 ["st-n848211772","Fanny Haarburger",1868,1942,"Stuttgart","haa"],
 ["st-n942677862","Fanny Kahn",1861,1942,"Stuttgart","kah"],

@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"bec",
 "rows":[
 ["beccie","st-n3982492565","Beccie Wolff",1877,null,"Ludwigslust","wolff"],
@@ -75,7 +75,6 @@
 ["becker","st-Q97500677","Gertrud Becker",1895,1944,"Hamburg","bec"],
 ["becker","st-Q117462619","Harry Becker",1913,1943,"Hamburg","bec"],
 ["becker","wd-Q132135988","Helene Becker",1893,1943,"Berlin","bec"],
-["becker","wd-Q105103058","Helga Becker-Leeser",1928,2018,"Dülmen","bec"],
 ["becker","st-Q98242745","Herbert Becker",1927,1945,"Hamburg","bec"],
 ["becker","st-n1725402182","Jenny Becker",1904,null,"Hamburg","bec"],
 ["becker","wd-Q132562463","Jenny Becker",1879,1942,"Berlin","bec"],

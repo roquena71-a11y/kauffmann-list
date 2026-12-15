@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+# Gancho local (git config core.hooksPath .githooks): no se sube NINGÚN commit que no haya pasado la puerta de calidad
+# completa (tests/puerta-calidad.sh), que deja el sello .git/kl-puerta/<hash>.ok. Orden de Carlos, 14-12-2026.
+set -euo pipefail
+STAMP_DIR="$(git rev-parse --git-dir)/kl-puerta"
+Z=0000000000000000000000000000000000000000
+bad=0
+while read -r local_ref local_sha remote_ref remote_sha; do
+  [ "$local_sha" = "$Z" ] && continue          # borrar una rama remota no sube código
+  if [ ! -f "$STAMP_DIR/$local_sha.ok" ]; then
+    echo "pre-push: BLOQUEADO $local_ref ($local_sha) no tiene sello de la puerta de calidad." >&2
+    echo "          Corre tests/puerta-calidad.sh sobre ese commit (árbol limpio) y vuelve a intentarlo." >&2
+    bad=1
+  fi
+done
+exit $bad

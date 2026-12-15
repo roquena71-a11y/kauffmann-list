@@ -1,0 +1,11 @@
+OK 5 links for Elfriede Löpert (es)
+OK audits A/B/C name parsing, anon/collective, gb encoding, safeUrl, no OSM/WD
+OK dedupe: 1 groups, 1 merged records, 70895 visible of 70896; all 47 records from audit C visible; Isestraße 69: 26
+OK wd-added: 12 coincidencias de reglas R1-R5 resueltas por revisión manual; 1244 registros nuevos (88 con coordenadas de Wikidata, 1156 geocodificados a nivel de casa); todos con Qid, todos placas de persona (P547 humano o nombre sin patrón de edificio/empresa), en Alemania, 1244 comprobados contra el bbox de su municipio, sin duplicados (nombre+dirección y nombre a <=100 m), base de 64576 intacta
+OK ie-added: 6 placas en Dublin, IE, osm+wd, base de 65820 intacta, excluido n12723562419
+OK se-added: 6 placas (Malmö 3, Estocolmo 3), SE, base de 65826 intacta, excluido n13892986434
+OK jefiro-added: Jersey 20, Finlandia 7, Rumanía 2; base 65832 intacta; 2 exclusiones con motivo
+OK v20-added: 6220 placas en 21 países, +29 de las 1.480, base v19 intacta, ids/Qid únicos, 27 países en total
+OK: v21 added berlin 386 koeln 1248 sin colisión con stones.json; máx hav() 24.9240 m koeln-562
+OK: v22 Batch 1 (13 sources, 1172 stones, zero id collisions, max hav()=23.6005m on xa-164)
+v20r2-data-check: 6236 placas nuevas; 0 fallos

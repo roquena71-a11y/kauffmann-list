@@ -1,0 +1,163 @@
+{
+ "AD": {
+  "osm": 8,
+  "ya_id": 7,
+  "excluido_antes": 1
+ },
+ "AT": {
+  "osm": 1502,
+  "excluido_antes": 415,
+  "ya_id": 1087
+ },
+ "BA": {
+  "osm": 1,
+  "sin_nombre": 1
+ },
+ "BE": {
+  "osm": 239,
+  "ya_id": 180,
+  "excluido_antes": 59
+ },
+ "CH": {
+  "osm": 38,
+  "ya_id": 33,
+  "excluido_antes": 5
+ },
+ "CZ": {
+  "osm": 2186,
+  "ya_id": 1072,
+  "excluido_antes": 1107,
+  "dup_nombre_coord": 7
+ },
+ "DE-BE": {
+  "osm": 7864,
+  "ya_id": 7789,
+  "dup_nombre_coord": 70,
+  "ya_wd": 5
+ },
+ "DE": {
+  "osm": 38231,
+  "ya_id": 37520,
+  "dup_nombre_coord": 508,
+  "sin_datos": 10,
+  "repetido_en_otro_extracto": 7870,
+  "sin_nombre": 93,
+  "NUEVO": 4,
+  "ya_wd": 95,
+  "nombre_no_coincide_inscripcion": 1
+ },
+ "DK": {
+  "osm": 19,
+  "ya_id": 2,
+  "excluido_antes": 17
+ },
+ "FI": {
+  "osm": 8,
+  "excluido_antes": 1,
+  "ya_id": 7
+ },
+ "FR": {
+  "osm": 1394,
+  "ya_id": 1144,
+  "excluido_antes": 247,
+  "dup_nombre_coord": 1,
+  "sin_datos": 2
+ },
+ "GB": {
+  "osm": 3,
+  "ya_id": 1,
+  "excluido_antes": 2
+ },
+ "GR": {
+  "osm": 7,
+  "excluido_antes": 7
+ },
+ "HR": {
+  "osm": 33,
+  "ya_id": 11,
+  "excluido_antes": 22
+ },
+ "HU": {
+  "osm": 371,
+  "ya_id": 85,
+  "excluido_antes": 286
+ },
+ "IE": {
+  "osm": 8,
+  "excluido_antes": 1,
+  "ya_id": 6,
+  "sin_datos": 1
+ },
+ "IT": {
+  "osm": 561,
+  "ya_id": 384,
+  "excluido_antes": 176,
+  "dup_nombre_coord": 1
+ },
+ "LI": {
+  "osm": 2,
+  "ya_id": 2
+ },
+ "LU": {
+  "osm": 144,
+  "ya_id": 140,
+  "excluido_antes": 4,
+  "repetido_en_otro_extracto": 6
+ },
+ "LV": {
+  "osm": 4,
+  "ya_id": 4
+ },
+ "MK": {
+  "osm": 1,
+  "sin_datos": 1
+ },
+ "NL": {
+  "repetido_en_otro_extracto": 8,
+  "osm": 2742,
+  "excluido_antes": 1439,
+  "ya_id": 1287,
+  "dup_nombre_coord": 8,
+  "sin_nombre": 8
+ },
+ "NO": {
+  "osm": 164,
+  "excluido_antes": 86,
+  "ya_id": 76,
+  "dup_nombre_coord": 1,
+  "ya_wd": 1
+ },
+ "PL": {
+  "osm": 50,
+  "excluido_antes": 20,
+  "ya_id": 30,
+  "repetido_en_otro_extracto": 3
+ },
+ "RU": {
+  "osm": 47,
+  "sin_datos": 40,
+  "sin_nombre": 7
+ },
+ "SE": {
+  "osm": 7,
+  "ya_id": 6,
+  "excluido_antes": 1
+ },
+ "SI": {
+  "osm": 6,
+  "excluido_antes": 6
+ },
+ "SK": {
+  "osm": 83,
+  "ya_id": 33,
+  "excluido_antes": 50
+ },
+ "UA": {
+  "osm": 88,
+  "excluido_antes": 88
+ },
+ "XK": {
+  "osm": 1,
+  "sin_datos": 1
+ }
+}

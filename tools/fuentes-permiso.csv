@@ -1,0 +1,21 @@
+fuente,lugar,url,clase,motivo,piedras_declaradas,contacto_publico
+stolpersteine.app,"Amsterdam, NL",https://stolpersteine.app/,permiso,sin licencia abierta publicada,4.910 piedras en 1.641 direcciones (stolpersteine.app),info@stolpersteine.app
+stolpersteine-amsterdam.nl,"Amsterdam, NL",https://www.stolpersteine-amsterdam.nl/,permiso,sin licencia abierta publicada,no declarado,formulario de contacto del sitio
+Struikelstenen Eindhoven,"Eindhoven, NL",https://www.struikelstenen-eindhoven.nl/,permiso,licencia contradictoria,235,formulario de contacto del sitio
+stolpersteine-hamburg.de,"Hamburg, DE",https://stolpersteine-hamburg.de/,2,sin licencia abierta; textos con derechos reservados,«mehrere tausend» (sin cifra),kontakt@stolpersteine-hamburg.de
+Initiative Stolpersteine Frankfurt am Main e.V.,"Frankfurt am Main, DE",https://www.stolpersteine-frankfurt.de/de/dokumentation,2,sin licencia abierta,no declarado,info@stolpersteine-frankfurt.de
+Stolpersteine Bremen (Erinnern für die Zukunft e.V.),"Bremen, DE",https://www.stolpersteine-bremen.de/,2,sin licencia abierta,853,info@erinnernfuerdiezukunft.de
+Landeshauptstadt Hannover,"Hannover, DE",https://www.hannover.de/Kultur-Freizeit/Geschichte-Geschichten/Erinnerungskultur/ZeitZentrum-Zivilcourage/St%C3%A4dtische-Erinnerungskultur/Stolpersteine/Verlegte-Stolpersteine-in-Hannover,2,lista municipal sin licencia abierta,521 (julio 2026),ZeitZentrum Zivilcourage (página citada)
+Stadt Leipzig,"Leipzig, DE",https://www.leipzig.de/rathaus/stadtgeschichte-und-gedenken/juedisches-leben/stolpersteine,2,ficha de licencia del CSV sin confirmar,«más de 570 en 202 lugares»,info@leipzig.de
+NS-Dokumentationszentrum Köln (base biográfica),"Köln, DE",https://nsdok.de/Stolpersteine-in-Koeln,2,base biográfica sin licencia abierta (el dataset del geoportal DL-DE-Zero ya está en el mapa),no declarado,nsdok@stadt-koeln.de
+stolpersteinecz.cz (Kameny zmizelých),"Praha y otras ciudades, CZ",https://www.stolpersteinecz.cz/,2,sin licencia abierta,Praha 1.009; Beroun 35; Jičín 16; …,formulario https://www.stolpersteinecz.cz/kontakt
+holocaust.cz (Institut Terezínské iniciativy),CZ,https://www.holocaust.cz/,2,permiso pendiente (no se usa),no es una lista de piedras,ver https://www.holocaust.cz/databaze-obeti/help/jak-citovat-a-reprodukovat-dokumenty-z-databaze-2/
+Stadt Wien,"Wien, AT",https://www.wien.gv.at/religion/steine-der-erinnerung,2,no hay dataset OGD de estas piedras,no declarado,data.gv.at / Stadt Wien Open Government
+Verein Steine der Erinnerung,"Wien, AT",https://steinedererinnerung.net/,permiso,"PERMISO ESCRITO 2026-12-11 (Daliah Hindler, Gmail 1a264ed873c012de): «Sie können gerne unsere Daten aufnehmen. Offiziell sind wir jedoch nicht Teil der Stolpersteine, sondern ein eigenes Projekt.» — importada en v48 con tools/ciclo_calidad.py",no declarado,info@steinedererinnerung.net
+Stiftung SPUREN – Gunter Demnig / stolpersteine.eu,DE / Europa,https://www.stolpersteine.eu/,2,sin licencia abierta,no declarado,info@stolpersteine.eu
+Initiative Stolpersteine für München e.V.,"München, DE",https://www.stolpersteine-muenchen.de/,permiso,"PERMISO ESCRITO 2026-12-11 (Terry, Gmail 1a26423d971f8b9d): «Unser Erlaubnis habt Ihr.» — importada en v48 con tools/ciclo_calidad.py",no declarado,initiative@stolpersteine-muenchen.de
+Bochum (GovData/Open.NRW),"Bochum, DE",https://www.govdata.de/suche/daten/bochum-stolpersteine,3,licencia «andere»/cerrada,no declarado,Stadt Bochum (ficha GovData)
+Wesel (GovData),"Wesel, DE",https://www.govdata.de/suche/daten/stolpersteine-in-wesel,3,licencia no declarada,no declarado,Stadt Wesel (ficha GovData)
+Moers (other-closed),"Moers, DE",http://www.offenedaten.moers.de,3,licencia cerrada,no declarado,Stadt Moers Open Data
+Landeshauptstadt Kiel (WFS),"Kiel, DE",https://www.govdata.de/suche/daten/stolpersteine-in-kiel,1 (sin descarga),licencia abierta pero el servicio WFS devuelve una página HTML; no se pudo descargar,no declarado,stadtarchiv@kiel.de
+Archiv Bürgerbewegung Leipzig e.V. / AG Stolpersteine Leipzig,"Leipzig, DE",https://www.stolpersteine-leipzig.de/,permiso,"PERMISO ESCRITO 2026-12-11 (Achim Beier, Gmail 1a26597230b7ce1f): «Sie können auch unsere Daten verwenden.» — importada en v48 con tools/ciclo_calidad.py",no declarado,stolpersteine@archiv-buergerbewegung.de

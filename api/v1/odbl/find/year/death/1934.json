@@ -1,7 +1,7 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":116,
+"count":115,
 "kind":"death",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -102,7 +102,6 @@
 ["wd-Q2059870","Paul Grosser",1880,1934,"Frankfurt-Innenstadt II","gro"],
 ["st-n1123426794","Paul Karl Bach",1903,1934,"Hamburg","bac"],
 ["st-n13666490687","Paul Steinberg",1878,1934,"Bingen am Rhein","stei"],
-["st-Q115133285","Paula Jacobson",1899,1934,"Hamburg","jac"],
 ["st-n9307366617","Paula Jacobson",1899,1934,"Hamburg","jac"],
 ["st-n6780972034","Peter Fischer",1926,1934,null,"fi"],
 ["wd-Q2086675","Philipp Jacob Erlanger",1870,1934,null,"er"],

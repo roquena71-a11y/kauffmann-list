@@ -1,0 +1,2247 @@
+fuente,id,pais,nombre,direccion,motivo
+osm,n8026597038,DE,Otto Mayer,Moltkestraße 10,retirado_en_limpieza
+osm,n8026597041,DE,Martha Mayer,Moltkestraße 10,retirado_en_limpieza
+osm,n9518148282,DE,Lotte Eva Adler,"Karolinenstraße, Frankenthal (Pfalz)",retirado_en_limpieza
+osm,n13930875906,DE,Henny Krause,,retirado_en_limpieza
+osmrec,n9863603283,BE,Georges Marechal,,nombre_30m
+osmrec,n10147007833,BE,Claire Duysburgh,,mismo_id
+osmrec,n11619638726,BE,Suzanne Kaminski,,nombre_30m
+osmrec,n12110385346,BE,Chaimas-Jakowa Levinsonas,,mismo_id
+osmrec,n12369305052,BE,Maurice Vynckier,,mismo_id
+osmrec,n12369305260,BE,Roger Stragier,,mismo_id
+osmrec,n12369310786,BE,Robert Vansteenkiste,,mismo_id
+osmrec,n12369315452,BE,Jean Saquet,,mismo_id
+osmrec,n14110415229,BE,Jacob Alfons Mampaey,,mismo_id
+osmrec,n14185595450,BE,Willy Storosüm,,mismo_id
+osmrec,n10895750601,CH,Celine Zagiel,,mismo_id
+osmrec,n10895750602,CH,Guido Zembsch-Schreve,,nombre_30m
+osmrec,n13819047083,CH,Margareta Gümpel,,mismo_id
+osmrec,n5387146116,CZ,Karel Sinek,,nombre_30m
+osmrec,n7158235873,CZ,Hans Fischler,,mismo_id
+osmrec,n7878881020,CZ,Rosa Wacklerová,,mismo_id
+osmrec,n9514641710,CZ,Pavel Breda,,nombre_30m
+osmrec,n9514641712,CZ,Olga Bredová,,nombre_30m
+osmrec,n9514641713,CZ,Otto Breda,,nombre_30m
+osmrec,n9514654190,CZ,Max Hanák,,nombre_30m
+osmrec,n9514677838,CZ,Irena Brendlová,,nombre_30m
+osmrec,n9514677839,CZ,Markéta Bardachová,,nombre_30m
+osmrec,n9514677840,CZ,Malvína Haderová,,nombre_30m
+osmrec,n9514677841,CZ,Armin Grünwald,,nombre_30m
+osmrec,n9514677842,CZ,Kamila Bardachová,,nombre_30m
+osmrec,n9748814643,CZ,PhDr. Josef Kudela,,nombre_30m
+osmrec,n9798064886,CZ,Grete Fischl,,mismo_id
+osmrec,n9798064887,CZ,Jenny Fischl,,mismo_id
+osmrec,n9841291010,CZ,Rafael Schӓchter,,mismo_id
+osmrec,n10244438540,CZ,Hugo Robitschek,,nombre_30m
+osmrec,n10244438541,CZ,Bedřiška Robitschková,,mismo_id
+osmrec,n10244438542,CZ,Helga Robitschková,,mismo_id
+osmrec,n10281989541,CZ,Františka Hochbergová,,nombre_30m
+osmrec,n10281989542,CZ,Antonín Graumann,,mismo_id
+osmrec,n10766156189,CZ,Bedřich Hahn,,mismo_id
+osmrec,n10766203159,CZ,pplk. Pravoslav Navrátil,,mismo_id
+osmrec,n11524090820,CZ,Berta Kafková,,nombre_30m
+osmrec,n12144859050,CZ,Jaroslav Katz,,mismo_id
+osmrec,n12144859051,CZ,Terezie Katzová,,mismo_id
+osmrec,n12144859052,CZ,Eduard Katz,,mismo_id
+osmrec,n12144869805,CZ,Malvina Münzová,,nombre_30m
+osmrec,n12144869806,CZ,František Münz,,nombre_30m
+osmrec,n12144869807,CZ,Hugo Münz,,nombre_30m
+osmrec,n12144926763,CZ,Eliska Loheitová,,nombre_30m
+osmrec,n12144926764,CZ,Leo Löwy,,nombre_30m
+osmrec,n12144926765,CZ,Zdeňka Löwyová,,nombre_30m
+osmrec,n12144926766,CZ,David Loheit,,nombre_30m
+osmrec,n12144926767,CZ,Josefa Loheitová,,nombre_30m
+osmrec,n12144926768,CZ,Růžena Löwyová,,nombre_30m
+osmrec,n12144926769,CZ,Alfréd Löwy,,nombre_30m
+osmrec,n12144926770,CZ,Arnold Schwartz,,nombre_30m
+osmrec,n12144926771,CZ,Richard Löwy,,nombre_30m
+osmrec,n12144926772,CZ,Markéta Löwyová,,nombre_30m
+osmrec,n12144926773,CZ,František Löwy,,nombre_30m
+osmrec,n12146295513,CZ,Bedřich Breda,,mismo_id
+osmrec,n12146295514,CZ,Dina Bredová,,mismo_id
+osmrec,n12163379845,CZ,Paul König,,nombre_30m
+osmrec,n12163379846,CZ,Hans König,,nombre_30m
+osmrec,n12163379847,CZ,Julie Anna König,,nombre_30m
+osmrec,n12163379848,CZ,Paula Teiner,,nombre_30m
+osmrec,n12163379849,CZ,Luise Wollisch,,nombre_30m
+osmrec,n12361141428,CZ,Josef Hanuš Pollak,,mismo_id
+osmrec,n12361147370,CZ,Petr Leo Pollak,,mismo_id
+osmrec,n12361179045,CZ,Olga Benischová,,mismo_id
+osmrec,n12361185662,CZ,Jindřich Frank,,nombre_30m
+osmrec,n12361186683,CZ,Emanuel Benisch,,mismo_id
+osmrec,n12361190560,CZ,Marie Grünbaumová,,mismo_id
+osmrec,n12361196227,CZ,Františka Blattnerová,,mismo_id
+osmrec,n12361200821,CZ,Leo Grünbaum,,mismo_id
+osmrec,n12361201717,CZ,Henriette Fischlová,,mismo_id
+osmrec,n12361214797,CZ,Karel Fischl,,mismo_id
+osmrec,n12361216794,CZ,Anna Fischlová,,mismo_id
+osmrec,n12361223754,CZ,Terezie Hellmannová,,nombre_30m
+osmrec,n12361231930,CZ,František Fischl,,mismo_id
+osmrec,n12361233193,CZ,Jan Levit,,mismo_id
+osmrec,n12361266276,CZ,Arnošt Lederer,,mismo_id
+osmrec,n12361271451,CZ,Robert Vogel,,mismo_id
+osmrec,n12361278794,CZ,Lev Steiner,,mismo_id
+osmrec,n12361287678,CZ,Marie Ann Guth,,mismo_id
+osmrec,n12361298834,CZ,Gertruda Steinerová,,mismo_id
+osmrec,n12361301962,CZ,Arnošt Brunner,,nombre_30m
+osmrec,n12361321376,CZ,Otto Kleiner,,mismo_id
+osmrec,n12361334955,CZ,Irena Brunnerová,,nombre_30m
+osmrec,n12361336457,CZ,Arnošt Löw,,nombre_30m
+osmrec,n12361348856,CZ,Olga Mautnerová,,mismo_id
+osmrec,n12361356474,CZ,Alžběta Ullmannová,,mismo_id
+osmrec,n12361356890,CZ,Tomáč Bruck,,mismo_id
+osmrec,n12361357204,CZ,František Bruck,,mismo_id
+osmrec,n12361357205,CZ,Helena Brucková,,mismo_id
+osmrec,n12361370503,CZ,Irma Kischová,,mismo_id
+osmrec,n12361374016,CZ,Pavel Kovanic,,mismo_id
+osmrec,n12361374110,CZ,Gertruda Kowanitzová,,mismo_id
+osmrec,n12361379607,CZ,František Kowanitz,,mismo_id
+osmrec,n12361380923,CZ,Augusta Kovanicová,,mismo_id
+osmrec,n12361383264,CZ,Jana Kowanitzová,,mismo_id
+osmrec,n12361384503,CZ,Viktor Ullmann,,mismo_id
+osmrec,n12361384506,CZ,Hedvika Strnadová,,mismo_id
+osmrec,n12361386323,CZ,Dagmar Meisslová,,mismo_id
+osmrec,n12361392789,CZ,MUDr. Arnošt Pachner,,mismo_id
+osmrec,n12361394374,CZ,Berta Vocelová,,mismo_id
+osmrec,n12361396344,CZ,Elsa Pachnerová,,mismo_id
+osmrec,n12361398333,CZ,Pavel Strnad,,mismo_id
+osmrec,n12361412474,CZ,Heinz Jindřich Berger,,mismo_id
+osmrec,n12361415632,CZ,Alfred Berger,,mismo_id
+osmrec,n12361416505,CZ,Gertrude Berger-Mandelik,,mismo_id
+osmrec,n12361416596,CZ,Malvína Kohnová,,mismo_id
+osmrec,n12361420069,CZ,Jiří Turnovský,,mismo_id
+osmrec,n12361423294,CZ,Berthold Berger,,mismo_id
+osmrec,n12361423621,CZ,Zdeněk Turnovský,,mismo_id
+osmrec,n12361425061,CZ,Pavla Süsslandová,,nombre_30m
+osmrec,n12361426511,CZ,Irma Turnovská,,mismo_id
+osmrec,n12361427229,CZ,Eduard Turnovský,,mismo_id
+osmrec,n12361428025,CZ,Irma Ledererová,,mismo_id
+osmrec,n12361438546,CZ,Viktor Kohn,,mismo_id
+osmrec,n12361441912,CZ,Arnošt Süssland,,nombre_30m
+osmrec,n12361441913,CZ,Vilém Eisner,,nombre_30m
+osmrec,n12367863022,CZ,Hilda Sinková,,nombre_30m
+osmrec,n12367879119,CZ,Otto Deutsch,,nombre_30m
+osmrec,n12367879120,CZ,Berthe Deutsch,,nombre_30m
+osmrec,n12367879121,CZ,Herald Deutsch,,nombre_30m
+osmrec,n12367951596,CZ,Gisela Schönhauserová,,mismo_id
+osmrec,n12367998470,CZ,Ing. František Wenzl Dr.h.c.,,nombre_30m
+osmrec,n12368020844,CZ,MUDr. Jan Mautner Martin,,mismo_id
+osmrec,n12368020845,CZ,Jana Mautnerová,,mismo_id
+osmrec,n12368020846,CZ,Max Mautner,,mismo_id
+osmrec,n12373908032,CZ,Glückner Rudolf,,mismo_id
+osmrec,n12373908033,CZ,Glücknerová Matylda,,nombre_30m
+osmrec,n12373908034,CZ,Glückner Josef,,mismo_id
+osmrec,n12373950296,CZ,Lustigová Josefina,,mismo_id
+osmrec,n12373950297,CZ,Lustigová Hedvika,,mismo_id
+osmrec,n12373950298,CZ,Lustig Leopold,,nombre_30m
+osmrec,n12376941160,CZ,Karel Mautner,,mismo_id
+osmrec,n12376941161,CZ,Mariana Mautnerová,,mismo_id
+osmrec,n12517999062,CZ,Adolf Rix,,nombre_30m
+osmrec,n12518009404,CZ,Bedřiška Rixová,,nombre_30m
+osmrec,n12520296050,CZ,Friederike Hože,,mismo_id
+osmrec,n12520319567,CZ,Melanie Weisz,,mismo_id
+osmrec,n12541760909,CZ,Ing. Julius Redlich,,mismo_id
+osmrec,n12561196736,CZ,Harry Kulka,,nombre_30m
+osmrec,n12561196737,CZ,Leopold Kulka,,nombre_30m
+osmrec,n12561196738,CZ,Hana Kulková,,nombre_30m
+osmrec,n12561196739,CZ,Růžena Kulková,,nombre_30m
+osmrec,n12565976191,CZ,Anna Suchařípová,,nombre_30m
+osmrec,n12565976192,CZ,Otto Suchařípa,,nombre_30m
+osmrec,n12579129033,CZ,Bedřich Donnebaum,,mismo_id
+osmrec,n12595592166,CZ,Margareta Huthová,,mismo_id
+osmrec,n12595596255,CZ,Alfréd Huth,,mismo_id
+osmrec,n12600611284,CZ,Elsa Rimpelová,,mismo_id
+osmrec,n12600611285,CZ,Dina Rimpelová,,mismo_id
+osmrec,n12604653013,CZ,Artur Lederer,,mismo_id
+osmrec,n12604653014,CZ,Edita Ledererová,,mismo_id
+osmrec,n12607624171,CZ,Arnošt Holzer,,nombre_30m
+osmrec,n12607663333,CZ,Marie Holzerová,,nombre_30m
+osmrec,n12607663334,CZ,Olga Holzerová,,nombre_30m
+osmrec,n12607695006,CZ,František Furth,,nombre_30m
+osmrec,n12607695007,CZ,Irena Furthova,,nombre_30m
+osmrec,n12607695008,CZ,Jirina Furthova,,nombre_30m
+osmrec,n12607699371,CZ,Arnoška Munková,,mismo_id
+osmrec,n12607702645,CZ,Berthold Oppenheim,,nombre_30m
+osmrec,n12607707509,CZ,Marta Oppenheimová,,nombre_30m
+osmrec,n12607717562,CZ,Vilém Munk,,mismo_id
+osmrec,n12607718223,CZ,Jiří Munk,,nombre_30m
+osmrec,n12615880171,CZ,Josef Porges,,nombre_30m
+osmrec,n12638289408,CZ,Ella Zeiselová,,nombre_30m
+osmrec,n12650313689,CZ,Julius Fried,,nombre_30m
+osmrec,n12650313690,CZ,Kamila Friedová,,nombre_30m
+osmrec,n12650313691,CZ,Erwin Fried,,nombre_30m
+osmrec,n12650313692,CZ,Robert Fried,,nombre_30m
+osmrec,n12650410185,CZ,Ludvík Brock,,mismo_id
+osmrec,n12650410186,CZ,Emilie Brockova,,mismo_id
+osmrec,n12650410187,CZ,Eva Brockova,,mismo_id
+osmrec,n12666294159,CZ,Laura Morgensternová,,nombre_30m
+osmrec,n12673901877,CZ,Jindřich Fleischer,,mismo_id
+osmrec,n12673933436,CZ,Mořic Fleischer,,mismo_id
+osmrec,n12673950972,CZ,Růžena Musilová,,mismo_id
+osmrec,n12673954513,CZ,Valerie Fleischerová,,mismo_id
+osmrec,n12673959697,CZ,Emil Musil,,mismo_id
+osmrec,n12688213569,CZ,Marta Hiklová,,nombre_30m
+osmrec,n12688304957,CZ,Anna Smohlová,,nombre_30m
+osmrec,n12688314017,CZ,Erich Hikl,,nombre_30m
+osmrec,n12688325740,CZ,Jindřich Gessler,,nombre_30m
+osmrec,n12702353212,CZ,Weinbergerová Pavla,,mismo_id
+osmrec,n12702353213,CZ,Weinberger Mořic,,mismo_id
+osmrec,n12707857646,CZ,Renata Morgensternová,,nombre_30m
+osmrec,n12707857647,CZ,Julius Morgenstern,,nombre_30m
+osmrec,n12708321468,CZ,Hedvika Briessová,,mismo_id
+osmrec,n12708361257,CZ,Anastazius Haas,,nombre_30m
+osmrec,n12715965062,CZ,Leo Auerbach,,nombre_30m
+osmrec,n12715981861,CZ,Otto Pick,,mismo_id
+osmrec,n12716016013,CZ,Regina Auerbachová,,nombre_30m
+osmrec,n12739050364,CZ,Alice Spitzerová,,mismo_id
+osmrec,n12739062657,CZ,Malvína Spitzerová,,mismo_id
+osmrec,n12739063126,CZ,Artur Spitzer,,mismo_id
+osmrec,n12739063127,CZ,Bruno Mayer,,mismo_id
+osmrec,n12739066413,CZ,Erich Mayer,,mismo_id
+osmrec,n12739066588,CZ,Helena Mayerová,,mismo_id
+osmrec,n12739070573,CZ,Hana Mayerová,,mismo_id
+osmrec,n12739087518,CZ,Wilhelm Mayer,,mismo_id
+osmrec,n12739087957,CZ,Regina Mayerová,,mismo_id
+osmrec,n12741939286,CZ,HILDA FEDEROVÁ,,nombre_30m
+osmrec,n12741939287,CZ,RŮŽENA FEDEROVÁ,,nombre_30m
+osmrec,n12741939288,CZ,EVŽEN FEDER,,nombre_30m
+osmrec,n12741939289,CZ,JOSEF FEDER,,nombre_30m
+osmrec,n12741947134,CZ,FRANTIŠEK ASCHERMANN,,mismo_id
+osmrec,n12741955030,CZ,OSKAR ARNSTEIN,,mismo_id
+osmrec,n12741955031,CZ,PAVEL ARSTEIN,,mismo_id
+osmrec,n12741955032,CZ,ANNA ARNSTEINOVÁ,,mismo_id
+osmrec,n12741957494,CZ,EUGENIE FISCHEROVÁ,,nombre_30m
+osmrec,n12741957495,CZ,MARTA FISCHEROVÁ,,nombre_30m
+osmrec,n12741957496,CZ,ALFRED FISCHER,,nombre_30m
+osmrec,n12741957497,CZ,EDITA FISCHEROVÁ,,nombre_30m
+osmrec,n12741963901,CZ,HERMÍNA HELLEROVÁ,,mismo_id
+osmrec,n12741963902,CZ,MARIE LUSTIGOVÁ,,mismo_id
+osmrec,n12741963903,CZ,KAROLINA HELLEROVÁ,,mismo_id
+osmrec,n12741970992,CZ,VLASTA ADLEROVÁ,,mismo_id
+osmrec,n12744457978,CZ,ALEXANDER LÖWY,,mismo_id
+osmrec,n12744457979,CZ,ARANKA LÖWYOVÁ,,mismo_id
+osmrec,n12744457980,CZ,IVAN LÖWY,,mismo_id
+osmrec,n12744457981,CZ,HELGA LÖWYOVÁ,,mismo_id
+osmrec,n12762836958,CZ,Jindřiška Kohnová,,nombre_30m
+osmrec,n12762863872,CZ,Pavel Kohn,,nombre_30m
+osmrec,n12762877022,CZ,Greta Picková,,mismo_id
+osmrec,n12762898969,CZ,Hermine Wechsbergová,,mismo_id
+osmrec,n12776042106,CZ,MARIE FISCHELOVÁ,,mismo_id
+osmrec,n12776042107,CZ,VALERIE FISCHELOVÁ,,mismo_id
+osmrec,n12776042108,CZ,ARNOŠTKA JELÍNKOVÁ,,mismo_id
+osmrec,n12776042109,CZ,BERTA NOVÁKOVÁ,,mismo_id
+osmrec,n12776102484,CZ,ŽOFIE WEISSBERGEROVÁ,,nombre_30m
+osmrec,n12776102485,CZ,HERMÍNA WEINEROVÁ,,nombre_30m
+osmrec,n12776102994,CZ,JULIUS WEISS,,mismo_id
+osmrec,n12776213734,CZ,RŮŽENA WEIGNEROVÁ,,mismo_id
+osmrec,n12776213735,CZ,RICHARD WEIGNER,,mismo_id
+osmrec,n12776267951,CZ,MARTA STEINOVÁ,,nombre_30m
+osmrec,n12776267952,CZ,OTA STEIN,,nombre_30m
+osmrec,n12776304563,CZ,ŽOFIE PROCHÁZKOVÁ,,mismo_id
+osmrec,n12776304564,CZ,BOHUMIL PROCHÁZKA,,mismo_id
+osmrec,n12776312435,CZ,KLOTILDA ROUBÍČKOVÁ,,mismo_id
+osmrec,n12776312436,CZ,ŠIMON ROUBÍČEK,,mismo_id
+osmrec,n12776312437,CZ,IRENA POLLAKOVÁ,,mismo_id
+osmrec,n12776312438,CZ,IVO POLLAK,,mismo_id
+osmrec,n12776312439,CZ,MIRKO POLLAK,,mismo_id
+osmrec,n12776320487,CZ,EMILIE PICKOVÁ,,nombre_30m
+osmrec,n12776327788,CZ,RŮŽENA MEISLOVÁ,,nombre_30m
+osmrec,n12776327789,CZ,FRANTIŠEK MEISL,,nombre_30m
+osmrec,n12776327790,CZ,HEDVIKA HOFMANOVÁ,,mismo_id
+osmrec,n12776334786,CZ,ALŽBĚTA MORGENSTERNOVÁ,,mismo_id
+osmrec,n12776363553,CZ,MARTA KRAUSOVÁ,,mismo_id
+osmrec,n12776363554,CZ,RITA KRAUSOVÁ,,mismo_id
+osmrec,n12776363555,CZ,JINDŘICH KRAUS,,mismo_id
+osmrec,n12776365403,CZ,ANNA HELLEROVÁ,,mismo_id
+osmrec,n12776365404,CZ,ELSA HELLEROVÁ,,nombre_30m
+osmrec,n12776365405,CZ,ARNOŠTKA ABELESOVÁ,,mismo_id
+osmrec,n12776366234,CZ,RŮŽENA MANDELÍKOVÁ,,nombre_30m
+osmrec,n12776366235,CZ,GUSTAV MANDELÍK,,nombre_30m
+osmrec,n12776373187,CZ,LUDVÍK LUSTIG,,mismo_id
+osmrec,n12776383373,CZ,OTTO KODÍČEK,,mismo_nombre_300m
+osmrec,n12784286414,CZ,Hermina Altschulová,,mismo_id
+osmrec,n12821108876,CZ,Pavel Kohnstein,,mismo_id
+osmrec,n12821108877,CZ,Elisabet Kohnsteinová,,mismo_id
+osmrec,n12821108878,CZ,Bedřich Kohnstein,,mismo_id
+osmrec,n12821108879,CZ,Alice Kohnsteinová,,mismo_id
+osmrec,n12821108880,CZ,Helena Kohnsteinová,,mismo_id
+osmrec,n12821141114,CZ,Helena Hochbergová,,mismo_id
+osmrec,n12825367128,CZ,Sigmund Piowatý,,mismo_id
+osmrec,n12825367129,CZ,Elsa Piowatá,,mismo_id
+osmrec,n12825447800,CZ,Frieda Fischlerová,,mismo_id
+osmrec,n12825468101,CZ,Anna Fischlerová,,mismo_id
+osmrec,n12825857039,CZ,Ruth Herzogová,,mismo_id
+osmrec,n12825857041,CZ,Kurt Grünbaum,,mismo_id
+osmrec,n12825857043,CZ,František Horner,,mismo_id
+osmrec,n12825857047,CZ,Annemarie Fischerová,,mismo_id
+osmrec,n12830945845,CZ,Eva Taussigová,,mismo_id
+osmrec,n12831231163,CZ,Vojtěch Hájek,,mismo_id
+osmrec,n12831596686,CZ,Marie Glücková,,mismo_id
+osmrec,n12831596687,CZ,Jiří Glück,,mismo_id
+osmrec,n12831596688,CZ,Dagmar Glücková,,mismo_id
+osmrec,n12831666207,CZ,Růžena Spigelová,,mismo_id
+osmrec,n12833814740,CZ,Valtr Elsner,,mismo_id
+osmrec,n12833821615,CZ,Irma Šulhofová,,mismo_id
+osmrec,n12833821616,CZ,Rudolf Šulhof,,mismo_id
+osmrec,n12833829945,CZ,Hermína Elsnerová,,mismo_id
+osmrec,n12833845539,CZ,Johann Bloch,,mismo_id
+osmrec,n12833845540,CZ,Erna Bloch,,mismo_id
+osmrec,n12833864675,CZ,Eugen Teltscher,,mismo_id
+osmrec,n12833864676,CZ,Esther Teltscher,,mismo_id
+osmrec,n12833871066,CZ,Felix Bloch,,mismo_id
+osmrec,n12833871067,CZ,Luise Bloch,,mismo_id
+osmrec,n12833883011,CZ,Marie Mizzi Keller,,mismo_id
+osmrec,n12833883012,CZ,Fritz Keller,,mismo_id
+osmrec,n12833906254,CZ,Vojtěch Jílek,,mismo_id
+osmrec,n12870061413,CZ,Max Leo Löbl,,nombre_30m
+osmrec,n12870208418,CZ,Eliška Popperová,,mismo_id
+osmrec,n12870215741,CZ,Hugo Popper,,mismo_id
+osmrec,n12883259344,CZ,Benjamin Rosenstein,,mismo_nombre_300m
+osmrec,n12949538226,CZ,Greta Haasová,,nombre_30m
+osmrec,n12949684847,CZ,Anna Beerová,,nombre_30m
+osmrec,n12949684848,CZ,Ludvík Beer,,nombre_30m
+osmrec,n12949684849,CZ,Egon Beer,,nombre_30m
+osmrec,n12949684850,CZ,Alfred Zdeněk Beer,,nombre_30m
+osmrec,n12949689969,CZ,Žofie Gottfriedová,,nombre_30m
+osmrec,n12949689970,CZ,Ota Gottfried,,nombre_30m
+osmrec,n12949734262,CZ,MUDr. Arnošt Marody,,mismo_id
+osmrec,n12949734263,CZ,Berta Marodyová,,mismo_id
+osmrec,n12949734264,CZ,Leoš Marody,,mismo_id
+osmrec,n12951684457,CZ,Markéta Brady Metzlová,,mismo_id
+osmrec,n12953587020,CZ,Karel Skutecký,,mismo_id
+osmrec,n12953587021,CZ,Rudolf Skutecký,,mismo_id
+osmrec,n12953587022,CZ,Mořic Skutecký,,mismo_id
+osmrec,n12953587023,CZ,Bedřiška Skutecka,,mismo_id
+osmrec,n12953587024,CZ,Filip Skutecký,,mismo_id
+osmrec,n12956329602,CZ,Ester Weinerová,,mismo_id
+osmrec,n12956340234,CZ,Eva Markusová,,mismo_id
+osmrec,n12956342945,CZ,Jindřich Gratzer,,mismo_id
+osmrec,n12959088750,CZ,Maxmilián Polák,,nombre_30m
+osmrec,n12973521058,CZ,Greta Haasová,,nombre_30m
+osmrec,n12973581142,CZ,Greta Müllerová,,mismo_id
+osmrec,n12973581143,CZ,Viktor Müller,,mismo_id
+osmrec,n12973581144,CZ,Sofa Müllerová,,mismo_id
+osmrec,n13033933838,CZ,Pavel Briess,,nombre_30m
+osmrec,n13033945617,CZ,Eva Ada Silbingerová,,nombre_30m
+osmrec,n13033945735,CZ,Valerie Silbingerová,,nombre_30m
+osmrec,n13033965188,CZ,Oskar Fleischer,,mismo_id
+osmrec,n13033965189,CZ,Gerda Fleischerová,,mismo_id
+osmrec,n13033965190,CZ,Jiří Fleischer,,mismo_id
+osmrec,n13033966361,CZ,Adolf Fleischer,,mismo_id
+osmrec,n13033966362,CZ,Hermína Fleischerová,,mismo_id
+osmrec,n13033989802,CZ,Cornelia Stracha,,mismo_id
+osmrec,n13055796451,CZ,MUDr. Richard Franklov,,mismo_id
+osmrec,n13055800189,CZ,Viktorie Franklová,,mismo_id
+osmrec,n13055800190,CZ,Jiřina Franklová,,mismo_id
+osmrec,n13055808765,CZ,Emil Hermann,,mismo_id
+osmrec,n13055808766,CZ,HERMÍNA HERRMANNOVÁ,,mismo_id
+osmrec,n13055808767,CZ,JINDŘICH HERRMANN,,mismo_id
+osmrec,n13055808768,CZ,EDITA HERRMANNOVÁ,,mismo_id
+osmrec,n13055808769,CZ,LUDVÍK HERRMANN,,mismo_id
+osmrec,n13055827834,CZ,OLGA POPPEROVÁ,,nombre_30m
+osmrec,n13055838189,CZ,EMIL POPPER,,mismo_id
+osmrec,n13055848911,CZ,VIKTOR FLEISCHMANN,,mismo_id
+osmrec,n13055848912,CZ,RŮŽENA FLEISCHMANNOVÁ,,mismo_id
+osmrec,n13055848913,CZ,JUDr. KAREL FLEISCHMANN,,mismo_id
+osmrec,n13055857563,CZ,HELENA FAHNOVÁ,,mismo_id
+osmrec,n13055857564,CZ,KAREL FAHN,,mismo_id
+osmrec,n13065118333,CZ,Rudolf Hoffmann,,nombre_30m
+osmrec,n13065155880,CZ,Friedl Dicker-Brandeisová,,mismo_id
+osmrec,n13065169016,CZ,Otto Lederer,,mismo_id
+osmrec,n13065169017,CZ,Marta Ledererová,,mismo_id
+osmrec,n13065169018,CZ,Pavel Lederer,,mismo_id
+osmrec,n13065169019,CZ,Jindřich Lederer,,mismo_id
+osmrec,n13065190999,CZ,Gustav Witz,,mismo_id
+osmrec,n13065193459,CZ,Marie Zelenková,,mismo_id
+osmrec,n13065195066,CZ,Emil Weinstein,,mismo_id
+osmrec,n13065196516,CZ,Ivo Weinstein,,mismo_id
+osmrec,n13065217941,CZ,Klára Weinsteinová,,mismo_id
+osmrec,n13065219325,CZ,František Weinstein,,mismo_id
+osmrec,n13065220591,CZ,Jindřich Zelenka,,nombre_30m
+osmrec,n13065413078,CZ,Eduard Mayer,,nombre_30m
+osmrec,n13065443249,CZ,Heinz Triescher,,nombre_30m
+osmrec,n13065447545,CZ,Fanni Triescherová,,nombre_30m
+osmrec,n13065455128,CZ,Josef Růžička,,nombre_30m
+osmrec,n13065462324,CZ,Adolf Waldek Wasservogel,,nombre_30m
+osmrec,n13065489619,CZ,Pavel Triescher,,nombre_30m
+osmrec,n13068508149,CZ,Ludvík Schulz,,mismo_id
+osmrec,n13068508150,CZ,Klotylda Schulzová,,mismo_id
+osmrec,n13083966500,CZ,Irma Bloch,,nombre_30m
+osmrec,n13083967394,CZ,Grete Schücková,,nombre_30m
+osmrec,n13083967395,CZ,Adolf Kann,,nombre_30m
+osmrec,n13083967396,CZ,Bedřiška Kannová,,nombre_30m
+osmrec,n13083998225,CZ,Lisbeth Feldstein,,mismo_nombre_300m
+osmrec,n13084035698,CZ,Josef Hönigsfeld,,mismo_nombre_300m
+osmrec,n13084035699,CZ,Marie Hönigsfeldová,,mismo_nombre_300m
+osmrec,n13084052017,CZ,Zdeněk Hönigsfeld,,mismo_nombre_300m
+osmrec,n13084052018,CZ,Pavel Hönigsfeld,,mismo_nombre_300m
+osmrec,n13089166022,CZ,Jan Háječek,,mismo_id
+osmrec,n13089229933,CZ,Jaroslav Tůma,,mismo_id
+osmrec,n13089236185,CZ,Václav Patka,,mismo_id
+osmrec,n13120629796,CZ,Arnoštka Engelmannová,,mismo_nombre_300m
+osmrec,n13128273235,CZ,Olga Engelsmannová,,nombre_30m
+osmrec,n13137720871,CZ,DAVID FREI,,mismo_nombre_300m
+osmrec,n13137741671,CZ,ETHEL FREIOVÁ,,mismo_id
+osmrec,n13137741672,CZ,KATEŘINA FREIOVÁ,,mismo_id
+osmrec,n13137741673,CZ,GABRIELA FREIOVÁ,,mismo_id
+osmrec,n13146668752,CZ,Elsa Guttmannová,,mismo_id
+osmrec,n13146668753,CZ,Oskar Guttmann,,mismo_id
+osmrec,n13146692675,CZ,Ludvík Deutsch,,nombre_30m
+osmrec,n13146692676,CZ,Jiří Deutsch,,nombre_30m
+osmrec,n13146692677,CZ,Vilemína Deutschová,,nombre_30m
+osmrec,n13146724728,CZ,Václav Najbrt,,mismo_id
+osmrec,n13146990860,CZ,Otilie Reichmannová,,mismo_id
+osmrec,n13146990861,CZ,Adéla Reichmannová,,mismo_id
+osmrec,n13146996272,CZ,Hana Körperová,,mismo_id
+osmrec,n13146999218,CZ,Jana Friedová,,mismo_id
+osmrec,n13146999219,CZ,Ludvík Fried,,nombre_30m
+osmrec,n13147000992,CZ,Anna Löwyová,,mismo_id
+osmrec,n13147028794,CZ,Valerie Friedová,,mismo_id
+osmrec,n13147038974,CZ,Emma Reichmannová,,mismo_id
+osmrec,n13147039543,CZ,Marta Frenklová,,mismo_id
+osmrec,n13147041731,CZ,Alfred Pik,,nombre_30m
+osmrec,n13147045681,CZ,Emil Körper,,mismo_id
+osmrec,n13147045682,CZ,Emil Frenkl,,nombre_30m
+osmrec,n13147053173,CZ,Jiří Fried,,mismo_id
+osmrec,n13147054601,CZ,Otto Michalovský,,nombre_30m
+osmrec,n13147055860,CZ,Irma Körperová,,mismo_id
+osmrec,n13147060112,CZ,Kateřina Piková,,nombre_30m
+osmrec,n13147060929,CZ,MUDr. Otto Löwy,,mismo_nombre_300m
+osmrec,n13147064232,CZ,Klára Benešová,,nombre_30m
+osmrec,n13147069672,CZ,Jiří Frenkl,,mismo_id
+osmrec,n13147071869,CZ,Kamila Roubíčková,,nombre_30m
+osmrec,n13154959954,CZ,Benno Tugendhat,,mismo_id
+osmrec,n13165825784,CZ,Rudolf Haas,,mismo_id
+osmrec,n13165825785,CZ,Elsa Haasová,,mismo_id
+osmrec,n13165825786,CZ,Anna Haasová,,mismo_id
+osmrec,n13165825787,CZ,Tomáš Haas,,mismo_id
+osmrec,n13165875037,CZ,Vilém Spitz,,mismo_id
+osmrec,n13165876636,CZ,Milan Genserek,,mismo_id
+osmrec,n13165878461,CZ,Sidonie Kaufmannová,,mismo_id
+osmrec,n13188300474,CZ,Petr Neumann,,mismo_id
+osmrec,n13188300475,CZ,Valtr Neumann,,mismo_id
+osmrec,n13188300476,CZ,Gertruda Neumannová,,mismo_id
+osmrec,n13188300477,CZ,Pavel Herrmann,,mismo_id
+osmrec,n13188300478,CZ,Amálie Herrmannová,,mismo_id
+osmrec,n13230113045,CZ,Eliška Kolišová,,mismo_id
+osmrec,n13230113046,CZ,Anna Bunzlová,,mismo_id
+osmrec,n13267634127,CZ,MUDr. Hynek Vališ,,mismo_id
+osmrec,n13270195853,CZ,Růžena Orsteinová,,mismo_id
+osmrec,n13270205775,CZ,Berta Orsteinová,,mismo_id
+osmrec,n13270205776,CZ,Richard Orstein,,mismo_id
+osmrec,n13270223026,CZ,Pavel Simon,,mismo_id
+osmrec,n13283357635,CZ,Vilém Brauchbar,,nombre_30m
+osmrec,n13283357636,CZ,Hynek Brauchbar,,nombre_30m
+osmrec,n13283357637,CZ,Berta Brauchbarová,,nombre_30m
+osmrec,n13283357638,CZ,Richard Brauchbar,,nombre_30m
+osmrec,n13286947342,CZ,Valrie Ritterspornová,,mismo_id
+osmrec,n13286960243,CZ,Irena Ritterspornová,,nombre_30m
+osmrec,n13287029466,CZ,Robert Basch,,mismo_id
+osmrec,n13287029467,CZ,Emma Baschová,,mismo_id
+osmrec,n13287037687,CZ,Rudolf Bermann,,mismo_id
+osmrec,n13287037688,CZ,Anna Bermannová,,mismo_id
+osmrec,n13287037689,CZ,Josef Bermann,,mismo_id
+osmrec,n13287048216,CZ,Jiří Winternitz,,mismo_id
+osmrec,n13287051551,CZ,Márcela Schonová,,mismo_id
+osmrec,n13287051552,CZ,Marie Schonová,,mismo_id
+osmrec,n13287058157,CZ,Mořic Freund,,mismo_id
+osmrec,n13287058158,CZ,Karel Freund,,mismo_id
+osmrec,n13287064480,CZ,Ludvik Beinkoles,,mismo_id
+osmrec,n13294662465,CZ,Andéla Prieferová,,mismo_id
+osmrec,n13294662466,CZ,Vilem Prieff,,mismo_id
+osmrec,n13294701017,CZ,Blanka Prieferová,,mismo_id
+osmrec,n13294701018,CZ,Viktor Prieff,,mismo_id
+osmrec,n13294715823,CZ,Yella Kubalová,,nombre_30m
+osmrec,n13294717579,CZ,Apnošt Lindner,,mismo_id
+osmrec,n13294717580,CZ,Herta Lindnerová,,mismo_id
+osmrec,n13294717581,CZ,Selma Lindnerová,,mismo_id
+osmrec,n13314628875,CZ,Robert Holzer,,nombre_30m
+osmrec,n13314628876,CZ,Gerda Holzerová,,nombre_30m
+osmrec,n13314628877,CZ,Rita Holzerová,,nombre_30m
+osmrec,n13314628878,CZ,Helena Horzelová,,mismo_id
+osmrec,n13314678907,CZ,Valemína Barkusová,,nombre_30m
+osmrec,n13314678908,CZ,Ida Robitschková,,nombre_30m
+osmrec,n13322037848,CZ,Hedwig (Wikki) Führenberg,,nombre_30m
+osmrec,n13322038769,CZ,Max Guttenstein,,nombre_30m
+osmrec,n13322084852,CZ,František Zentner,,nombre_30m
+osmrec,n13322086349,CZ,JUDr. Leopold Führenberg,,nombre_30m
+osmrec,n13322086376,CZ,Emilie Freundová,,mismo_id
+osmrec,n13322092720,CZ,Anna Posner,,nombre_30m
+osmrec,n13322092736,CZ,Vilém Kraus,,mismo_id
+osmrec,n13322092746,CZ,Ida Edelsteinová,,mismo_id
+osmrec,n13322092747,CZ,Adolf Edelstein,,mismo_id
+osmrec,n13322095634,CZ,Ottilie Wolfová,,nombre_30m
+osmrec,n13322100126,CZ,Růžena Fuchsová,,mismo_id
+osmrec,n13322103572,CZ,Agnes Löbl,,nombre_30m
+osmrec,n13322110194,CZ,Richard Nettl,,mismo_id
+osmrec,n13322114823,CZ,Otto Löw,,nombre_30m
+osmrec,n13322120684,CZ,Hedvika Nettlová,,mismo_id
+osmrec,n13322134236,CZ,Františka Weislová roz. Kohnová,,nombre_30m
+osmrec,n13322134237,CZ,JUDr. Rudolf Steiner,,nombre_30m
+osmrec,n13322134238,CZ,Dr. Marta Steinerová,,nombre_30m
+osmrec,n13322134239,CZ,Jiří Steiner,,nombre_30m
+osmrec,n13322148703,CZ,Šimon Edelstein,,mismo_id
+osmrec,n13322148704,CZ,Bedřich Edelstein,,mismo_id
+osmrec,n13343036400,CZ,ROSARIE PASSEROVÁ,,mismo_id
+osmrec,n13343057039,CZ,KAREL PRUNNER,,mismo_id
+osmrec,n13343076561,CZ,BERTA BRUNNEROVÁ,,mismo_id
+osmrec,n13344670887,CZ,MUDr.Karel Fantl,,nombre_30m
+osmrec,n13344702582,CZ,Nora Fantlová,,nombre_30m
+osmrec,n13344710321,CZ,Robert Michael Fantl,,nombre_30m
+osmrec,n13353152448,CZ,Lily Ptačovská,,mismo_id
+osmrec,n13353152449,CZ,Petr Ptačovský,,nombre_30m
+osmrec,n13353156134,CZ,Růžena Weinerová,,mismo_id
+osmrec,n13353156135,CZ,Helena Weinerová,,nombre_30m
+osmrec,n13353156136,CZ,Rudolf Weiner,,nombre_30m
+osmrec,n13353157054,CZ,Marie Fantlová,,nombre_30m
+osmrec,n13353191518,CZ,Mirjam Fantlová,,nombre_30m
+osmrec,n13418338866,CZ,Gustav Herrmann,,mismo_nombre_300m
+osmrec,n13418344135,CZ,Vilma Herrmannová,,mismo_nombre_300m
+osmrec,n13418344136,CZ,Otto Herrmann,,mismo_nombre_300m
+osmrec,n13418344137,CZ,Ervín Herrmann,,mismo_nombre_300m
+osmrec,n13418379777,CZ,Hugo Gutherz,,mismo_id
+osmrec,n13418379778,CZ,Judr. Karel Ancherlik,,mismo_id
+osmrec,n13418414327,CZ,Ružena Gutherzová,,mismo_id
+osmrec,n13418423906,CZ,Viktor Háhn,,nombre_30m
+osmrec,n13418439747,CZ,Anna Háhnová,,nombre_30m
+osmrec,n13452814695,CZ,Hugo Herrmann,,mismo_id
+osmrec,n13452814696,CZ,Franziska Herrmannová,,mismo_id
+osmrec,n13452856604,CZ,Josef Doskočil,,mismo_id
+osmrec,n13452856605,CZ,Karel Hladeček,,mismo_id
+osmrec,n13459978363,CZ,Therese Wilhelm,,mismo_id
+osmrec,n13485145891,CZ,Elisabeth Biedl,,nombre_30m
+osmrec,n13504176466,CZ,Josef Wieneov,,mismo_id
+osmrec,n13504176467,CZ,Marie Wieneová,,mismo_id
+osmrec,n13504176468,CZ,František Wieneov,,mismo_id
+osmrec,n13504176987,CZ,Gustav Klein,,mismo_id
+osmrec,n13504176988,CZ,Regina Kleinová,,mismo_id
+osmrec,n13510087649,CZ,Rudolf Moravec,,mismo_id
+osmrec,n13605923977,CZ,Judr. Josef Tausik,,nombre_30m
+osmrec,n13605923978,CZ,Klára Tausiková,,nombre_30m
+osmrec,n13605984217,CZ,Olga Beranová,,nombre_30m
+osmrec,n13605984218,CZ,Vlasta Beranová,,nombre_30m
+osmrec,n13605984219,CZ,Marie Beranová,,nombre_30m
+osmrec,n13622419334,CZ,Edvard Kohlbeck,,mismo_id
+osmrec,n13622429122,CZ,Irma Kohlbecková,,mismo_id
+osmrec,n13622450337,CZ,Eleonora Reiterová,,mismo_id
+osmrec,n13622482359,CZ,Max Červinka,,nombre_30m
+osmrec,n13622492268,CZ,Olga Červinková,,mismo_nombre_300m
+osmrec,n13622503043,CZ,MUDr. Pesie Kopperlová,,mismo_id
+osmrec,n13645894611,CZ,Jindřiška Reifová,,mismo_id
+osmrec,n13645894612,CZ,Mořic Reif,,mismo_id
+osmrec,n13645894613,CZ,Olga Reifová,,mismo_id
+osmrec,n13645894614,CZ,Julius Reif,,mismo_id
+osmrec,n13670922120,CZ,Karel Reiner,,mismo_id
+osmrec,n13670924984,CZ,Emil Strach,,nombre_30m
+osmrec,n13670957386,CZ,Marie Freundová,,mismo_id
+osmrec,n13670974470,CZ,Josef Freund,,mismo_id
+osmrec,n13671000995,CZ,Markéta Reinerová,,nombre_30m
+osmrec,n13671001807,CZ,Karel Verich,,mismo_id
+osmrec,n13671587898,CZ,Arnošt Hübsch,,nombre_30m
+osmrec,n13682184662,CZ,Adolf Kauder,,mismo_id
+osmrec,n13682184663,CZ,Marie Schulhofová,,mismo_id
+osmrec,n13682186978,CZ,Hermina Fantlová,,mismo_id
+osmrec,n13682186979,CZ,Rudolf Fantl,,mismo_id
+osmrec,n13682186980,CZ,Pavel Fantl,,mismo_id
+osmrec,n13682190801,CZ,Otto Fantl,,mismo_id
+osmrec,n13683098222,CZ,František Schulhof,,mismo_id
+osmrec,n13683098223,CZ,Jiří Schulhof,,mismo_id
+osmrec,n13694094872,CZ,Regina Hoffmanová,,mismo_id
+osmrec,n13694094873,CZ,Josef Hoffman,,mismo_id
+osmrec,n13694094874,CZ,Vítězslav Hoffman,,mismo_id
+osmrec,n13694094875,CZ,Leopold Hoffman,,mismo_id
+osmrec,n13694101056,CZ,Pavel Mautner,,mismo_id
+osmrec,n13694101057,CZ,Jiří Mautner,,mismo_id
+osmrec,n13694101058,CZ,Marie Mautnerová,,mismo_id
+osmrec,n13694103793,CZ,Bohumír Rubin,,mismo_id
+osmrec,n13694103794,CZ,Hilda Rubínová,,mismo_id
+osmrec,n13694103795,CZ,Josef Rubín,,mismo_id
+osmrec,n13694120537,CZ,Rudolf Weigl,,mismo_id
+osmrec,n13694120538,CZ,Ing.Vilém Weigl,,mismo_id
+osmrec,n13694120539,CZ,Josef Mautner,,mismo_id
+osmrec,n13694120540,CZ,Irma Mautnerová,,mismo_id
+osmrec,n13694120541,CZ,Petr Mautner,,mismo_id
+osmrec,n13694130350,CZ,Žofie Frischová,,mismo_id
+osmrec,n13696201584,CZ,Franz Friedrich Grünbaum,,mismo_id
+osmrec,n13701341308,CZ,MUDr. Mořic Schönfeld,,nombre_30m
+osmrec,n13719043794,CZ,Alfréd Wolf,,mismo_id
+osmrec,n13719043795,CZ,Josefina Wolfová,,mismo_id
+osmrec,n13719043796,CZ,Hanuš Wolf,,mismo_id
+osmrec,n13719066526,CZ,JUDr.Arnošt Quitner,,mismo_id
+osmrec,n13719066527,CZ,Greta Quittnerová,,mismo_id
+osmrec,n13719066528,CZ,Ivar Quittner,,mismo_nombre_300m
+osmrec,n13727274607,CZ,František Klinger,,mismo_id
+osmrec,n13727282911,CZ,Karel Klinger,,mismo_id
+osmrec,n13729360066,CZ,Klára Pacovská,,mismo_id
+osmrec,n13729366539,CZ,Marie Kopnerová,,mismo_id
+osmrec,n13729366540,CZ,Žofie Příhonská,,mismo_id
+osmrec,n13729366541,CZ,Ida Weilová,,mismo_id
+osmrec,n13729366542,CZ,František Lustig,,mismo_id
+osmrec,n13729366760,CZ,Bedřiška Lustigová,,mismo_id
+osmrec,n13729383846,CZ,Adolf Pacovský,,mismo_id
+osmrec,n13729418519,CZ,Hugo Neumann,,mismo_id
+osmrec,n13729418520,CZ,Ema Neumanová,,mismo_id
+osmrec,n13729418521,CZ,František Neumann,,mismo_id
+osmrec,n13729426563,CZ,Judr. Jaroslav Reitmann,,mismo_id
+osmrec,n13729426564,CZ,Anděla Reitmannová,,mismo_id
+osmrec,n13729426565,CZ,Pavel Reitmann,,mismo_id
+osmrec,n13729450903,CZ,Zdenka Weinerová,,mismo_id
+osmrec,n13729450904,CZ,Ida Weinerová,,mismo_id
+osmrec,n13729450905,CZ,Rudolf Seidemann,,mismo_id
+osmrec,n13729456542,CZ,Bruno Kopner,,mismo_id
+osmrec,n13729456543,CZ,Rosa Kopnerová,,mismo_id
+osmrec,n13729480637,CZ,Bedřiška Berankova,,mismo_id
+osmrec,n13733057636,CZ,Ida Justitzová,,mismo_id
+osmrec,n13733115138,CZ,Bohumil Justitz,,mismo_id
+osmrec,n13733172073,CZ,JUDr.Viktor Stein,,mismo_id
+osmrec,n13736834351,CZ,Rudolf Kende,,nombre_30m
+osmrec,n13736834352,CZ,JUDR. Otto Kende,,nombre_30m
+osmrec,n13736834353,CZ,Erich Kende,,nombre_30m
+osmrec,n13736838943,CZ,Josef Kende,,nombre_30m
+osmrec,n13736838944,CZ,Helena Kendeová,,nombre_30m
+osmrec,n13736848054,CZ,Rudolf Theiner,,mismo_id
+osmrec,n13736848055,CZ,Ružena Theinerová,,mismo_id
+osmrec,n13736848056,CZ,JUDr. Bedřich Theiner,,mismo_id
+osmrec,n13753493691,CZ,Jaroslav Weinberg,,mismo_id
+osmrec,n13753493692,CZ,Vilma Weingbergová,,mismo_id
+osmrec,n13753500174,CZ,Malvína Weingbergová,,mismo_id
+osmrec,n13753500175,CZ,Gertruda Weingbergová,,mismo_id
+osmrec,n13753500176,CZ,Ervín Weingberg,,mismo_id
+osmrec,n13753500177,CZ,Pavlína Weingbergová,,mismo_id
+osmrec,n13765763382,CZ,Ela Hubschova,,mismo_id
+osmrec,n13765767396,CZ,Helena Holzerová,,nombre_30m
+osmrec,n13765767397,CZ,Rita Holzerová,,nombre_30m
+osmrec,n13765767398,CZ,Gerda Holzerová,,nombre_30m
+osmrec,n13765775736,CZ,Robert Holzer,,nombre_30m
+osmrec,n13774404632,CZ,František Klinger,,mismo_nombre_300m
+osmrec,n13774432039,CZ,Karel Klinger,,mismo_nombre_300m
+osmrec,n13794103925,CZ,Bedřiška Kratochvílová,,mismo_id
+osmrec,n13794130483,CZ,Emma Poláčková,,mismo_id
+osmrec,n13794130484,CZ,Otto Poláček,,mismo_id
+osmrec,n13794132637,CZ,František Aufrecht,,mismo_id
+osmrec,n13794139070,CZ,Gertruda Poláčkova,,mismo_id
+osmrec,n13800479958,CZ,VÍTĚZSLAV REDLICH,,nombre_30m
+osmrec,n13800479959,CZ,ELLA RONGOVÁ,,nombre_30m
+osmrec,n13800486799,CZ,ELSA GÖTZLINGEROVÁ,,nombre_30m
+osmrec,n13800503953,CZ,PAVEL GÖTZLINGER,,nombre_30m
+osmrec,n13800518385,CZ,ADOLFINA LAMMOVÁ,,nombre_30m
+osmrec,n13800534708,CZ,JUDr⠄ ARTUR TAUSSIK,,nombre_30m
+osmrec,n13800534742,CZ,Gottfried Kulka,,nombre_30m
+osmrec,n13800542971,CZ,ALBERTA WINTEROVÁ,,nombre_30m
+osmrec,n13800553192,CZ,FELIX GÖTZLINGER,,nombre_30m
+osmrec,n13800561827,CZ,ILKA TAUSSIKOVÁ,,nombre_30m
+osmrec,n13800561837,CZ,GISELA KULKOVÁ,,nombre_30m
+osmrec,n13800568065,CZ,ANNA GÖTZLINGEROVÁ,,nombre_30m
+osmrec,n13800583308,CZ,JOSEF POLLAK,,mismo_id
+osmrec,n13800589160,CZ,RŮŽENA GRÜNWALDOVÁ,,nombre_30m
+osmrec,n13800612872,CZ,BEDŘICH WINTER,,nombre_30m
+osmrec,n13800616493,CZ,BERTA REDLICHOVÁ,,nombre_30m
+osmrec,n13800616854,CZ,MAX REDLICH,,nombre_30m
+osmrec,n13800620068,CZ,NATHAN GRÜNWALD,,nombre_30m
+osmrec,n13800620530,CZ,HELENA DEUTSCHOVÁ,,nombre_30m
+osmrec,n13800620721,CZ,JOSEFA GRÜNWALDOVÁ,,nombre_30m
+osmrec,n13800623383,CZ,PAVLA REDLICHOVÁ,,nombre_30m
+osmrec,n13800647301,CZ,IDA REDLICHOVÁ,,nombre_30m
+osmrec,n13800684989,CZ,IDA LANGEROVÁ,,mismo_id
+osmrec,n13800731537,CZ,ARNOŠTKA KÖTTNEROVÁ,,mismo_nombre_300m
+osmrec,n13825510409,CZ,Antonín Pachl,,nombre_30m
+osmrec,n13831129208,CZ,Vilem Gold,,mismo_id
+osmrec,n13831129209,CZ,Cili Gold,,mismo_id
+osmrec,n13831129210,CZ,Ernst Gold,,mismo_id
+osmrec,n13831163830,CZ,Irma Weisskopfová,,nombre_30m
+osmrec,n13831163831,CZ,Karel Weisskopf,,nombre_30m
+osmrec,n13844929689,CZ,Max Bondy,,mismo_id
+osmrec,n13844949073,CZ,Anna Reich,,mismo_id
+osmrec,n13845172113,CZ,Irma Straková,,mismo_id
+osmrec,n13845172114,CZ,Karel Straka,,mismo_id
+osmrec,n13845249121,CZ,Josef Berkovič,,mismo_id
+osmrec,n13845314737,CZ,Marie Pětrošová,,mismo_id
+osmrec,n13845355423,CZ,Dr. Alfred Löw,,mismo_id
+osmrec,n13850285556,CZ,Eva Redlichová,,nombre_30m
+osmrec,n13850285557,CZ,Julie Brammerová,,nombre_30m
+osmrec,n13850285558,CZ,Pavel Brammer,,nombre_30m
+osmrec,n13858229021,CZ,Marie Marburg,,mismo_id
+osmrec,n13858229022,CZ,Johana Landsberger,,mismo_id
+osmrec,n13858229023,CZ,Sophie Landsberger,,mismo_id
+osmrec,n13858281332,CZ,Mudr. Jaroslav Míček,,mismo_id
+osmrec,n13858338880,CZ,Gustav Metzger,,mismo_id
+osmrec,n13858338881,CZ,Kamila Metzgerová,,mismo_id
+osmrec,n13858338882,CZ,Bohumil Metzger,,mismo_id
+osmrec,n13858366013,CZ,Mořic Weiner,,mismo_id
+osmrec,n13858392632,CZ,Otakar Klepetář,,mismo_id
+osmrec,n13858392633,CZ,Františka Klepetářová,,mismo_id
+osmrec,n13858392634,CZ,Alžbeta Klepetářová,,mismo_id
+osmrec,n13858392635,CZ,Dagmar Klepetářová,,mismo_id
+osmrec,n13860568423,CZ,Max Spitzer,,mismo_id
+osmrec,n13860568424,CZ,Anna Spitzerová,,mismo_id
+osmrec,n13860568425,CZ,Vilém Spitzer,,mismo_id
+osmrec,n13873463165,CZ,František Foukal,,nombre_30m
+osmrec,n13873463166,CZ,Pavel Gelb,,nombre_30m
+osmrec,n13873463167,CZ,Etella Somogyiová,,nombre_30m
+osmrec,n13873463168,CZ,Josef Holz,,nombre_30m
+osmrec,n13873463169,CZ,Esther Friedmannová,,nombre_30m
+osmrec,n13873463170,CZ,Anna Seligerová,,nombre_30m
+osmrec,n13873463171,CZ,Ignác Seliger,,nombre_30m
+osmrec,n13873463172,CZ,Yella Heiligová,,nombre_30m
+osmrec,n13873463174,CZ,Markéta Grünwaldová,,nombre_30m
+osmrec,n13873463175,CZ,Pavel Beamt,,nombre_30m
+osmrec,n13873463176,CZ,Karel Beamt,,nombre_30m
+osmrec,n13873463177,CZ,Růža Hermannová,,nombre_30m
+osmrec,n13873463178,CZ,Josef Bukáček,,nombre_30m
+osmrec,n13873463179,CZ,Marta Sonnenmarková,,nombre_30m
+osmrec,n13873463180,CZ,Mirjam Sonnenmarková,,nombre_30m
+osmrec,n13873463181,CZ,Robert Sonnenmarkov,,nombre_30m
+osmrec,n13873463182,CZ,Vasil Kaprálek Škrach,,nombre_30m
+osmrec,n13873463183,CZ,Jan Uher,,nombre_30m
+osmrec,n13873463184,CZ,Jan Mládek,,nombre_30m
+osmrec,n13873463185,CZ,Eva Gottlobová,,nombre_30m
+osmrec,n13873463186,CZ,Pavel Gottlob,,nombre_30m
+osmrec,n13873463187,CZ,František Adámek,,nombre_30m
+osmrec,n13873463188,CZ,Pavla Beamtová,,nombre_30m
+osmrec,n13873463189,CZ,Liana Beamtová,,nombre_30m
+osmrec,n13891785183,CZ,Dr.Rudolf Löw,,mismo_id
+osmrec,n13891880710,CZ,Marie Löw,,mismo_id
+osmrec,n13891886928,CZ,Pavel Löw,,mismo_id
+osmrec,n13891916324,CZ,Heinrich Löw,,mismo_id
+osmrec,n13892046019,CZ,Mariana Druckerová,,mismo_id
+osmrec,n13892046020,CZ,Monique Druckerová,,mismo_id
+osmrec,n13923350795,CZ,Františka Glaserová,,mismo_id
+osmrec,n13923350796,CZ,Jan Glaser,,mismo_nombre_300m
+osmrec,n13923378861,CZ,Rudolf Friedenthal,,mismo_id
+osmrec,n13923378862,CZ,Hilda Friedenthalová,,mismo_id
+osmrec,n13923378864,CZ,Erich Friedenthal,,mismo_id
+osmrec,n13923399645,CZ,Max Goldbach,,mismo_id
+osmrec,n13923399646,CZ,Helena Goldbachová,,mismo_id
+osmrec,n13923419764,CZ,ŽOFIE SPIELMANNOVÁ,,mismo_id
+osmrec,n13923536127,CZ,BLANKA GESSLEROVÁ,,mismo_id
+osmrec,n13923538738,CZ,KURT GESSLER,,mismo_id
+osmrec,n13923569079,CZ,Benjamin Lauer,,mismo_id
+osmrec,n13923605053,CZ,Bina Ester Lauerová,,mismo_id
+osmrec,n13923613554,CZ,Felix Zweig,,nombre_30m
+osmrec,n13923777601,CZ,Kateřina Altarová,,nombre_30m
+osmrec,n13923777602,CZ,Emil Altar,,nombre_30m
+osmrec,n13923836736,CZ,Bedřich Lamm,,nombre_30m
+osmrec,n13923836737,CZ,Judita Kurzová,,nombre_30m
+osmrec,n13923836738,CZ,Moritz Schreiber,,nombre_30m
+osmrec,n13923836739,CZ,Milan Schreiber,,nombre_30m
+osmrec,n13923836740,CZ,Erich Schreiber,,nombre_30m
+osmrec,n13923836741,CZ,Anna Schreiberová,,nombre_30m
+osmrec,n13923836742,CZ,Ida Schreiberová,,nombre_30m
+osmrec,n13923836743,CZ,Kitty Platzerová,,nombre_30m
+osmrec,n13923836744,CZ,Pavel Platzer,,nombre_30m
+osmrec,n13923836745,CZ,Mirjam Blitzová,,nombre_30m
+osmrec,n13923836746,CZ,Sigmund Böhm,,nombre_30m
+osmrec,n13923836747,CZ,Ludvík Blitz,,nombre_30m
+osmrec,n13923836748,CZ,Hana Langerová,,nombre_30m
+osmrec,n13923836749,CZ,Amálie Bleichfeldová,,nombre_30m
+osmrec,n13923836750,CZ,Ella Bleichfeldová,,nombre_30m
+osmrec,n13923836751,CZ,Zdena Bleichfeldová,,nombre_30m
+osmrec,n13923836752,CZ,Fanny Bleichfeldová,,nombre_30m
+osmrec,n13923836753,CZ,Hersch Bleichfeld,,nombre_30m
+osmrec,n13923836754,CZ,Bedřich Stecklmacher,,nombre_30m
+osmrec,n13923836755,CZ,Štěpánka Steinerová,,nombre_30m
+osmrec,n13923836756,CZ,Gustav Steiner,,nombre_30m
+osmrec,n13923836757,CZ,Josef Steiner,,nombre_30m
+osmrec,n13923836758,CZ,Max Steiner,,nombre_30m
+osmrec,n13923836759,CZ,Anna Kleinerová,,nombre_30m
+osmrec,n13923836760,CZ,Salomon Kleiner,,nombre_30m
+osmrec,n13923836761,CZ,Adolf Spitzer,,nombre_30m
+osmrec,n13923836762,CZ,Pavel Stefansky,,nombre_30m
+osmrec,n13923836763,CZ,Mindel Sternkükerová,,nombre_30m
+osmrec,n13923836764,CZ,Salomon Sternküker,,nombre_30m
+osmrec,n13923836765,CZ,Gizela Stefanská,,mismo_id
+osmrec,n13923836766,CZ,Katha Gelbová,,nombre_30m
+osmrec,n13923836767,CZ,Vilém Czech,,nombre_30m
+osmrec,n13923836768,CZ,Pavel Czech,,nombre_30m
+osmrec,n13923836769,CZ,Malvína Löwová,,nombre_30m
+osmrec,n13923836770,CZ,Bedřiška Löwová,,nombre_30m
+osmrec,n13923836771,CZ,Petr Deutsch,,nombre_30m
+osmrec,n13923836772,CZ,Mirko Engel,,nombre_30m
+osmrec,n13923836773,CZ,Otto Walter Deutsch,,nombre_30m
+osmrec,n13923836774,CZ,Helmut Banda,,nombre_30m
+osmrec,n13923836775,CZ,Pavel Banda,,nombre_30m
+osmrec,n13923836776,CZ,Lydie Bandová,,nombre_30m
+osmrec,n13923836777,CZ,Selma Steinerová,,mismo_id
+osmrec,n13923836778,CZ,Vítězslav Steiner,,nombre_30m
+osmrec,n13923836779,CZ,Metoděj Jaroslav Mičola,,nombre_30m
+osmrec,n13923836780,CZ,Stella Brennerová,,nombre_30m
+osmrec,n13923836781,CZ,Fanni Brennerová,,nombre_30m
+osmrec,n13923836782,CZ,Pessel Brennerová,,nombre_30m
+osmrec,n13923836783,CZ,Josefina Brennerová,,nombre_30m
+osmrec,n13923836784,CZ,Ruth Brennerová,,nombre_30m
+osmrec,n13923836785,CZ,Petr Eisenstädter,,nombre_30m
+osmrec,n13923836786,CZ,Klára Eisenstädterová,,nombre_30m
+osmrec,n13923836787,CZ,Alexander Bratter,,nombre_30m
+osmrec,n13923836788,CZ,Theresa Winterová,,nombre_30m
+osmrec,n13923836789,CZ,Kurt Winter,,nombre_30m
+osmrec,n13923836790,CZ,Bruno Winter,,nombre_30m
+osmrec,n13926203116,CZ,Jan Brych,,mismo_id
+osmrec,n13926224995,CZ,Jiřina Žofie Neumannová,,mismo_id
+osmrec,n13926228123,CZ,Antonín Neumann,,mismo_id
+osmrec,n13946427275,CZ,Regina Joklová,,nombre_30m
+osmrec,n13946436145,CZ,Erika Tauberová,,nombre_30m
+osmrec,n14001265834,CZ,Alžběta Pugnarová,,mismo_id
+osmrec,n14001274972,CZ,Josef Winternitz,,mismo_id
+osmrec,n14001276053,CZ,Anna Winternitzová,,mismo_id
+osmrec,n14001276054,CZ,Ludvík Winternitz,,mismo_id
+osmrec,n14001278908,CZ,Richard Fanta,,mismo_id
+osmrec,n14063739933,CZ,Zdenka Fuchsová,,mismo_id
+osmrec,n14077225867,CZ,Vladimír Miloš,,mismo_id
+osmrec,n14077225869,CZ,Josef Beneš,,mismo_id
+osmrec,n14092675058,CZ,Otto Pergamenter,,mismo_id
+osmrec,n14092683042,CZ,Gerta Pergamenterová,,mismo_id
+osmrec,n14098542828,CZ,Berta Kurschnerová,,mismo_id
+osmrec,n14098542829,CZ,Alžbeta Kurschnerová,,mismo_id
+osmrec,n14098551969,CZ,Karel Freund,,mismo_id
+osmrec,n14098551970,CZ,Etelka Freundová,,mismo_id
+osmrec,n14098551971,CZ,Kurt Jindřich,,mismo_id
+osmrec,n14098553684,CZ,Edita Kurschnerová,,mismo_id
+osmrec,n14122666637,CZ,Anna Bergmannová,,mismo_id
+osmrec,n14122680545,CZ,Emil Bergmann,,nombre_30m
+osmrec,n14122819497,CZ,Ilsa Steinsbergová,,nombre_30m
+osmrec,n14122837492,CZ,Max Gessler,,nombre_30m
+osmrec,n14122837493,CZ,Terezie Gesslerová,,nombre_30m
+osmrec,n14122875056,CZ,Hynek Elišák,,mismo_id
+osmrec,n14122875057,CZ,Marta Furthová,,mismo_id
+osmrec,n14122875058,CZ,Zikmund Kaifmann,,mismo_id
+osmrec,n14122892904,CZ,Otto Pergamenter,,mismo_nombre_300m
+osmrec,n14144517051,CZ,MARIE JAROŠOVÁ,,nombre_30m
+osmrec,n14144517068,CZ,FRANTIŠKA SILBERSTEINOVÁ,,mismo_id
+osmrec,n14144523396,CZ,Marie Rosenbergerová,,mismo_id
+osmrec,n14145298938,CZ,Emillie Taussigová,,mismo_id
+osmrec,n14181098248,CZ,Oskar Fischer,,mismo_id
+osmrec,n14181141196,CZ,Fritz Herschmann,,mismo_id
+osmrec,n14181175634,CZ,Konrad Spitz,,mismo_id
+osmrec,n14181175635,CZ,Berta Spitzová,,mismo_id
+osmrec,n14181175636,CZ,Zita Hoffemannová,,mismo_id
+osmrec,n14181175637,CZ,Arnošt Hoffmann,,mismo_id
+osmrec,n14181284495,CZ,Jana Linková,,mismo_id
+osmrec,n14181291087,CZ,Robert Link,,mismo_id
+osmrec,n14181295557,CZ,Petr Link,,mismo_id
+osmrec,n14181353071,CZ,Olga Böhmová,,mismo_id
+osmrec,n14181367584,CZ,Jaromír Neurad,,mismo_id
+osmrec,n14181383230,CZ,Štěpán Ehrlich,,mismo_id
+osmrec,n14181383231,CZ,Zdenka Ehrlichová,,mismo_id
+osmrec,n14181404253,CZ,Boris Dubinský,,mismo_id
+osmrec,n14181408003,CZ,Hana Dubinská,,mismo_id
+osmrec,n14181408004,CZ,Karel Dubinský,,mismo_id
+osmrec,n14181413470,CZ,Hedvika Neumannová,,mismo_id
+osmrec,n14181415555,CZ,Jana Neuradová,,mismo_id
+osmrec,n14181415564,CZ,Matilda Roubíčková,,mismo_id
+osmrec,n14181417816,CZ,Rudolf Neumann,,mismo_id
+osmrec,n14181417817,CZ,Anna Neumannová,,mismo_id
+osmrec,n14181417818,CZ,Jiří Neumann,,mismo_id
+osmrec,n14181417819,CZ,Miloš Neumann,,mismo_id
+osmrec,n14181439591,CZ,Mojmír Sedláček,,mismo_id
+osmrec,n14181473891,CZ,Rudolf Reiniš,,mismo_id
+osmrec,n14181473892,CZ,Růžena Reinišová,,mismo_id
+osmrec,n14181473893,CZ,Otto Reiniš,,mismo_id
+osmrec,n14254506541,CZ,Viktor Weiner,,mismo_id
+osmrec,n14254729373,CZ,Ladislav Spěšný,,mismo_id
+osmrec,n14254791299,CZ,Jan Procházka,,mismo_id
+osmrec,n14254801661,CZ,Viktor Hecht,,mismo_id
+osmrec,n14254816705,CZ,Marie Raudnitzová,,mismo_id
+osmrec,n14254828505,CZ,Josef Nebeský,,mismo_id
+osmrec,n14254848909,CZ,Josef Žirovnický,,mismo_id
+osmrec,n14254856811,CZ,Otakar Stern,,mismo_id
+osmrec,n14254856812,CZ,Eliška Schillerová,,mismo_id
+osmrec,n14254856928,CZ,Jaroslav Hartman,,mismo_id
+osmrec,n14254865702,CZ,Antonín Vidim,,mismo_id
+osmrec,n14254872887,CZ,Otakar Weiss,,mismo_id
+osmrec,n14254872888,CZ,Pavla Weissová,,mismo_id
+osmrec,n14258188028,CZ,Pavel Reiser,,mismo_id
+osmrec,n14258188030,CZ,Jan Reiser,,mismo_id
+osmrec,n13094430385,FR,Aimé le Bouler,,mismo_id
+osmrec,n10881607075,HR,Otto Jungwirth,,mismo_id
+osmrec,n10917801044,HR,Jakob Mayer,,mismo_id
+osmrec,n10921896811,HR,Jakov Dugandžić,,mismo_id
+osmrec,n10922915279,HR,Dragica Hotko,,mismo_id
+osmrec,n10928951155,HR,"Nikolić, Lakatoš, Štefanović, Maleković, Kovačević, Šajnović",,mismo_id
+osmrec,n13845841152,HR,GIANNETTA ZIPSZER LIPSCHITZ,,nombre_30m
+osmrec,n13845908781,HR,EUGENIO LIPSCHITZ,,mismo_id
+osmrec,n13845911945,HR,Eugenio Lipschitz,,nombre_30m
+osmrec,n13845994338,HR,ROBERTO BROWN,,mismo_id
+osmrec,n13846384148,HR,JOSSI PERLOW,,nombre_30m
+osmrec,n13846491500,HR,CAROLA BRAUN PERLOW,,nombre_30m
+osmrec,n13846505722,HR,EUGENIO WERNDORFER,,nombre_30m
+osmrec,n13846505723,HR,GUGLIELMO WERNDORFER,,nombre_30m
+osmrec,n13846507343,HR,ROSA FARBEROW,,nombre_30m
+osmrec,n13846515925,HR,ELENA SCHWARZENBERG,,nombre_30m
+osmrec,n13846520922,HR,MARIO PERLOW,,nombre_30m
+osmrec,n13846520946,HR,SILVIO PERLOW,,nombre_30m
+osmrec,n13846522402,HR,SONJA PERLOW,,nombre_30m
+osmrec,n13846522532,HR,PAOLA PERLOW,,nombre_30m
+osmrec,n13846526217,HR,SERGIO DESIMONE,,nombre_30m
+osmrec,n13846530642,HR,AARON PERLOW,,nombre_30m
+osmrec,n1968533616,HU,Balla Imre,,mismo_id
+osmrec,n13542798751,HU,Kelemen József,,mismo_id
+osmrec,n7167098530,IT,Davide Pedretti,,nombre_30m
+osmrec,n7167140804,IT,Giorgio Puecher Passavalli,,nombre_30m
+osmrec,n7174279225,IT,Andrea Schivo,,nombre_30m
+osmrec,n9455721278,IT,Alessandro Schiffer,,mismo_id
+osmrec,n11711809855,IT,Adolf Schwarz,,nombre_30m
+osmrec,n9944105260,NL,Hartog Andries Groenewoudt,,nombre_30m
+osmrec,n9944105261,NL,Mauritz Wegloop,,nombre_30m
+osmrec,n9944105265,NL,Hertog Jessen,,nombre_30m
+osmrec,n9944105266,NL,Berta Andriesse-Franken,,mismo_id
+osmrec,n9944105267,NL,Carolien Hertzberger-van Boelen,,nombre_30m
+osmrec,n10099241863,NL,Chaskel Kurz,,nombre_30m
+osmrec,n10103361713,NL,Jakob Jaffé,,nombre_30m
+osmrec,n10103385533,NL,Andreas van Vlijmen,,nombre_30m
+osmrec,n10103393986,NL,Hartog André Groenewoudt,,nombre_30m
+osmrec,n10103402440,NL,Adelheid Levy-Heijmann,,nombre_30m
+osmrec,n10103403121,NL,Hans Tobias,,nombre_30m
+osmrec,n10103403122,NL,Nathan de Vries,,nombre_30m
+osmrec,n10103409632,NL,Elisabeth Hornemann-Docters,,nombre_30m
+osmrec,n10103411280,NL,Ida Mogendorff-Weinberg,,nombre_30m
+osmrec,n10103414933,NL,Elisabeth Catharina Andriesse,,mismo_id
+osmrec,n10112008600,NL,Rachel Berger,,nombre_30m
+osmrec,n10126686116,NL,Nathan Andriesse,,nombre_30m
+osmrec,n10126724769,NL,Betje Hartog-de Wit,,nombre_30m
+osmrec,n10126739938,NL,Nico Andriesse,,nombre_30m
+osmrec,n10126746016,NL,Bendik Wijnbergen,,nombre_30m
+osmrec,n10126748589,NL,Abraham Mossel,,nombre_30m
+osmrec,n10126757253,NL,Gerhard Heller,,nombre_30m
+osmrec,n10126762859,NL,Heinz Wolfgang Mallison,,nombre_30m
+osmrec,n10126763402,NL,Heinrich Bettelheim,,nombre_30m
+osmrec,n10126767566,NL,Mauritz Theodore Klein,,nombre_30m
+osmrec,n10126853013,NL,Eduart Frank,,nombre_30m
+osmrec,n10126870532,NL,Wolf Culp,,nombre_30m
+osmrec,n10126870533,NL,Salomon Meiboom,,nombre_30m
+osmrec,n10126880652,NL,Isaac Wolf,,nombre_30m
+osmrec,n10126880653,NL,Joseph van der Ham,,nombre_30m
+osmrec,n10130075459,NL,Jacob Sack,,nombre_30m
+osmrec,n10130105623,NL,David van der Woude,,nombre_30m
+osmrec,n10130109289,NL,Elemer Weisz,,nombre_30m
+osmrec,n10130114269,NL,Max Loewenstein,,nombre_30m
+osmrec,n10130118436,NL,Pauline Jacobsohn-Cohn,,nombre_30m
+osmrec,n10130118437,NL,Debora Polak-Cohen,,nombre_30m
+osmrec,n10130126757,NL,Ester van Boele,,nombre_30m
+osmrec,n10130897961,NL,Simon Gabriel Italie,,nombre_30m
+osmrec,n10130900628,NL,Maurice Cahn,,nombre_30m
+osmrec,n10134761564,NL,Fritz Tannenwald,,nombre_30m
+osmrec,n10134775357,NL,Esther van Gelder-Montanhes,,nombre_30m
+osmrec,n10134775358,NL,Eppo Gans,,nombre_30m
+osmrec,n10134780478,NL,Emile de Wolff,,nombre_30m
+osmrec,n10136117507,NL,Regina de Jongh-Biedermann,,nombre_30m
+osmrec,n10136120524,NL,Benjamin Gerson,,nombre_30m
+osmrec,n10136121609,NL,David Israel Oppenheimer,,nombre_30m
+osmrec,n10136121610,NL,Ruben Salomon Kleinkramer,,nombre_30m
+osmrec,n10136126093,NL,Ilse Benjamin,,nombre_30m
+osmrec,n10136126286,NL,Ella Levy,,nombre_30m
+osmrec,n10136134634,NL,Bertha Peper-Monasch,,nombre_30m
+osmrec,n10136137908,NL,Walter Eichenwald,,nombre_30m
+osmrec,n10159104664,NL,Evaline Goedhart,,nombre_30m
+osmrec,n10176629988,NL,Bernard Hartog,,nombre_30m
+osmrec,n10176648240,NL,Esther Caneel-Jesaijes,,nombre_30m
+osmrec,n10176649506,NL,Henriette Elise Mann-Fles,,nombre_30m
+osmrec,n10176720214,NL,Theodora de Vries-Haringman,,nombre_30m
+osmrec,n10176873682,NL,Betje Caneel,,nombre_30m
+osmrec,n10176881752,NL,Dora Ossedrijver,,nombre_30m
+osmrec,n10176888617,NL,Alexander Cats,,nombre_30m
+osmrec,n10176888618,NL,Mozes Presser,,nombre_30m
+osmrec,n10176888851,NL,Aron Schwarzkächel,,nombre_30m
+osmrec,n10176891651,NL,Maurits Velleman,,nombre_30m
+osmrec,n10176906132,NL,Salomon Coster,,mismo_id
+osmrec,n10177146614,NL,Hester Wertheim-Cohen,,nombre_30m
+osmrec,n10177146615,NL,Levie Swaab,,nombre_30m
+osmrec,n10177247881,NL,Kurt Vogel,,nombre_30m
+osmrec,n10177277084,NL,Alexander Rijskind,,nombre_30m
+osmrec,n10177277085,NL,Salomon Wolf,,nombre_30m
+osmrec,n10268380528,NL,Louise Sophie Khan,,nombre_30m
+osmrec,n10313644099,NL,Joseph van Vlijmen,,nombre_30m
+osmrec,n10313644100,NL,Helena Slijper-van Staveren,,nombre_30m
+osmrec,n10313644101,NL,Otto Josef Hess,,nombre_30m
+osmrec,n10313644102,NL,Jeanette Klerk-Andriesse,,nombre_30m
+osmrec,n10313690722,NL,Francisca van Gelderen-Rosenberg,,nombre_30m
+osmrec,n10313691634,NL,Aaltje Ekstein,,nombre_30m
+osmrec,n10313698769,NL,Lydia Amalia Slager-Jacobs,,nombre_30m
+osmrec,n10313698770,NL,Mietje Koppens-de Wit,,nombre_30m
+osmrec,n10700212574,NL,Jetta Cohen-Kan,,nombre_30m
+osmrec,n10700235378,NL,Agathe Bock,,nombre_30m
+osmrec,n10700240169,NL,Henriëtta Helena de Vries-Vecht,,nombre_30m
+osmrec,n10700245863,NL,Max Rudolf Cohn,,nombre_30m
+osmrec,n10700245864,NL,Adalbert Mayer,,nombre_30m
+osmrec,n10700259993,NL,Joseph Markovits,,nombre_30m
+osmrec,n10700266445,NL,Nico Andriesse,,nombre_30m
+osmrec,n10994097964,NL,Salomon van Dam,,nombre_30m
+osmrec,n10994110458,NL,Moses Oppenheim,,nombre_30m
+osmrec,n10994111526,NL,Rezia Cohen-Israëls,,nombre_30m
+osmrec,n10994111527,NL,Mirjam Henriëtte Stokvis,,nombre_30m
+osmrec,n11068329841,NL,Philip de Jongh,,nombre_30m
+osmrec,n11068332861,NL,Abraham Mozes Noach,,nombre_30m
+osmrec,n11068332862,NL,Meijer Blomhoff,,nombre_30m
+osmrec,n11068349720,NL,Bertha Schwarz,,nombre_30m
+osmrec,n11068349721,NL,Alexander Samuel Klein,,nombre_30m
+osmrec,n11068349722,NL,Stefan van Dam,,nombre_30m
+osmrec,n11068349723,NL,Marianne Goudsmit-Stodel,,nombre_30m
+osmrec,n11359197300,NL,Regina Hirsch,,nombre_30m
+osmrec,n11359259614,NL,Marianne Landau,,nombre_30m
+osmrec,n11373275979,NL,Elias Stibbe,,nombre_30m
+osmrec,n11373329316,NL,Theodore Silverenberg,,nombre_30m
+osmrec,n11373722422,NL,Julius Kleerekoper,,nombre_30m
+osmrec,n11373726991,NL,Jolan Wiener-Grünfeld,,nombre_30m
+osmrec,n11376021529,NL,Marianne Bobbe-Lootsteen,,nombre_30m
+osmrec,n11382451188,NL,Julius Jacob Schweitzer,,nombre_30m
+osmrec,n11389359993,NL,Hermine Maijer,,nombre_30m
+osmrec,n11389388819,NL,Maurits Bierman,,nombre_30m
+osmrec,n11401790402,NL,Benjamin Meijer,,nombre_30m
+osmrec,n11659229457,NL,Kurt Loewenstein,,nombre_30m
+osmrec,n11659560463,NL,Meijer van Boele,,nombre_30m
+osmrec,n12205637295,NL,Rosette Sons-Kool,,nombre_30m
+osmrec,n12205648130,NL,Salo Kwiat,,nombre_30m
+osmrec,n12205648436,NL,Machiel Roos,,nombre_30m
+osmrec,n12205689979,NL,Meijer Mug,,nombre_30m
+osmrec,n12205705439,NL,Hans Menkel,,nombre_30m
+osmrec,n12205936517,NL,Liebman Bos,,nombre_30m
+osmrec,n12205954501,NL,Nefthalie Pels,,nombre_30m
+osmrec,n12205992252,NL,Jonas Monnikendam,,nombre_30m
+osmrec,n12582703961,NL,Selma Martha Jacobsohn-Cohen,,nombre_30m
+osmrec,n12679348602,NL,Juljus Cohen,,nombre_30m
+osmrec,n12683566001,NL,Hendelina Regina Bamberg,,nombre_30m
+osmrec,n12683566101,NL,Mathilde Bamberg,,nombre_30m
+osmrec,n12683566201,NL,Aleijda Bamberg-Manassen,,nombre_30m
+osmrec,n12683566301,NL,Jacob Bamberg,,nombre_30m
+osmrec,n12728049801,NL,Betto Johan Knorringa,,mismo_id
+osmrec,n12728049901,NL,Carel Joseph Knorringa,,mismo_id
+osmrec,n12728049902,NL,Salij Maurits Knorringa,,mismo_id
+osmrec,n12728050001,NL,Geertje Knorringa-van Haren,,mismo_id
+osmrec,n13034252633,NL,Maan Wijzenbeek,,nombre_30m
+osmrec,n13545129401,NL,Hero Emko Dinkla,,nombre_30m
+osmrec,n13580679425,NL,Jacobus Snijtselaar,,nombre_30m
+osmrec,n13580679426,NL,Maurits Mordechai Vas Dias,,nombre_30m
+osmrec,n13580679427,NL,Meijer Waterman,,nombre_30m
+osmrec,n13580679428,NL,Meijer David van der Wijk,,nombre_30m
+osmrec,n13580679429,NL,Abraham Bleekrode,,nombre_30m
+osmrec,n13580679430,NL,Klara Bont,,nombre_30m
+osmrec,n13580679431,NL,Sara Cardozo-Bak,,nombre_30m
+osmrec,n13580679432,NL,Sarah Chasin,,nombre_30m
+osmrec,n13580679433,NL,Edgar Alvares Correa,,nombre_30m
+osmrec,n13580679434,NL,Saartje Dotsch-van der Woude,,nombre_30m
+osmrec,n13580679435,NL,Alice Fleischer-Sachs,,nombre_30m
+osmrec,n13580679436,NL,Henriëtte Frank,,nombre_30m
+osmrec,n13580679437,NL,Salomon Frank,,nombre_30m
+osmrec,n13580679438,NL,Rosa Frankenhuis-Frankenhuis,,nombre_30m
+osmrec,n13580679439,NL,Roseline Gazan,,nombre_30m
+osmrec,n13580679440,NL,Egidius de Hond,,nombre_30m
+osmrec,n13580679441,NL,Jacob de Hond,,nombre_30m
+osmrec,n13580679442,NL,Marcus Mozes de Leeuw,,nombre_30m
+osmrec,n13580679443,NL,Frieda Mendel-Zwartverver,,nombre_30m
+osmrec,n13580679444,NL,Walter Cornelis Harrij Pataky,,nombre_30m
+osmrec,n13580679445,NL,Eva de Raaij,,nombre_30m
+osmrec,n13580679446,NL,Marianne Thekla Rosenfeld,,nombre_30m
+osmrec,n13580679447,NL,Sophia Serphos,,nombre_30m
+osmrec,n13580679448,NL,Rosette M.L. Zeehandelaar-Reens,,nombre_30m
+osmrec,n13580679449,NL,Emma Marie Zeehandelaar,,nombre_30m
+osmrec,n13580679450,NL,Robert Willem Swart,,nombre_30m
+osmrec,n13580679451,NL,Johannes Frans Age Swart,,nombre_30m
+osmrec,n13580679452,NL,Philipp Andriesse,,mismo_id
+osmrec,n13580679453,NL,Rachel Andriesse-Zilverberg,,nombre_30m
+osmrec,n13580679454,NL,Josef Andriesse,,nombre_30m
+osmrec,n13580679455,NL,Therese Presser-Polak,,nombre_30m
+osmrec,n13580679456,NL,Antonia Bettelheim-Kreiter,,nombre_30m
+osmrec,n13580679457,NL,Enny Frank,,nombre_30m
+osmrec,n13580679458,NL,Karl Oettinger,,nombre_30m
+osmrec,n13580679459,NL,Louisa Eva Cohen,,nombre_30m
+osmrec,n13580679460,NL,Gerard Gans,,nombre_30m
+osmrec,n13580679461,NL,Helmut Loewenstein,,nombre_30m
+osmrec,n13580679462,NL,Elias Wertheim,,nombre_30m
+osmrec,n13580679463,NL,Emilie Emma Wertheim,,nombre_30m
+osmrec,n13580679464,NL,Herman Wertheim,,nombre_30m
+osmrec,n13580679465,NL,Meijer Hartog,,nombre_30m
+osmrec,n13580679466,NL,Barend Stokvis,,nombre_30m
+osmrec,n13580679467,NL,Franziska Emile Cohen,,nombre_30m
+osmrec,n13580679468,NL,Heinz Rudolf Ferber,,nombre_30m
+osmrec,n13580679469,NL,Leendert Goudsmit,,nombre_30m
+osmrec,n13580679470,NL,Tine Frank,,nombre_30m
+osmrec,n13580679471,NL,Ester Grietje Noach-Cohen,,mismo_id
+osmrec,n13580679472,NL,Max Jacques Noach,,mismo_id
+osmrec,n13580679473,NL,Jules Federik Noach,,nombre_30m
+osmrec,n13580679474,NL,Aladar Grünfeld,,nombre_30m
+osmrec,n13580679475,NL,Emma Gerson-Maijer,,nombre_30m
+osmrec,n13580679476,NL,Jacques Albert Ossedrijver,,nombre_30m
+osmrec,n13580679477,NL,Anna Ossedrijver-Winkel,,nombre_30m
+osmrec,n13580679478,NL,Estella van Dam-de Haas,,nombre_30m
+osmrec,n13580679479,NL,Pauline van Dam-de Winter,,nombre_30m
+osmrec,n13580679480,NL,Meijer van Dam,,nombre_30m
+osmrec,n13580679481,NL,Benjamin Mozes Klein,,nombre_30m
+osmrec,n13580679482,NL,Elizabeth Klein-de Winter,,nombre_30m
+osmrec,n13580679483,NL,Celine Krant-Goudsmit,,nombre_30m
+osmrec,n13580679484,NL,Jacob Goudsmit,,nombre_30m
+osmrec,n13580679485,NL,Clara Andriesse-Haagens,,nombre_30m
+osmrec,n13580679486,NL,Sarah Esther Wolf-Wijnbergen,,nombre_30m
+osmrec,n13580679487,NL,Salomon Wolf,,nombre_30m
+osmrec,n13580679488,NL,Rosa Judith Wolf,,nombre_30m
+osmrec,n13580679489,NL,Jennie van der Ham-Koppens,,nombre_30m
+osmrec,n13580679490,NL,Henrietta van der Ham-Hijmans,,nombre_30m
+osmrec,n13580679491,NL,Salomon van der Ham,,nombre_30m
+osmrec,n13580679492,NL,Julia Klein-Silverenberg,,nombre_30m
+osmrec,n13580679493,NL,Daniel Banfi,,nombre_30m
+osmrec,n13580679494,NL,Mör Klein,,nombre_30m
+osmrec,n13580679495,NL,Ignacz Klein,,nombre_30m
+osmrec,n13580679496,NL,Carolina Fanny Klein,,nombre_30m
+osmrec,n13580679497,NL,Alexander Hornemann,,nombre_30m
+osmrec,n13580679498,NL,Philip Carel Hornemann,,nombre_30m
+osmrec,n13580679499,NL,Eduard Hornemann,,nombre_30m
+osmrec,n13580679500,NL,Schaiya Oskar Rosenberg,,nombre_30m
+osmrec,n13580701901,NL,Werner Moritz Abraham,,nombre_30m
+osmrec,n13580701902,NL,Werner Berger,,nombre_30m
+osmrec,n13580701903,NL,David Salomon Coster,,nombre_30m
+osmrec,n13580701904,NL,Beatrix Irene Coster,,mismo_id
+osmrec,n13580701905,NL,Abraham Coster,,mismo_id
+osmrec,n13580701906,NL,Meyer David Coster,,mismo_id
+osmrec,n13580701907,NL,Sara Coster-Nort,,nombre_30m
+osmrec,n13580701908,NL,Henriette Coster,,mismo_id
+osmrec,n13580701909,NL,Samuël Coster,,nombre_30m
+osmrec,n13580701910,NL,Julius Coster,,nombre_30m
+osmrec,n13580701911,NL,Philip Coster,,nombre_30m
+osmrec,n13580701912,NL,Louis Coster,,nombre_30m
+osmrec,n13580701913,NL,Elisabeth Coster,,mismo_id
+osmrec,n13580701914,NL,Simon van Boele,,nombre_30m
+osmrec,n13580701915,NL,Eva Polanus-van Boele,,nombre_30m
+osmrec,n13580701916,NL,Izaak Levie Italie,,nombre_30m
+osmrec,n13580701917,NL,Benjamin van Boele,,nombre_30m
+osmrec,n13580701918,NL,Rosa Blomhoff-de Jongh,,nombre_30m
+osmrec,n13580701919,NL,Walter Loewenstein,,nombre_30m
+osmrec,n13580701920,NL,Elisabeth Helena Kleinkramer-Cohen,,nombre_30m
+osmrec,n13580701921,NL,Rosalie Oppenheimer-Pappenheimer,,nombre_30m
+osmrec,n13580701922,NL,Rosina Hertzberger,,nombre_30m
+osmrec,n13580701923,NL,Salomon Hertzberger,,nombre_30m
+osmrec,n13580701924,NL,Harry Nico Khan,,nombre_30m
+osmrec,n13580701925,NL,Joseph Khan,,nombre_30m
+osmrec,n13580701926,NL,Jeannette Khan-Bolle,,nombre_30m
+osmrec,n13580701927,NL,Emma Cahn-van Dam,,nombre_30m
+osmrec,n13580701928,NL,Esther Ekstein,,nombre_30m
+osmrec,n13580701929,NL,Levie Ekstein,,nombre_30m
+osmrec,n13580701930,NL,Hartog Ekstein,,nombre_30m
+osmrec,n13580701931,NL,Rosa Ekstein-Sleutelberg,,nombre_30m
+osmrec,n13580701932,NL,Bernard André van Vlijmen,,nombre_30m
+osmrec,n13580701933,NL,Katharina Markovits-Weisz,,nombre_30m
+osmrec,n13580701934,NL,Eva Markovits,,nombre_30m
+osmrec,n13580701935,NL,Gertrud Vogel-Loewenstein,,nombre_30m
+osmrec,n13580701936,NL,Eugen Benjamin,,nombre_30m
+osmrec,n13580701937,NL,Sofie Benjamin-Heijmann,,nombre_30m
+osmrec,n13580701938,NL,Horst Eichenwald,,nombre_30m
+osmrec,n13580701939,NL,Frederika Jessen,,nombre_30m
+osmrec,n13580701940,NL,Joël Jessen,,nombre_30m
+osmrec,n13580701941,NL,Amalia Wegloop-Sassen,,nombre_30m
+osmrec,n13580701942,NL,Jacob Wegloop,,nombre_30m
+osmrec,n13580701943,NL,Marianne Bernheim,,nombre_30m
+osmrec,n13580701944,NL,Hijman Wegloop,,nombre_30m
+osmrec,n13580701945,NL,Moritz Levy,,nombre_30m
+osmrec,n13580701946,NL,Samuel de Jongh,,nombre_30m
+osmrec,n13580701947,NL,Mozes Andriesse,,nombre_30m
+osmrec,n13580701948,NL,Mozes Klerk,,nombre_30m
+osmrec,n13580701949,NL,Abraham Samuel Kleerekoper,,nombre_30m
+osmrec,n13580701950,NL,Abraham de Jongh,,nombre_30m
+osmrec,n13580701951,NL,Carolina de Jongh,,nombre_30m
+osmrec,n13580701952,NL,Bolea de Jongh,,nombre_30m
+osmrec,n13580701953,NL,Maurits de Jongh,,nombre_30m
+osmrec,n13580701954,NL,Elisabeth Andriesse,,nombre_30m
+osmrec,n13580701955,NL,Rosa Andriesse-Andriesse,,nombre_30m
+osmrec,n13580701956,NL,Salomon Andriesse,,nombre_30m
+osmrec,n13580701957,NL,Flora Culp-Velleman,,nombre_30m
+osmrec,n13580701958,NL,Elisabeth Wijnbergen-Kosten,,nombre_30m
+osmrec,n13580701959,NL,Salomon Wijnbergen,,nombre_30m
+osmrec,n13580701960,NL,Marcel Wijnbergen,,nombre_30m
+osmrec,n13580701961,NL,Sidonie Kurz-Katz,,nombre_30m
+osmrec,n13580701962,NL,Wilhelm Izaak Kurz,,nombre_30m
+osmrec,n13580701963,NL,Marianne van Vlijmen-Epstein,,nombre_30m
+osmrec,n13580701964,NL,Julius Mogendorff,,nombre_30m
+osmrec,n13580701965,NL,Sophia Eva de Vries-Bosman,,nombre_30m
+osmrec,n13580701966,NL,Abraham de Vries,,nombre_30m
+osmrec,n13580701967,NL,Klara Mallison-Haenflein,,nombre_30m
+osmrec,n13580701968,NL,Rosa Sara Wachner-Aron,,nombre_30m
+osmrec,n13580701969,NL,Henriette Andriesse-Andriesse,,nombre_30m
+osmrec,n13580701970,NL,Joseph Andriesse,,nombre_30m
+osmrec,n13580701971,NL,Bernard Goedhart,,nombre_30m
+osmrec,n13580701972,NL,Seline Frederika Goedhart-Cohen,,nombre_30m
+osmrec,n13580701973,NL,Jacques Albert Monnickendam,,nombre_30m
+osmrec,n13580701974,NL,Elly Julia Heller-Friedmann,,nombre_30m
+osmrec,n13580701975,NL,Antje van Boele,,nombre_30m
+osmrec,n13580701976,NL,Jacob Hertzberger,,mismo_id
+osmrec,n13580701977,NL,Johan Hartog,,nombre_30m
+osmrec,n13580701978,NL,David de Vries,,nombre_30m
+osmrec,n13580701979,NL,Clara Velleman,,nombre_30m
+osmrec,n13580701980,NL,Esther Velleman,,nombre_30m
+osmrec,n13580701981,NL,Levie Velleman,,nombre_30m
+osmrec,n13580701982,NL,Marianna Velleman,,nombre_30m
+osmrec,n13580701983,NL,Rebecca Velleman-Cardozo,,nombre_30m
+osmrec,n13580701984,NL,Mannas Polak,,nombre_30m
+osmrec,n13580701985,NL,Julius Grünthal,,nombre_30m
+osmrec,n13580701986,NL,Rosa Mendels-Maijer,,nombre_30m
+osmrec,n13580701987,NL,Augusta Charlotte Schweitzer-Altmann,,nombre_30m
+osmrec,n13580701988,NL,Hans Mayer,,nombre_30m
+osmrec,n13580701989,NL,Isidor de Vries,,nombre_30m
+osmrec,n13580701990,NL,Charles de Vries,,nombre_30m
+osmrec,n13580701991,NL,Helena Kan-Cohen,,mismo_id
+osmrec,n13580701992,NL,Emma Cohn-Fuchs,,nombre_30m
+osmrec,n13580701993,NL,Marta Cohn-Servos,,nombre_30m
+osmrec,n13580701994,NL,Benjamin van Gelder,,nombre_30m
+osmrec,n13754397565,NL,Jacob Izaäk Slager,,nombre_30m
+osmrec,n13754397566,NL,Helena Slager-Bamberg,,nombre_30m
+osmrec,n13754397567,NL,Izaäk Leo Slager,,nombre_30m
+osmrec,n13876602520,NL,Josepha Toncman,,nombre_30m
+osmrec,n13876733209,NL,Abraham Toncman,,nombre_30m
+osmrec,n13876733210,NL,Esther Toncman-van Spiegel,,nombre_30m
+osmrec,n14120644478,NL,Hartog Simon Rudelsheim,,nombre_30m
+osmrec,n14120656888,NL,Margaretha Rudelsheim-Blits,,nombre_30m
+osmrec,n14120714369,NL,Hartog Jacob Rudelsheim,,nombre_30m
+osmrec,n14120714370,NL,Simon Hartog Rudelsheim,,nombre_30m
+osmrec,n14227145024,NL,Maurits Nathan Troostwijk,,nombre_30m
+osmrec,n14228895317,NL,Jet van Zuiden,,nombre_30m
+osmrec,n14260026965,NL,Karel Sanders,,mismo_id
+osmrec,n8118597036,NO,Cissi Pera Klein,,nombre_30m
+osmrec,n8805539725,NO,Klara Gurewitz,,nombre_30m
+osmrec,n8805539727,NO,Jenny Rosenberg,,nombre_30m
+osmrec,n8805539728,NO,Charles Efraim Rosenberg,,nombre_30m
+osmrec,n8805539729,NO,Bernhard Rosenberg,,nombre_30m
+osmrec,n8805539730,NO,Kalman Glick,,nombre_30m
+osmrec,n8805539731,NO,Rakel Leah Glick,,nombre_30m
+osmrec,n8805539732,NO,Eva Jenny Fischer,,nombre_30m
+osmrec,n8805539733,NO,Dina Sofie Fischer,,nombre_30m
+osmrec,n8805539734,NO,Bertha Pauline Buchmann,,mismo_nombre_300m
+osmrec,n8805539735,NO,Wulff Isaksen,,nombre_30m
+osmrec,n8805539737,NO,Ernst Salomon Savosnick,,nombre_30m
+osmrec,n8805539738,NO,Moses Bekker,,nombre_30m
+osmrec,n8805539739,NO,Esther Bekker,,nombre_30m
+osmrec,n8805539740,NO,Liesbeth Dorothea Grabowski,,nombre_30m
+osmrec,n8805539741,NO,Josef Grabowski,,nombre_30m
+osmrec,n8805539742,NO,Jenny Charlotte Schidorsky,,nombre_30m
+osmrec,n8805539743,NO,Herman Schidorsky,,nombre_30m
+osmrec,n8805539744,NO,David Wolfsohn,,nombre_30m
+osmrec,n8805539746,NO,Jacob Maliniak,,nombre_30m
+osmrec,n8805539750,NO,Lea Levin,,nombre_30m
+osmrec,n8805539751,NO,Ragnhild Levin,,nombre_30m
+osmrec,n8805539758,NO,Rosa Isaksen,,mismo_id
+osmrec,n8805539759,NO,Leonard Elieser Isaksen,,nombre_30m
+osmrec,n8805539760,NO,Isidor Isaksen,,nombre_30m
+osmrec,n8805539761,NO,Harry Samuel Isaksen,,mismo_id
+osmrec,n8805539762,NO,Gerd Gittel Isaksen,,mismo_id
+osmrec,n8805539763,NO,David Isidor Dworsky,,nombre_30m
+osmrec,n8805539764,NO,Selig Dworsky,,nombre_30m
+osmrec,n8805539765,NO,Käthe Dworsky,,nombre_30m
+osmrec,n8805539767,NO,Moritz Nevezetsky Abrahamsen,,nombre_30m
+osmrec,n8805539768,NO,Hirsch Zvi Komissar,,nombre_30m
+osmrec,n8805539772,NO,Simon Mahler,,nombre_30m
+osmrec,n8805539773,NO,Selik Elieser Mahler,,nombre_30m
+osmrec,n8805539774,NO,Mina Scholamis Mahler,,nombre_30m
+osmrec,n8805539775,NO,Malke Rachel Mahler,,nombre_30m
+osmrec,n8805539776,NO,Thora Mendelsohn,,nombre_30m
+osmrec,n8805539778,NO,Aron Miche Mendelsohn,,nombre_30m
+osmrec,n8805539781,NO,Rosa Kahn,,nombre_30m
+osmrec,n8805539782,NO,Kaja Ruth Paltiel,,nombre_30m
+osmrec,n8805539783,NO,Idar Israel Paltiel,,nombre_30m
+osmrec,n8805539784,NO,David Isaksen,,nombre_30m
+osmrec,n8805539790,NO,Ida Ethel Meyer,,nombre_30m
+osmrec,n8805539791,NO,Abel Lazar Bernstein,,nombre_30m
+osmrec,n8805539800,NO,Abraham Klein,,nombre_30m
+osmrec,n8805539801,NO,Wulf Klein,,nombre_30m
+osmrec,n8805539808,NO,Marie Dvoretsky,,nombre_30m
+osmrec,n8805539809,NO,Sigurd Dvoretsky,,nombre_30m
+osmrec,n8805539810,NO,Lilly Dvoretsky,,nombre_30m
+osmrec,n12009724856,PL,Prof. Jerzy Bralczyk,,mismo_id
+osmrec,n13912865690,PL,Frank Wilhelm Herzberg,,mismo_id
+osmrec,n9767879768,SK,Mária Schulzová,,nombre_30m
+wd,Q43650665,DE,"Dr. Henri Hinrichsen, Schulstifter",,retirado_en_limpieza
+wd,Q43747523,DE,Ida Dehmel,,retirado_en_limpieza
+wd,Q43674929,DE,Dr. Robert Remak,,retirado_en_limpieza
+wd,Q43674997,DE,"Dr. Gertrud Luckner, Kirchstraße 4",,retirado_en_limpieza
+wd,Q43676075,DE,"Hellmut Späth, Dr.",,retirado_en_limpieza
+wd,Q43651122,DE,Hans Debus,,retirado_en_limpieza
+wd,Q43747543,DE,dedicated to Friedrich Weißler,,retirado_en_limpieza
+wd,Q43675234,AT,Karl Motesiczky,,retirado_en_limpieza
+wd,Q44112137,DE,Arthur Arendt,,retirado_en_limpieza
+wd,Q44180797,DE,Gertrud Cohn,,retirado_en_limpieza
+wd,Q44113916,DE,Henriette Baron,,retirado_en_limpieza
+wd,Q44180841,DE,Hugo Günther Cohn,,retirado_en_limpieza
+wd,Q44112229,DE,Dr. Elisabeth Aschenheim,,retirado_en_limpieza
+wd,Q44203937,DE,Paul Heimann,,retirado_en_limpieza
+wd,Q44161119,DE,Paul Maximilian Eppstein,,retirado_en_limpieza
+wd,Q44427645,DE,Helene Neuberger,,retirado_en_limpieza
+wd,Q44162026,DE,Hans Oskar Friedlaender,,retirado_en_limpieza
+wd,Q44162404,DE,dedicated to Ilse Gérard,,retirado_en_limpieza
+wd,Q44206691,DE,Hildegard Peril,,retirado_en_limpieza
+wd,Q44206699,DE,Eva Jaffé Peritz,,retirado_en_limpieza
+wd,Q44206712,DE,Richard Isidor Peritz,,retirado_en_limpieza
+wd,Q58045069,DE,Heinz Großhut-Mantel,,retirado_en_limpieza
+wd,Q73391937,DE,Maria Marcus,,retirado_en_limpieza
+wd,Q63841273,DE,Gabriel Blumenkranz,,retirado_en_limpieza
+wd,Q63841890,DE,Hanna Blumenkranz,,retirado_en_limpieza
+wd,Q63841891,DE,Michael Blumenkranz,,retirado_en_limpieza
+wd,Q63841898,DE,Fritz Blumenkranz,,retirado_en_limpieza
+wd,Q63841899,DE,Berta Blumenkranz,,retirado_en_limpieza
+wd,Q63841896,DE,Hans Blumenkranz,,retirado_en_limpieza
+wd,Q63841905,DE,Max Blumenkranz,,retirado_en_limpieza
+wd,Q61935399,DE,Ilse Wagener,,retirado_en_limpieza
+wd,Q61955225,DE,Fritz Eilken,,retirado_en_limpieza
+wd,Q61958158,DE,Frieda Henck,,retirado_en_limpieza
+wd,Q58045067,DE,Hedwig Großhut-Mantel,,retirado_en_limpieza
+wd,Q63931124,DE,Dr. Curt Ledien,,retirado_en_limpieza
+wd,Q89135007,DE,Erich Kromberg,,retirado_en_limpieza
+wd,Q91056081,DE,Günther Brauer,,retirado_en_limpieza
+wd,Q99531687,DE,Therese Meier,,retirado_en_limpieza
+wd,Q99531740,DE,Blanka Redlich,,retirado_en_limpieza
+wd,Q97465078,DE,Wilhelm Waltereit,,retirado_en_limpieza
+wd,Q97465123,DE,Elli Wichmann,,retirado_en_limpieza
+wd,Q99227469,DE,Karel Racmann,,retirado_en_limpieza
+wd,Q73391678,DE,Anna Henriette Ollendorf,,retirado_en_limpieza
+wd,Q99674007,DE,Emil Emanuel Badrian,,retirado_en_limpieza
+wd,Q99674020,DE,Emil Nachum,,retirado_en_limpieza
+wd,Q99676262,DE,Martha Jacoby,,retirado_en_limpieza
+wd,Q99676266,DE,Marie Lievendag,,retirado_en_limpieza
+wd,Q99676315,DE,Joseph London,,retirado_en_limpieza
+wd,Q99701912,DE,Elsa Blumenthal,,retirado_en_limpieza
+wd,Q99701918,DE,Meta Blumenthal,,retirado_en_limpieza
+wd,Q100604642,DE,Sophie Borchardt,,retirado_en_limpieza
+wd,Q109070170,DE,Martha Kniebel,,retirado_en_limpieza
+wd,Q109070171,DE,Max Kniebel,,retirado_en_limpieza
+wd,Q109070172,DE,Recha Kniebel,,retirado_en_limpieza
+wd,Q99615867,DE,Heinke Hoffmann,,retirado_en_limpieza
+wd,Q109070164,DE,Rosalie Aronsohn,,retirado_en_limpieza
+wd,Q109120975,DE,Anna Strauß,,retirado_en_limpieza
+wd,Q109120978,DE,Herbert Strauß,,retirado_en_limpieza
+wd,Q109120976,DE,Franz Strauß,,retirado_en_limpieza
+wd,Q109120977,DE,Heinz Strauß,,retirado_en_limpieza
+wd,Q109122810,DE,Cäcilie Lange,,retirado_en_limpieza
+wd,Q109122815,DE,Hanni Lange,,retirado_en_limpieza
+wd,Q109122813,DE,Eugen Lange,,retirado_en_limpieza
+wd,Q109122819,DE,Herta Lange,,retirado_en_limpieza
+wd,Q109123071,DE,Bertha Glaser,,retirado_en_limpieza
+wd,Q99616976,DE,Lucy Judith Jaschek,,retirado_en_limpieza
+wd,Q101007689,DE,Ursula Neumann,,retirado_en_limpieza
+wd,Q101007772,DE,Hildegard Rosenblum,,retirado_en_limpieza
+wd,Q101007807,DE,Margot Rosenblum,,retirado_en_limpieza
+wd,Q101007830,DE,Paul Günther Rosenblum,,retirado_en_limpieza
+wd,Q101007857,DE,Ingeborg Paula Schulz,,retirado_en_limpieza
+wd,Q101007883,DE,Gertrud Taeger,,retirado_en_limpieza
+wd,Q125948140,DE,Werner Lichtenstein,,retirado_en_limpieza
+wd,Q125983794,DE,Wilhelm Heymann,,retirado_en_limpieza
+wd,Q125983804,DE,Elisabeth Heymann,,retirado_en_limpieza
+wd,Q130444613,DE,Amon Denny Meyer,,retirado_en_limpieza
+wd,Q130444616,DE,Michael Meyer,,retirado_en_limpieza
+wd,Q130444621,DE,Recha Meyer,,retirado_en_limpieza
+wd,Q130444627,DE,Esther Stern,,retirado_en_limpieza
+wd,Q130444635,DE,Pinchas Uri Stern,,retirado_en_limpieza
+wd,Q130444633,DE,Hildegard Stern,,retirado_en_limpieza
+wd,Q130444639,DE,Siegfried Stern,,retirado_en_limpieza
+wd,Q130444642,DE,Frieda Heching,,retirado_en_limpieza
+wd,Q130445442,DE,Rosa Maas,,retirado_en_limpieza
+wd,Q130445441,DE,Jakob Levi,,retirado_en_limpieza
+wd,Q130445894,DE,Frieda Ehrlich,,retirado_en_limpieza
+wd,Q130445895,DE,Hermann Ehrlich,,retirado_en_limpieza
+wd,Q130445893,DE,Anita Ehrlich,,retirado_en_limpieza
+wd,Q130445898,DE,Käthe Ehrlich,,retirado_en_limpieza
+wd,Q127163568,DE,Hilda Weil,,retirado_en_limpieza
+wd,Q115793148,DE,das jüdische Waisenhaus,,retirado_en_limpieza
+wd,Q127163750,DE,Conrad Weil,,retirado_en_limpieza
+wd,Q125819949,DE,Marie Runkel,,retirado_en_limpieza
+wd,Q127272823,DE,Manfred Buchaster,,retirado_en_limpieza
+wd,Q127272951,DE,Jakob Buchaster,,retirado_en_limpieza
+wd,Q127272977,DE,Paula Buchaster,,retirado_en_limpieza
+wd,Q130541870,DE,die Ungenannten,,retirado_en_limpieza
+wd,Q130544105,DE,Flora Stein,,retirado_en_limpieza
+wd,Q130711546,DE,Paul Jost,,retirado_en_limpieza
+wd,Q132148263,DE,Margarete Prager,,retirado_en_limpieza
+wd,Q131925053,DE,dedicated to Ernst Muth,,retirado_en_limpieza
+wd,Q131675882,DE,Frieda Oppenheimer,,retirado_en_limpieza
+wd,Q131675881,DE,Bernhard Oppenheimer,,retirado_en_limpieza
+wd,Q132149297,DE,Hertha Lewinnek,,retirado_en_limpieza
+wd,Q132148300,DE,Marie Anna Maetzig,,retirado_en_limpieza
+wd,Q132148286,DE,Margareta Alma Grelling,,retirado_en_limpieza
+wd,Q131675883,DE,Renata Oppenheimer,,retirado_en_limpieza
+wd,Q132149358,DE,Auguste Weißler,,retirado_en_limpieza
+wd,Q132149373,DE,Gertrud Rotter,,retirado_en_limpieza
+wd,Q132148485,DE,Amalie Haase,,retirado_en_limpieza
+wd,Q132147903,DE,Else Ellendmann,,retirado_en_limpieza
+wd,Q132147904,DE,Peter M. Ellendmann,,retirado_en_limpieza
+wd,Q132147913,DE,Gertrud Lindenbaum,,retirado_en_limpieza
+wd,Q132149458,DE,Lieselotte Kroner,,retirado_en_limpieza
+wd,Q132149552,DE,Helene Holzheim,,retirado_en_limpieza
+wd,Q132149553,DE,Ludwig Holzheim,,retirado_en_limpieza
+wd,Q132148496,DE,Margarete Herta Irma Weinert,,retirado_en_limpieza
+wd,Q132147952,DE,Margit Cornel,,retirado_en_limpieza
+wd,Q132149549,DE,Selma Huth,,retirado_en_limpieza
+wd,Q131743613,DE,Ida Hanauer,,retirado_en_limpieza
+wd,Q132147920,DE,Erna Neumann,,retirado_en_limpieza
+wd,Q132148781,DE,Miriam Ancer,,retirado_en_limpieza
+wd,Q132154976,DE,Jeannette Langsomer,,retirado_en_limpieza
+wd,Q132154977,DE,Toni Langsomer,,retirado_en_limpieza
+wd,Q132155201,DE,Margarete Wiesner,,retirado_en_limpieza
+wd,Q132183816,DE,dedicated to Siegfried Kahn,,retirado_en_limpieza
+wd,Q132148977,DE,Wolfgang Alexander Mendelsson,,retirado_en_limpieza
+wd,Q132150558,DE,Ida Jette Weil,,retirado_en_limpieza
+wd,Q132155258,DE,Johanna Salomon,,retirado_en_limpieza
+wd,Q132155256,DE,Recha Salomon,,retirado_en_limpieza
+wd,Q132155257,DE,Ernst Salomon,,retirado_en_limpieza
+wd,Q132149914,DE,Ruth Jaskulski,,retirado_en_limpieza
+wd,Q132149913,DE,Julian Jaskulski,,retirado_en_limpieza
+wd,Q132149840,DE,Elsbeth Cramer,,retirado_en_limpieza
+wd,Q132183938,DE,Hans Wolff,,retirado_en_limpieza
+wd,Q132183939,DE,Margot Wolff,,retirado_en_limpieza
+wd,Q132183940,DE,Willy Wolff,,retirado_en_limpieza
+wd,Q132155540,DE,Adelheid Goldberg,,retirado_en_limpieza
+wd,Q132200927,DE,Helmuth Kock,,retirado_en_limpieza
+wd,Q132149953,DE,Hulda Sawady,,retirado_en_limpieza
+wd,Q132184016,DE,Liselotte E. Wolf,,retirado_en_limpieza
+wd,Q132348938,DE,Wolff Joseph,,retirado_en_limpieza
+wd,Q132155568,DE,Anna Martha Käthe Herrmann,,retirado_en_limpieza
+wd,Q132150708,DE,Hedwig Juliusburger,,retirado_en_limpieza
+wd,Q132154493,DE,Heinrich Benjamin Simmenauer,,retirado_en_limpieza
+wd,Q132150215,DE,Etta Ottilie Veit Simon,,retirado_en_limpieza
+wd,Q132155770,DE,Thekla Abraham,,retirado_en_limpieza
+wd,Q132155769,DE,Kurt Abraham,,retirado_en_limpieza
+wd,Q132155657,DE,Lola Lea Lotte Kempler,,retirado_en_limpieza
+wd,Q132854420,DE,Marie Baronin von Kleist,,retirado_en_limpieza
+wd,Q132854421,DE,Emil Rosenthal,,retirado_en_limpieza
+wd,Q132830422,DE,Max Treu,,retirado_en_limpieza
+wd,Q132531654,DE,Rosalie Hirsch,,retirado_en_limpieza
+wd,Q132473663,DE,Minna Ascher,,retirado_en_limpieza
+wd,Q132854611,DE,Johanna Schlochauer,,retirado_en_limpieza
+wd,Q132545266,DE,Eva Mamlok,,retirado_en_limpieza
+wd,Q132183534,DE,Joseph Epstein,,retirado_en_limpieza
+wd,Q132183535,DE,Karoline Epstein,,retirado_en_limpieza
+wd,Q132183538,DE,dedicated to Siegfried Epstein,,retirado_en_limpieza
+wd,Q132154733,DE,Elfriede Schaumann,,retirado_en_limpieza
+wd,Q132563505,DE,Elsa Gerson,,retirado_en_limpieza
+wd,Q132183622,DE,Otto Mayer,,retirado_en_limpieza
+wd,Q132183620,DE,Lina Rosenberger,,retirado_en_limpieza
+wd,Q132183621,DE,Martha Mayer,,retirado_en_limpieza
+wd,Q132853729,DE,Arnold Cohn,,retirado_en_limpieza
+wd,Q132853735,DE,Ernst Gotthelf Springer,,retirado_en_limpieza
+wd,Q132154862,DE,Salman (Shlomoh Zalman) Schocken,,retirado_en_limpieza
+wd,Q132183746,DE,Hermine Reiss,,retirado_en_limpieza
+wd,Q132853827,DE,Hermann Rosenthal,,retirado_en_limpieza
+wd,Q132854678,DE,Lilli Rothschild,,retirado_en_limpieza
+wd,Q132854679,DE,Fritz Rothschild,,retirado_en_limpieza
+wd,Q132183686,DE,Rosa Glanzner,,retirado_en_limpieza
+wd,Q132183685,DE,Nikolaus Glanzner,,retirado_en_limpieza
+wd,Q132854685,DE,Else Salomon,,retirado_en_limpieza
+wd,Q132854766,DE,Betty Schlesinger,,retirado_en_limpieza
+wd,Q132854767,DE,David Schlesinger,,retirado_en_limpieza
+wd,Q132853872,DE,Siegbert Rotholz,,retirado_en_limpieza
+wd,Q132183714,DE,Erika Lautenschläger,,retirado_en_limpieza
+wd,Q132183719,DE,Katharina Katzenmeier,,retirado_en_limpieza
+wd,Q132563944,DE,Edith Baer,,retirado_en_limpieza
+wd,Q132183764,DE,Mina Epstein,,retirado_en_limpieza
+wd,Q132853977,DE,Frieda Treu,,retirado_en_limpieza
+wd,Q132853917,DE,Paul Voß,,retirado_en_limpieza
+wd,Q132854960,DE,Minna Korach,,retirado_en_limpieza
+wd,Q132854961,DE,Therese Meyer,,retirado_en_limpieza
+wd,Q132854993,DE,Friedrich Leppmann,,retirado_en_limpieza
+wd,Q132861614,DE,Bertha Nordhäuser,,retirado_en_limpieza
+wd,Q132855155,DE,Marie Bergmann,,retirado_en_limpieza
+wd,Q132855166,DE,Werner Schaumann,,retirado_en_limpieza
+wd,Q132854330,DE,Fritz Rotter,,retirado_en_limpieza
+wd,Q132855332,DE,Georg Wiesner,,retirado_en_limpieza
+wd,Q133190680,DE,Rosa Buxbaum,,retirado_en_limpieza
+wd,Q134636402,DE,dedicated to Karl Fick,,retirado_en_limpieza
+wd,Q134650057,DE,Selig Nagel,,retirado_en_limpieza
+wd,Q134777756,DE,Moritz Levi,,retirado_en_limpieza
+wd,Q134777757,DE,Klara Levi,,retirado_en_limpieza
+wd,Q134777762,DE,Betty Katz,,retirado_en_limpieza
+wd,Q134777760,DE,Kurt Levi,,retirado_en_limpieza
+wd,Q134777761,DE,Anselm Katz,,retirado_en_limpieza
+wd,Q134694634,DE,Bertold Stein,,retirado_en_limpieza
+wd,Q134694635,DE,Erna Stein,,retirado_en_limpieza
+wd,Q134694633,DE,Sofie Stein,,retirado_en_limpieza
+wd,Q134694638,DE,Lothar Stein,,retirado_en_limpieza
+wd,Q134694636,DE,Emmy Stein,,retirado_en_limpieza
+wd,Q134822416,DE,Rosa Löwenstein,,retirado_en_limpieza
+wd,Q134822443,DE,Berta Krämer,,retirado_en_limpieza
+wd,Q134822445,DE,Herta Tannenbaum,,retirado_en_limpieza
+wd,Q134822442,DE,Jettchen Krämer,,retirado_en_limpieza
+wd,Q134777758,DE,Lieselotte Levi,,retirado_en_limpieza
+wd,Q134777759,DE,Walter Levi,,retirado_en_limpieza
+wd,Q134930890,DE,Emil Ullmann,,retirado_en_limpieza
+wd,Q134930897,DE,Lili Ullmann,,retirado_en_limpieza
+wd,Q134930916,DE,Siegfried Ullmann,,retirado_en_limpieza
+wd,Q135295655,DE,Irene Rosenthal,,retirado_en_limpieza
+wd,Q135295656,DE,Karl Rosenthal,,retirado_en_limpieza
+wd,Q135295657,DE,Setta Rosenthal,,retirado_en_limpieza
+wd,Q135295679,DE,Fritz Adler,,retirado_en_limpieza
+wd,Q135295680,DE,Brunhilde Adler,,retirado_en_limpieza
+wd,Q135295681,DE,Lothar Adler,,retirado_en_limpieza
+wd,Q135969354,FR,Paula Rabeaux,,retirado_en_limpieza
+wd,Q135285264,DE,Emilie Deuring,,retirado_en_limpieza
+wd,Q136445131,DE,Elisabeth Hofmann,,retirado_en_limpieza
+wd,Q135294727,DE,dedicated to Mata Blumental,,retirado_en_limpieza
+wd,Q135294750,DE,Rosa Adler,,retirado_en_limpieza
+wd,Q138348429,DE,dedicated to Werner Sterz,,retirado_en_limpieza
+wd,Q139714130,AT,Richard Metzl,,retirado_en_limpieza
+wd,Q137946743,DE,Jakob Hess,,retirado_en_limpieza
+wd,Q137954159,DE,Gustav Rosenthal,,retirado_en_limpieza
+wd,Q137954344,DE,Rosa Rosenthal,,retirado_en_limpieza
+wd,Q142028732,DE,Friederike Eckstein,,retirado_en_limpieza
+wd,Q141260914,DE,Enny Bachrach,,retirado_en_limpieza
+wd,Q141260915,DE,Meta Bachrach,,retirado_en_limpieza
+wd,Q141260913,DE,Louis Bachrach,,retirado_en_limpieza
+opendata,ber-571,DE,Leopold Rosshändler,"Mollstr. 33, 10178 Berlin",retirado_en_limpieza
+opendata,ber-1941,DE,Selma Scheffler,"Köpenicker Str. 8 A, 0 Berlin",coincide_con_retirada:misma_direccion_y_nombre
+opendata,ber-2039,DE,Hanne Schnurmacher,"Oranienstraße 207, 10999 Berlin",retirado_en_limpieza
+opendata,ber-3179,DE,Ben (Benni) Spanier,"Prager Str. 10, 10779 Berlin",retirado_en_limpieza
+opendata,ber-3771,DE,Hildegard Peril,"Ahornallee 10, 14050 Berlin",retirado_en_limpieza
+opendata,ber-7341,DE,Margarete Holländer,"Seesener Straße 50, 10711 Berlin",retirado_en_limpieza
+opendata,ber-8894,DE,Natalie Grodzenski,"Martin-Luther-Str. 122, 10825 Berlin",retirado_en_limpieza
+opendata,ber-11405,DE,Elfriede Laznik,"Griechische Allee 13, 12459 Berlin",retirado_en_limpieza
+opendata,es-250,DE,Rosa Lilienfeld,,retirado_en_limpieza
+opendata,du-18849,DE,Juluis Elkan,,retirado_en_limpieza
+opendata,md-100,ES,Karl Frommkecht Grosshau,"Calle Viriato, 1, Madrid",retirado_en_limpieza
+wp,,DE,Günter Lebenstein,Matthäusplatz 2,errata_80m
+wp,,DE,Werner Lichtenstein,Augustusburger Straße 26,mismo_nombre_300m
+wp,,DE,Elisabeth Hofmann,Kalkentalstraße 7,coincide_con_retirada:misma_direccion_y_nombre
+wp,,NL,Margarete Michelson,Oosthaven 31,nombre_30m
+wp,,DE,Claere Loewenstein,Alter Markt 5,nombre_30m
+wp,,DE,Tony Wolff,"Sandstedt, Osterstader Straße 21",mismo_nombre_300m
+wp,,DE,Die Liebenden,Methfesselstraße 13,no_persona_o_grupo
+wp,,DE,Nathan Mamlok,Steinstraße 15,mismo_nombre_300m
+wp,,DE,Berthold Stein,Aschaffenburger Straße 2,mismo_nombre_300m
+wp,,IT,Gemma Di Laudadio,"Piazza Ippolito Nievo, 5",errata_80m
+wpgeo,,DE,Mina Götz,Louisenstraße 23,misma_direccion_y_nombre
+wpgeo,,DE,Theodor Löwenthal,Spanische Allee 10,misma_direccion_y_nombre
+wpgeo,,DE,Hellmuth Galland,Schlossberg 10,mismo_nombre_300m
+wpgeo,,DE,Zilli Wälder,"Johanniterstraße 16, Rexingen",misma_direccion_y_nombre
+wpgeo,,DE,Margarete Stern,Karl-Marx-Straße 3,misma_direccion_y_nombre
+wpgeo,,DE,Günther Wolfsohn,Salzdahlumer Straße 13,mismo_nombre_300m
+wpgeo,,FR,Sarah Finkelztein,"1, place du Maréchal Foch, Noisy-le-Sec",coincide_con_retirada:nombre_30m
+wdgeo,Q43676613,DE,Siegfried Würzburger,"Bockenheimer Landstraße 9, Frankfurt",misma_direccion_y_nombre
+wdgeo,Q131924722,DE,dedicated to Erika Bock,"Eschersheimer Landstraße 69, Frankfurt am Main",nombre_30m
+wdgeo,Q131924723,DE,dedicated to Johanna Bock,"Eschersheimer Landstraße 69, Frankfurt am Main",nombre_30m
+wdgeo,Q131924721,DE,dedicated to Sigmund Bloch,"Altkönigstraße 13, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924724,DE,dedicated to Lili Cecilie Bock,"Eschersheimer Landstraße 69, Frankfurt am Main",nombre_30m
+wdgeo,Q131924725,DE,dedicated to Martha Lucie Bock,"Eschersheimer Landstraße 69, Frankfurt am Main",nombre_30m
+wdgeo,Q131924729,DE,dedicated to Helene Bohn,"Altkönigstraße 13, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924734,DE,dedicated to Martha Breslau,"Friedrichstraße 19, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924736,DE,dedicated to Walter Breslau,"Friedrichstraße 19, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924743,DE,dedicated to Lina Butterweck,"Eschersheimer Landstraße 107, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924747,DE,dedicated to Gertrud Caspari,"Bockenheimer Landstraße 99, Frankfurt am Main",nombre_30m
+wdgeo,Q131924763,DE,dedicated to Minnie Dreher,"Arndtstraße 33, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924766,DE,dedicated to Hedwig Dreifuss,"Eschersheimer Landstraße 69, Frankfurt am Main",nombre_30m
+wdgeo,Q131924764,DE,dedicated to Anna Dreifuss,"Eschersheimer Landstraße 69, Frankfurt am Main",nombre_30m
+wdgeo,Q44427498,DE,Doris Michaelis,"Albrechtstraße 12, Berlin",misma_direccion_y_nombre
+wdgeo,Q44427908,DE,Betty Rosenstein,"Schröderstraße 12/II, Berlin",misma_direccion_y_nombre
+wdgeo,Q131924680,DE,dedicated to Ludwig Ascher,"Liebigstraße 27c, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924681,DE,dedicated to Karl Bacher,"Freiherr-vom-Stein-Straße 23, Frankfurt am Main",nombre_30m
+wdgeo,Q131924695,DE,dedicated to Johanna von Beauvais,"Böhmerstraße 62, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924703,DE,dedicated to Johanna Bienes,"Mainzer Landstraße 36, Frankfurt am Main",nombre_30m
+wdgeo,Q131924706,DE,dedicated to Rosa Bing,"Niedenau 43, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924707,DE,dedicated to Siegfried Bing,"Niedenau 43, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924713,DE,dedicated to Moses Blaut,"Oberlindau 108, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924718,DE,dedicated to Louis Bloch,"Beethovenstraße 11, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q44427182,DE,Siegfried Lewin,"Ackerstraße 1, Berlin",misma_direccion_y_nombre
+wdgeo,Q44427278,DE,Charlotte Löwenthal,"Torstraße 148 (ehem. Elsässer Straße 84), Berlin",misma_direccion_y_nombre
+wdgeo,Q44427285,DE,Henriette Löwenthal,"Torstraße 148 (ehem. Elsässer Straße 84), Berlin",misma_direccion_y_nombre
+wdgeo,Q134727238,DE,Clementine Böttigheimer,"Hauptstraße 89, Miltenberg",nombre_30m
+wdgeo,Q134727239,DE,Flora Dahlheimer,"Hauptstraße 68, Miltenberg",nombre_30m
+wdgeo,Q44430344,DE,Ida Lurje,"Jagowstraße 8, Berlin",misma_direccion_y_nombre
+wdgeo,Q44425206,DE,Gertrud Baruch,"Gipsstraße 4, 10119 Berlin, Berlin",misma_direccion_y_nombre
+wdgeo,Q44425506,DE,Walter Brock,"Gipsstraße 23 B, Berlin",misma_direccion_y_nombre
+wdgeo,Q131924785,DE,dedicated to Irma Elsass,"Friedrichstraße 58, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924791,DE,dedicated to Sofie Erl,"Eschersheimer Landstraße 267, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924811,DE,dedicated to Elli Floersheimer,"Oberlindau 83, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924808,DE,dedicated to Hella Flesch,"Rüsterstraße 20, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924809,DE,dedicated to Max Flesch,"Rüsterstraße 20, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924813,DE,dedicated to Jakob Floersheimer,"Oberlindau 83, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924827,DE,dedicated to Heinrich Fulda,"Feldbergstraße 45, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924825,DE,dedicated to Otto Fuld,"Telemannstraße 12, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924830,DE,dedicated to Lily Fürst,"Gärtnerweg 4, Frankfurt am Main",nombre_30m
+wdgeo,Q131924832,DE,dedicated to Sally Fürst,"Gärtnerweg 4, Frankfurt am Main",nombre_30m
+wdgeo,Q131924851,DE,dedicated to Agnes Therese Gottschalk,"Liebigstraße 27b, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924854,DE,dedicated to Elsa Gross,"Eppsteiner Straße 5, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924855,DE,dedicated to Paul Gross,"Eppsteiner Straße 5, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924857,DE,dedicated to Alice Grosser,"Mainzer Landstraße 36, Frankfurt am Main",nombre_30m
+wdgeo,Q131924876,DE,dedicated to Hedwig Hausmann,"Mainzer Landstraße 36, Frankfurt am Main",nombre_30m
+wdgeo,Q131924886,DE,dedicated to Fanny Hertz,"Wiesenau 53, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924887,DE,dedicated to Helene Hertz,"Wiesenau 53, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924895,DE,dedicated to Betty Hirsch,"Bockenheimer Landstraße 107, Frankfurt am Main",nombre_30m
+wdgeo,Q131924898,DE,dedicated to Gerhard Hirsch,"Bockenheimer Landstraße 107, Frankfurt am Main",nombre_30m
+wdgeo,Q131924897,DE,dedicated to Blanka Hirsch,"Eppsteiner Straße 5, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924902,DE,dedicated to Julius Hirsch,"Eppsteiner Straße 5, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924903,DE,dedicated to Lotty Hirsch,"Brentanostraße 6, Frankfurt am Main",nombre_30m
+wdgeo,Q131924904,DE,dedicated to Ludwig Hirsch,"Brentanostraße 6, Frankfurt am Main",nombre_30m
+wdgeo,Q131924905,DE,dedicated to Sigmund Hirsch,"Bockenheimer Landstraße 107, Frankfurt am Main",nombre_30m
+wdgeo,Q131924931,DE,dedicated to Lotte Jeselsohn,"Böhmerstraße 50, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924932,DE,dedicated to Sidonie Jeselsohn,"Böhmerstraße 50, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q44425839,DE,David Eimer,"Alte Schönhauser Straße 4, Berlin",misma_direccion_y_nombre
+wdgeo,Q44425932,DE,Hannchen Fleischmann,"Alte Schönhauser Straße 23/24, Berlin",misma_direccion_y_nombre
+wdgeo,Q44425950,DE,Leopold Freund,"Linienstraße 64, Berlin",misma_direccion_y_nombre
+wdgeo,Q134727255,DE,Carolina Hofmann,"Hauptstraße 147, Miltenberg",nombre_30m
+wdgeo,Q134727258,DE,Marcus Lindheimer,"Hauptstraße 187 (vormals Hauptstraße 362), Miltenberg",nombre_30m
+wdgeo,Q134727259,DE,Berta Mannheimer,"Hauptstraße 147, Miltenberg",nombre_30m
+wdgeo,Q134727256,DE,Nanni Klingenstein,"Hauptstraße 213, Miltenberg",nombre_30m
+wdgeo,Q134727257,DE,Siegmund Klingenstein,"Hauptstraße 213, Miltenberg",nombre_30m
+wdgeo,Q134727263,DE,Manfred Moritz,"Hauptstraße 162, Miltenberg",nombre_30m
+wdgeo,Q134727260,DE,Adolf Marx,"Hauptstraße 193, Miltenberg",nombre_30m
+wdgeo,Q134727261,DE,Friedrich Marx,"Hauptstraße 193, Miltenberg",nombre_30m
+wdgeo,Q134727264,DE,Oskar Moritz,"Hauptstraße 162, Miltenberg",nombre_30m
+wdgeo,Q134727265,DE,Rosa Moritz,"Hauptstraße 162, Miltenberg",nombre_30m
+wdgeo,Q134727242,DE,Rosa Dahlheimer,"Hauptstraße 68, Miltenberg",nombre_30m
+wdgeo,Q134727243,DE,Wolfgang Dahlheimer,"Hauptstraße 68, Miltenberg",nombre_30m
+wdgeo,Q134727240,DE,Leopold Dahlheimer,"Hauptstraße 68, Miltenberg",nombre_30m
+wdgeo,Q134727241,DE,Martin Dahlheimer,"Hauptstraße 68, Miltenberg",nombre_30m
+wdgeo,Q44426525,DE,Johanna Jacobius,"Schwedter Straße 224, Berlin",misma_direccion_y_nombre
+wdgeo,Q44426940,DE,Hermann Kramer,"Auguststraße 27, Berlin",misma_direccion_y_nombre
+wdgeo,Q44426946,DE,Josef Kramer,"Auguststraße 27, Berlin",misma_direccion_y_nombre
+wdgeo,Q44427000,DE,Artur Landsberger,"Köpenicker Straße 106 (ehem. Köpenicker Straße 108), Berlin",misma_direccion_y_nombre
+wdgeo,Q44427056,DE,Ignatz Lebzelter,"Alte Schönhauser Straße 4, Berlin",misma_direccion_y_nombre
+wdgeo,Q134727246,DE,Emilie Fried,"Hauptstraße 89, Miltenberg",nombre_30m
+wdgeo,Q134727244,DE,Rudolf Falk,"Hauptstraße 138, Miltenberg",nombre_30m
+wdgeo,Q134727245,DE,Elias Fried,"Hauptstraße 89, Miltenberg",nombre_30m
+wdgeo,Q134727248,DE,Hermann Fromm,"Hauptstraße 113, Miltenberg",nombre_30m
+wdgeo,Q44200609,DE,Hermann Falck,"Karlstraße 20, Darmstadt",nombre_30m
+wdgeo,Q44200657,DE,Kurt Lion,"Hochschulstraße 12, Darmstadt",nombre_30m
+wdgeo,Q44200744,DE,Walter Rietig,"Wolfsgartenstraße 54, Langen",misma_direccion_y_nombre
+wdgeo,Q44200780,DE,Dr. Edmund Speyer,"Unterweg 22, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q100512755,DE,Rudolf Henning,"Plöner Straße 87, 24534 Neumünster",misma_direccion_y_nombre
+wdgeo,Q100512758,DE,Walter Zahlmann,"Ehndorfer Straße 119, 24534 Neumünster",misma_direccion_y_nombre
+wdgeo,Q100512756,DE,Walter Hohnsbehn,"Bellmannstraße 16, 24534 Neumünster",misma_direccion_y_nombre
+wdgeo,Q100998821,DE,Emilie Eichwald,"Mühlenstraße 36, 24376 Kappeln",misma_direccion_y_nombre
+wdgeo,Q44430859,DE,Ferdinand Singer,"Essener Straße 24, Berlin",misma_direccion_y_nombre
+wdgeo,Q44430958,DE,Bertha Walk,"Jagowstraße 8, Berlin",misma_direccion_y_nombre
+wdgeo,Q44428438,DE,Nathan Simonsohn,"Lichtenberger Straße 32, Berlin",misma_direccion_y_nombre
+wdgeo,Q44428492,DE,Elli Smula,"Singerstraße 1 (gegenüber Singerstraße 120), Berlin",mismo_nombre_300m
+wdgeo,Q44429024,DE,Bianka Wolff,"Alte Schönhauser Straße 23/24, Berlin",misma_direccion_y_nombre
+wdgeo,Q131925114,DE,dedicated to Elsbeth Salomon,"Eppsteiner Straße 45, Frankfurt am Main",nombre_30m
+wdgeo,Q131925113,DE,dedicated to Agnes Salomon,"Eppsteiner Straße 45, Frankfurt am Main",nombre_30m
+wdgeo,Q131925118,DE,dedicated to Meta Salomon,"Westendstraße 25, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925119,DE,dedicated to Ulrich Salomon,"Eppsteiner Straße 45, Frankfurt am Main",nombre_30m
+wdgeo,Q131925116,DE,dedicated to Judith Salomon,"Eppsteiner Straße 45, Frankfurt am Main",nombre_30m
+wdgeo,Q131925117,DE,dedicated to Max Salomon,"Eppsteiner Straße 45, Frankfurt am Main",nombre_30m
+wdgeo,Q131925122,DE,dedicated to Lore Shulamit Salzberger,"Eschersheimer Landstraße 67, Frankfurt am Main",nombre_30m
+wdgeo,Q131925123,DE,dedicated to Natalie Charlotte Salzberger,"Eschersheimer Landstraße 67, Frankfurt am Main",nombre_30m
+wdgeo,Q131925120,DE,dedicated to Georg Salzberger,"Eschersheimer Landstraße 67, Frankfurt am Main",nombre_30m
+wdgeo,Q131925121,DE,dedicated to Isca Salzberger,"Eschersheimer Landstraße 67, Frankfurt am Main",nombre_30m
+wdgeo,Q131925124,DE,dedicated to Ruth Salzberger,"Eschersheimer Landstraße 67, Frankfurt am Main",nombre_30m
+wdgeo,Q131925131,DE,dedicated to Olga Schafranek,"Kronberger Straße 30, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925128,DE,dedicated to Heinrich Schafranek,"Kronberger Straße 30, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925129,DE,dedicated to Herbert Schafranek,"Kronberger Straße 30, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925142,DE,dedicated to Erna Schiel,"Freiherr-vom-Stein-Straße 53, Frankfurt am Main",nombre_30m
+wdgeo,Q131925143,DE,dedicated to Gerald Schiel,"Freiherr-vom-Stein-Straße 53, Frankfurt am Main",nombre_30m
+wdgeo,Q131925146,DE,dedicated to Clara Schmitz,"Guiollettstraße 59, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925145,DE,dedicated to Arnold Ferdinand Schmitz,"Guiollettstraße 59, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925153,DE,dedicated to Paul Schurr,"Im Trutz 24, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925163,DE,dedicated to Peter Siesel,"Reuterweg 68, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925160,DE,dedicated to Hannelore Siesel,"Reuterweg 68, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925161,DE,dedicated to Käthe Siesel,"Reuterweg 68, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925168,DE,dedicated to Sophie Stavenhagen,"Palmengartenstraße 9, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925180,DE,dedicated to Alfred Steinhardt,"Kettenhofweg 73, Frankfurt am Main",nombre_30m
+wdgeo,Q131925181,DE,dedicated to Luise Steinhardt,"Kettenhofweg 73, Frankfurt am Main",nombre_30m
+wdgeo,Q131925186,DE,dedicated to Hetty Stern,"Parkstraße 4, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925187,DE,dedicated to Josef Stern,"Oberlindau 108, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925194,DE,dedicated to Ernst Rafael Stiefel,"Eppsteiner Straße 2, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925195,DE,dedicated to Frida Stiefel,"Eppsteiner Straße 2, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925200,DE,dedicated to Auguste Strauss,"Eppsteiner Straße 5, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925220,DE,dedicated to Ferdinand Ullmann,"Liebigstraße 27b, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925227,DE,dedicated to Marie Veith,"Kettenhofweg 128, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925234,DE,dedicated to Melanie Vollmer,"Friedrichstraße 30, Frankfurt am Main",nombre_30m
+wdgeo,Q131925232,DE,dedicated to Camille Vollmer,"Friedrichstraße 30, Frankfurt am Main",nombre_30m
+wdgeo,Q131925240,DE,dedicated to Albert Wagner,"Niedenau 43, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925254,DE,dedicated to Otto Isidor Wolf,"Kronberger Straße 5, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q132149845,DE,virtueller Stolperstein für Sophie Isenberg,"Wernerstr. 7, 14109 Berlin-Wannsee, Berlin",misma_direccion_y_nombre
+wdgeo,Q132150902,DE,Hans Radziejewski,"Friedrichshaller Str. 28, 14199 Berlin-Schmargendorf, Berlin",nombre_30m
+wdgeo,Q44200225,DE,Rudolf Timm,"Carlstraße 23, 24534 Neumünster",misma_direccion_y_nombre
+wdgeo,Q44200230,DE,Thaddäus Brunke,"Friedrich-Ebert-Straße 34, 68167 Mannheim",misma_direccion_y_nombre
+wdgeo,Q44200295,DE,Lilly Jankelowitz,"Baumeisterstraße 11, Karlsruhe",misma_direccion_y_nombre
+wdgeo,Q44428433,DE,Käthe Simonsohn,"Lichtenberger Straße 32, Berlin",misma_direccion_y_nombre
+wdgeo,Q134727267,DE,Paula Nussbaum,"Hauptstraße 154, Miltenberg",nombre_30m
+wdgeo,Q134727271,DE,Ida Schmidt,"Untere Walldürner Straße 8, Miltenberg",nombre_30m
+wdgeo,Q134727274,DE,Gerd Gustav Simons,"Hauptstraße 89, Miltenberg",nombre_30m
+wdgeo,Q134727275,DE,Josefine Simons,"Hauptstraße 89, Miltenberg",nombre_30m
+wdgeo,Q134727272,DE,Adolf Simons,"Hauptstraße 89, Miltenberg",nombre_30m
+wdgeo,Q134727273,DE,Erna Simons,"Hauptstraße 89, Miltenberg",nombre_30m
+wdgeo,Q134727279,DE,Adolf Stargardter,"Hauptstraße 78, Miltenberg",nombre_30m
+wdgeo,Q134727277,DE,Otto Simons,"Hauptstraße 89, Miltenberg",nombre_30m
+wdgeo,Q134727280,DE,Frieda Stargardter,"Hauptstraße 78, Miltenberg",nombre_30m
+wdgeo,Q133478574,NL,Levie Mozes,"Korenmolen 7, Houten",misma_direccion_y_nombre
+wdgeo,Q134727283,DE,Betty Weichsel,"Hauptstraße 150, Miltenberg",nombre_30m
+wdgeo,Q134727281,DE,Irma Irene Ullmann,"Hauptstraße 110, Miltenberg",misma_direccion_y_nombre
+wdgeo,Q134727286,DE,Simon Weichsel,"Hauptstraße 150, Miltenberg",nombre_30m
+wdgeo,Q134727284,DE,Ernestine Weichsel,"Hauptstraße 150, Miltenberg",nombre_30m
+wdgeo,Q134727285,DE,Julius Weichsel,"Hauptstraße 150, Miltenberg",nombre_30m
+wdgeo,Q134615739,DE,Franz Xaver Sterr,"Augsburger Straße 120 Gersthofen, Gersthofen",misma_direccion_y_nombre
+wdgeo,Q131682168,DE,Berta Bär,"Spitalstraße 14, Külsheim",misma_direccion_y_nombre
+wdgeo,Q131682186,DE,Samuel Bär,"Spitalstraße 14, Külsheim",misma_direccion_y_nombre
+wdgeo,Q131682198,DE,Fanny Brückheimer,"Boxtalstraße 8, Külsheim",misma_direccion_y_nombre
+wdgeo,Q134591312,DE,Siegbert Kaufmann,"Untere Realschulstraße 2 (Eingang zum Ernestinum), Coburg",misma_direccion_y_nombre
+wdgeo,Q131924946,DE,dedicated to Ludwig Katz,"Liebigstraße 27b, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924948,DE,dedicated to Walter Leo Katz,"Liebigstraße 27b, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924954,DE,dedicated to Ludwig Klein,"Oberlindau 11, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924969,DE,dedicated to Alice Laven,"Guiollettstraße 55, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925089,DE,dedicated to Frieda Rosenbaum,"Unterlindau 74, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925096,DE,dedicated to Robert Rosenburg,"Schumannstraße 36, Frankfurt am Main",nombre_30m
+wdgeo,Q131925100,DE,dedicated to Gottlieb Rosenfeld,"Eppsteiner Straße 5, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925109,DE,dedicated to Luise Rothschild,"Feuerbachstraße 11, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131924979,DE,dedicated to Lina Levi,"Freiherr-vom-Stein-Straße 53, Frankfurt am Main",nombre_30m
+wdgeo,Q131924999,DE,dedicated to Hilde Lipstein,"Westendstraße 23, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925002,DE,dedicated to Otto Loewe,"Arndtstraße 29, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925004,DE,dedicated to Annie Lotichius,"Myliusstraße 41, Frankfurt am Main",nombre_30m
+wdgeo,Q131925008,DE,dedicated to Edmund Mansbach,"Mainzer Landstraße 36, Frankfurt am Main",nombre_30m
+wdgeo,Q131925020,DE,dedicated to Chlotilde Marx,"Grüneburgweg 150, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q134615741,DE,Johann Baptist Sturm,"Friedrich-Ebert-Straße 1 Gersthofen, Gersthofen",misma_direccion_y_nombre
+wdgeo,Q134616086,DE,Viktoria Roth,"Elias-Holl-Straße 21, Lützelburg, Gablingen",misma_direccion_y_nombre
+wdgeo,Q131925043,DE,dedicated to Ilse Merzbach,"Rüsterstraße 10, Frankfurt am Main",nombre_contenido_300m
+wdgeo,Q131925046,DE,dedicated to Wilhelm Merzbach,"Rüsterstraße 10, Frankfurt am Main",nombre_contenido_300m
+wdgeo,Q131925044,DE,dedicated to Paula Merzbach,"Rüsterstraße 10, Frankfurt am Main",nombre_contenido_300m
+wdgeo,Q131925048,DE,dedicated to Hedwig Michel,"Liebigstraße 27b, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925066,DE,dedicated to Elisabeth Neumann,"Grüneburgweg 103, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925064,DE,dedicated to Hedwig Neuberger,"Arndtstraße 37, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925065,DE,dedicated to Annemarie Neumann,"Grüneburgweg 103, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925068,DE,dedicated to Paul Neumann,"Grüneburgweg 103, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925069,DE,dedicated to Richard Neumann,"Grüneburgweg 103, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925074,DE,dedicated to Heinz Walter Nussbaum,"Liebigstraße 27b, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925075,DE,dedicated to Moses Nussbaum,"Liebigstraße 27b, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925073,DE,dedicated to Erna Nussbaum,"Liebigstraße 27b, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925080,DE,dedicated to Rosalie Oppenheimer,"Mendelssohnstraße 45, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q131925090,DE,dedicated to Hans Rosenbaum,"Unterlindau 74, Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q104602084,DE,Paul Maximilian Eppstein,"Collinistraße 20, 68161 Mannheim",misma_direccion_y_nombre
+wdgeo,Q104602242,DE,Hedwig Eppstein,"Collinistraße 20, 68161 Mannheim",misma_direccion_y_nombre
+wdgeo,Q104733490,DE,Julius Ferdinand Wollf,"Friedrich-Ebert-Ring 12, 56068 Koblenz",nombre_30m
+wdgeo,Q104733491,DE,Rosalie Pfeifer,"Friedrich-Ebert-Ring 12, 56068 Koblenz",nombre_30m
+wdgeo,Q104733492,DE,Max Wollf,"Friedrich-Ebert-Ring 12, 56068 Koblenz",nombre_30m
+wdgeo,Q104733493,DE,Frieda Emma Wolf,"Friedrich-Ebert-Ring 12, 56068 Koblenz",nombre_30m
+wdgeo,Q104733494,DE,Klara Müller,"Friedrich-Ebert-Ring 12, 56068 Koblenz",nombre_30m
+wdgeo,Q105436738,DE,Josua Falk Friedlaender,"Siegmunds Hof 15, 10555 Berlin, Berlin",misma_direccion_y_nombre
+wdgeo,Q105825601,DE,Albert Vogel,"Hauptstraße 26, Walldorf",nombre_30m
+wdgeo,Q106344192,DE,Selma Strauß,"Schulstraße 32, Wachenbuchen, Maintal",misma_direccion_y_nombre
+wdgeo,Q115353152,DE,Carl von Weinberg,"Waldfriedstraße 11, 60528 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q129768166,DE,Paul Gemmeke,"Baumeisterstraße 11, Karlsruhe",misma_direccion_y_nombre
+wdgeo,Q134778243,DE,Seifenfabrik J. Chr. Höffler,"Neugasse 38, 65795 Hattersheim am Main",misma_direccion_y_nombre
+wdgeo,Q134874315,DE,Fritz Mühlstein,"Mittelseestraße 31, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874318,DE,Irene Abraham,"Mittelseestraße 31, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874322,DE,Isaak Alexander,"Mittelseestraße 34, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874323,DE,Dr. Leo Wolfstein,"Mittelseestraße 34, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874320,DE,Anna Engländer,"Mittelseestraße 31, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874321,DE,Alwine Alexander,"Mittelseestraße 34, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874327,DE,Paula Wolfstein,"Mittelseestraße 34, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874324,DE,Ruth Wolfstein,"Mittelseestraße 34, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q131682200,DE,Max Brückheimer,"Boxtalstraße 8, Külsheim",misma_direccion_y_nombre
+wdgeo,Q131682208,DE,Malchen Kahn,"Hauptstraße 52, Külsheim",misma_direccion_y_nombre
+wdgeo,Q131682214,DE,Sophie Kahn,"Bergstraße 8, Külsheim",misma_direccion_y_nombre
+wdgeo,Q131682212,DE,Rosi Kahn,"Hauptstraße 52, Külsheim",misma_direccion_y_nombre
+wdgeo,Q134874330,DE,Sali Lorch,"August-Bebel-Ring 19, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874331,DE,Selma Lorch,"August-Bebel-Ring 19, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874328,DE,Josef Kupczyk,"August-Bebel-Ring 10, 63067 Offenbach am Main",nombre_30m
+wdgeo,Q134874329,DE,Philippine Feitler,"August-Bebel-Ring 19, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q135234567,DE,Ilse Felsenthal,"Mönchebergstraße 18, 34125 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234571,DE,Emil Ernst (Jg. 1896),"Rotenburger Straße 22, 34127 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234574,DE,Marianne Ernst (Jg. 1920),"Rotenburger Straße 22, 34127 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234575,DE,Martha Wurr,"Die Freiheit 15, 34117 Kassel",nombre_30m
+wdgeo,Q135234573,DE,Clara Ernst (Jg. 1910),"Rotenburger Straße 22, 34127 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234579,DE,Sigmund Tisch,"Sickingenstraße 11, 34117 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234576,DE,Helmut Wurr,"Die Freiheit 15, 34117 Kassel",nombre_30m
+wdgeo,Q135234596,DE,Wilhelm Pfromm,"Die Freiheit 11, 34117 Kassel",nombre_30m
+wdgeo,Q134656494,DE,Paula Levy (Jg. 1885),"Carl-Braun-Straße 23, 34212 Melsungen",nombre_30m
+wdgeo,Q135234525,DE,Regina Deborah Schiff,"Parkstraße 31, 34119 Kassel",nombre_30m
+wdgeo,Q134874474,DE,Karl August Stern,"Löwenstraße 5, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874475,DE,Elisabeth Else Stern,"Löwenstraße 5, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874473,DE,Hermann Fuchs,"Lilistraße 19, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874478,DE,Theobald Sturm,"Ludwigstraße 42, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874479,DE,Siegfried Löwenstein,"Ludwigstraße 68, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874476,DE,Paul Stern,"Löwenstraße 5, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874477,DE,Hans Stoffers,"Ludwigstraße 42, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874482,DE,Margot Löwenstein,"Ludwigstraße 68, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874483,DE,Jakob Löwenstein,"Ludwigstraße 68, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874480,DE,Richard Löwenstein,"Ludwigstraße 68, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874481,DE,Alice Löwenstein,"Ludwigstraße 68, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874484,DE,Rosel Goldschmidt,"Luisenstraße 6, 63067 Offenbach am Main",nombre_30m
+wdgeo,Q134874485,DE,Paula Marx,"Luisenstraße 6, 63067 Offenbach am Main",nombre_30m
+wdgeo,Q134874431,DE,Gretel Maraldo,"Heusenstammer Weg 31, 63071 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874434,DE,Esther Blum,"Hohe Straße 35, 63069 Offenbach am Main",nombre_30m
+wdgeo,Q134874435,DE,Emil Rosenberg,"Hohe Straße 35, 63069 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874432,DE,Karl Kaufmann,"Hohe Straße 35, 63069 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874433,DE,Lothar Kaufmann,"Hohe Straße 35, 63069 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874438,DE,August Baum,"Hospitalstraße 1, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874439,DE,Katinka Baum,"Hospitalstraße 1, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874436,DE,Fanny Rosenberg,"Hohe Straße 35, 63069 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874437,DE,Ruth Rosenberg,"Hohe Straße 35, 63069 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874442,DE,Ida Wolf,"Hospitalstraße 1, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874440,DE,Karoline Andorn,"Hospitalstraße 1, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874441,DE,Albert Wolf,"Hospitalstraße 1, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874350,DE,Ilse Stein,"Bieberer Straße 35, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874351,DE,Selma Stein,"Bieberer Straße 35, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874348,DE,Heinrich Stein,"Bieberer Straße 35, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874354,DE,Paula Luise Schönhof,"Bismarckstraße 67, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874554,DE,Helene Schüratzki,"Taunusstraße 30, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874555,DE,Leybus Leo Sznizer,"Taunusstraße 44, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874558,DE,Jean Sznizer,"Taunusstraße 44, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874559,DE,Gerda Sznizer,"Taunusstraße 44, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874556,DE,Lea Sznizer,"Taunusstraße 44, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874562,DE,Ruth Gabriel,"Tulpenhofstraße 24, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874563,DE,Dr. Siegfried Guggenheim,"Tulpenhofstraße 54, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874560,DE,Emanuel Gabriel,"Tulpenhofstraße 24, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874561,DE,Amalie Gabriel,"Tulpenhofstraße 24, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874566,DE,Heinrich Windecker,"Wilhelmstraße 38, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874567,DE,Julie Windecker,"Wilhelmstraße 38, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874564,DE,Eugenie Guggenheim,"Tulpenhofstraße 54, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874565,DE,Berthold Kahn,"Weinbergstraße 11, 63075 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q135234656,DE,Amalie Hesse,"Mergellstraße 41, 34130 Kassel",mismo_nombre_300m
+wdgeo,Q134874334,DE,Robert Boley,"Bahnhofstraße 20, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874335,DE,Friederike Boley,"Bahnhofstraße 20, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874332,DE,Walter Ferdinand Lorch,"August-Bebel-Ring 19, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874333,DE,Irmgard Johanna Lorch,"August-Bebel-Ring 19, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874338,DE,Eugen Berg,"Bahnhofstraße 26, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874339,DE,Ruth Berg,"Bahnhofstraße 26, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874336,DE,Antonie Grosch,"Bahnhofstraße 20, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874337,DE,Elisabeth Grosch,"Bahnhofstraße 20, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874342,DE,Paula Simon,"Bahnhofstraße 26, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874341,DE,Else Berg,"Bahnhofstraße 26, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874390,DE,Richard Halberstadt,"Frankfurter Straße 99, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874391,DE,Gerta Halberstadt,"Frankfurter Straße 99, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874389,DE,Edith Goldschmidt-Weil,"Frankfurter Straße 80, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874395,DE,Erich August Ott,"Friedrichstraße 42, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874392,DE,Fanny Halberstadt,"Frankfurter Straße 99, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874393,DE,Charlotte Hirschfeld,"Frankfurter Straße 99, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874398,DE,Emil Liebmann,"Geleitsstraße 105, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874399,DE,Fanny Liebmann,"Geleitsstraße 105, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874397,DE,Anna Bretsch,"Geleitsstraße 81, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874402,DE,Dorothea Schwanthaler,"Gerberstraße 4, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874400,DE,Alice Liebmann,"Geleitsstraße 105, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874401,DE,Max Schwanthaler,"Gerberstraße 4, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874313,DE,Thea Berta Sichel,"Mittelseestraße 31, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874355,DE,Siegfried Berney,"Bismarckstraße 143, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874353,DE,Otto Schönhof,"Bismarckstraße 67, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874358,DE,Karola Berney,"Bismarckstraße 143, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874356,DE,Frieda Berney,"Bismarckstraße 143, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874357,DE,Elfriede Berney,"Bismarckstraße 143, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874360,DE,Otto Ehrmann,"Bismarckstraße 159, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874362,DE,Sophie Ehrmann,"Bismarckstraße 159, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874363,DE,Gustav Gabriel,"Buchrainweg 9, 63071 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874366,DE,Siegfried Reinhardt,"Domstraße 70, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874367,DE,Hilde Reinhardt,"Domstraße 70, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874364,DE,Johanna Gabriel,"Buchrainweg 9, 63071 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874365,DE,Samuel Augenblick,"Dietesheimer Straße 40, 63073 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874371,DE,Albert Boley,"Domstraße 79, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874368,DE,Leo Reinhardt,"Domstraße 70, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874374,DE,Anna Apollonia Kreis,"Engelsgässchen 19, 63075 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874372,DE,Klara Boley,"Domstraße 79, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874373,DE,Theodor Haas,"Dreieichring 16, 63067 Offenbach am Main",nombre_30m
+wdgeo,Q135234710,DE,Jacob Sommer,"Leipziger Straße 20, 34125 Kassel",nombre_30m
+wdgeo,Q135234711,DE,Johanna Hannchen Sommer,"Leipziger Straße 20, 34125 Kassel",nombre_30m
+wdgeo,Q134981910,DE,Maria Sofie Müller,"Schweinfurter Straße 32, Würzburg",misma_direccion_y_nombre
+wdgeo,Q134982017,DE,Anna Klüg,"Ludwigkai 7, Würzburg",misma_direccion_y_nombre
+wdgeo,Q134874418,DE,Anschel Anton Schwarzwald,"Große Marktstraße 15, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874419,DE,Emma Ester Schwarzwald,"Große Marktstraße 15, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874416,DE,Samuel Schwarzwald,"Große Marktstraße 15, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874422,DE,Josef Schwarzwald,"Große Marktstraße 15, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874423,DE,Selma Jeanette Schiff,"Großer Biergrund 6, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874420,DE,Moses Moritz Schwarzwald,"Große Marktstraße 15, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874421,DE,Heinrich Schwarzwald,"Große Marktstraße 15, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874426,DE,Julius Wolf,"Hermann-Steinhäuser-Straße 26, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874427,DE,Siegfried Wolf,"Hermann-Steinhäuser-Straße 26, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874424,DE,Ilse Käthe Wolf,"Hermann-Steinhäuser-Straße 26, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874425,DE,Jettchen Wolf,"Hermann-Steinhäuser-Straße 26, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874428,DE,Heinrich Lichtenstein,"Hermannstraße 35, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874429,DE,Regina Lichtenstein,"Hermannstraße 35, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q135234547,DE,Karl Mondschein,"Wilhelmshöher Allee 40, 34119 Kassel",mismo_nombre_300m
+wdgeo,Q135234550,DE,René Mondschein,"Wilhelmshöher Allee 40, 34119 Kassel",mismo_nombre_300m
+wdgeo,Q135234551,DE,Paul Mondschein,"Wilhelmshöher Allee 40, 34119 Kassel",mismo_nombre_300m
+wdgeo,Q135234549,DE,Hilda Mondschein,"Wilhelmshöher Allee 40, 34119 Kassel",mismo_nombre_300m
+wdgeo,Q141713856,DE,Maria Mathilde Hofmeister,"Schuhstraße 31, 72108 Rottenburg am Neckar",misma_direccion_y_nombre
+wdgeo,Q141863906,DE,Salomon Hochmann,"Seerobenstraße 6, Westend",misma_direccion_y_nombre
+wdgeo,Q141965433,DE,Christian Reddigan,"Klosterring 4, 87660 Irsee",nombre_30m
+wdgeo,Q134874486,DE,Otto Reichmann,"Luisenstraße 37, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874487,DE,Karl Hirsch,"Luisenstraße 69, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874491,DE,Friedrich Julius Grünebaum,"Luisenstraße 69, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874488,DE,Margot Hirsch,"Luisenstraße 69, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874489,DE,Cilly Cäcilie Hirsch,"Luisenstraße 69, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874494,DE,Moritz Stern,"Luisenstraße 77, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874495,DE,Hildegard Stern,"Luisenstraße 77, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874492,DE,Karola Grünebaum,"Luisenstraße 69, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874493,DE,Sophie Grünebaum,"Luisenstraße 69, 63067 Offenbach am Main",nombre_30m
+wdgeo,Q134874498,DE,Wilhelm Wolf,"Luisenstraße 84, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874496,DE,Werner Stern,"Luisenstraße 77, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874497,DE,Marion Stern,"Luisenstraße 77, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134656543,DE,Bernhard Speier (Jg. 1901),"Vorderes Eisfeld 6, 34212 Melsungen",nombre_30m
+wdgeo,Q142178697,DE,Maria Gerstle,"St. Martin-Straße 12a, 81541 Obergiesing, München",misma_direccion_y_nombre
+wdgeo,Q142206330,DE,Karoline Grossmann,"Schyrenstraße 14, 81543 München, Untergiesing-Harlaching",misma_direccion_y_nombre
+wdgeo,Q142206383,DE,Max Grossmann,"Schyrenstraße 14, 81543 München, Untergiesing-Harlaching",misma_direccion_y_nombre
+wdgeo,Q142271371,NL,for Betty Springer,"Spoorsingel, Delft",nombre_contenido_300m
+wdgeo,Q142271368,NL,for Etty 'Esther' Hillesum,"Gabriël Metsustraat 6, Amsterdam",misma_direccion_y_nombre
+wdgeo,Q142271376,NL,for Liebman van Duren,"Nieuwstraat 2, Arnhem",misma_direccion_y_nombre
+wdgeo,Q142271387,NL,for Victor Ephraim Bloemkoper,"Tiboel Siegenbeekstraat 20, Leiden",misma_direccion_y_nombre
+wdgeo,Q142271388,NL,for Leonie Emma Eisendrath,"Botenmakersstraat 108, Zaandam, Zaanstad",misma_direccion_y_nombre
+wdgeo,Q142271389,NL,for Simon Erich Vles,"Van den Brandelerkade 11, Leiden",misma_direccion_y_nombre
+wdgeo,Q142306371,DE,Inge Strauss,"Lindwurmstraße 205, 80337 München",misma_direccion_y_nombre
+wdgeo,Q142306454,DE,Hannelore Strauss,"Lindwurmstraße 205, 80337 München",misma_direccion_y_nombre
+wdgeo,Q142306540,DE,Wolf Strauss,"Lindwurmstraße 205, 80337 München",misma_direccion_y_nombre
+wdgeo,Q134874539,DE,Salomon Reiss,"Offenbacher Straße 7, 63075 Offenbach am Main",nombre_30m
+wdgeo,Q134874536,DE,Selma Marta Reiss,"Offenbacher Straße 7, 63075 Offenbach am Main",nombre_30m
+wdgeo,Q134874537,DE,Irene Reiss,"Offenbacher Straße 7, 63075 Offenbach am Main",nombre_30m
+wdgeo,Q134874541,DE,Gertrude Reiss,"Offenbacher Straße 7, 63075 Offenbach am Main",nombre_30m
+wdgeo,Q135234582,DE,Simon David Reich,"Sickingenstraße 11, 34117 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234583,DE,Helene Reich,"Sickingenstraße 11, 34117 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234580,DE,Gieda Ida Tisch,"Sickingenstraße 11, 34117 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234581,DE,Martha Reich,"Sickingenstraße 11, 34117 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234584,DE,Gabriella Shapiro Reich,"Sickingenstraße 11, 34117 Kassel",misma_direccion_y_nombre
+wdgeo,Q134874443,DE,Christian Pleß,"Kaiserstraße 1, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q142306568,DE,Emmy Strauss,"Lindwurmstraße 205, 80337 München",misma_direccion_y_nombre
+wdgeo,Q134874525,DE,Johanna Schiller,"Mittelseestraße 31, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874530,DE,Sofie Feldmeier,"Mittelseestraße 34, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874531,DE,Richard Baum,"Mittelseestraße 34, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874529,DE,Florentine Andorn,"Mittelseestraße 34, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874534,DE,Rosa Kessler,"Niedergasse 41, 63075 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874535,DE,Lilli Reiss,"Offenbacher Straße 7, 63075 Offenbach am Main",nombre_30m
+wdgeo,Q134874532,DE,Elisabeth Baum,"Mittelseestraße 34, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874533,DE,Theresa Kessler,"Niedergasse 41, 63075 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874538,DE,Hertha Reiss,"Offenbacher Straße 7, 63075 Offenbach am Main",nombre_30m
+wdgeo,Q134874570,DE,Wilhelm Reuß,"Ziegelstraße 45, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874568,DE,Frieda Windecker,"Wilhelmstraße 38, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874569,DE,Sigrid Windecker,"Wilhelmstraße 38, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874375,DE,Hugo Oppenheimer,"Frankfurter Straße 1, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874378,DE,Trude Oppenheimer,"Frankfurter Straße 1, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874379,DE,Hermann Hirschen,"Frankfurter Straße 6, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874376,DE,Recha Oppenheimer,"Frankfurter Straße 1, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874377,DE,Ernst Oppenheimer,"Frankfurter Straße 1, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874382,DE,Julius Marx,"Frankfurter Straße 25, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874383,DE,Friedrich Marx,"Frankfurter Straße 25, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874380,DE,Johanna Hirschen,"Frankfurter Straße 6, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874381,DE,Rudolf Marx,"Frankfurter Straße 25, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874386,DE,Else Strauss,"Frankfurter Straße 40, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874387,DE,Liesel Strauss,"Frankfurter Straße 40, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874384,DE,Jettchen Arnsberg,"Frankfurter Straße 40, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874406,DE,Hermann Dietz,"Gerberstraße 4, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874407,DE,Karolina Dietz,"Gerberstraße 4, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874404,DE,Ruth Johanna Schwanthaler,"Gerberstraße 4, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874405,DE,Leopold Dietz,"Gerberstraße 4, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874410,DE,Emmy Siegel,"Groß-Hasenbach-Straße 12, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874411,DE,Max Siegel,"Groß-Hasenbach-Straße 12, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874408,DE,Ida Dietz,"Gerberstraße 4, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874409,DE,Ferdinand Siegel,"Groß-Hasenbach-Straße 12, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874414,DE,Salomon Schwarzwald,"Große Marktstraße 15, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874415,DE,Chaja Schwarzwald,"Große Marktstraße 15, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874412,DE,Johanna Siegel,"Groß-Hasenbach-Straße 12, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q142347053,DE,Martha Katz,Reichsapfelstraße 15,misma_direccion_y_nombre
+wdgeo,Q142388796,DE,Stefan Pauson,"Ottostraße 7, 96047 Bamberg",misma_direccion_y_nombre
+wdgeo,Q142392466,DE,Helene Pauson,"Ottostraße 7, 96047 Bamberg",misma_direccion_y_nombre
+wdgeo,Q142392481,DE,Hella Pauson,"Ottostraße 7, 96047 Bamberg",misma_direccion_y_nombre
+wdgeo,Q142392534,DE,Peter Pauson,"Ottostraße 7, 96047 Bamberg",misma_direccion_y_nombre
+wdgeo,Q135294702,DE,Rebekka Baer,"Saalburgstraße 59, 60385 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294700,DE,Emil Baer,"Saalburgstraße 59, 60385 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294701,DE,Fanny Baer,"Saalburgstraße 59, 60385 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294730,DE,Meta Mannheimer,"Albanusstraße 36, 65929 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294731,DE,Julius Freudenthal,"Bolongarostraße 128, 65929 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294729,DE,David Mannheimer,"Albanusstraße 36, 65929 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294734,DE,dedicated to Ludwig Kahn,"Bolongarostraße 128, 65929 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294735,DE,Nannette Kahn,"Bolongarostraße 128, 65929 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294732,DE,Margot Freudenthal,"Bolongarostraße 128, 65929 Frankfurt am Main",nombre_30m
+wdgeo,Q135294733,DE,Betty Freudenthal,"Bolongarostraße 128, 65929 Frankfurt am Main",nombre_30m
+wdgeo,Q135294736,DE,Bertha Gerson,"Bolongarostraße 132, 65929 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q134874466,DE,Gertrud Goldschmidt,"Körnerstraße 32, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874467,DE,Karl Löffert,"Liebigstraße 7, 63069 Offenbach am Main",nombre_30m
+wdgeo,Q134874464,DE,Lina Klara Meiberg,"Kleiner Biergrund 31, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874465,DE,Paul Goldschmidt,"Körnerstraße 32, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874470,DE,Simon Fuchs,"Lilistraße 19, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874468,DE,Isaak Fuchs,"Lilistraße 19, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874469,DE,Berta Fuchs,"Lilistraße 19, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874472,DE,Max Fuchs,"Lilistraße 19, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874403,DE,Walter Josef Schwanthaler,"Gerberstraße 4, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874446,DE,Eva Reichmann,"Kaiserstraße 8, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874447,DE,Hans Joachim Reichmann,"Kaiserstraße 8, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874444,DE,Ludwig Reichmann,"Kaiserstraße 8, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874445,DE,Jenni Anne Reichmann,"Kaiserstraße 8, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874450,DE,Walter Katz,"Kaiserstraße 82, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874448,DE,Dr. Bernhard Katz,"Kaiserstraße 82, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874449,DE,Antonie Katz,"Kaiserstraße 82, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874454,DE,Willy Bachrach,"Kaiserstraße 115, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874453,DE,Chaim Tyson,"Kaiserstraße 106, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874458,DE,Berta Frankfurter,"Karlstraße 10, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874457,DE,Bertha Bachrach,"Kaiserstraße 115, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874499,DE,Emma Wolf,"Luisenstraße 84, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874507,DE,Erich Kuppenheim,"Lützowstraße 4, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874504,DE,Ernst Kuppenheim,"Lützowstraße 4, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874505,DE,Josefine Kuppenheim,"Lützowstraße 4, 63067 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874510,DE,Bernhard Schüratzki,"Mainstraße 17, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874511,DE,Ruth Schüratzki,"Mainstraße 17, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874508,DE,Wilhelm Neuhaus,"Mainländerstraße 5, 63069 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874509,DE,Selma Neuhaus,"Mainländerstraße 5, 63069 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874512,DE,Minna Schüratzki,"Mainstraße 17, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874513,DE,Dr. Heinrich Aull,"Mainstraße 37, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q135234674,DE,Amalie Stiefel,"Grüner Weg 5, 34117 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234675,DE,Eva Stiefel,"Grüner Weg 5, 34117 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234678,DE,Werner Michael Stiefel,"Grüner Weg 5, 34117 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234676,DE,Gerhard Stiefel,"Grüner Weg 5, 34117 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234677,DE,Jakob Stiefel,"Grüner Weg 5, 34117 Kassel",misma_direccion_y_nombre
+wdgeo,Q134874459,DE,Lina Mina Frankfurter,"Karlstraße 10, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874462,DE,Karl Amborn,"Kirchgasse 15, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874463,DE,Bernhard Meiberg,"Kleiner Biergrund 31, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874461,DE,Eleonore Frankfurter,"Karlstraße 10, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q135294694,DE,Else Strauss,"Karl-Flesch-Straße 27, 60386 Frankfurt am Main",nombre_30m
+wdgeo,Q135294698,DE,Anton Breitinger,"Neebstraße 3, 60385 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294699,DE,Selma Schöps,"Saalburgstraße 19, 60385 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135234742,DE,Berta Katz,"Lutherstraße 5, 34117 Kassel",nombre_30m
+wdgeo,Q135234743,DE,Josef Katz,"Lutherstraße 5, 34117 Kassel",nombre_30m
+wdgeo,Q135234714,DE,Adolf Treiser,"Mönchebergstraße 26, 34125 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234715,DE,Bernhard Chaim Treiser,"Mönchebergstraße 26, 34125 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234712,DE,Käthi Sommer,"Leipziger Straße 20, 34125 Kassel",mismo_nombre_300m
+wdgeo,Q135234713,DE,Ludwig Sommer,"Leipziger Straße 20, 34125 Kassel",nombre_30m
+wdgeo,Q135234718,DE,Josef Treiser,"Mönchebergstraße 26, 34125 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234719,DE,Klara Treiser,"Mönchebergstraße 26, 34125 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234716,DE,Blima Treiser,"Mönchebergstraße 26, 34125 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234717,DE,Heinrich Treiser,"Mönchebergstraße 26, 34125 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234722,DE,Ruth Regina Treiser,"Mönchebergstraße 26, 34125 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234723,DE,Sophie Treiser,"Mönchebergstraße 26, 34125 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234720,DE,Lilli Treiser,"Mönchebergstraße 26, 34125 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234721,DE,Michael Treiser,"Mönchebergstraße 26, 34125 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234734,DE,Hans Menges,"Ahnatalstraße 46, 34128 Kassel",nombre_30m
+wdgeo,Q134874521,DE,Adolf Schüratzki,"Marienstraße 52, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874526,DE,Jakob Andorn,"Mittelseestraße 34, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874527,DE,Rudolf Andorn,"Mittelseestraße 34, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874524,DE,Max Schiller,"Mittelseestraße 31, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874514,DE,Helene Aull,"Mainstraße 37, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874515,DE,Helene Brühl,"Mainstraße 37, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874519,DE,Theodor Burckhardt,"Marienstraße 26b, 63069 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874516,DE,Dr. Gertrud Aull,"Mainstraße 37, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874522,DE,Isidor Klauber,"Mittelseestraße 31, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874523,DE,Berta Klauber,"Mittelseestraße 31, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874520,DE,Fanny Burckhardt,"Marienstraße 26b, 63069 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q135234638,DE,Heinrich Merle,"Sandershäuser Straße 24, 34123 Kassel",misma_direccion_y_nombre
+wdgeo,Q136769285,DE,dedicated to Richard Mendl,"Schweizerstr. 26, Pelchenhofen",misma_direccion_y_nombre
+wdgeo,Q136769289,DE,Alois Lang,"Schweizerstr. 39, Pelchenhofen",nombre_30m
+wdgeo,Q135234777,DE,Julius Blau,"Sickingenstraße 11, 34117 Kassel",misma_direccion_y_nombre
+wdgeo,Q134877694,DE,Sally David,"Bleichstraße 2, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877695,DE,Clara David,"Bleichstraße 2, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877692,DE,Hildegard Lehmann,"Bismarckstraße 56, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877693,DE,Gertrud Lehmann,"Bismarckstraße 56, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877698,DE,Bella David,"Bleichstraße 2, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877699,DE,Else David,"Bleichstraße 2, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877696,DE,Nathan David,"Bleichstraße 2, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877697,DE,Lea David,"Bleichstraße 2, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877691,DE,Flora Lehmann,"Bismarckstraße 56, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q135234566,DE,Elly Rosenthal,"Altmarkt 1, 34125 Kassel",mismo_nombre_300m
+wdgeo,Q135234564,DE,Moritz Rosenthal,"Altmarkt 1, 34125 Kassel",mismo_nombre_300m
+wdgeo,Q135234565,DE,Ludwig Rosenthal,"Altmarkt 1, 34125 Kassel",mismo_nombre_300m
+wdgeo,Q135899650,DE,Paula Marx,"Friedrichstraße 11, Tübingen",nombre_30m
+wdgeo,Q135899648,DE,Ludwig Marx,"Friedrichstraße 11, Tübingen",nombre_30m
+wdgeo,Q135899663,DE,Edith Marx,"Friedrichstraße 11, Tübingen",nombre_30m
+wdgeo,Q135899676,DE,Agnes Rösler,"Wilhelmstraße 88, Tübingen",nombre_30m
+wdgeo,Q135899712,DE,Rosalie Weil,"Hirschgasse 1, Tübingen",mismo_nombre_300m
+wdgeo,Q135899583,DE,Mina Benzinger,"Kronenstraße 10, Tübingen",nombre_30m
+wdgeo,Q135899600,DE,Richard Engelfried,"Brühlstraße 4, Tübingen",mismo_nombre_300m
+wdgeo,Q135899613,DE,Pauline Friederike Hartmaier,"Schmiedtorstr 11, Tübingen",nombre_30m
+wdgeo,Q134877842,DE,Karl Siegfried Simon,"Grafenstraße 15, Darmstadt",nombre_30m
+wdgeo,Q134877678,DE,Anna Maria Behrendt,"Alicenstraße 20, Darmstadt",nombre_30m
+wdgeo,Q134877682,DE,Eugenie Sölling,"Am Erlenberg 30, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877680,DE,Joseph Kaufmann,"Alicenstraße 20, Darmstadt",nombre_30m
+wdgeo,Q134877686,DE,Siegfried Gans,"Bessunger Straße 47, Darmstadt",nombre_30m
+wdgeo,Q134877934,DE,Emma Gutenberg,"Hochstraße 42, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877935,DE,Ludwig Ranis,"Hochstraße 42, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877933,DE,Charlotte Gutenberg,"Hochstraße 42, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877936,DE,Alice Ranis,"Hochstraße 42, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877937,DE,Margrit Ranis,"Hochstraße 42, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877940,DE,Auguste Jung,"Hoffmannstraße 14, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q136652206,DE,dedicated to Isaak Freudenberger,"Untere Johannitergasse 2, Würzburg",nombre_30m
+wdgeo,Q136652207,DE,dedicated to Käthe Freudenberger,"Untere Johannitergasse 2, Würzburg",nombre_30m
+wdgeo,Q134877673,DE,Jenny Jeidels,"Alexanderstraße 2, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877710,DE,Georg Fröba,"Dieburger Straße 36, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q138113892,DE,Louis Liebmann Levi Mager,"Luisenstraße 12, 79410 Badenweiler",misma_direccion_y_nombre
+wdgeo,Q138340102,DE,Sally Adamsohn,"Linsenhofstraße 24, 72810 Gomaringen",nombre_30m
+wdgeo,Q134877855,DE,Karoline Strauß,"Heidenreichstraße 4, Darmstadt",nombre_30m
+wdgeo,Q134877858,DE,Lise Juda,"Heidenreichstraße 4, Darmstadt",nombre_30m
+wdgeo,Q134877856,DE,Dr. Joseph Strauß,"Heidenreichstraße 4, Darmstadt",nombre_30m
+wdgeo,Q134877857,DE,Hedwig Juda,"Heidenreichstraße 4, Darmstadt",nombre_30m
+wdgeo,Q134877894,DE,Benno Joseph,"Heinrichstraße 64, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877895,DE,Margarethe Joseph,"Heinrichstraße 64, Darmstadt",nombre_30m
+wdgeo,Q134877818,DE,Hedwig Berger,"Ernst-Ludwig-Straße 10, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877819,DE,Leo Weglein,"Ernst-Ludwig-Straße 15, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877838,DE,Else Sander,"Goethestraße 9, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877836,DE,Nathan Fulder,"Gardistenstraße 18, Darmstadt",nombre_30m
+wdgeo,Q134877837,DE,Rosa Zentmann,"Goethestraße 9, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877841,DE,Julius Simon,"Grafenstraße 15, Darmstadt",nombre_30m
+wdgeo,Q134877817,DE,Mathilde Berger,"Ernst-Ludwig-Straße 10, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877820,DE,Berta Weglein,"Ernst-Ludwig-Straße 15, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877821,DE,Erich Weglein,"Ernst-Ludwig-Straße 15, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877826,DE,Hermann Rosenthal,"Ernst-Ludwig-Straße 26, Darmstadt",nombre_30m
+wdgeo,Q134877834,DE,Irwin Neu,"Gardistenstraße 18, Darmstadt",nombre_30m
+wdgeo,Q134877835,DE,Siegmund Neu,"Gardistenstraße 18, Darmstadt",nombre_30m
+wdgeo,Q134877833,DE,Rosa Neu,"Gardistenstraße 18, Darmstadt",nombre_30m
+wdgeo,Q134874543,DE,Dr. Julius Wolf,"Poststraße 8, 63071 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874546,DE,Lina Hertsch,"Senefelderstraße 66, 63069 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874547,DE,Valentin Unkelbach,"Senefelderstraße 120, 63069 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874544,DE,Willy Eisenreich,"Schloßstraße 24, 63065 Offenbach am Main",nombre_30m
+wdgeo,Q134874545,DE,Ernst Wild,"Schloßstraße 31, 63065 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874550,DE,Julius Steigerwald,"Sternstraße 12, 63075 Offenbach am Main",nombre_30m
+wdgeo,Q134874551,DE,Max Steigerwald,"Sternstraße 12, 63075 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874548,DE,Hermann Strott,"Sprendlinger Landstraße 122, 63069 Offenbach am Main",nombre_30m
+wdgeo,Q134874549,DE,Jenny Steigerwald,"Sternstraße 12, 63075 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q134874552,DE,dedicated to Minna Steigerwald,"Sternstraße 12, 63075 Offenbach am Main",misma_direccion_y_nombre
+wdgeo,Q137858954,DE,Rosa Berlizheimer,"Königstraße 73, 72108 Rottenburg am Neckar",misma_direccion_y_nombre
+wdgeo,Q137858956,DE,Albertine Dierberger,"Königstraße 13, 72108 Rottenburg am Neckar",misma_direccion_y_nombre
+wdgeo,Q137858961,DE,Agnes Holzherr,"Königstraße 65, 72108 Rottenburg am Neckar",misma_direccion_y_nombre
+wdgeo,Q135234778,DE,Johanna Blau,"Sickingenstraße 11, 34117 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234779,DE,Werner Blau,"Sickingenstraße 11, 34117 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234782,DE,Max Cohen,"Sickingenstraße 11, 34117 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234780,DE,Margit Blau,"Sickingenstraße 11, 34117 Kassel",misma_direccion_y_nombre
+wdgeo,Q135234781,DE,Berta Blau,"Sickingenstraße 11, 34117 Kassel",misma_direccion_y_nombre
+wdgeo,Q135294678,DE,Hannchen Steigerwald,"Berger Straße 200, 60385 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294679,DE,Dina Durlacher,"Berger Straße 204, 60385 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294677,DE,Abraham Steigerwald,"Berger Straße 200, 60385 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294682,DE,Leo Durlacher,"Berger Straße 204, 60385 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294680,DE,Hermine Durlacher,"Berger Straße 204, 60385 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294681,DE,Julius Durlacher,"Berger Straße 204, 60385 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294686,DE,Siegfried Löwenstein,"Eulengasse 3, 60385 Frankfurt am Main",nombre_30m
+wdgeo,Q134878090,DE,Rudolf Adler,"Mauerstraße 20, Darmstadt",nombre_30m
+wdgeo,Q134878091,DE,Lina Adler,"Mauerstraße 20, Darmstadt",nombre_30m
+wdgeo,Q134878089,DE,Josef Strauss,"Mathildenplatz 9, Darmstadt",nombre_30m
+wdgeo,Q134878092,DE,Elise Adler,"Mauerstraße 20, Darmstadt",nombre_30m
+wdgeo,Q134878096,DE,Arthur Haas,"Neckarstraße 20, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878097,DE,Ida Haas,"Neckarstraße 20, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877942,DE,Jakob Julius Wieseneck,"Holzstraße 5, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877943,DE,Frieda Wieseneck,"Holzstraße 5, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877978,DE,Emmy Henkel,"Jahnstraße 116, Darmstadt",nombre_30m
+wdgeo,Q134877987,DE,Hermann May,"Kahlertstraße 36, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877990,DE,Irma Gartenzaun,"Kahlertstraße 36, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877991,DE,Hermann Falck,"Karlstraße 20, Darmstadt",nombre_30m
+wdgeo,Q134877994,DE,Rudolfine Marx,"Karlstraße 36, Darmstadt",nombre_30m
+wdgeo,Q134877995,DE,Irene Frieda Marx,"Karlstraße 36, Darmstadt",nombre_30m
+wdgeo,Q134877998,DE,David Freitag,"Karlstraße 69, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877999,DE,Karoline Freitag,"Karlstraße 69, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877996,DE,Ella Müller,"Karlstraße 49, Darmstadt",nombre_30m
+wdgeo,Q134878002,DE,Heinrich Reiss,"Kasinostraße 4-6, Darmstadt",nombre_30m
+wdgeo,Q134878003,DE,Betty Reiss,"Kasinostraße 4-6, Darmstadt",nombre_30m
+wdgeo,Q134878000,DE,Frieda Katzenstein,"Kasinostraße 4-6, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878001,DE,Lucie Burghardt,"Kasinostraße 4-6, Darmstadt",nombre_30m
+wdgeo,Q134878004,DE,Max Reiss,"Kasinostraße 4-6, Darmstadt",nombre_30m
+wdgeo,Q137670314,DE,Regina Braunschweig,"Basler Straße 57, 79588 Efringen-Kirchen",misma_direccion_y_nombre
+wdgeo,Q137670313,DE,Marx Braunschweig,"Basler Straße 57, 79588 Efringen-Kirchen",misma_direccion_y_nombre
+wdgeo,Q137670317,DE,Jakob Bloch,"Bergrain 1, 79588 Efringen-Kirchen",nombre_30m
+wdgeo,Q137367803,DE,Klara Rothschild,"Turnierstraße 15, 78462 Konstanz",misma_direccion_y_nombre
+wdgeo,Q137799169,DE,Emil Bergheimer,"Glaserstraße 1, 77652 Offenburg",misma_direccion_y_nombre
+wdgeo,Q137799177,DE,Emma Bodenheim,"Hauptstraße 90, 77652 Offenburg",misma_direccion_y_nombre
+wdgeo,Q137850521,DE,Hugo Greilsheimer,"Friesenheimer Hauptstraße 38, 77948 Friesenheim",misma_direccion_y_nombre
+wdgeo,Q134694150,DE,Josef Schuster,"Rosenstraße 20, Kitzingen",misma_direccion_y_nombre
+wdgeo,Q134878106,DE,Margot Schäfer,"Osannstraße 4, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878104,DE,Efraim Schäfer,"Osannstraße 4, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878105,DE,Irmgard Schäfer,"Osannstraße 4, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q137367704,DE,Hans Thanhauser,"Döbelestr. 4, 78462 Konstanz",misma_direccion_y_nombre
+wdgeo,Q134877988,DE,Mathilde May,"Kahlertstraße 36, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877989,DE,Johanna Gartenzaun,"Kahlertstraße 36, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877992,DE,Hugo Jacob,"Karlstraße 28, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134877993,DE,Regina Jacob,"Karlstraße 28, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878026,DE,Eva Siesel,"Kranichsteiner Straße 47, Darmstadt",nombre_30m
+wdgeo,Q134878027,DE,Sophie Abraham,"Kranichsteiner Straße 59, Darmstadt",nombre_30m
+wdgeo,Q134878031,DE,Betty Hanauer,"Landskronstraße 91, Darmstadt",nombre_30m
+wdgeo,Q141568921,DE,dedicated to Ernst Walter Oettinger,"Lange Straße 8, Riedlingen",misma_direccion_y_nombre
+wdgeo,Q141568927,DE,Herbert S. Oettinger,"Lange Straße 8, Riedlingen",mismo_nombre_300m
+wdgeo,Q141568924,DE,Hans John Oettinger,"Zollhauser Straße 20, Riedlingen",misma_direccion_y_nombre
+wdgeo,Q141568925,DE,Herbert Oettinger,"Zollhauser Straße 20, Riedlingen",misma_direccion_y_nombre
+wdgeo,Q141568930,DE,Tekla Oettinger,"Zollhauser Straße 20, Riedlingen",misma_direccion_y_nombre
+wdgeo,Q141568931,DE,dedicated to Isak Strauss,"Marktplatz 9, Riedlingen",misma_direccion_y_nombre
+wdgeo,Q141568928,DE,Karoline Carry Oettinger,"Lange Straße 8, Riedlingen",misma_direccion_y_nombre
+wdgeo,Q141568929,DE,Lothar Larry Oettinger,"Zollhauser Straße 20, Riedlingen",misma_direccion_y_nombre
+wdgeo,Q141568934,DE,Rosa Weil,"Marktplatz 9, Riedlingen",misma_direccion_y_nombre
+wdgeo,Q141568932,DE,David Weil,"Marktplatz 9, Riedlingen",misma_direccion_y_nombre
+wdgeo,Q141568933,DE,Frida Weil,"Marktplatz 9, Riedlingen",misma_direccion_y_nombre
+wdgeo,Q141568958,DE,Herbert Oettinger (Arbeit),"Marktplatz 14, Riedlingen",misma_direccion_y_nombre
+wdgeo,Q141572821,DE,Lina Süss-Schülein,"Bahnhofstraße 7, 86150 Augsburg",misma_direccion_y_nombre
+wdgeo,Q141604627,DE,Chaja Keh geb. Berglas,"Bertramstr. 21, Westend",misma_direccion_y_nombre
+wdgeo,Q141521890,DE,Hedwig Mayer,"Marcobrunner Str. 6, Rheingauviertel",misma_direccion_y_nombre
+wdgeo,Q141568909,DE,Albert Bernheim,"Marktplatz 15, Riedlingen",misma_direccion_y_nombre
+wdgeo,Q141568915,DE,Elisabeth Bernheim,"Marktplatz 15, Riedlingen",misma_direccion_y_nombre
+wdgeo,Q141568918,DE,Kurt Bernheim,"Marktplatz 15, Riedlingen",misma_direccion_y_nombre
+wdgeo,Q141568919,DE,Emma Oettinger,"Marktplatz 15, Riedlingen",misma_direccion_y_nombre
+wdgeo,Q141568916,DE,Erich Bernheim,"Marktplatz 15, Riedlingen",misma_direccion_y_nombre
+wdgeo,Q141568917,DE,Irma Bernheim,"Marktplatz 15, Riedlingen",misma_direccion_y_nombre
+wdgeo,Q141568922,DE,Eva Irene Oettinger,"Lange Straße 8, Riedlingen",misma_direccion_y_nombre
+wdgeo,Q141568920,DE,Ernst Oettinger,"Zollhauser Straße 20, Riedlingen",misma_direccion_y_nombre
+wdgeo,Q141604673,DE,Irma Hochhuth,"Friedrichstraße 7, Berlin",misma_direccion_y_nombre
+wdgeo,Q141636337,DE,Mathias Sinnwell,"Bettinger Str. 58, 66839 Schmelz",misma_direccion_y_nombre
+wdgeo,Q141636349,DE,Peter Geier,"Limbacher Str. 6, 66839 Schmelz",nombre_30m
+wdgeo,Q141639395,DE,Julius Salm,"Enggaß 5, 66564 Ottweiler",nombre_30m
+wdgeo,Q141639396,DE,Erna Salm,"Enggaß 5, 66564 Ottweiler",nombre_30m
+wdgeo,Q141639397,DE,Kurt Salm,"Enggaß 5, 66564 Ottweiler",nombre_30m
+wdgeo,Q141639450,DE,Oskar Coblenz,"Wilhelm-Heinrich-Straße 36, 66564 Ottweiler",nombre_30m
+wdgeo,Q141639449,DE,Elise Coblenz,"Wilhelm-Heinrich-Straße 36, 66564 Ottweiler",nombre_30m
+wdgeo,Q134878378,DE,Bella Goldschmidt,"Ringstraße 77, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878377,DE,Libmann Goldschmidt,"Ringstraße 77, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878230,DE,Irma Adler,"Viktoriastraße 64, Darmstadt",nombre_30m
+wdgeo,Q134878229,DE,Richard Adler,"Viktoriastraße 64, Darmstadt",nombre_30m
+wdgeo,Q134878191,DE,Bertha Posner,"Rheinstraße 7, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878194,DE,Leo Bodenheimer,"Rheinstraße 26, Darmstadt",nombre_30m
+wdgeo,Q134878195,DE,Regine Bodenheimer,"Rheinstraße 26, Darmstadt",nombre_30m
+wdgeo,Q134878192,DE,Moses Samuel Posner,"Rheinstraße 7, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878193,DE,Amalie Bodenheimer,"Rheinstraße 24, Darmstadt",nombre_30m
+wdgeo,Q134878196,DE,Regina Haas,"Rheinstraße 26, Darmstadt",nombre_30m
+wdgeo,Q134878018,DE,Doris Brill,"Kirchstraße 1, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878016,DE,Manfred Morgenthau,"Kiesstraße 24, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878017,DE,Jakob Fuld,"Kirchstraße 1, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878032,DE,Hilde Betty Thalheimer,"Landwehrstraße 7a, Darmstadt",mismo_nombre_300m
+wdgeo,Q134878033,DE,Benny Bär,"Landwehrstraße 18, Darmstadt",nombre_30m
+wdgeo,Q134878050,DE,Friederike Fuchs,"Lauteschlägerstraße 5, Darmstadt",nombre_30m
+wdgeo,Q134878051,DE,Berthold Eckstein,"Lauteschlägerstraße 26, Darmstadt",mismo_nombre_300m
+wdgeo,Q134878049,DE,Thekla Bär,"Landwehrstraße 18, Darmstadt",nombre_30m
+wdgeo,Q134878054,DE,Bernhard Moritz Mayer,"Liebigstraße 15, Darmstadt",nombre_30m
+wdgeo,Q134878055,DE,Thekla Mayer,"Liebigstraße 15, Darmstadt",nombre_30m
+wdgeo,Q141639070,DE,Ruth Stern,"Goethestraße 1, 66121 Saarbrücken",misma_direccion_y_nombre
+wdgeo,Q141639068,DE,Ludwig Stern,"Goethestraße 1, 66121 Saarbrücken",misma_direccion_y_nombre
+wdgeo,Q141639069,DE,Martha Stern,"Goethestraße 1, 66121 Saarbrücken",misma_direccion_y_nombre
+wdgeo,Q141639073,DE,Paul Walter Kahn,"Graf-Johann-Straße 3, 66121 Saarbrücken",misma_direccion_y_nombre
+wdgeo,Q141639087,DE,Wilhelm Bollinger,"Hochstraße 98, 66115 Saarbrücken",nombre_30m
+wdgeo,Q141639095,DE,Clementine Schwarz,"Luisenthaler Straße 1, 66115 Saarbrücken",misma_direccion_y_nombre
+wdgeo,Q141639096,DE,Moritz Schwarz,"Luisenthaler Straße 1, 66115 Saarbrücken",misma_direccion_y_nombre
+wdgeo,Q141639097,DE,Mathias Werner Reinert,"Luisenthaler Straße 4, 66115 Saarbrücken",misma_direccion_y_nombre
+wdgeo,Q141639111,DE,Irene Bernhard,"Reuterstraße 22, 66117 Saarbrücken",misma_direccion_y_nombre
+wdgeo,Q141639112,DE,Leander Bernhard,"Reuterstraße 22, 66117 Saarbrücken",misma_direccion_y_nombre
+wdgeo,Q141639118,DE,Clara Baum,"Saarbrücker Straße 60, 66130 Saarbrücken-Brebach",misma_direccion_y_nombre
+wdgeo,Q141639119,DE,Sigmund Baum,"Saarbrücker Straße 60, 66130 Saarbrücken-Brebach",misma_direccion_y_nombre
+wdgeo,Q141639124,DE,Wilhelm Rose,"Sulzbachstraße 22, 66111 Saarbrücken",misma_direccion_y_nombre
+wdgeo,Q141639125,DE,Elisabetha Rose,"Sulzbachstraße 22, 66111 Saarbrücken",misma_direccion_y_nombre
+wdgeo,Q134878199,DE,Margarethe Goldstein,"Rhönring 101, Darmstadt",nombre_30m
+wdgeo,Q134878200,DE,Amalie Goldstein,"Rhönring 101, Darmstadt",nombre_30m
+wdgeo,Q134878201,DE,Fanny Goldstein,"Rhönring 101, Darmstadt",nombre_30m
+wdgeo,Q134878211,DE,Karoline Weil,"Saalbaustraße 8–10, Darmstadt",nombre_30m
+wdgeo,Q134878212,DE,Henriette Ollendorff,"Saalbaustraße 8–10, Darmstadt",nombre_30m
+wdgeo,Q134878232,DE,Herbert Adler,"Viktoriastraße 64, Darmstadt",nombre_30m
+wdgeo,Q134878233,DE,Adolf Skurnik,"Weinbergstraße 25, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878006,DE,Elena Mosbacher,"Kasinostraße 4-6, Darmstadt",nombre_30m
+wdgeo,Q134878007,DE,Heinz Mosbacher,"Kasinostraße 4-6, Darmstadt",nombre_30m
+wdgeo,Q134878015,DE,Helene Morgenthau,"Kiesstraße 24, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878013,DE,Anna Reis,"Kasinostraße 31, Darmstadt",mismo_nombre_300m
+wdgeo,Q134878064,DE,Settchen Höchster,"Ludwigshöhstraße 1, Darmstadt",nombre_30m
+wdgeo,Q134878070,DE,Martha Neu,"Ludwigsplatz 9, Darmstadt",nombre_30m
+wdgeo,Q134878071,DE,Emilie Neu,"Ludwigsplatz 9, Darmstadt",nombre_30m
+wdgeo,Q134878068,DE,Josefine Neu,"Ludwigsplatz 9, Darmstadt",nombre_30m
+wdgeo,Q134878069,DE,Hermann Neu,"Ludwigsplatz 9, Darmstadt",nombre_30m
+wdgeo,Q134878074,DE,Max Marx,"Ludwigstraße 3, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878075,DE,Hanni Marx,"Ludwigstraße 3, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q135294738,DE,Esther Grünsphan,"Bolongarostraße 156, 65929 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294739,DE,Katharina Grünsphan,"Bolongarostraße 156, 65929 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294737,DE,Gustav Gerson,"Bolongarostraße 132, 65929 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294742,DE,Josef Schain,"Brüningstraße 34, 65929 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294743,DE,Gerhard Wolff,"Dalbergstraße 2a, 65929 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294740,DE,Leo Grünsphan,"Bolongarostraße 156, 65929 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294741,DE,Nathan Grünsphan,"Bolongarostraße 156, 65929 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135294744,DE,Irma Wolff,"Dalbergstraße 2a, 65929 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135295948,DE,Martha Becker,"Schönstraße 17, 60327 Frankfurt am Main",misma_direccion_y_nombre
+wdgeo,Q135899579,DE,dedicated to Wilhelm Baudermann,"Nonnengasse 14, Tübingen",nombre_contenido_300m
+wdgeo,Q135899581,DE,Hugo Benzinger,"Kronenstraße 10, Tübingen",nombre_30m
+wdgeo,Q134960199,DE,Georg Findl,"Michaelsweg 25, Straubing",misma_direccion_y_nombre
+wdgeo,Q134960203,DE,Salomon Firnbacher,"Lindenstraße 17, Straubing",misma_direccion_y_nombre
+wdgeo,Q134960200,DE,Antonie Firnbacher,"Lindenstraße 17, Straubing",misma_direccion_y_nombre
+wdgeo,Q134960209,DE,Emil Löwenthal,"Lindenstraße 17, Straubing",misma_direccion_y_nombre
+wdgeo,Q134700474,DE,Henriette Bamberger,"Kronacher Straße 2, Lichtenfels (Oberfranken)",misma_direccion_y_nombre
+wdgeo,Q134700475,DE,Otto Bamberger,"Kronacher Straße 2, Lichtenfels (Oberfranken)",misma_direccion_y_nombre
+wdgeo,Q134700498,DE,Robert Pauson,"Bahnhofstraße 14, Lichtenfels (Oberfranken)",misma_direccion_y_nombre
+wdgeo,Q134700499,DE,Rosa Pauson,"Bahnhofstraße 14, Lichtenfels (Oberfranken)",misma_direccion_y_nombre
+wdgeo,Q134700496,DE,Emilie Pauson,"Bahnhofstraße 14, Lichtenfels (Oberfranken)",misma_direccion_y_nombre
+wdgeo,Q134700497,DE,Margit Pauson,"Bahnhofstraße 14, Lichtenfels (Oberfranken)",misma_direccion_y_nombre
+wdgeo,Q134878366,DE,Karoline Heyum,"Pfungstädter Straße 19, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878364,DE,Hermann Heyum,"Pfungstädter Straße 19, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878072,DE,Heinrich Neu,"Ludwigsplatz 9, Darmstadt",nombre_30m
+wdgeo,Q134878073,DE,Julius Neu,"Ludwigsplatz 9, Darmstadt",nombre_30m
+wdgeo,Q134878079,DE,Elias Emil Blum,"Marktplatz 7, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878076,DE,Wally Marx,"Ludwigstraße 3, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878082,DE,Else Blum,"Marktplatz 7, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878080,DE,Antonie Blum,"Marktplatz 7, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878081,DE,Liesel Blum,"Marktplatz 7, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878242,DE,Ida Lorch,"Wilhelm-Leuschner-Straße 40, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878240,DE,Max Lorch,"Wilhelm-Leuschner-Straße 40, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878241,DE,Sigrid Lorch,"Wilhelm-Leuschner-Straße 40, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878326,DE,Walter Bachrach,"Wilhelm-Leuschner-Straße 47, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878325,DE,Adele Bachrach,"Wilhelm-Leuschner-Straße 47, Darmstadt",misma_direccion_y_nombre
+wdgeo,Q134878328,DE,Dr. Hugo Berger,"Wilhelminenstraße 5, Darmstadt",nombre_30m
+wdgeo,Q134960210,DE,Selma Sophie Löwenthal,"Lindenstraße 17, Straubing",misma_direccion_y_nombre
+wdgeo,Q134960211,DE,Uri Löwenthal,"Lindenstraße 17, Straubing",misma_direccion_y_nombre
+wdgeo,Q134960217,DE,Katharina Murr,"Burggasse 40 (vor dem Ursulinenkloster), Straubing",misma_direccion_y_nombre
+wdgeo,Q134960223,DE,Karl Schwarzhaupt,"Michaelsweg 25, Straubing",misma_direccion_y_nombre
+wdgeo,Q134930106,DE,Chain Mamber,"Karl-Liebknecht-Straße 119, 14482 Potsdam",nombre_30m
+wdgeo,Q134930171,DE,Juli Mamber,"Karl-Liebknecht-Straße 119, 14482 Potsdam",misma_direccion_y_nombre

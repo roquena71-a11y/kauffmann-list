@@ -1,5 +1,5 @@
 {"columns":["stone_id","name","address","locality","lat","lon","jg","person_id"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"hu",
 "rows":[
 ["n14266974730","Anna Hubana",null,"Schwerin",53.629616,11.398149,"1898","st-n14266974730"],
@@ -178,7 +178,6 @@
 ["n1690432747","Anna Eismann geb. Hustedt","Peterstraße 28, Hamburg","Hamburg",53.551391,9.977199,"1903","st-n1690432747"],
 ["Q131449070","Heinrich Hustedt","Fabrikstraße 5, Verden (Aller)","Verden (Aller)",52.91854,9.23673,"1878","st-Q131449070"],
 ["Q131449086","Meta Hustedt","Fabrikstraße 5, Verden (Aller)","Verden (Aller)",52.91854,9.23673,"1882","st-Q131449086"],
-["Q52673501","Meta Hustedt","Fabrikstraße 5, Verden","Verden",52.918524,9.236664,"1882","st-Q52673501"],
 ["Q44180968","Hans Paul Wilhelm Huszár","Welhavens gate 62","Bergen",60.384808,5.323815,null,null],
 ["n9663841386","Georg Hüter","Edigheimer Straße 26, Ludwigshafen am Rhein","Ludwigshafen am Rhein",49.521487,8.404149,"1870","st-n9663841386"],
 ["Q44205800","Karl Hutger","Droysenstraße 15, 10629 Berlin","Berlin",52.501883,13.300769,"1889","wd-Q132144623"],
@@ -187,7 +186,6 @@
 ["Q137946915","Ewald Huth","Kanzleigasse 8, 78050 Villingen-Schwenningen","Villingen-Schwenningen",48.0606,8.45849,"1890","st-Q137946915"],
 ["n13097213343","Henriette Huth","Kaiserdamm 84, 14057 Berlin","Berlin",52.509628,13.279069,"1884","wd-Q132138912"],
 ["Q127271267","Käthe Huth","Hinrichsenstraße 19, 04105 Leipzig","Leipzig",51.344989,12.361419,"1893","st-Q127271267"],
-["Q132149549","Selma Huth","Björnsonstraße 20, 12163 Berlin-Steglitz","Berlin",52.46339,13.31167,"1886","wd-Q132137484"],
 ["n8274277123","Selma Huth","Björnsonstraße 20, 12163 Berlin","Berlin",52.464508,13.312476,"1886","st-n8274277123"],
 ["n1707755750","Bella Hutner","Moorweidenstraße 15, Hamburg","Hamburg",53.563924,9.990678,"1914","st-n1707755750"],
 ["n11613823935","Ida Huttaryová",null,"Praha",50.080077,14.430575,null,"wd-Q104811175"],

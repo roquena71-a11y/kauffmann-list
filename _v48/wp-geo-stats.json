@@ -1,0 +1,36 @@
+{
+ "por_idioma": {
+  "de": {
+   "filas": 1256,
+   "dup_nombre_30m": 1157,
+   "dup_nombre_300m": 91,
+   "NUEVO": 8
+  },
+  "nl": {
+   "filas": 448,
+   "dup_nombre_30m": 393,
+   "dup_nombre_300m": 54,
+   "NUEVO": 1
+  },
+  "it": {
+   "filas": 2,
+   "dup_nombre_30m": 1,
+   "dup_nombre_300m": 1
+  },
+  "en": {
+   "filas": 1,
+   "dup_nombre_30m": 1
+  },
+  "es": {
+   "filas": 29,
+   "dup_nombre_30m": 27,
+   "dup_nombre_300m": 2
+  }
+ },
+ "nuevos_por_pais": {
+  "DE": 6,
+  "BA": 1,
+  "FR": 1,
+  "NL": 1
+ }
+}

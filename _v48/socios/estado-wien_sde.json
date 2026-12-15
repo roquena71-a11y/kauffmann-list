@@ -1,0 +1,5269 @@
+{
+ "calles": {
+  "Adamsgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 2,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Afrikanergasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 5,
+   "huella": "695c0f09c4562ae9",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Ahornhof": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 1,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Albertgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 4,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Allerheiligengasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "3bced64b0cd2a16b",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Alliiertenstraße": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "44753d3ea585ebb1",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Alser Straße": {
+   "colocadas": 9,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 15,
+   "filas": 26,
+   "huella": "4912b6d78e6d9b30",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 2
+  },
+  "Alserbachstraße": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 9,
+   "huella": "fe76839648004f93",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 7
+  },
+  "Althanstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 3
+  },
+  "Altmannsdorferstraße": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "7f3268e0f425adb1",
+   "sin_colocar": 1,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Am Bahnhof": {
+   "colocadas": 6,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 6,
+   "huella": "005f14b260f0df93",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Am Tabor": {
+   "colocadas": 11,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 11,
+   "huella": "2c4097486799324c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Anastasius-Grün-Gasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 2,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Annagasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 3
+  },
+  "Apfelgasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "8235c50f0e5572ab",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Apostelgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 3,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Argentinierstraße": {
+   "colocadas": 1,
+   "correcciones": [
+    [
+     "C",
+     "sde-774-1",
+     "inverso_calle_Karlsplatz"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 4,
+   "huella": "fcc33731791c2598",
+   "sin_colocar": 1,
+   "vueltas": 2,
+   "ya_esta": 1
+  },
+  "Arnezhoferstraße": {
+   "colocadas": 9,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 9,
+   "huella": "ae73e507b0ca6116",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Auerspergstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 3,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Ausstellungsstraße": {
+   "colocadas": 12,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 12,
+   "huella": "4b10ebe04c46474d",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Babenbergerstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Ballgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 4
+  },
+  "Bastiengasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "1cf6e6cf4d7de272",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Belgradplatz": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 11,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 11,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Belvederegasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 4,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Bennogasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 4,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Berggasse": {
+   "colocadas": 9,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 9,
+   "huella": "9c95df3694392cda",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Biberstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 3
+  },
+  "Billrothstraße": {
+   "colocadas": 5,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 7,
+   "huella": "1db15f2b2b5363f5",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 2
+  },
+  "Blechturmgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 1,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Blindengasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 7,
+   "filas": 7,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Blumauergasse": {
+   "colocadas": 8,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 12,
+   "huella": "9c71411a07bfa2ef",
+   "sin_colocar": 4,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Braungasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 4
+  },
+  "Brigittagasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 3,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Brigittenauer Lände": {
+   "colocadas": 28,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 28,
+   "huella": "7e081c87440fa74f",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Burggasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 5,
+   "huella": "cdccee9988b02162",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 3
+  },
+  "Burgring": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "1f5a5c80c07a5dfb",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Bäckenbrünnlgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 2
+  },
+  "Bäuerlegasse": {
+   "colocadas": 7,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 7,
+   "huella": "22585864c45f1991",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Böcklinstraße": {
+   "colocadas": 6,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 8,
+   "huella": "f7814084db0e2264",
+   "sin_colocar": 2,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Börsegasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Bösendorferstraße": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "376923dab0b5b4df",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Canisiusgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 3
+  },
+  "Castellezgasse": {
+   "colocadas": 19,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 19,
+   "huella": "17a33725eeb86743",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Clementinengasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "ff803a608b892816",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Clusiusgasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "9dcb80a4a7dcb0bb",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Cottagegasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "93557398e76849d4",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Czapkagasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Czerningasse": {
+   "colocadas": 33,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 33,
+   "huella": "7953c48195aa8bd6",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Czerninplatz": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 12,
+   "huella": "640b1e4eb33511d5",
+   "sin_colocar": 8,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Dammstraße": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "d182cad819578d9d",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Darwingasse": {
+   "colocadas": 17,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 17,
+   "huella": "6cb5471e1879cb0e",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Davidgasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "e1ad0466225328b3",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Denisgasse": {
+   "colocadas": 7,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 7,
+   "huella": "cd40e83688aad90e",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Diehlgasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "2e501fe44528a991",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Doktor-Karl-Lueger-Platz": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 3,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Donaufelderstraße": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "ef154d4fdc1486b9",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Dornbacherstraße": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "93d39a037a504291",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Drahtgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 5,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 5
+  },
+  "Dreihackengasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4e2be5c3f73dc573",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Ebendorferstraße": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 6,
+   "huella": "149c8f0dadb14789",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 4
+  },
+  "Eckpergasse": {
+   "colocadas": 0,
+   "correcciones": [
+    [
+     "C",
+     "sde-669-1",
+     "inverso_calle_Herbeckstraße"
+    ],
+    [
+     "C",
+     "sde-669-2",
+     "inverso_calle_Herbeckstraße"
+    ],
+    [
+     "C",
+     "sde-669-3",
+     "inverso_calle_Herbeckstraße"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 3,
+   "vueltas": 2,
+   "ya_esta": 0
+  },
+  "Edelhofgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 5,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 5
+  },
+  "Edmund-Weiß-Gasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "78b9aa9435fbb50d",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Eduard Suessgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 2,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Eichendorffgasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "205db600bb0b2108",
+   "sin_colocar": 1,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Elisabethstraße": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 2,
+   "filas": 4,
+   "huella": "d7ab35d66a03b5b8",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Elßlergasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "8f818544bc7e91db",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Engerthstraße": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "78812edf2ef2c283",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Ennsgasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "a2ca87ebdfc53f60",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Erlachgasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "8f460109dca7fe88",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Erlafstraße": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "b22b9a66c5c959f8",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Esteplatz": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Ettenreichgasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "0b202fae580324f1",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Favoritenstraße": {
+   "colocadas": 15,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 16,
+   "huella": "7fed1057864e6742",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Fechtergasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "d276247e02e5eb1c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Ferdinandstraße": {
+   "colocadas": 6,
+   "correcciones": [
+    [
+     "C",
+     "sde-249-1",
+     "inverso_calle_Aspernbrückengasse"
+    ],
+    [
+     "C",
+     "sde-249-2",
+     "inverso_calle_Aspernbrückengasse"
+    ],
+    [
+     "C",
+     "sde-249-3",
+     "inverso_calle_Aspernbrückengasse"
+    ],
+    [
+     "C",
+     "sde-249-4",
+     "inverso_calle_Aspernbrückengasse"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 17,
+   "huella": "4745b4dd837a1150",
+   "sin_colocar": 11,
+   "vueltas": 2,
+   "ya_esta": 0
+  },
+  "Fleischmarkt": {
+   "colocadas": 6,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 10,
+   "huella": "e0b1ded2c41d410d",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 4
+  },
+  "Floragasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "5f9366e6b2b17297",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Florianigasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 9,
+   "filas": 9,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Flotowgasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "d31165ee9544b4d6",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Floßgasse": {
+   "colocadas": 33,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 33,
+   "huella": "14447aaf052c7e89",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Franz-Hochedlinger-Gasse": {
+   "colocadas": 12,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 16,
+   "huella": "f54ed873b1b53385",
+   "sin_colocar": 3,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Franz-Josefs-Kai": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 10,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 10
+  },
+  "Franzensbrückenstraße": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 7,
+   "huella": "47f7d05c1f6b86b8",
+   "sin_colocar": 4,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Freyung": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "fdd3a3f659854598",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Fugbachgasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "d2ad9841133b8ba7",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Förstergasse": {
+   "colocadas": 12,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 12,
+   "huella": "b3a17239d5830bd5",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Gardegasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "a7a86d475ef37f4d",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Garnisongasse": {
+   "colocadas": 8,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 8,
+   "huella": "aaa2fefd8584c66a",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Gaußplatz": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "a0e702ddef8642a1",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Gebhardtgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 2
+  },
+  "Geblergasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 4
+  },
+  "Gentzgasse": {
+   "colocadas": 9,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 17,
+   "huella": "f9e6cc482ba6aef6",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 8
+  },
+  "Geologengasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Georg-Sigl-Gasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "3560a19fc29ce0dc",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Geusaugasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 4,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Glasergasse": {
+   "colocadas": 12,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 12,
+   "huella": "45862173ecc3877b",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Glockengasse": {
+   "colocadas": 13,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 13,
+   "huella": "43bed9bffb8b7b8e",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Goldschlagstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 4
+  },
+  "Gonzagagasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 3
+  },
+  "Graben": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "36263aba9a440d6f",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Graf-Starhemberg-Gasse": {
+   "colocadas": 5,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 5,
+   "huella": "b15dc3f27a7950ea",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Grenzgasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "02be292c3758dc76",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Grillparzerstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 2
+  },
+  "Große Mohrengasse": {
+   "colocadas": 14,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 14,
+   "huella": "682b948b4c3664ee",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Große Pfarrgasse": {
+   "colocadas": 9,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 3,
+   "filas": 15,
+   "huella": "6e222a9fc684f873",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 3
+  },
+  "Große Schiffgasse": {
+   "colocadas": 27,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 28,
+   "huella": "7f5b499e5fe1e556",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Große Sperlgasse": {
+   "colocadas": 12,
+   "correcciones": [
+    [
+     "C",
+     "sde-446-1",
+     "inverso_calle_Ludwig-Hirsch-Platz"
+    ],
+    [
+     "C",
+     "sde-446-2",
+     "inverso_calle_Ludwig-Hirsch-Platz"
+    ],
+    [
+     "C",
+     "sde-446-3",
+     "inverso_calle_Ludwig-Hirsch-Platz"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 21,
+   "huella": "4763d07f3d23b29e",
+   "sin_colocar": 9,
+   "vueltas": 2,
+   "ya_esta": 0
+  },
+  "Große Stadtgutgasse": {
+   "colocadas": 43,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 44,
+   "huella": "a9c8de7fe3fdb990",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Grundlgasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "5dc9950a6e1e2a4d",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Grünentorgasse": {
+   "colocadas": 8,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 12,
+   "huella": "1b054e50ea5488fd",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 4
+  },
+  "Grüngasse": {
+   "colocadas": 6,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 6,
+   "huella": "f93d9a690e594666",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Gudrunstraße": {
+   "colocadas": 5,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 5,
+   "huella": "3d808087b233e629",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Gumpendorfer Straße": {
+   "colocadas": 11,
+   "correcciones": [
+    [
+     "C",
+     "sde-736-1",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-10",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-11",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-12",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-13",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-14",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-15",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-16",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-17",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-18",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-19",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-2",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-20",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-21",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-22",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-23",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-24",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-25",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-26",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-3",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-4",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-5",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-6",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-7",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-8",
+     "inverso_calle_Münzwardeingasse"
+    ],
+    [
+     "C",
+     "sde-736-9",
+     "inverso_calle_Münzwardeingasse"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 40,
+   "huella": "93ac7645cb8ed1ae",
+   "sin_colocar": 29,
+   "vueltas": 2,
+   "ya_esta": 0
+  },
+  "Gussenbauergasse": {
+   "colocadas": 8,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 8,
+   "huella": "269c16c72246aaae",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Gustav-Tschermak-Gasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "97fbabde5e6f5962",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Gymnasiumstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Habichergasse": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "10ffcacda56ad175",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Hagenmüllergasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 13,
+   "filas": 13,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Hahngasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "8615ed8ffaff290b",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Haidgasse": {
+   "colocadas": 15,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 17,
+   "huella": "415b314060ec0327",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 2
+  },
+  "Hammer-Purgstall-Gasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "92537f926922ec03",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Hannovergasse": {
+   "colocadas": 6,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 6,
+   "huella": "bdf9a73fb34e1880",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Hans-Sachs-Gasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 3
+  },
+  "Hasenauerstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 3,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Hegergasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Heiligenstädterstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 2
+  },
+  "Heinestraße": {
+   "colocadas": 23,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 2,
+   "filas": 31,
+   "huella": "727892d11d708f0a",
+   "sin_colocar": 6,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Heinrichsgasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 7,
+   "huella": "e3fad93888390143",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 4
+  },
+  "Heinzelmanngasse": {
+   "colocadas": 8,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 8,
+   "huella": "5117244c0b681116",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Herklotzgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 5,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 5
+  },
+  "Hermann-Pacher-Gasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 4,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Hermanngasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 3
+  },
+  "Herminengasse": {
+   "colocadas": 67,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 68,
+   "huella": "8bd7177225d3d698",
+   "sin_colocar": 1,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Hernalser Hauptstraße": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "61bce6c459400556",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Hernstorferstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 3,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Herrengasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Heumühlgasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "8e761b6f38c1d0b0",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Hillerstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Hockegasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "05810e2233678c6d",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Hofzeile": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "30bc1c14390e4ae4",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Hohe Warte": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 4
+  },
+  "Hohenauerstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 4,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Hohenstaufengasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "37632c8358a05f80",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Hollandstraße": {
+   "colocadas": 11,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 21,
+   "huella": "d1881d1a983e127c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 10
+  },
+  "Hoßplatz": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 3,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Hörlgasse": {
+   "colocadas": 7,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 11,
+   "huella": "fe15c02259b0356d",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 4
+  },
+  "Hütteldorferstrasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "02c2f56f942ecf9a",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Hütteldorferstraße": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "7c49fbd9cb4ac4e1",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Iglaseegasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 2
+  },
+  "Im Werd": {
+   "colocadas": 6,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 6,
+   "huella": "467e5513ee06e9a1",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Ingen-Housz-Gasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "85cb4ff54f05e0d1",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Innozenz-Lang-Gasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 4,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Invalidenstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 2,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Johann Staud Straße": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "f95cca131ec89f02",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Johannes-von-Gott-Platz": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "0a673b747b8e3b6a",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Johannesgasse": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 5,
+   "huella": "82dacbde6571dcf0",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 4
+  },
+  "Josefinengasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "507e04c8f4c63669",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Josefsgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 2,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Josefstädter Straße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 36,
+   "filas": 36,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Judengasse": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "0d808fec6967b179",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 3
+  },
+  "Jägerstraße": {
+   "colocadas": 11,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 12,
+   "huella": "d1bcd10749bfb4bd",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Kandlgasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 2,
+   "filas": 10,
+   "huella": "dcd9467d63e17d74",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 5
+  },
+  "Karajangasse": {
+   "colocadas": 32,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 32,
+   "huella": "cff8a3325855e9aa",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Karl-Meissl-Straße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Karl-Meißl-Straße": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "c83b9dc19ef55f4d",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Karmelitergasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "555e5cc7f7b047d9",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Karmelitermarkt /Marktamt": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 11,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 10,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Karmelitermarkt/ Leopoldsgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 4,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Karmeliterplatz": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "db108c02ef1f565c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Kaschlgasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "e9f1bac8bd46bbe8",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Kegelgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 2,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Keilgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Keplergasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "af2f6f0eb508c46b",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Khevenhüllerstraße": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "da9289a9aeeeb862",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Khunngasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Kienmayergasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Kirchengasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 2
+  },
+  "Kleine Pfarrgasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 7,
+   "huella": "f872d8cef455fac1",
+   "sin_colocar": 3,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Kleine Sperlgasse": {
+   "colocadas": 20,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 20,
+   "huella": "11be23f50cec4ea4",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Kleine Sperlgasse/Lilienbrunngasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 7,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 7,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Klosterneuburger Straße": {
+   "colocadas": 29,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 3,
+   "filas": 38,
+   "huella": "9fe48cbad53ce1f6",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 6
+  },
+  "Kohlmarkt": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "036ea854033c80e2",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Kolingasse": {
+   "colocadas": 12,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 12,
+   "huella": "3b6d951cc4c964a6",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Konradgasse": {
+   "colocadas": 8,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 8,
+   "huella": "70afdf34f07a131b",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Krafftgasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "50e1ddbe11bfe945",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Kreindlgasse": {
+   "colocadas": 0,
+   "correcciones": [
+    [
+     "C",
+     "sde-894-1",
+     "inverso_calle_Würthgasse"
+    ],
+    [
+     "C",
+     "sde-894-2",
+     "inverso_calle_Würthgasse"
+    ],
+    [
+     "C",
+     "sde-894-3",
+     "inverso_calle_Würthgasse"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 3,
+   "vueltas": 2,
+   "ya_esta": 0
+  },
+  "Krieglergasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Krummbaumgasse": {
+   "colocadas": 15,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 2,
+   "filas": 23,
+   "huella": "1e988ac6eada7fd0",
+   "sin_colocar": 2,
+   "vueltas": 1,
+   "ya_esta": 4
+  },
+  "Kundmanngasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 5,
+   "filas": 5,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Kupferschmiedgasse": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "9a04a691036f1e0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Köllnerhofgasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "00fa3ee169488a5f",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Kübeckgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 4,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Künstlergasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "ebab877d6f600174",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Lambrechtgasse": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "ea2459e3d3d30f3a",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Landstraßer Hauptstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 2,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Langackergasse": {
+   "colocadas": 5,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 5,
+   "huella": "9bc59ff370d27d85",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Lange Gasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 11,
+   "filas": 11,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Lassallestraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 3
+  },
+  "Laudongasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 4,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Lautensackgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 3
+  },
+  "Lazarettgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 4
+  },
+  "Lederergasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 3,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Leibnizgasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "dad644fd4c77aceb",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Leidesdorfgasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "141999801fa6996b",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Leipziger Straße": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 6,
+   "huella": "35f155ad23fdb056",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 2
+  },
+  "Leopoldauer Straße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 2,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Leopoldsgasse": {
+   "colocadas": 19,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 23,
+   "huella": "08d797a726d6fed3",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 4
+  },
+  "Leopoldsgasse/Im Werd": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 8,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 8,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Lerchenfelder Straße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 9,
+   "filas": 10,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 1,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Lessinggasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 6,
+   "huella": "6e911e5909e17c2e",
+   "sin_colocar": 3,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Lichtenfelsgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 15,
+   "filas": 15,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Liechtensteinstraße": {
+   "colocadas": 5,
+   "correcciones": [
+    [
+     "C",
+     "sde-200-1",
+     "inverso_calle_Kolingasse"
+    ],
+    [
+     "C",
+     "sde-200-2",
+     "inverso_calle_Kolingasse"
+    ],
+    [
+     "C",
+     "sde-205-1",
+     "inverso_calle_Fechtergasse"
+    ],
+    [
+     "C",
+     "sde-205-2",
+     "inverso_calle_Fechtergasse"
+    ],
+    [
+     "C",
+     "sde-205-3",
+     "inverso_calle_Fechtergasse"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 12,
+   "huella": "d79a8265759d5fe3",
+   "sin_colocar": 5,
+   "vueltas": 2,
+   "ya_esta": 2
+  },
+  "Lilienbrunngasse": {
+   "colocadas": 15,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 25,
+   "huella": "2fe05b58c43d537c",
+   "sin_colocar": 10,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Lindengasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 2
+  },
+  "Linke Wienzeile": {
+   "colocadas": 5,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 5,
+   "huella": "6dc192e494992acd",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Linzerstraße": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "383a2df6e7dd1912",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Lorenz-Bayer-Platz": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 2
+  },
+  "Lustgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Löblichgasse": {
+   "colocadas": 8,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 8,
+   "huella": "bce5aafde239cf94",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Löwengasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 8,
+   "filas": 8,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Magdalenenstraße": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "c445252288e7a774",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Mahlerstraße": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "0a223257e4d2daf8",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Makartgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Malzgasse": {
+   "colocadas": 14,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 14,
+   "huella": "0c3c6369f3a10e8e",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Manes-Sperber-Park": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 8,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 8,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Mannswörther Straße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Margaretengürtel": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 1,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Maria Theresienstraße": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "13b3ed32835edd31",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Mariahilferstraße": {
+   "colocadas": 6,
+   "correcciones": [
+    [
+     "C",
+     "sde-611-1",
+     "inverso_calle_ninguna"
+    ],
+    [
+     "C",
+     "sde-611-2",
+     "inverso_calle_ninguna"
+    ],
+    [
+     "C",
+     "sde-611-3",
+     "inverso_calle_ninguna"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 5,
+   "filas": 17,
+   "huella": "00c1255a37cd728b",
+   "sin_colocar": 3,
+   "vueltas": 2,
+   "ya_esta": 3
+  },
+  "Mariannengasse": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "e1bac9c43731b6a2",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 3
+  },
+  "Marktgasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "bf4226f78e07efee",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Max-Emanuel-Straße": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "69fc7b802c77ef2b",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Max-Winter-Platz": {
+   "colocadas": 6,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 8,
+   "huella": "14f15513742bb0c2",
+   "sin_colocar": 2,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Meldemannstraße": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "897826c00112a96f",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Mentergasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "e565df33dd0ab98d",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Messenhausergasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Miesbachgasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "85a430803132de5d",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Mittersteig": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 2,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Molkereistraße": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "3b7a169b5b8068f3",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Mollardgasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "d5fd0e15c4472620",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Mommsengasse": {
+   "colocadas": 5,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 5,
+   "huella": "75d78f1f74dae8c8",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Mondscheingasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Mosergasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "1d12d20ca238b960",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Myrthengasse": {
+   "colocadas": 7,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 11,
+   "huella": "1624303846f0b8cf",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 4
+  },
+  "Märzstrasse": {
+   "colocadas": 6,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 11,
+   "huella": "d3f3000536b6d6ea",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 5
+  },
+  "Mühlgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 4,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Müllnergasse": {
+   "colocadas": 9,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 9,
+   "huella": "0541158860ff6592",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Naglergasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Negerlegasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "dbd13e339f90f876",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Nestroygasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "2fd5d4faf29fcd51",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Nestroyplatz / 2.": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 3,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Neubaugasse": {
+   "colocadas": 5,
+   "correcciones": [
+    [
+     "C",
+     "sde-866-1",
+     "inverso_calle_Zollergasse"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 25,
+   "huella": "45808e39df11adc3",
+   "sin_colocar": 1,
+   "vueltas": 2,
+   "ya_esta": 19
+  },
+  "Neubaugürtel": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Neudeggergasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 4,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Neulinggasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 8,
+   "filas": 8,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Neustiftgasse": {
+   "colocadas": 5,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 5,
+   "huella": "ea4087ddef4aa566",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Nibelungengasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 3,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Nickelgasse": {
+   "colocadas": 11,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 11,
+   "huella": "bf95e2bd25081194",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Nietzscheplatz": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 2,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Nisselgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Nordbahnstraße": {
+   "colocadas": 12,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 12,
+   "huella": "0207cc81ab0f6dc8",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Novaragasse": {
+   "colocadas": 40,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 50,
+   "huella": "4a93ac78628d110a",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 10
+  },
+  "Nussdorfer Straße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 7,
+   "filas": 15,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 8
+  },
+  "Obere Augartenstraße": {
+   "colocadas": 3,
+   "correcciones": [
+    [
+     "C",
+     "sde-419-1",
+     "inverso_calle_Kleine Pfarrgasse"
+    ],
+    [
+     "C",
+     "sde-419-2",
+     "inverso_calle_Kleine Pfarrgasse"
+    ],
+    [
+     "C",
+     "sde-419-3",
+     "inverso_calle_Kleine Pfarrgasse"
+    ],
+    [
+     "C",
+     "sde-419-4",
+     "inverso_calle_Kleine Pfarrgasse"
+    ],
+    [
+     "C",
+     "sde-419-5",
+     "inverso_calle_Kleine Pfarrgasse"
+    ],
+    [
+     "C",
+     "sde-419-6",
+     "inverso_calle_Kleine Pfarrgasse"
+    ],
+    [
+     "C",
+     "sde-419-7",
+     "inverso_calle_Kleine Pfarrgasse"
+    ],
+    [
+     "C",
+     "sde-419-8",
+     "inverso_calle_Kleine Pfarrgasse"
+    ],
+    [
+     "C",
+     "sde-420-1",
+     "inverso_calle_Gaußplatz"
+    ],
+    [
+     "C",
+     "sde-420-2",
+     "inverso_calle_Gaußplatz"
+    ],
+    [
+     "C",
+     "sde-420-3",
+     "inverso_calle_Gaußplatz"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 14,
+   "huella": "be3a87dd5361ba5a",
+   "sin_colocar": 11,
+   "vueltas": 2,
+   "ya_esta": 0
+  },
+  "Obere Donaustraße": {
+   "colocadas": 24,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 30,
+   "huella": "5d867b2ea3796df7",
+   "sin_colocar": 6,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Odeongasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 9,
+   "huella": "555d8f492071a9b5",
+   "sin_colocar": 4,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Opernring": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Othmargasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f93a76e12d71d85",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Ottakringer Straße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 2
+  },
+  "Paffrathgasse": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "1291ac73c03ca441",
+   "sin_colocar": 1,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Paniglgasse": {
+   "colocadas": 11,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 11,
+   "huella": "99dc6a6be5d4af16",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Paracelsusgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 4,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Parhamer Platz": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "b7040d414d589d7a",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Passauer Platz": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 4
+  },
+  "Paulinengasse": {
+   "colocadas": 6,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 6,
+   "huella": "1a733b299414382b",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Pazmanitengasse": {
+   "colocadas": 12,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 12,
+   "huella": "7164e39e9e1c827f",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Perinetgasse": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "d786b461dc7c597c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Pestalozzigasse": {
+   "colocadas": 5,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 5,
+   "huella": "530a2b4c0447bba8",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Petersplatz": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 2
+  },
+  "Pfeffergasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 4,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Pfeilgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 10,
+   "filas": 10,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Philharmonikerstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 1,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Piaristengasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 8,
+   "filas": 8,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Pichlergasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 4,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Plößlgasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "60a662c642977dbc",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Porzellangasse": {
+   "colocadas": 6,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 23,
+   "huella": "6e472aa1e1497817",
+   "sin_colocar": 10,
+   "vueltas": 1,
+   "ya_esta": 7
+  },
+  "Praterstraße": {
+   "colocadas": 53,
+   "correcciones": [
+    [
+     "C",
+     "sde-600-1",
+     "inverso_calle_Zirkusgasse"
+    ],
+    [
+     "C",
+     "sde-600-2",
+     "inverso_calle_Zirkusgasse"
+    ],
+    [
+     "C",
+     "sde-600-3",
+     "inverso_calle_Zirkusgasse"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 56,
+   "huella": "e3a8ecbc67ff993a",
+   "sin_colocar": 3,
+   "vueltas": 2,
+   "ya_esta": 0
+  },
+  "Prinz-Eugen-Straße": {
+   "colocadas": 2,
+   "correcciones": [
+    [
+     "C",
+     "sde-52-1",
+     "inverso_calle_ninguna"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "31b6ccb9df0a52dc",
+   "sin_colocar": 1,
+   "vueltas": 2,
+   "ya_esta": 0
+  },
+  "Pyrkergasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 3,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Pötzleinsdorferstraße": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "bb39e1350aa97944",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Quellenplatz": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "36429967ccfe5b4b",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Raaber Bahngasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 1,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Rabensteig": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 2,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Radeckgasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "b2e28ac275256af3",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Radetzkystraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 3,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Raimundgasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "1211e92a4d8179b6",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Rathausstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 2
+  },
+  "Rauscherstraße": {
+   "colocadas": 28,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 29,
+   "huella": "1ac0722a6de3d189",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Reichsratstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 1,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Reindorfgasse": {
+   "colocadas": 5,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 5,
+   "huella": "ff7336a1b90ac868",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Reinlgasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "05bff2963d89aa6b",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Reisnerstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 3,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Rembrandtstraße": {
+   "colocadas": 49,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 54,
+   "huella": "693e9cfe8afbbb3e",
+   "sin_colocar": 4,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Richtergasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "db2f59dddf20e8cc",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Riemergasse": {
+   "colocadas": 0,
+   "correcciones": [
+    [
+     "C",
+     "sde-916-1",
+     "inverso_calle_Singerstraße"
+    ],
+    [
+     "C",
+     "sde-916-2",
+     "inverso_calle_Singerstraße"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 2,
+   "vueltas": 2,
+   "ya_esta": 0
+  },
+  "Rossauer Lände": {
+   "colocadas": 0,
+   "correcciones": [
+    [
+     "C",
+     "sde-761-1",
+     "inverso_calle_Seegasse"
+    ],
+    [
+     "C",
+     "sde-761-2",
+     "inverso_calle_Seegasse"
+    ],
+    [
+     "C",
+     "sde-761-3",
+     "inverso_calle_Seegasse"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 3,
+   "vueltas": 2,
+   "ya_esta": 0
+  },
+  "Rotenlöwengasse": {
+   "colocadas": 9,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 9,
+   "huella": "ed409fd7cab8113c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Rotensterngasse": {
+   "colocadas": 16,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 17,
+   "huella": "d0f3627c25ad35de",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Rotenturmstraße": {
+   "colocadas": 0,
+   "correcciones": [
+    [
+     "C",
+     "sde-24-1",
+     "inverso_calle_Fleischmarkt"
+    ],
+    [
+     "C",
+     "sde-24-2",
+     "inverso_calle_Fleischmarkt"
+    ],
+    [
+     "C",
+     "sde-24-3",
+     "inverso_calle_Fleischmarkt"
+    ],
+    [
+     "C",
+     "sde-24-4",
+     "inverso_calle_Fleischmarkt"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 4,
+   "vueltas": 2,
+   "ya_esta": 0
+  },
+  "Rueppgasse": {
+   "colocadas": 12,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 14,
+   "huella": "e443873b27140988",
+   "sin_colocar": 2,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Rögergasse": {
+   "colocadas": 7,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 7,
+   "huella": "22da4cb8ba1c1aa1",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Rüdengasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Saarplatz": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "8feb6ed75960b873",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Sachsenplatz": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "46517e34b5d4f476",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Salmgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Salzachstraße": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "669bfaffff694c89",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Sanettystraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 4,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Sautergasse": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "170186b4f0868bf2",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Scheibengasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 2
+  },
+  "Schelleingasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 2,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Schiffamtsgasse": {
+   "colocadas": 23,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 23,
+   "huella": "f04aad583d983a64",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Schikanedergasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "7649703743556658",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Schlachthausgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 3,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Schlagergasse": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "23deb9133679bb81",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Schlickgasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "5f70b2d6e83c41f2",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Schlösselgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 4,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Schmelzgasse": {
+   "colocadas": 12,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 21,
+   "huella": "9756c6d0f2a985fb",
+   "sin_colocar": 9,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Scholzgasse": {
+   "colocadas": 5,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 6,
+   "huella": "43eca77c48ee4ba7",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Schottenfeldgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Schottenring": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 7,
+   "huella": "b8c3f9938644fb23",
+   "sin_colocar": 2,
+   "vueltas": 1,
+   "ya_esta": 4
+  },
+  "Schreygasse": {
+   "colocadas": 11,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 11,
+   "huella": "6894c919293ba8e6",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Schrottgießergasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 4
+  },
+  "Schulgasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 5,
+   "huella": "34a87ad853d46f4a",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Schulz Straßnitzki Gasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "14ec86d2ba7edf09",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Schwarzingergasse": {
+   "colocadas": 0,
+   "correcciones": [
+    [
+     "B",
+     "sde-383-1",
+     "dudoso_con_n9278468285_5m"
+    ],
+    [
+     "B",
+     "sde-383-2",
+     "dudoso_con_n9278468286_5m"
+    ],
+    [
+     "B",
+     "sde-383-3",
+     "dudoso_con_n9278468287_5m"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 10,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 4,
+   "vueltas": 2,
+   "ya_esta": 6
+  },
+  "Schwarzspanierstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 2
+  },
+  "Schweidlgasse": {
+   "colocadas": 8,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 8,
+   "huella": "e230272494a23eab",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Schwindgasse": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "87da1ea9f098bdaa",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Schöllerhofgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 10,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 10,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Schönbrunnerstraße": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "a3f8efdae3177ef9",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Schönburgstraße": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "287c198e8aa9345a",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Schüttaustraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 3,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Schüttelstraße": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "1ddf4cf5a61df862",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Sebastian-Kneipp-Gasse": {
+   "colocadas": 12,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 12,
+   "huella": "96e67ecbba58bc6c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Sechschimmelgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 2,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Sechshauser Straße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 4
+  },
+  "Sechshauserstraße": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 2,
+   "filas": 6,
+   "huella": "0d4fc4a0cac513a4",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Seegasse": {
+   "colocadas": 9,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 11,
+   "huella": "ec68de72120f0bd1",
+   "sin_colocar": 2,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Seidengasse": {
+   "colocadas": 6,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 4,
+   "filas": 10,
+   "huella": "009e4ccd1a43f1c3",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Seisgasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "5d39fbbc3cfe3905",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Servitengasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "a03286bd1b0d3da6",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Sickingengasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "8e77d8ea73f36cac",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Simon-Denk-Gasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Singerstraße": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 4,
+   "filas": 7,
+   "huella": "757dbd153508bc8d",
+   "sin_colocar": 1,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Skodagasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 19,
+   "filas": 19,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Spaungasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 3,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Spiegelgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 5,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 5
+  },
+  "Springergasse": {
+   "colocadas": 12,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 12,
+   "huella": "ae3c178a7e92c9d5",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Stadlauerstraße": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "e39d76776d6eed39",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Stanislausgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 4,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Staudingergasse": {
+   "colocadas": 14,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 14,
+   "huella": "d885e0ace1ba6500",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Steinbruchstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Sterngasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 6,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 6
+  },
+  "Stoß im Himmel": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "8a36b09b76fbb54f",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Strassergasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Streffleurgasse": {
+   "colocadas": 14,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 14,
+   "huella": "a269ea31f50a6684",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Strohberggasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "505aedaaa21d2190",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Strozzigasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 5,
+   "filas": 5,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Stumpergasse": {
+   "colocadas": 8,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 14,
+   "huella": "46603d066fc6b3af",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 6
+  },
+  "Stuwerstraße": {
+   "colocadas": 16,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 6,
+   "filas": 24,
+   "huella": "37fdb7c858b05ecb",
+   "sin_colocar": 2,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Taborstraße": {
+   "colocadas": 57,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 58,
+   "huella": "abbab07618fe3e7b",
+   "sin_colocar": 1,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Taborstraße/Ecke Karmeliterkirche": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 8,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 8,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Tandelmarktgasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "d47eb55c786f2312",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Tempelgasse": {
+   "colocadas": 0,
+   "correcciones": [
+    [
+     "C",
+     "sde-337-1",
+     "inverso_calle_Ferdinandstraße"
+    ],
+    [
+     "C",
+     "sde-337-2",
+     "inverso_calle_Ferdinandstraße"
+    ],
+    [
+     "C",
+     "sde-337-3",
+     "inverso_calle_Ferdinandstraße"
+    ],
+    [
+     "C",
+     "sde-337-4",
+     "inverso_calle_Ferdinandstraße"
+    ],
+    [
+     "C",
+     "sde-337-5",
+     "inverso_calle_Ferdinandstraße"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 24,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 21,
+   "vueltas": 2,
+   "ya_esta": 3
+  },
+  "Tendlergasse": {
+   "colocadas": 7,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 7,
+   "huella": "cc1b5bcce1b61190",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Thaliastraße": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "10a4159246820143",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Theresianumgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 1,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Thunhofgasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "217ead7487764f3e",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Tigergasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 4,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Traisengasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Treustraße": {
+   "colocadas": 11,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 3,
+   "filas": 14,
+   "huella": "e619228ada0ae779",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Trogergasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Troststraße": {
+   "colocadas": 0,
+   "correcciones": [
+    [
+     "C",
+     "sde-75-1",
+     "inverso_calle_Knöllgasse"
+    ],
+    [
+     "C",
+     "sde-75-2",
+     "inverso_calle_Knöllgasse"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 2,
+   "vueltas": 2,
+   "ya_esta": 0
+  },
+  "Tuchlauben": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 7,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 7
+  },
+  "Türkenschanzstraße": {
+   "colocadas": 3,
+   "correcciones": [
+    [
+     "B",
+     "sde-140-1",
+     "dudoso_con_n8381358188_2m"
+    ],
+    [
+     "B",
+     "sde-140-2",
+     "dudoso_con_n8381358189_1m"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 6,
+   "huella": "5ba1865f0b534948",
+   "sin_colocar": 2,
+   "vueltas": 2,
+   "ya_esta": 1
+  },
+  "Türkenstraße": {
+   "colocadas": 4,
+   "correcciones": [
+    [
+     "C",
+     "sde-635-1",
+     "inverso_calle_Roßauer Gasse"
+    ],
+    [
+     "C",
+     "sde-635-2",
+     "inverso_calle_Roßauer Gasse"
+    ],
+    [
+     "C",
+     "sde-635-3",
+     "inverso_calle_Roßauer Gasse"
+    ],
+    [
+     "C",
+     "sde-635-4",
+     "inverso_calle_Roßauer Gasse"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 13,
+   "huella": "598b7207f912431f",
+   "sin_colocar": 4,
+   "vueltas": 2,
+   "ya_esta": 5
+  },
+  "Uchatiusgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 3,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Ullmannstraße": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "f59809fe3931f4b3",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Ungargasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 3,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Universitätsring": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "1047ecd705bc0e35",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Untere Augartenstraße": {
+   "colocadas": 4,
+   "correcciones": [
+    [
+     "C",
+     "sde-1047-1",
+     "inverso_calle_Leopoldsgasse"
+    ],
+    [
+     "C",
+     "sde-1047-2",
+     "inverso_calle_Leopoldsgasse"
+    ],
+    [
+     "C",
+     "sde-1047-3",
+     "inverso_calle_Leopoldsgasse"
+    ],
+    [
+     "C",
+     "sde-1047-4",
+     "inverso_calle_Leopoldsgasse"
+    ],
+    [
+     "C",
+     "sde-336-1",
+     "inverso_calle_Obere Donaustraße"
+    ],
+    [
+     "C",
+     "sde-336-2",
+     "inverso_calle_Obere Donaustraße"
+    ],
+    [
+     "C",
+     "sde-336-3",
+     "inverso_calle_Obere Donaustraße"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 11,
+   "huella": "f0e20fd82d2cc8cc",
+   "sin_colocar": 7,
+   "vueltas": 2,
+   "ya_esta": 0
+  },
+  "Untere Donaustraße": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 17,
+   "huella": "043288c819332aa2",
+   "sin_colocar": 16,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Untere Weißgerberstraße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 1,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Urban-Loritz-Platz": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "5c30e95ff3e945f0",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Vereinsgasse": {
+   "colocadas": 20,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 20,
+   "huella": "22b78dfc8a092eff",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Volkertplatz": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 88,
+   "huella": "199d0a3773b26b94",
+   "sin_colocar": 83,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Volkertstraße": {
+   "colocadas": 5,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 5,
+   "huella": "f5f69c6aea586ec3",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Vorgartenstraße": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "80e8ccd6bbbd2432",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Waaggasse": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "8c0ee65b32d05784",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Wallensteinstraße": {
+   "colocadas": 13,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 13,
+   "huella": "f25c9440bb09e0a4",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Waltergasse": {
+   "colocadas": 1,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "aec413a6585b2fd6",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Wasnergasse": {
+   "colocadas": 6,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 6,
+   "huella": "b24f07afced00a53",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Webgasse": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "b5f3b51370498de9",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Wehlistraße": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "a01f356e05f61b9f",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Weimarer Straße": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 3
+  },
+  "Weißgerberlände": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 4,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Werdertorgasse": {
+   "colocadas": 20,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 28,
+   "huella": "e48d27e71172a5e9",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 8
+  },
+  "Westbahnstraße": {
+   "colocadas": 20,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 44,
+   "huella": "5ff8b2c76910c241",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 24
+  },
+  "Weyprechtgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 4,
+   "filas": 4,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Weyrgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 20,
+   "filas": 20,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Wickenburggasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 8,
+   "filas": 8,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Wiedner Hauptstraße": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "a2c0355e29d59772",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Wielandplatz": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 1,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 1,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Wilbrandtgasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "1e7ddd02d3dc4027",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Wilhelm-Exner-Gasse": {
+   "colocadas": 4,
+   "correcciones": [
+    [
+     "C",
+     "sde-762-1",
+     "inverso_calle_Sechsschimmelgasse"
+    ],
+    [
+     "C",
+     "sde-762-2",
+     "inverso_calle_Sechsschimmelgasse"
+    ]
+   ],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 6,
+   "huella": "7b9e9347a4d66c0a",
+   "sin_colocar": 2,
+   "vueltas": 2,
+   "ya_esta": 0
+  },
+  "Wilhelminenstraße": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "2d94368e3bed0875",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Winckelmanngasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 3
+  },
+  "Wipplingerstraße": {
+   "colocadas": 12,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 2,
+   "filas": 18,
+   "huella": "ac045561f88e2bc2",
+   "sin_colocar": 1,
+   "vueltas": 1,
+   "ya_esta": 3
+  },
+  "Wohlmutstraße": {
+   "colocadas": 5,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 5,
+   "huella": "c5c2cfa43bc66019",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Wolfgang-Schmälzl-Gasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "83647a31b778feb2",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 1
+  },
+  "Währinger Gürtel": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 2,
+   "filas": 2,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Währinger Straße": {
+   "colocadas": 10,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 2,
+   "filas": 12,
+   "huella": "f716bc5a41041f2d",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Währingerstraße": {
+   "colocadas": 3,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "aee9fd17b99c9285",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Ybbsstrasse": {
+   "colocadas": 25,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 25,
+   "huella": "1b0a140a8e569fe8",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Ybbsstraße": {
+   "colocadas": 22,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 22,
+   "huella": "71722ef92ec6dcc3",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Zedlitzgasse": {
+   "colocadas": 0,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 3,
+   "huella": "4f53cda18c2baa0c",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 3
+  },
+  "Zelinkagasse": {
+   "colocadas": 2,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 2,
+   "huella": "35724ef6c642ce50",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Zieglergasse": {
+   "colocadas": 4,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 4,
+   "huella": "54b23593c9b86d01",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  },
+  "Zirkusgasse": {
+   "colocadas": 16,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 26,
+   "huella": "9c655b4b6f57080d",
+   "sin_colocar": 6,
+   "vueltas": 1,
+   "ya_esta": 4
+  },
+  "Zollergasse": {
+   "colocadas": 7,
+   "correcciones": [],
+   "estado": "APROBADO",
+   "excluidas": 0,
+   "filas": 7,
+   "huella": "038f7d17c1d29741",
+   "sin_colocar": 0,
+   "vueltas": 1,
+   "ya_esta": 0
+  }
+ },
+ "fuente": "wien_sde"
+}

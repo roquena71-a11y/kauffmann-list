@@ -1,13 +1,15 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin (Creative Commons Attribution (cc-by), https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by/index.json","family":"cc-by","generated":"2026-12-06","license":"CC-BY","license_url":"https://opendefinition.org/licenses/cc-by/","source_url":"https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"},
+"meta":{"attribution":["Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin (Creative Commons Attribution (cc-by), https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin)","Stadt Duisburg, Stolpersteine (CC BY 3.0 DE, https://geoportal.duisburg.de/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by/index.json","family":"cc-by","generated":"2026-12-14","license":"CC-BY","license_url":"https://opendefinition.org/licenses/cc-by/","source_url":"https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"},
 "prefix":"b",
 "rows":[
 ["bartz","ber-12191","Anna Bartz",1877,null,"Berlin","b"],
 ["bartz","ber-12193","Gertrud Bartz",1900,null,"Berlin","b"],
 ["bauchwitz","ber-12345","Marie Anne Bauchwitz",1894,null,"Berlin","b"],
+["beerwald","ber-11984","Rudolf Beerwald",1910,null,"Berlin","b"],
 ["benno","ber-12054","Benno Feldheim",1880,null,"Berlin","f"],
 ["berkheim","ber-12132","Anna Berkheim",1912,null,"Berlin","b"],
 ["berkheim","ber-12131","Herbert Berkheim",1915,null,"Berlin","b"],
+["berta","ber-3192","Berta Steinhardt",1869,null,"Berlin","s"],
 ["berta","ber-11766","Herta Irmgard Berta Hirschmann",1913,null,"Berlin","h"],
 ["bertha","ber-12052","Alice Bertha Rosenberg",1902,null,"Berlin","r"],
 ["betty","ber-11652","Betty Gottfeldt",1866,null,"Berlin","g"],
@@ -21,6 +23,8 @@
 ["brandes","ber-3615","Selma Brandes",1858,null,"Berlin","b"],
 ["brandt","ber-5121","Flora Friedel Brandt",1866,null,"Berlin","b"],
 ["braur","ber-11249","Simon Brauer",1881,null,"Berlin","b"],
+["brock","ber-77","Walther Brock",1896,null,"Berlin","b"],
+["bujakowsky","ber-8342","Augusta Bujakowsky",1898,null,"Berlin","b"],
 ["burstein","ber-11468","Hermann Shimon Burstein",1903,null,"Berlin","b"],
 ["busse","ber-12277","Erich Busse",1905,null,"Berlin","b"]
 ]}

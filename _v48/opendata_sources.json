@@ -1,0 +1,124 @@
+[
+ {
+  "key": "kiel",
+  "city": "Kiel",
+  "cc": "DE",
+  "fmt": "geojson",
+  "url": "https://ims.kiel.de/geodatenextern/services/Stadtplan/LHKielWmsWfs/MapServer/WFSServer?request=GetFeature&service=WFS&typeName=Stolpersteine&outputFormat=geoJSON",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "© Landeshauptstadt Kiel, Amt für Bauordnung, Vermessung und Geoinformation",
+  "dataset": "https://www.govdata.de/suche/daten/stolpersteine-in-kiel"
+ },
+ {
+  "key": "essen",
+  "city": "Essen",
+  "cc": "DE",
+  "fmt": "geojson",
+  "url": "https://opendata.essen.de/sites/default/files/Stolpersteine.geojson",
+  "licence": "dl-de/by-2-0",
+  "licence_url": "https://www.govdata.de/dl-de/by-2-0",
+  "attribution": "Stadt Essen, dl-de/by-2-0, opendata.essen.de",
+  "dataset": "https://opendata.essen.de/dataset/stolpersteine-essen"
+ },
+ {
+  "key": "soest",
+  "city": "Soest",
+  "cc": "DE",
+  "fmt": "json",
+  "url": "https://opendata.soest.de/dataset/28ea1b80-dce1-483f-bd1e-8542cbc1f3d4/resource/cdc13811-8854-49f4-bb40-18d6dff5d7a3/download/3031_stolpersteine.json",
+  "licence": "dl-de/by-2-0",
+  "licence_url": "https://www.govdata.de/dl-de/by-2-0",
+  "attribution": "Stadt Soest, dl-de/by-2-0, opendata.soest.de",
+  "dataset": "https://opendata.soest.de/dataset/28ea1b80-dce1-483f-bd1e-8542cbc1f3d4",
+  "insecure": true
+ },
+ {
+  "key": "penzberg",
+  "city": "Penzberg",
+  "cc": "DE",
+  "fmt": "csv",
+  "url": "https://penzberg.de/fileadmin/user_upload/open_Data/Stolpersteine_Penzberg.csv",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Stadt Penzberg",
+  "dataset": "https://open.bydata.de/api/hub/repo/datasets/stolpersteine-der-stadt-penzberg"
+ },
+ {
+  "key": "schwalmtal",
+  "city": "Schwalmtal",
+  "cc": "DE",
+  "fmt": "geojson",
+  "url": "https://gdi-api.krzn.de/swta_stolpersteine/collections/swta_stolpersteine/items?f=json&limit=1000",
+  "licence": "dl-de/zero-2-0",
+  "licence_url": "https://www.govdata.de/dl-de/zero-2-0",
+  "attribution": "Gemeinde Schwalmtal (KRZN)",
+  "dataset": "https://registry.gdi-de.org/id/de.nw/adfe8f72-3f1c-4a3d-9243-144527588fba"
+ },
+ {
+  "key": "elmshorn",
+  "city": "Elmshorn",
+  "cc": "DE",
+  "fmt": "geojson",
+  "url": "https://opendatarepo.lsh.uni-kiel.de/data/elmshorn/Stolpersteine/Stolpersteine.geojson",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "© Stadt Elmshorn",
+  "dataset": "https://www.govdata.de/suche/daten/stolpersteine-im-stadtgebiet-der-stadt-elmshorn"
+ },
+ {
+  "key": "madrid",
+  "city": "Madrid",
+  "cc": "ES",
+  "fmt": "csv",
+  "url": "https://datos.madrid.es/dataset/300453-0-placas-stolpersteine/resource/300453-1-placas-stolpersteine-csv/download/excel-placas-actualizadas-21-distritos.csv",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Ayuntamiento de Madrid, datos.madrid.es",
+  "dataset": "https://datos.madrid.es/dataset/300453-0-placas-stolpersteine"
+ },
+ {
+  "key": "duisburg",
+  "city": "Duisburg",
+  "cc": "DE",
+  "fmt": "geojson",
+  "url": "https://geoportal.duisburg.de/arcgisserver/rest/services/OpenData/OpenData/MapServer/37/query?where=OBJECTID+IS+NOT+NULL&outFields=*&returnGeometry=true&outSR=4326&f=geojson",
+  "licence": "CC BY 3.0 DE",
+  "licence_url": "https://creativecommons.org/licenses/by/3.0/de/",
+  "attribution": "Stadt Duisburg",
+  "dataset": "https://opendata-duisburg.de/dataset/stolpersteine"
+ },
+ {
+  "key": "berlin",
+  "city": "Berlin",
+  "cc": "DE",
+  "fmt": "csv",
+  "url": "https://www.stolpersteine-berlin.de/de/stolpersteine-finden/download",
+  "licence": "cc-by",
+  "licence_url": "https://opendefinition.org/licenses/cc-by/",
+  "attribution": "Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin",
+  "dataset": "https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"
+ },
+ {
+  "key": "denhaag",
+  "city": "Den Haag",
+  "cc": "NL",
+  "fmt": "json",
+  "url": "https://den-haag-opendata.opendatasoft.com/api/explore/v2.1/catalog/datasets/stolpersteine/exports/json",
+  "licence": "CC0 1.0",
+  "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution": "Gemeente Den Haag",
+  "dataset": "https://data.overheid.nl/dataset/stolpersteine",
+  "note": "una fila por dirección (namen_betrokkenen, aantal); solo para comprobar/colaboración"
+ },
+ {
+  "key": "aachen",
+  "url": "https://geoserver.aachen.de/opendata/stolpersteine/ows?&service=WFS&request=getfeature&typename=stolpersteine&outputformat=json&srsName=EPSG:4326",
+  "fmt": "geojson",
+  "licence": "dl-de/by-2-0",
+  "licence_source": "data.europa.eu / Open.NRW: http://dcat-ap.de/def/licenses/dl-by-de/2.0",
+  "portal": "https://www.govdata.de/suche/daten/stolpersteine-stadt-aachen",
+  "contact": "geoservice@mail.aachen.de",
+  "attribution": "Datenquelle: Stadt Aachen, Stolpersteine, dl-de/by-2-0"
+ }
+]

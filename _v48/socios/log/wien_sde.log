@@ -1,0 +1,455 @@
+[2026-12-13 21:31:15] calle 'Adamsgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 2 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:31:21] calle 'Afrikanergasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:31:24] calle 'Ahornhof' vuelta 1: colocar 0, ya_esta 0, sin_colocar 1, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:31:28] calle 'Albertgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 4 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:31:33] calle 'Allerheiligengasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:31:38] calle 'Alliiertenstraße' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:31:47] calle 'Alser Straße' vuelta 1: colocar 9, ya_esta 2, sin_colocar 0, excluidas 15 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:31:52] calle 'Alserbachstraße' vuelta 1: colocar 2, ya_esta 7, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:31:55] calle 'Althanstraße' vuelta 1: colocar 0, ya_esta 3, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:31:59] calle 'Altmannsdorferstraße' vuelta 1: colocar 2, ya_esta 0, sin_colocar 1, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:32:05] calle 'Am Bahnhof' vuelta 1: colocar 6, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:32:13] calle 'Am Tabor' vuelta 1: colocar 11, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:32:17] calle 'Anastasius-Grün-Gasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 2, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:32:20] calle 'Annagasse' vuelta 1: colocar 0, ya_esta 3, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:32:28] calle 'Apfelgasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:32:32] calle 'Apostelgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 3 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:32:40] calle 'Argentinierstraße' vuelta 1: colocar 2, ya_esta 1, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C NO APROBADO (1 filas)
+[2026-12-13 21:32:40] calle 'Argentinierstraße' vuelta 2: colocar 1, ya_esta 1, sin_colocar 1, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:32:48] calle 'Arnezhoferstraße' vuelta 1: colocar 9, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:32:51] calle 'Auerspergstraße' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 3 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:32:59] calle 'Ausstellungsstraße' vuelta 1: colocar 12, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:33:03] calle 'Babenbergerstraße' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:33:06] calle 'Bäckenbrünnlgasse' vuelta 1: colocar 0, ya_esta 2, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:33:09] calle 'Ballgasse' vuelta 1: colocar 0, ya_esta 4, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:33:16] calle 'Bastiengasse' vuelta 1: colocar 2, ya_esta 1, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:33:24] calle 'Bäuerlegasse' vuelta 1: colocar 7, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:33:27] calle 'Belgradplatz' vuelta 1: colocar 0, ya_esta 0, sin_colocar 11, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:33:30] calle 'Belvederegasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 4 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:33:33] calle 'Bennogasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 4 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:33:44] calle 'Berggasse' vuelta 1: colocar 9, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:33:48] calle 'Biberstraße' vuelta 1: colocar 0, ya_esta 3, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:33:53] calle 'Billrothstraße' vuelta 1: colocar 5, ya_esta 2, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:33:57] calle 'Blechturmgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 1, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:34:00] calle 'Blindengasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 7 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:34:13] calle 'Blumauergasse' vuelta 1: colocar 8, ya_esta 0, sin_colocar 4, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:34:23] calle 'Böcklinstraße' vuelta 1: colocar 6, ya_esta 0, sin_colocar 2, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:34:26] calle 'Börsegasse' vuelta 1: colocar 0, ya_esta 1, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:34:31] calle 'Bösendorferstraße' vuelta 1: colocar 1, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:34:35] calle 'Braungasse' vuelta 1: colocar 0, ya_esta 4, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:34:39] calle 'Brigittagasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 3, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:34:50] calle 'Brigittenauer Lände' vuelta 1: colocar 28, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:34:55] calle 'Burggasse' vuelta 1: colocar 2, ya_esta 3, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:35:00] calle 'Burgring' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:35:04] calle 'Canisiusgasse' vuelta 1: colocar 0, ya_esta 3, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:35:21] calle 'Castellezgasse' vuelta 1: colocar 19, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:35:26] calle 'Clementinengasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:35:30] calle 'Clusiusgasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:35:35] calle 'Cottagegasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:35:39] calle 'Czapkagasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:36:01] calle 'Czerningasse' vuelta 1: colocar 33, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:36:08] calle 'Czerninplatz' vuelta 1: colocar 4, ya_esta 0, sin_colocar 8, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:36:13] calle 'Dammstraße' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:36:27] calle 'Darwingasse' vuelta 1: colocar 17, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:36:32] calle 'Davidgasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:36:41] calle 'Denisgasse' vuelta 1: colocar 7, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:36:46] calle 'Diehlgasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:36:50] calle 'Doktor-Karl-Lueger-Platz' vuelta 1: colocar 0, ya_esta 0, sin_colocar 3, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:36:55] calle 'Donaufelderstraße' vuelta 1: colocar 1, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:37:00] calle 'Dornbacherstraße' vuelta 1: colocar 1, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:37:03] calle 'Drahtgasse' vuelta 1: colocar 0, ya_esta 5, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:37:08] calle 'Dreihackengasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:37:13] calle 'Ebendorferstraße' vuelta 1: colocar 2, ya_esta 4, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:37:19] calle 'Eckpergasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C NO APROBADO (3 filas)
+[2026-12-13 21:37:19] calle 'Eckpergasse' vuelta 2: colocar 0, ya_esta 0, sin_colocar 3, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:37:22] calle 'Edelhofgasse' vuelta 1: colocar 0, ya_esta 5, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:37:27] calle 'Edmund-Weiß-Gasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:37:31] calle 'Eduard Suessgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 2, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:37:35] calle 'Eichendorffgasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 1, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:37:40] calle 'Elisabethstraße' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 2 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:37:45] calle 'Elßlergasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:37:50] calle 'Engerthstraße' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:37:56] calle 'Ennsgasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:38:01] calle 'Erlachgasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:38:06] calle 'Erlafstraße' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:38:09] calle 'Esteplatz' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:38:15] calle 'Ettenreichgasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:38:32] calle 'Favoritenstraße' vuelta 1: colocar 15, ya_esta 1, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:38:38] calle 'Fechtergasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:38:50] calle 'Ferdinandstraße' vuelta 1: colocar 10, ya_esta 0, sin_colocar 7, excluidas 0 | A APROBADO B APROBADO C NO APROBADO (4 filas)
+[2026-12-13 21:38:50] calle 'Ferdinandstraße' vuelta 2: colocar 6, ya_esta 0, sin_colocar 11, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:38:58] calle 'Fleischmarkt' vuelta 1: colocar 6, ya_esta 4, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:39:03] calle 'Floragasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:39:07] calle 'Florianigasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 9 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:39:24] calle 'Floßgasse' vuelta 1: colocar 33, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:39:29] calle 'Flotowgasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:39:43] calle 'Förstergasse' vuelta 1: colocar 12, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:39:59] calle 'Franz-Hochedlinger-Gasse' vuelta 1: colocar 12, ya_esta 0, sin_colocar 3, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:40:03] calle 'Franz-Josefs-Kai' vuelta 1: colocar 0, ya_esta 10, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:40:09] calle 'Franzensbrückenstraße' vuelta 1: colocar 3, ya_esta 0, sin_colocar 4, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:40:14] calle 'Freyung' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:40:19] calle 'Fugbachgasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:40:24] calle 'Gardegasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:40:29] calle 'Garnisongasse' vuelta 1: colocar 8, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:40:35] calle 'Gaußplatz' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:40:38] calle 'Gebhardtgasse' vuelta 1: colocar 0, ya_esta 2, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:40:41] calle 'Geblergasse' vuelta 1: colocar 0, ya_esta 4, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:40:52] calle 'Gentzgasse' vuelta 1: colocar 9, ya_esta 8, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:40:55] calle 'Geologengasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:41:00] calle 'Georg-Sigl-Gasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:41:04] calle 'Geusaugasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 4 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:41:17] calle 'Glasergasse' vuelta 1: colocar 12, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:41:35] calle 'Glockengasse' vuelta 1: colocar 13, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:41:39] calle 'Goldschlagstraße' vuelta 1: colocar 0, ya_esta 4, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:41:42] calle 'Gonzagagasse' vuelta 1: colocar 0, ya_esta 3, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:41:48] calle 'Graben' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:41:56] calle 'Graf-Starhemberg-Gasse' vuelta 1: colocar 5, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:42:01] calle 'Grenzgasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:42:04] calle 'Grillparzerstraße' vuelta 1: colocar 0, ya_esta 2, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:42:20] calle 'Große Mohrengasse' vuelta 1: colocar 14, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:42:29] calle 'Große Pfarrgasse' vuelta 1: colocar 9, ya_esta 3, sin_colocar 0, excluidas 3 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:42:46] calle 'Große Schiffgasse' vuelta 1: colocar 27, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:43:05] calle 'Große Sperlgasse' vuelta 1: colocar 15, ya_esta 0, sin_colocar 6, excluidas 0 | A APROBADO B APROBADO C NO APROBADO (3 filas)
+[2026-12-13 21:43:06] calle 'Große Sperlgasse' vuelta 2: colocar 12, ya_esta 0, sin_colocar 9, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:43:16] calle 'Große Stadtgutgasse' vuelta 1: colocar 43, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:43:21] calle 'Grundlgasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:43:32] calle 'Grünentorgasse' vuelta 1: colocar 8, ya_esta 4, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:43:37] calle 'Grüngasse' vuelta 1: colocar 6, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:43:46] calle 'Gudrunstraße' vuelta 1: colocar 5, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:44:07] calle 'Gumpendorfer Straße' vuelta 1: colocar 37, ya_esta 0, sin_colocar 3, excluidas 0 | A APROBADO B APROBADO C NO APROBADO (26 filas)
+[2026-12-13 21:44:07] calle 'Gumpendorfer Straße' vuelta 2: colocar 11, ya_esta 0, sin_colocar 29, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:44:15] calle 'Gussenbauergasse' vuelta 1: colocar 8, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:44:21] calle 'Gustav-Tschermak-Gasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:44:24] calle 'Gymnasiumstraße' vuelta 1: colocar 0, ya_esta 1, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:44:29] calle 'Habichergasse' vuelta 1: colocar 1, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:44:33] calle 'Hagenmüllergasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 13 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:44:41] calle 'Hahngasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:44:55] calle 'Haidgasse' vuelta 1: colocar 15, ya_esta 2, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:45:00] calle 'Hammer-Purgstall-Gasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:45:05] calle 'Hannovergasse' vuelta 1: colocar 6, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:45:08] calle 'Hans-Sachs-Gasse' vuelta 1: colocar 0, ya_esta 3, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:45:12] calle 'Hasenauerstraße' vuelta 1: colocar 0, ya_esta 0, sin_colocar 3, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:45:15] calle 'Hegergasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:45:19] calle 'Heiligenstädterstraße' vuelta 1: colocar 0, ya_esta 2, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:45:49] calle 'Heinestraße' vuelta 1: colocar 23, ya_esta 0, sin_colocar 6, excluidas 2 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:45:55] calle 'Heinrichsgasse' vuelta 1: colocar 3, ya_esta 4, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:46:02] calle 'Heinzelmanngasse' vuelta 1: colocar 8, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:46:06] calle 'Herklotzgasse' vuelta 1: colocar 0, ya_esta 5, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:46:10] calle 'Hermann-Pacher-Gasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 4, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:46:13] calle 'Hermanngasse' vuelta 1: colocar 0, ya_esta 3, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:46:39] calle 'Herminengasse' vuelta 1: colocar 67, ya_esta 0, sin_colocar 1, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:46:44] calle 'Hernalser Hauptstraße' vuelta 1: colocar 1, ya_esta 1, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:46:48] calle 'Hernstorferstraße' vuelta 1: colocar 0, ya_esta 0, sin_colocar 3, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:46:51] calle 'Herrengasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:46:56] calle 'Heumühlgasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:47:00] calle 'Hillerstraße' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:47:08] calle 'Hockegasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:47:13] calle 'Hofzeile' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:47:16] calle 'Hohe Warte' vuelta 1: colocar 0, ya_esta 4, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:47:20] calle 'Hohenauerstraße' vuelta 1: colocar 0, ya_esta 0, sin_colocar 4, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:47:25] calle 'Hohenstaufengasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:47:37] calle 'Hollandstraße' vuelta 1: colocar 11, ya_esta 10, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:47:48] calle 'Hörlgasse' vuelta 1: colocar 7, ya_esta 4, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:47:51] calle 'Hoßplatz' vuelta 1: colocar 0, ya_esta 0, sin_colocar 3, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:47:56] calle 'Hütteldorferstrasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:48:01] calle 'Hütteldorferstraße' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:48:05] calle 'Iglaseegasse' vuelta 1: colocar 0, ya_esta 2, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:48:13] calle 'Im Werd' vuelta 1: colocar 6, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:48:18] calle 'Ingen-Housz-Gasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:48:22] calle 'Innozenz-Lang-Gasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 4, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:48:25] calle 'Invalidenstraße' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 2 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:48:36] calle 'Jägerstraße' vuelta 1: colocar 11, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:48:41] calle 'Johann Staud Straße' vuelta 1: colocar 1, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:48:46] calle 'Johannes-von-Gott-Platz' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:48:51] calle 'Johannesgasse' vuelta 1: colocar 1, ya_esta 4, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:48:57] calle 'Josefinengasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:49:00] calle 'Josefsgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 2 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:49:03] calle 'Josefstädter Straße' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 36 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:49:08] calle 'Judengasse' vuelta 1: colocar 1, ya_esta 3, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:49:13] calle 'Kandlgasse' vuelta 1: colocar 3, ya_esta 5, sin_colocar 0, excluidas 2 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:49:22] calle 'Karajangasse' vuelta 1: colocar 32, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:49:25] calle 'Karl-Meissl-Straße' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:49:30] calle 'Karl-Meißl-Straße' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:49:35] calle 'Karmelitergasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:49:38] calle 'Karmelitermarkt /Marktamt' vuelta 1: colocar 0, ya_esta 1, sin_colocar 10, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:49:41] calle 'Karmelitermarkt/ Leopoldsgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 4, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:49:46] calle 'Karmeliterplatz' vuelta 1: colocar 1, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:49:51] calle 'Kaschlgasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:49:55] calle 'Kegelgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 2 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:49:58] calle 'Keilgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:50:03] calle 'Keplergasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:50:08] calle 'Khevenhüllerstraße' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:50:12] calle 'Khunngasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:50:15] calle 'Kienmayergasse' vuelta 1: colocar 0, ya_esta 1, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:50:18] calle 'Kirchengasse' vuelta 1: colocar 0, ya_esta 2, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:50:25] calle 'Kleine Pfarrgasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 3, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:50:36] calle 'Kleine Sperlgasse' vuelta 1: colocar 20, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:50:39] calle 'Kleine Sperlgasse/Lilienbrunngasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 7, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:50:56] calle 'Klosterneuburger Straße' vuelta 1: colocar 29, ya_esta 6, sin_colocar 0, excluidas 3 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:51:00] calle 'Kohlmarkt' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:51:11] calle 'Kolingasse' vuelta 1: colocar 12, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:51:16] calle 'Köllnerhofgasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:51:22] calle 'Konradgasse' vuelta 1: colocar 8, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:51:27] calle 'Krafftgasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:51:32] calle 'Kreindlgasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C NO APROBADO (3 filas)
+[2026-12-13 21:51:32] calle 'Kreindlgasse' vuelta 2: colocar 0, ya_esta 0, sin_colocar 3, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:51:35] calle 'Krieglergasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:51:45] calle 'Krummbaumgasse' vuelta 1: colocar 15, ya_esta 4, sin_colocar 2, excluidas 2 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:51:48] calle 'Kübeckgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 4 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:51:51] calle 'Kundmanngasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 5 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:51:56] calle 'Künstlergasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:52:01] calle 'Kupferschmiedgasse' vuelta 1: colocar 1, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:52:06] calle 'Lambrechtgasse' vuelta 1: colocar 1, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:52:10] calle 'Landstraßer Hauptstraße' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 2 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:52:14] calle 'Langackergasse' vuelta 1: colocar 5, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:52:18] calle 'Lange Gasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 11 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:52:21] calle 'Lassallestraße' vuelta 1: colocar 0, ya_esta 3, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:52:24] calle 'Laudongasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 4 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:52:27] calle 'Lautensackgasse' vuelta 1: colocar 0, ya_esta 3, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:52:31] calle 'Lazarettgasse' vuelta 1: colocar 0, ya_esta 4, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:52:34] calle 'Lederergasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 3 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:52:39] calle 'Leibnizgasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:52:43] calle 'Leidesdorfgasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:52:49] calle 'Leipziger Straße' vuelta 1: colocar 4, ya_esta 2, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:52:53] calle 'Leopoldauer Straße' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 2 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:53:07] calle 'Leopoldsgasse' vuelta 1: colocar 19, ya_esta 4, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:53:10] calle 'Leopoldsgasse/Im Werd' vuelta 1: colocar 0, ya_esta 0, sin_colocar 8, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:53:14] calle 'Lerchenfelder Straße' vuelta 1: colocar 0, ya_esta 0, sin_colocar 1, excluidas 9 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:53:20] calle 'Lessinggasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 3, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:53:23] calle 'Lichtenfelsgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 15 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:53:38] calle 'Liechtensteinstraße' vuelta 1: colocar 10, ya_esta 2, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C NO APROBADO (5 filas)
+[2026-12-13 21:53:38] calle 'Liechtensteinstraße' vuelta 2: colocar 5, ya_esta 2, sin_colocar 5, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:53:52] calle 'Lilienbrunngasse' vuelta 1: colocar 15, ya_esta 0, sin_colocar 10, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:53:55] calle 'Lindengasse' vuelta 1: colocar 0, ya_esta 2, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:54:03] calle 'Linke Wienzeile' vuelta 1: colocar 5, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:54:08] calle 'Linzerstraße' vuelta 1: colocar 1, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:54:16] calle 'Löblichgasse' vuelta 1: colocar 8, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:54:20] calle 'Lorenz-Bayer-Platz' vuelta 1: colocar 0, ya_esta 2, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:54:23] calle 'Löwengasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 8 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:54:26] calle 'Lustgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:54:32] calle 'Magdalenenstraße' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:54:37] calle 'Mahlerstraße' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:54:40] calle 'Makartgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:54:53] calle 'Malzgasse' vuelta 1: colocar 14, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:54:56] calle 'Manes-Sperber-Park' vuelta 1: colocar 0, ya_esta 0, sin_colocar 8, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:55:00] calle 'Mannswörther Straße' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:55:03] calle 'Margaretengürtel' vuelta 1: colocar 0, ya_esta 0, sin_colocar 1, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:55:08] calle 'Maria Theresienstraße' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:55:19] calle 'Mariahilferstraße' vuelta 1: colocar 9, ya_esta 3, sin_colocar 0, excluidas 5 | A APROBADO B APROBADO C NO APROBADO (3 filas)
+[2026-12-13 21:55:19] calle 'Mariahilferstraße' vuelta 2: colocar 6, ya_esta 3, sin_colocar 3, excluidas 5 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:55:24] calle 'Mariannengasse' vuelta 1: colocar 1, ya_esta 3, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:55:29] calle 'Marktgasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:55:35] calle 'Märzstrasse' vuelta 1: colocar 6, ya_esta 5, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:55:41] calle 'Max-Emanuel-Straße' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:55:51] calle 'Max-Winter-Platz' vuelta 1: colocar 6, ya_esta 0, sin_colocar 2, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:55:56] calle 'Meldemannstraße' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:56:01] calle 'Mentergasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:56:05] calle 'Messenhausergasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:56:10] calle 'Miesbachgasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:56:13] calle 'Mittersteig' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 2 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:56:19] calle 'Molkereistraße' vuelta 1: colocar 1, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:56:24] calle 'Mollardgasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:56:29] calle 'Mommsengasse' vuelta 1: colocar 5, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:56:32] calle 'Mondscheingasse' vuelta 1: colocar 0, ya_esta 1, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:56:37] calle 'Mosergasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:56:41] calle 'Mühlgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 4 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:56:52] calle 'Müllnergasse' vuelta 1: colocar 9, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:57:03] calle 'Myrthengasse' vuelta 1: colocar 7, ya_esta 4, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:57:06] calle 'Naglergasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:57:14] calle 'Negerlegasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:57:19] calle 'Nestroygasse' vuelta 1: colocar 2, ya_esta 1, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:57:23] calle 'Nestroyplatz / 2.' vuelta 1: colocar 0, ya_esta 0, sin_colocar 3, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:57:31] calle 'Neubaugasse' vuelta 1: colocar 6, ya_esta 19, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C NO APROBADO (1 filas)
+[2026-12-13 21:57:31] calle 'Neubaugasse' vuelta 2: colocar 5, ya_esta 19, sin_colocar 1, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:57:34] calle 'Neubaugürtel' vuelta 1: colocar 0, ya_esta 1, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:57:38] calle 'Neudeggergasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 4 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:57:41] calle 'Neulinggasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 8 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:57:50] calle 'Neustiftgasse' vuelta 1: colocar 5, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:57:53] calle 'Nibelungengasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 3 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:58:01] calle 'Nickelgasse' vuelta 1: colocar 11, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:58:05] calle 'Nietzscheplatz' vuelta 1: colocar 0, ya_esta 0, sin_colocar 2, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:58:08] calle 'Nisselgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:58:18] calle 'Nordbahnstraße' vuelta 1: colocar 12, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:58:40] calle 'Novaragasse' vuelta 1: colocar 40, ya_esta 10, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:58:43] calle 'Nussdorfer Straße' vuelta 1: colocar 0, ya_esta 8, sin_colocar 0, excluidas 7 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:58:54] calle 'Obere Augartenstraße' vuelta 1: colocar 14, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C NO APROBADO (11 filas)
+[2026-12-13 21:58:54] calle 'Obere Augartenstraße' vuelta 2: colocar 3, ya_esta 0, sin_colocar 11, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:59:15] calle 'Obere Donaustraße' vuelta 1: colocar 24, ya_esta 0, sin_colocar 6, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:59:22] calle 'Odeongasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 4, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:59:25] calle 'Opernring' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:59:30] calle 'Othmargasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:59:33] calle 'Ottakringer Straße' vuelta 1: colocar 0, ya_esta 2, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:59:39] calle 'Paffrathgasse' vuelta 1: colocar 1, ya_esta 0, sin_colocar 1, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:59:46] calle 'Paniglgasse' vuelta 1: colocar 11, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:59:50] calle 'Paracelsusgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 4 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:59:55] calle 'Parhamer Platz' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 21:59:59] calle 'Passauer Platz' vuelta 1: colocar 0, ya_esta 4, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:00:03] calle 'Paulinengasse' vuelta 1: colocar 6, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:00:14] calle 'Pazmanitengasse' vuelta 1: colocar 12, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:00:19] calle 'Perinetgasse' vuelta 1: colocar 1, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:00:24] calle 'Pestalozzigasse' vuelta 1: colocar 5, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:00:27] calle 'Petersplatz' vuelta 1: colocar 0, ya_esta 2, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:00:31] calle 'Pfeffergasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 4, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:00:34] calle 'Pfeilgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 10 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:00:37] calle 'Philharmonikerstraße' vuelta 1: colocar 0, ya_esta 0, sin_colocar 1, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:00:41] calle 'Piaristengasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 8 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:00:44] calle 'Pichlergasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 4, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:00:49] calle 'Plößlgasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:01:03] calle 'Porzellangasse' vuelta 1: colocar 6, ya_esta 7, sin_colocar 10, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:01:08] calle 'Pötzleinsdorferstraße' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:01:54] calle 'Praterstraße' vuelta 1: colocar 56, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C NO APROBADO (3 filas)
+[2026-12-13 22:01:54] calle 'Praterstraße' vuelta 2: colocar 53, ya_esta 0, sin_colocar 3, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:02:02] calle 'Prinz-Eugen-Straße' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C NO APROBADO (1 filas)
+[2026-12-13 22:02:02] calle 'Prinz-Eugen-Straße' vuelta 2: colocar 2, ya_esta 0, sin_colocar 1, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:02:05] calle 'Pyrkergasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 3 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:02:10] calle 'Quellenplatz' vuelta 1: colocar 1, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:02:14] calle 'Raaber Bahngasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 1, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:02:17] calle 'Rabensteig' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 2 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:02:21] calle 'Radeckgasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:02:25] calle 'Radetzkystraße' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 3 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:02:30] calle 'Raimundgasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:02:34] calle 'Rathausstraße' vuelta 1: colocar 0, ya_esta 2, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:02:50] calle 'Rauscherstraße' vuelta 1: colocar 28, ya_esta 1, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:02:53] calle 'Reichsratstraße' vuelta 1: colocar 0, ya_esta 0, sin_colocar 1, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:03:01] calle 'Reindorfgasse' vuelta 1: colocar 5, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:03:06] calle 'Reinlgasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:03:09] calle 'Reisnerstraße' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 3 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:03:50] calle 'Rembrandtstraße' vuelta 1: colocar 49, ya_esta 0, sin_colocar 4, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:03:55] calle 'Richtergasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:04:01] calle 'Riemergasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C NO APROBADO (2 filas)
+[2026-12-13 22:04:01] calle 'Riemergasse' vuelta 2: colocar 0, ya_esta 0, sin_colocar 2, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:04:09] calle 'Rögergasse' vuelta 1: colocar 7, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:04:13] calle 'Rossauer Lände' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C NO APROBADO (3 filas)
+[2026-12-13 22:04:13] calle 'Rossauer Lände' vuelta 2: colocar 0, ya_esta 0, sin_colocar 3, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:04:25] calle 'Rotenlöwengasse' vuelta 1: colocar 9, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:04:44] calle 'Rotensterngasse' vuelta 1: colocar 16, ya_esta 1, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:04:50] calle 'Rotenturmstraße' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C NO APROBADO (4 filas)
+[2026-12-13 22:04:50] calle 'Rotenturmstraße' vuelta 2: colocar 0, ya_esta 0, sin_colocar 4, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:04:54] calle 'Rüdengasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:05:03] calle 'Rueppgasse' vuelta 1: colocar 12, ya_esta 0, sin_colocar 2, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:05:08] calle 'Saarplatz' vuelta 1: colocar 1, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:05:12] calle 'Sachsenplatz' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:05:15] calle 'Salmgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:05:20] calle 'Salzachstraße' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:05:23] calle 'Sanettystraße' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 4 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:05:28] calle 'Sautergasse' vuelta 1: colocar 1, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:05:31] calle 'Scheibengasse' vuelta 1: colocar 0, ya_esta 2, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:05:35] calle 'Schelleingasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 2, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:05:48] calle 'Schiffamtsgasse' vuelta 1: colocar 23, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:05:53] calle 'Schikanedergasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:05:56] calle 'Schlachthausgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 3 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:06:01] calle 'Schlagergasse' vuelta 1: colocar 1, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:06:09] calle 'Schlickgasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:06:12] calle 'Schlösselgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 4 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:06:22] calle 'Schmelzgasse' vuelta 1: colocar 12, ya_esta 0, sin_colocar 9, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:06:25] calle 'Schöllerhofgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 10, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:06:33] calle 'Scholzgasse' vuelta 1: colocar 5, ya_esta 1, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:06:39] calle 'Schönbrunnerstraße' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:06:44] calle 'Schönburgstraße' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:06:47] calle 'Schottenfeldgasse' vuelta 1: colocar 0, ya_esta 1, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:06:54] calle 'Schottenring' vuelta 1: colocar 1, ya_esta 4, sin_colocar 2, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:06:59] calle 'Schreygasse' vuelta 1: colocar 11, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:07:02] calle 'Schrottgießergasse' vuelta 1: colocar 0, ya_esta 4, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:07:07] calle 'Schulgasse' vuelta 1: colocar 4, ya_esta 1, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:07:12] calle 'Schulz Straßnitzki Gasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:07:15] calle 'Schüttaustraße' vuelta 1: colocar 0, ya_esta 0, sin_colocar 3, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:07:20] calle 'Schüttelstraße' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:07:25] calle 'Schwarzingergasse' vuelta 1: colocar 3, ya_esta 6, sin_colocar 1, excluidas 0 | A APROBADO B NO APROBADO (3 posibles duplicados) C APROBADO
+[2026-12-13 22:07:25] calle 'Schwarzingergasse' vuelta 2: colocar 0, ya_esta 6, sin_colocar 4, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:07:29] calle 'Schwarzspanierstraße' vuelta 1: colocar 0, ya_esta 2, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:07:33] calle 'Schweidlgasse' vuelta 1: colocar 8, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:07:39] calle 'Schwindgasse' vuelta 1: colocar 1, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:07:53] calle 'Sebastian-Kneipp-Gasse' vuelta 1: colocar 12, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:07:56] calle 'Sechschimmelgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 2, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:08:00] calle 'Sechshauser Straße' vuelta 1: colocar 0, ya_esta 4, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:08:05] calle 'Sechshauserstraße' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 2 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:08:17] calle 'Seegasse' vuelta 1: colocar 9, ya_esta 0, sin_colocar 2, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:08:22] calle 'Seidengasse' vuelta 1: colocar 6, ya_esta 0, sin_colocar 0, excluidas 4 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:08:27] calle 'Seisgasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:08:31] calle 'Servitengasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:08:37] calle 'Sickingengasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:08:40] calle 'Simon-Denk-Gasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:08:45] calle 'Singerstraße' vuelta 1: colocar 2, ya_esta 0, sin_colocar 1, excluidas 4 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:08:48] calle 'Skodagasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 19 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:08:51] calle 'Spaungasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 3 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:08:54] calle 'Spiegelgasse' vuelta 1: colocar 0, ya_esta 5, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:09:07] calle 'Springergasse' vuelta 1: colocar 12, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:09:12] calle 'Stadlauerstraße' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:09:15] calle 'Stanislausgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 4 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:09:26] calle 'Staudingergasse' vuelta 1: colocar 14, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:09:29] calle 'Steinbruchstraße' vuelta 1: colocar 0, ya_esta 1, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:09:32] calle 'Sterngasse' vuelta 1: colocar 0, ya_esta 6, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:09:37] calle 'Stoß im Himmel' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:09:40] calle 'Strassergasse' vuelta 1: colocar 0, ya_esta 1, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:09:48] calle 'Streffleurgasse' vuelta 1: colocar 14, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:09:52] calle 'Strohberggasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:09:55] calle 'Strozzigasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 5 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:10:03] calle 'Stumpergasse' vuelta 1: colocar 8, ya_esta 6, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:10:19] calle 'Stuwerstraße' vuelta 1: colocar 16, ya_esta 0, sin_colocar 2, excluidas 6 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:10:58] calle 'Taborstraße' vuelta 1: colocar 57, ya_esta 0, sin_colocar 1, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:11:01] calle 'Taborstraße/Ecke Karmeliterkirche' vuelta 1: colocar 0, ya_esta 0, sin_colocar 8, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:11:10] calle 'Tandelmarktgasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:11:16] calle 'Tempelgasse' vuelta 1: colocar 5, ya_esta 3, sin_colocar 16, excluidas 0 | A APROBADO B APROBADO C NO APROBADO (5 filas)
+[2026-12-13 22:11:16] calle 'Tempelgasse' vuelta 2: colocar 0, ya_esta 3, sin_colocar 21, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:11:24] calle 'Tendlergasse' vuelta 1: colocar 7, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:11:29] calle 'Thaliastraße' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:11:33] calle 'Theresianumgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 1, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:11:37] calle 'Thunhofgasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:11:41] calle 'Tigergasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 4 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:11:44] calle 'Traisengasse' vuelta 1: colocar 0, ya_esta 1, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:11:54] calle 'Treustraße' vuelta 1: colocar 11, ya_esta 0, sin_colocar 0, excluidas 3 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:11:58] calle 'Trogergasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:12:03] calle 'Troststraße' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C NO APROBADO (2 filas)
+[2026-12-13 22:12:03] calle 'Troststraße' vuelta 2: colocar 0, ya_esta 0, sin_colocar 2, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:12:06] calle 'Tuchlauben' vuelta 1: colocar 0, ya_esta 7, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:12:13] calle 'Türkenschanzstraße' vuelta 1: colocar 5, ya_esta 1, sin_colocar 0, excluidas 0 | A APROBADO B NO APROBADO (2 posibles duplicados) C APROBADO
+[2026-12-13 22:12:14] calle 'Türkenschanzstraße' vuelta 2: colocar 3, ya_esta 1, sin_colocar 2, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:12:21] calle 'Türkenstraße' vuelta 1: colocar 8, ya_esta 5, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C NO APROBADO (4 filas)
+[2026-12-13 22:12:21] calle 'Türkenstraße' vuelta 2: colocar 4, ya_esta 5, sin_colocar 4, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:12:25] calle 'Uchatiusgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 3 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:12:29] calle 'Ullmannstraße' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:12:32] calle 'Ungargasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 3 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:12:37] calle 'Universitätsring' vuelta 1: colocar 2, ya_esta 1, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:12:49] calle 'Untere Augartenstraße' vuelta 1: colocar 11, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C NO APROBADO (7 filas)
+[2026-12-13 22:12:49] calle 'Untere Augartenstraße' vuelta 2: colocar 4, ya_esta 0, sin_colocar 7, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:12:56] calle 'Untere Donaustraße' vuelta 1: colocar 1, ya_esta 0, sin_colocar 16, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:12:59] calle 'Untere Weißgerberstraße' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 1 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:13:04] calle 'Urban-Loritz-Platz' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:13:18] calle 'Vereinsgasse' vuelta 1: colocar 20, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:13:23] calle 'Volkertplatz' vuelta 1: colocar 4, ya_esta 1, sin_colocar 83, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:13:28] calle 'Volkertstraße' vuelta 1: colocar 5, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:13:33] calle 'Vorgartenstraße' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:13:38] calle 'Waaggasse' vuelta 1: colocar 1, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:13:41] calle 'Währinger Gürtel' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 2 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:13:51] calle 'Währinger Straße' vuelta 1: colocar 10, ya_esta 0, sin_colocar 0, excluidas 2 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:13:56] calle 'Währingerstraße' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:14:13] calle 'Wallensteinstraße' vuelta 1: colocar 13, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:14:18] calle 'Waltergasse' vuelta 1: colocar 1, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:14:25] calle 'Wasnergasse' vuelta 1: colocar 6, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:14:30] calle 'Webgasse' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:14:35] calle 'Wehlistraße' vuelta 1: colocar 3, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:14:38] calle 'Weimarer Straße' vuelta 1: colocar 0, ya_esta 3, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:14:41] calle 'Weißgerberlände' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 4 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:14:47] calle 'Werdertorgasse' vuelta 1: colocar 20, ya_esta 8, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:15:13] calle 'Westbahnstraße' vuelta 1: colocar 20, ya_esta 24, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:15:16] calle 'Weyprechtgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 4 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:15:20] calle 'Weyrgasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 20 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:15:23] calle 'Wickenburggasse' vuelta 1: colocar 0, ya_esta 0, sin_colocar 0, excluidas 8 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:15:34] calle 'Wiedner Hauptstraße' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:15:37] calle 'Wielandplatz' vuelta 1: colocar 0, ya_esta 0, sin_colocar 1, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:15:42] calle 'Wilbrandtgasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:15:50] calle 'Wilhelm-Exner-Gasse' vuelta 1: colocar 6, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C NO APROBADO (2 filas)
+[2026-12-13 22:15:50] calle 'Wilhelm-Exner-Gasse' vuelta 2: colocar 4, ya_esta 0, sin_colocar 2, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:15:55] calle 'Wilhelminenstraße' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:15:59] calle 'Winckelmanngasse' vuelta 1: colocar 0, ya_esta 3, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:16:06] calle 'Wipplingerstraße' vuelta 1: colocar 12, ya_esta 3, sin_colocar 1, excluidas 2 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:16:11] calle 'Wohlmutstraße' vuelta 1: colocar 5, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:16:16] calle 'Wolfgang-Schmälzl-Gasse' vuelta 1: colocar 2, ya_esta 1, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:16:23] calle 'Ybbsstrasse' vuelta 1: colocar 25, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:16:37] calle 'Ybbsstraße' vuelta 1: colocar 22, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:16:40] calle 'Zedlitzgasse' vuelta 1: colocar 0, ya_esta 3, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:16:45] calle 'Zelinkagasse' vuelta 1: colocar 2, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:16:53] calle 'Zieglergasse' vuelta 1: colocar 4, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:17:10] calle 'Zirkusgasse' vuelta 1: colocar 16, ya_esta 4, sin_colocar 6, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:17:21] calle 'Zollergasse' vuelta 1: colocar 7, ya_esta 0, sin_colocar 0, excluidas 0 | A APROBADO B APROBADO C APROBADO
+[2026-12-13 22:17:22] fin: 432 calles procesadas, 0 NO APROBADO

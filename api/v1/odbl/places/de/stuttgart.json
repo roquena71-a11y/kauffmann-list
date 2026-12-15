@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":982,
+"count":981,
 "country":"DE",
 "label":"Stuttgart",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -301,7 +301,6 @@
 ["st-n12517162147","Eva Eckert",1944,"memorial","Rebhalde 29, Stuttgart",48.7947,9.17752],
 ["st-n1503456576","Eva Stettiner",1914,"memorial","Seestraße 114, Stuttgart, DE",48.78824,9.16438],
 ["st-Q131402624","Ewald Hendel",1927,"memorial","Heinrich-Baumann-Straße 23, Stuttgart",48.79013,9.19986],
-["st-n12900663531","Familie Reinhardt",null,"memorial","Stuttgarter Straße 114, Stuttgart",48.8088,9.15725],
 ["st-n821196331","Fanny Aufrichtig",1880,"memorial","Josef-Hirn-Platz 4, Stuttgart, DE",48.77281,9.17759],
 ["st-n848211772","Fanny Haarburger",1868,"memorial","Sandbergerstraße 26, Stuttgart, DE",48.77212,9.19575],
 ["st-n942677862","Fanny Kahn",1861,"memorial","Seelbergstraße 1, Stuttgart, DE",48.80307,9.21778],

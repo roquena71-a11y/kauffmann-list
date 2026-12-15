@@ -1,7 +1,7 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
 "count":76,
 "kind":"birth",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -53,6 +53,7 @@
 ["st-n13536262064","Leopold Günzburger",1854,1940,"Freiburg im Breisgau","gu"],
 ["st-n13175430134","Leopold Monschein",1854,1940,"München","mo"],
 ["st-n12438845027","Lina Rosenbaum",1854,1939,null,"rosenb"],
+["osm47-n13287064480","Ludvik Beinkoles",1854,1943,null,"bei"],
 ["st-n13602694946","Maier Günzburger",1854,1940,"Freiburg im Breisgau","gu"],
 ["wd-Q104699802","Marjanne Häusler",1854,1942,"Lübeck","hau"],
 ["st-n12438783891","Mathilde Mayer",1854,1942,null,"may"],
@@ -78,7 +79,6 @@
 ["st-Q131675079","Sofie Seligmann",1854,1940,"Eberbach","se"],
 ["wd-Q104702879","Sophie Hirsch",1854,1943,"Hamburg","hirsch"],
 ["st-n9084426278","Sophie Wolfermann",1854,1942,"Barchfeld-Immelborn","wolfe"],
-["wd-Q131922002","Stolperstein dedicated to Rosette Una",1854,1942,"Frankfurt-Innenstadt II","u"],
 ["st-n11934603067","Wilhelmine 'Mina' Herz",1854,1945,"Kuppenheim","her"],
 ["st-n9492809827","Zilly Wolf",1854,1942,"Eschweiler","wolf_"]
 ],

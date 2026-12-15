@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":82,
+"count":81,
 "country":"DE",
 "label":"Singen (Hohentwiel)",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -56,7 +56,6 @@
 ["st-n14262120023","Johanna Schwarz",1872,1943,"Singen (Hohentwiel)","schw"],
 ["st-n14161999167","Josef Biedermann",1895,null,"Singen (Hohentwiel)","bi"],
 ["st-n14161999176","Josef Breger",1904,null,"Singen (Hohentwiel)","bre"],
-["st-Q137779753","Julius Baader",1906,null,"Singen (Hohentwiel)","baa"],
 ["st-n14205173732","Julius Bader",1906,null,"Singen (Hohentwiel)","bad"],
 ["st-n14161999179","Julius Wöhrle",1911,null,"Singen (Hohentwiel)","woh"],
 ["st-n14205173733","Karl Binz",1895,null,"Singen (Hohentwiel)","bi"],

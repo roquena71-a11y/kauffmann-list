@@ -1,9 +1,9 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin (Creative Commons Attribution (cc-by), https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by/index.json","family":"cc-by","generated":"2026-12-06","license":"CC-BY","license_url":"https://opendefinition.org/licenses/cc-by/","source_url":"https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"},
+"meta":{"attribution":["Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin (Creative Commons Attribution (cc-by), https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin)","Stadt Duisburg, Stolpersteine (CC BY 3.0 DE, https://geoportal.duisburg.de/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by/index.json","family":"cc-by","generated":"2026-12-14","license":"CC-BY","license_url":"https://opendefinition.org/licenses/cc-by/","source_url":"https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"},
 "prefix":"f",
 "rows":[
+["fani","ber-12384","Fani Holzer",1889,null,"Berlin","h"],
 ["fanny","ber-12182","Fanny Heimann",1855,null,"Berlin","h"],
-["fanny","ber-9959","Fanny Schwarz",1864,null,"Berlin","s"],
 ["fanny","ber-7871","Fanny Tobias",1874,null,"Berlin","t"],
 ["fanny","ber-11654","Fanny Wolff",1882,null,"Berlin","w"],
 ["feige","ber-11662","Edith Feige",1909,null,"Berlin","f"],
@@ -12,13 +12,14 @@
 ["feldheim","ber-12054","Benno Feldheim",1880,null,"Berlin","f"],
 ["feldheim","ber-12055","Else Feldheim",1891,null,"Berlin","f"],
 ["feodora","ber-12059","Feodora Rosin",1893,null,"Berlin","r"],
-["fischer","ber-7517","Frida Fischer",1877,null,"Berlin","f"],
 ["fischl","ber-3467","Elsa Veronika Fischl",1893,null,"Berlin","f"],
 ["flora","ber-5121","Flora Friedel Brandt",1866,null,"Berlin","b"],
+["flora","ber-12167","Flora Moses",1890,null,"Berlin","m"],
 ["franziska","ber-12057","Franziska Goldschmidt",1884,null,"Berlin","g"],
+["franziska","ber-8720","Franziska Polatschek",1893,null,"Berlin","p"],
 ["franziska","ber-11774","Helene Franziska Holdstein",1892,null,"Berlin","h"],
 ["freundlich","ber-11680","Martha Freundlich",1886,null,"Berlin","f"],
-["frida","ber-7517","Frida Fischer",1877,null,"Berlin","f"],
+["freundlich","ber-11679","Max Freundlich",1881,null,"Berlin","f"],
 ["frida","ber-12308","Frida Hedwig Israel",1899,null,"Berlin","i"],
 ["frida","ber-11325","Frida Weisbrodt",1881,null,"Berlin","w"],
 ["frieda","ber-11726","Frieda Nellhaus",1883,null,"Berlin","n"],
@@ -32,5 +33,7 @@
 ["fritz","ber-12000","Fritz Regensburger",1888,null,"Berlin","r"],
 ["fritz","ber-11254","Fritz Siegfried Krohn",1864,null,"Berlin","k"],
 ["frohlich","ber-12209","Albert Martin Fröhlich",1882,null,"Berlin","f"],
-["frohlich","ber-12210","Dora Fröhlich",1887,null,"Berlin","f"]
+["frohlich","ber-12210","Dora Fröhlich",1887,null,"Berlin","f"],
+["fromm","ber-3475","Dorothea Fromm",1908,null,"Berlin","f"],
+["frommholz","ber-1950","Pauline Frommholz",1874,null,"Berlin","f"]
 ]}

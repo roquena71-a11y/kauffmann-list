@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":27,
+"count":26,
 "country":"DE",
 "label":"Cuxhaven",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -26,7 +26,6 @@
 ["st-n2099131403","Leo Ehrlich",1886,1942,"Cuxhaven","eh"],
 ["st-n13291231458","Lieschen Ehrlich",1888,1942,"Cuxhaven","eh"],
 ["st-n13275308194","Marianne Janecke",1934,1941,"Cuxhaven","jan"],
-["wd-Q104421354","Max Cahn",1865,1943,"Cuxhaven","ca"],
 ["st-n13275308198","Max Moritz Cahn",1865,1943,"Cuxhaven","ca"],
 ["st-n13291303450","Minna Rosenthal",1895,null,"Cuxhaven","rosent"],
 ["st-n2521595506","Oskar Dankner",1890,1938,"Cuxhaven","da"],

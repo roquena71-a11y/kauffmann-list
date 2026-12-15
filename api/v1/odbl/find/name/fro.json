@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"fro",
 "rows":[
 ["froba","st-n3474603893","Georg Fröba",1896,1944,"Darmstadt","fro"],
@@ -37,6 +37,7 @@
 ["frohlich","st-n12451092910","Herbert Fröhlich",1922,1940,"Stuttgart","fro"],
 ["frohlich","wd-Q123174847","Hermann Fröhlich",1884,1942,"Stadtoldendorf","fro"],
 ["frohlich","st-Q126044684","Hermine Fröhlich",1890,null,"Zwickau","fro"],
+["frohlich","st-Q99227552","Horst Fröhlich",1891,1943,"Hamburg","fro"],
 ["frohlich","st-n846636834","Ilse Fröhlich",1919,1939,"Siegburg","fro"],
 ["frohlich","wd-Q104652297","Johanna Fröhlich",1869,1942,"Butzbach","fro"],
 ["frohlich","st-Q138001075","Julius Fröhlich",1896,null,"Tuttlingen","fro"],
@@ -58,7 +59,6 @@
 ["frohlich","st-n10816318085","Siegfried Fröhlich",1877,1941,"Mitte","fro"],
 ["frohlich","st-n928981759","Siegfried Froehlich",1861,1942,"Frankfurt a.M.","fro"],
 ["frohlich","st-n9995488540","Siegfried Fröhlich",1877,1941,"Braunschweig","fro"],
-["frohlich","wd-Q104652315","Siegfried Fröhlich",1861,1942,"Frankfurt am Main","fro"],
 ["frohlich","st-Q135684050","Simon Fröhlich",1895,null,"Horb am Neckar","fro"],
 ["frohlich","wd-Q104653910","Simon Fröhlich",1876,1945,"Weida","fro"],
 ["frohlich","st-n6140274593","Susanna Fröhlich",1879,1942,"Euskirchen","fro"],

@@ -11,7 +11,7 @@ def licence_lines(txt):
     sec = txt.split("## Licences", 1)[1].split("\n## ", 1)[0]
     out = {}
     for line in sec.splitlines():
-        m = re.match(r"- `api/v1/([a-z0-9-]+)/`", line)
+        m = re.match(r"- `api/v1/([a-z0-9-]+)/`", line) or re.match(r"- `(partners/[a-z0-9_]+)` \(map only", line)   # v48: permiso escrito
         if not m:
             continue
         for f in re.findall(r"`(data/[a-z0-9]+-added-\*\.json)`", line):

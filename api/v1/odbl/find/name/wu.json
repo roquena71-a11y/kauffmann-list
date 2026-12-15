@@ -1,9 +1,8 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"wu",
 "rows":[
 ["wuchinger","st-Q131313071","Robert Wuchinger",1906,1943,"Hamburg","wu"],
-["wulbers","st-Q130475145","Marie Sophie Wülbers",1892,1942,"Achim","wu"],
 ["wulbers","st-n3935692927","Sophie Wülbers",1892,1942,"Achim","wu"],
 ["wulf","st-n3786153080","Alfred Moritz Wulf",1897,1942,"Köln","wu"],
 ["wulf","st-n3786153081","Betty Wulf",1871,1942,"Köln","wu"],

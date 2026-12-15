@@ -1,8 +1,12 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin (Creative Commons Attribution (cc-by), https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by/index.json","family":"cc-by","generated":"2026-12-06","license":"CC-BY","license_url":"https://opendefinition.org/licenses/cc-by/","source_url":"https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"},
+"meta":{"attribution":["Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin (Creative Commons Attribution (cc-by), https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin)","Stadt Duisburg, Stolpersteine (CC BY 3.0 DE, https://geoportal.duisburg.de/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by/index.json","family":"cc-by","generated":"2026-12-14","license":"CC-BY","license_url":"https://opendefinition.org/licenses/cc-by/","source_url":"https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"},
 "prefix":"j",
 "rows":[
+["ber-12264","Gertrud Jacoby",1886,"Berlin",52.48728,13.32913,"j"],
 ["ber-12263","Moritz Jacoby",1883,"Berlin",52.48728,13.32913,"j"],
+["ber-12402","Karl Paul Jeschor",1898,"Berlin",52.52205,13.34454,"j"],
+["ber-2007","Manfred Ephraim Joel",1910,"Berlin",52.50581,13.4027,"j"],
+["ber-2008","Regina Joel",1915,"Berlin",52.50581,13.4027,"j"],
 ["ber-11259","Israel Julius",1863,"Berlin",52.53389,13.43357,"j"],
 ["ber-12164","Leo Julius",1891,"Berlin",52.52621,13.41828,"j"],
 ["ber-12165","Pauline Julius",1896,"Berlin",52.52624,13.4183,"j"]

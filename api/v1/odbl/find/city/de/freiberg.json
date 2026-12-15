@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":22,
+"count":21,
 "country":"DE",
 "label":"Freiberg",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -17,7 +17,6 @@
 ["st-n2476364238","Hans-Günter Wunderlich",1917,null,"Freiberg","wu"],
 ["st-n2541792330","Hildegard Heymann",1907,1942,"Freiberg","hey"],
 ["st-n3361722694","Ida Dux",1869,1943,"Freiberg","du"],
-["wd-Q104448359","Ida Duxová",1869,1943,"Freiberg","du"],
 ["st-n2476364237","Ida Wunderlich",1887,null,"Freiberg","wu"],
 ["st-n2355081853","Max Freud",1883,1942,"Freiberg","fre"],
 ["st-n2472279683","Max Pinkus",1887,null,"Freiberg","pi"],

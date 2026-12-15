@@ -1,11 +1,10 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":213,
+"count":211,
 "kind":"death",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
-["st-Q100871650",null,1886,1937,"Hamburg","_"],
 ["st-Q125679827","Adolf Grünewald",1880,1937,"Löbau","gru"],
 ["st-n11554399437","Adolf Jahn",1894,1937,"Bad Lauterberg im Harz","jah"],
 ["st-n13090472336","Adolf Levy",1926,1937,"Bollendorf","levy"],
@@ -81,7 +80,6 @@
 ["st-n12996046750","Ernst Fried",1921,1937,null,"fri"],
 ["wd-Q55681777","Ernst Sieburg",1885,1937,"Hamburg","sie"],
 ["st-n5395870609","Ewald Peiniger",1881,1937,null,"pe"],
-["wd-Q77347","Familie Pohorylle / Gerda Taro",1910,1937,"Leipzig","ta"],
 ["wd-Q1403294","Felix Abraham",1901,1937,"Berlin","ab"],
 ["st-n9876347099","Flora Mielziner",1876,1937,"Östliches Ringgebiet","mi"],
 ["st-Q100989419","Franz Hinrich Borchert",1912,1937,"Wedel","bo"],
@@ -96,7 +94,6 @@
 ["st-Q58296728","Friedrich Stark",1885,1937,"Bremerhaven","sta"],
 ["st-n3915816792","Friedrich Sternefeld",1893,1937,"Goch","stern"],
 ["st-n13086465125","Friedrich Weissler",1891,1937,"Berlin","weis"],
-["wd-Q132138008","Friedrich Weißler",1891,1937,"Berlin","weis"],
 ["wd-Q74139","Friedrich Weißler",1891,1937,"Magdeburg","weis"],
 ["wd-Q57509977","Fritz Thurm",1883,1937,"Berlin","th"],
 ["st-Q134572797","Fritz Weigoldt",1911,1937,"Dresden","weig"],
@@ -217,6 +214,7 @@
 ["st-n12172560725","Walter Stern",1888,1937,"Bochum","stern"],
 ["st-Q98242772","Wilhelm Hoeft",1904,1937,"Hamburg","hof"],
 ["st-Q134359885","Wilhelm Stern",1909,1937,"München","stern"],
-["st-n3893100930","Wilhelmine Katz",1879,1937,"Gladbeck","kat"]
+["st-n3893100930","Wilhelmine Katz",1879,1937,"Gladbeck","kat"],
+["st-Q100871650","Willi Krüger",1886,1937,"Hamburg","kr"]
 ],
 "year":1937}

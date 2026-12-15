@@ -242,13 +242,22 @@ async def check_ux(base_url: str):
 
         await pg.click('#rotNorth')
         await pg.wait_for_timeout(850)
+        # La brújula anima 500 ms (columns.js, easeTo duration 500). Con la caja cargada los fotogramas llegan tarde: se espera a que el
+        # rumbo LLEGUE a 0 (hasta 8 s; si no llega, la prueba falla aquí mismo, sin tragarse el error).
+        await pg.wait_for_function('Math.round(map.getBearing()) === 0', timeout=8000)
         assert await pg.evaluate('Math.round(map.getBearing())') == 0, "compass click did not reset north"
         assert await pg.evaluate("document.getElementById('rotBtns').hidden") is True, "compass did not hide at north"
 
         # Zooming in mounts deferred 3D columns seamlessly (and jumping/panning across cities loads viewport columns)
         await pg.evaluate('void map.jumpTo({center:[-6.283,53.333], zoom:16.5, pitch:0, bearing:0})')
-        await pg.wait_for_timeout(500)
-        assert await pg.evaluate("!!map.getLayer('stones')") is True, "deferred 3D stones layer did not mount on zoom in"
+        # v48 (auditoría): en modo teselas las columnas se montan tras pedir la tesela (moveend → 120 ms → fetch → ingest). La espera fija
+        # de 500 ms era una carrera (medido con la caja a carga 10–15: v48 658–2531 ms, v47 734–2442 ms, mismo código de carga).
+        # Se espera a la CONDICIÓN con el mismo presupuesto que la calle en check_load_budget (painted_ms ≤ 2500): si tarda más, falla.
+        try:
+            await pg.wait_for_function("!!map.getLayer('stones')", timeout=2500)
+        except Exception:
+            pass
+        assert await pg.evaluate("!!map.getLayer('stones')") is True, "deferred 3D stones layer did not mount on zoom in (≤ 2500 ms)"
         await pg.evaluate('void map.jumpTo({center:[13.388,52.517], zoom:16.5, pitch:45, bearing:0})')
         await pg.wait_for_function("map.queryRenderedFeatures({layers:['stones']}).length > 0", timeout=15000)
         await pg.evaluate('void map.jumpTo({center:[13.425,52.525], zoom:16.5, pitch:45, bearing:0})')

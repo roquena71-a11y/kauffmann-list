@@ -1,5 +1,5 @@
 {"columns":["stone_id","name","address","locality","lat","lon","jg","person_id"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"su",
 "rows":[
 ["n13119274372","Ignacio Iglesias Suárez",null,"Mieres",43.245588,-5.772493,null,null],
@@ -20,6 +20,7 @@
 ["n1675765101","Carl Suhling","Wattkorn 7, Hamburg","Hamburg",53.665207,10.020999,"1904","wd-Q104518748"],
 ["Q67203949","Heinrich Suhren","Erichstraße 41, 20359 Hamburg","Hamburg",53.547581,9.960411,"1913","st-Q67203949"],
 ["n11969171044","Szyja (Simon) Suknik","Rue Haute - Hoogstraat 208","Bruxelles - Brussel",50.837389,4.349065,null,"st-n11969171044"],
+["Q99227676","Hans Sukowski","Sartoriusstraße 31, 20257 Hamburg","Hamburg",53.580902,9.942797,"1912","st-Q99227676"],
 ["n2634194199","Johanna Töpfer geb. Sukowski","Sartoriusstraße 31, 20257 Hamburg","Hamburg",53.580936,9.94277,"1891","st-n2634194199"],
 ["n13065178146","Viktor Šulc",null,"Úvaly",50.073509,14.72987,null,"wd-Q11898705"],
 ["n9462517536","Bruno Šuligoj",null,"Doberdò del Lago",45.85608,13.568194,null,null],
@@ -106,7 +107,6 @@
 ["n2523976167","Emma Süssenwein","Sölder Kirchweg 27, 44287 Dortmund","Dortmund",51.495751,7.564984,"1877","st-n2523976167"],
 ["n7481884413","Elise Süsser","Haugerring 5, Würzburg","Würzburg",49.800044,9.936814,"1857","wd-Q105459724"],
 ["n2481361866","Julius Süsser","Ludwigstraße 10a, Würzburg","Würzburg",49.796629,9.939503,"1888","st-n2481361866"],
-["Q132854408","Alexander Süßkind","Wilhelmsaue 134, 10715 Berlin-Wilmersdorf","Berlin",52.48492,13.32922,"1865","wd-Q133250098"],
 ["n13112672500","Alexander Süsskind","Wilhelmsaue 134, 10715 Berlin","Berlin",52.485043,13.32932,"1865","st-n13112672500"],
 ["Q141636536","Babette Süsskind","Lothringer Str. ohne Nummer, 66780 Rehlingen-Siersburg","Rehlingen-Siersburg",49.355613,6.615916,"1866","wd-Q105459736"],
 ["Q120967284","Benno Süsskind","Bahnhofstraße 104, Coesfeld","Coesfeld",51.94005,7.17481,"1900","wd-Q55682507"],

@@ -1,0 +1,56 @@
+{
+  "id": "madrid_opendata",
+  "name": "Placas Stolpersteine (Ayuntamiento de Madrid, datos.madrid.es)",
+  "description": "CSV «Placas Stolpersteine» del Ayuntamiento de Madrid (CC BY 4.0); una placa por fila con coordenadas.",
+  "phase": 1,
+  "enabled": true,
+  "publish_allowed": true,
+  "adapter": "generic_tabular",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Ayuntamiento de Madrid, Placas Stolpersteine (datos.madrid.es, CC BY 4.0)",
+  "homepage": "https://datos.madrid.es/dataset/300453-0-placas-stolpersteine",
+  "license_family": "cc-by-4",
+  "id_prefix": "md",
+  "priority": 20,
+  "input": {
+    "path": "data/madrid-added-20261210.json",
+    "format": "json",
+    "records_path": "stones",
+    "retrieved": "2026-12-10"
+  },
+  "mapping": {
+    "name": "n",
+    "places": [
+      {
+        "role": "memorial",
+        "label": "a",
+        "locality": "c",
+        "lat": "la",
+        "lon": "lo",
+        "country": "cc"
+      }
+    ],
+    "record_id": {
+      "column": "id",
+      "strip_prefix": "md-"
+    },
+    "memorials": [
+      {
+        "type": "stolperstein",
+        "memorial_id": "id",
+        "address": "a",
+        "locality": "c",
+        "country": "cc",
+        "lat": "la",
+        "lon": "lo"
+      }
+    ],
+    "links": [
+      {
+        "type": "local_biography",
+        "url": "lb"
+      }
+    ]
+  }
+}

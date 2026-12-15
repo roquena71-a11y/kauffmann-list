@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"ci",
 "rows":[
 ["cibulski","wd-Q132136545","Edith Ester Cibulski",1934,1942,"Berlin","ci"],
@@ -17,6 +17,7 @@
 ["ciesla","st-n13063748767","Bajla Apter née Ciesla",1896,1942,"Audun-le-Tiche","ci"],
 ["ciesla","st-n13064499310","Bajla Apter née Ciesla",1896,1942,"Loudun","ci"],
 ["ciilly","st-n838048677","Ciilly Zanger",1929,1943,"Stuttgart","za"],
+["cili","osm47-n13831129209","Cili Gold",1882,1944,null,"gold_"],
 ["cilka","st-Q127163265","Cilka Goldfaden",1887,null,"Leipzig","goldf"],
 ["cilla","st-n3133504087","Cilla Caspari",1880,1942,"Velbert","ca"],
 ["cilla","st-n1469667518","Cilla Friedmann",1912,null,"Mitte","fri"],

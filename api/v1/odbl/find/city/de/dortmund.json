@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":185,
+"count":184,
 "country":"DE",
 "label":"Dortmund",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -89,7 +89,6 @@
 ["st-n2523730631","Herbert Gollubier",1905,null,"Dortmund","goll"],
 ["st-n2531989729","Hermann Cappell",1923,1943,"Dortmund","ca"],
 ["st-n2527982192","Hermann Kleeblatt",1874,1944,"Dortmund","kl"],
-["st-n2535681117","Hermann Wollf",1888,1945,"Dortmund","woll"],
 ["st-n1888130370","Herta Katzenstein",1899,null,"Dortmund","kat"],
 ["st-n1888130357","Hildegard Wollstein",1901,null,"Dortmund","woll"],
 ["st-n2531826562","Hulda Jenny Hayum",1899,null,"Dortmund","hay"],

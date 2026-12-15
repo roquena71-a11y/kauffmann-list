@@ -1,0 +1,45 @@
+{
+  "id": "wien_sde_permiso",
+  "name": "Verein Steine der Erinnerung (permiso escrito; solo mapa)",
+  "description": "Steine der Erinnerung (Wien), proyecto independiente, con su permiso escrito. No son «Stolpersteine».",
+  "phase": 2,
+  "enabled": false,
+  "publish_allowed": false,
+  "adapter": "generic_tabular",
+  "license": "LicenseRef-permiso-escrito",
+  "license_url": "https://steinedererinnerung.net/karte/",
+  "attribution": "Verein Steine der Erinnerung (steinedererinnerung.net), mit Erlaubnis / con permiso",
+  "homepage": "https://steinedererinnerung.net/karte/",
+  "license_family": "partners/wien_sde_permiso",
+  "id_prefix": "sdeperm",
+  "priority": 90,
+  "permission": {
+    "organizacion": "Verein Steine der Erinnerung",
+    "persona": "Daliah Hindler",
+    "contacto": "info@steinedererinnerung.net",
+    "fecha": "2026-12-11",
+    "gmail_id": "1a264ed873c012de",
+    "texto": "Sie können gerne unsere Daten aufnehmen. Offiziell sind wir jedoch nicht Teil der Stolpersteine, sondern ein eigenes Projekt."
+  },
+  "input": {
+    "path": "data/wiensde-added-20261213.json",
+    "format": "json",
+    "records_path": "stones"
+  },
+  "mapping": {
+    "name": "n",
+    "record_id": {
+      "column": "id"
+    },
+    "places": [
+      {
+        "role": "memorial",
+        "label": "a",
+        "locality": "c",
+        "lat": "la",
+        "lon": "lo",
+        "country": "cc"
+      }
+    ]
+  }
+}

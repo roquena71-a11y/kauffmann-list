@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":344,
+"count":343,
 "country":"NL",
 "label":"Zwolle",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -269,7 +269,6 @@
 ["st-n14271353262","Mirjam Chaja van Zwaanenburgh",1943,"memorial",null,52.51117,6.09624],
 ["st-n14134900282","Moses Aron Izaäk de Groot",1888,"memorial",null,52.50752,6.07993],
 ["st-n14206930579","Mozes Caneel",1938,"memorial",null,52.51297,6.09454],
-["st-n14392153405","Mozes Caneel",1938,"memorial",null,52.51401,6.09352],
 ["st-n14274619781","Mozes de Leeuw",1915,"memorial",null,52.513,6.09771],
 ["st-n14373577509","Mozes de Leeuwe",1910,"memorial",null,52.5179,6.09341],
 ["st-n14282862556","Mozes Koopman",1887,"memorial",null,52.51122,6.09682],

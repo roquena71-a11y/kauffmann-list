@@ -1,0 +1,10 @@
+dla/dlo escritos en 3280 placas, archivos ['data/berlin-added-20261121.json', 'data/duisburg-added-20261210.json', 'data/essen-added-20261210.json', 'data/leipzigab-added-20261213.json', 'data/madrid-added-20261210.json', 'data/muenchen-added-20261213.json', 'data/osm47-added-20261206.json', 'data/wiensde-added-20261213.json', 'data/wp47-added-20261206.json', 'data/wpgeo47-added-20261206.json']
+verificación: apiladas=0 gap<1,55=0
+103527 registros; pares candidatos 249 (id 0, nombre 216, fecha 33); revisados como distintos 249; SIN REVISAR 0
+AUDITORÍA B (duplicados): APROBADO
+align: quitados 0 quedan 29700
+dump ok: visibles 103526 placas 103527 luces 28557 países 31 ciudades 2482 a0 1078 align {'applied': 72742, 'entries': 29700, 'skipped': 0}
+OK v38 split check: fuentes sin cambios (sha256 de 28 archivos), 1125 teselas y 64 trozos de ids idénticos al regenerarlos, 103526 puntos/entradas de búsqueda coherentes
+sitio: 127 archivos, 8550317 bytes, máximo 419227 bytes
+total 103527 placas, 103526 visibles
+EXIT=0

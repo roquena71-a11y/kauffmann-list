@@ -1,12 +1,14 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":3,
+"count":5,
 "kind":"birth",
-"meta":{"attribution":["Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin (Creative Commons Attribution (cc-by), https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by/index.json","family":"cc-by","generated":"2026-12-06","license":"CC-BY","license_url":"https://opendefinition.org/licenses/cc-by/","source_url":"https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"},
+"meta":{"attribution":["Koordinierungsstelle Stolpersteine Berlin, Liste der Stolpersteine Berlin (Creative Commons Attribution (cc-by), https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin)","Stadt Duisburg, Stolpersteine (CC BY 3.0 DE, https://geoportal.duisburg.de/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by/index.json","family":"cc-by","generated":"2026-12-14","license":"CC-BY","license_url":"https://opendefinition.org/licenses/cc-by/","source_url":"https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin"},
 "page":1,
 "pages":1,
 "rows":[
 ["ber-12210","Dora Fröhlich",1887,null,"Berlin","f"],
+["ber-8875","Johann Eduard Henoch",1887,null,"Berlin","h"],
 ["ber-11386","Leo Loebel Ebstein",1887,null,"Berlin","e"],
-["ber-12037","Maria Nathansohn",1887,null,"Berlin","n"]
+["ber-12037","Maria Nathansohn",1887,null,"Berlin","n"],
+["ber-12129","Ruth Tomski",1887,null,"Berlin","t"]
 ],
 "year":1887}

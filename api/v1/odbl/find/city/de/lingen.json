@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":51,
+"count":50,
 "country":"DE",
 "label":"Lingen",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -36,7 +36,6 @@
 ["st-n6262462399","Herman Nico de Jong",1941,1943,"Lingen","jo"],
 ["st-n4452890734","Hermann Hanauer",1888,1943,"Lingen","han"],
 ["st-n4452890737","Hermann Silbermann",1856,null,"Lingen","sil"],
-["wd-Q104420011","Ihno Brink",1932,1944,"Lingen","bri"],
 ["st-n6262462406","Ihno ten Brink",1932,1944,"Lingen","bri"],
 ["st-n6262521030","Johanna Lewald",1873,null,"Lingen","lew"],
 ["st-n6262521029","Johanna Moses",1878,1943,"Lingen","mo"],

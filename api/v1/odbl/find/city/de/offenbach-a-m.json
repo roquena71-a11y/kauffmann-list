@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":172,
+"count":171,
 "country":"DE",
 "label":"Offenbach a.M.",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -172,7 +172,6 @@
 ["st-n911925629","Valentin Unkelbach",1904,1945,"Offenbach a.M.","u"],
 ["st-n6462370489","WALTER FERDINAND LORCH",1914,null,"Offenbach a.M.","lor"],
 ["st-n11121937979","Walter Katz",1913,1938,"Offenbach a.M.","kat"],
-["st-n11187835313","Walter Katz",1913,1938,"Offenbach a.M.","kat"],
 ["st-n1506522136","Werner Stern",1924,null,"Offenbach a.M.","stern"],
 ["st-n11054791157","Wilhelm Neuhaus",1876,1944,"Offenbach a.M.","neu"],
 ["st-n6468534079","Wilhelm Reuß",1912,1933,"Offenbach a.M.","reu"],

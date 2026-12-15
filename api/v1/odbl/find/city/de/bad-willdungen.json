@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":99,
+"count":98,
 "country":"DE",
 "label":"Bad Willdungen",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -25,7 +25,6 @@
 ["st-Q134488432","Emilie Baruch",1923,null,"Bad Willdungen","bar"],
 ["st-Q134822240","Erna Tromp",1913,null,"Bad Willdungen","tr"],
 ["st-Q134822275","Eva Marx",1897,1942,"Bad Willdungen","mar"],
-["st-n11964729488","Familie Leiser",1876,null,"Bad Willdungen","lei"],
 ["st-Q134822230","Felix Baruch",1886,1942,"Bad Willdungen","bar"],
 ["st-Q134822224","Ferdinand Baruch",1871,1942,"Bad Willdungen","bar"],
 ["st-Q134822310","Friedel Rothschild",1902,null,"Bad Willdungen","rot"],

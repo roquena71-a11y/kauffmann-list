@@ -1,5 +1,5 @@
 {"columns":["stone_id","name","address","locality","lat","lon","jg","person_id"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"gi",
 "rows":[
 ["Q44429643","Hertha Giballe","Thomasiusstraße 15","Berlin",52.521725,13.350365,"1887","wd-Q104653022"],
@@ -22,7 +22,6 @@
 ["n5383538729","Georg Giesenow",null,"Solingen",51.171656,7.088708,"1870","st-n5383538729"],
 ["n5383538730","Jenny Giesenow",null,"Solingen",51.171651,7.088675,"1874","st-n5383538730"],
 ["Q131521883","Heinrich Giesges","Kleine Fischerstraße 16, Verden (Aller)","Verden (Aller)",52.918637,9.226453,"1899","st-Q131521883"],
-["Q52672939","Heinrich Giesges","Kleine Fischerstraße 16, Verden","Verden",52.918637,9.226453,"1899","st-Q52672939"],
 ["n9546015150","Hendrik Gieskes",null,"Enschede",52.227711,6.899056,"1920","st-n9546015150"],
 ["n795252549","Otto Giesselmann","Meller Straße 27, 33613 Bielefeld","Bielefeld",52.034004,8.530739,"1904","st-n795252549"],
 ["n13625639424","irmgard Giessler","Hauptstraße 4, 79252 Stegen","Stegen",47.983696,7.962161,null,null],

@@ -430,6 +430,9 @@ def llms_txt(fam_indexes, families, generated, sources=None):
     a("- `api/v1/cc0-opendata/`%s: CC0 1.0 municipal open datasets (kept separate from Wikidata `api/v1/cc0/`). Source credit: %s." % (files("cc0-opendata"), att("cc0-opendata")))
     a("- `api/v1/cc-by-sa/`%s: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), share-alike. Plaque rows (name, address, inscription, birth year, coordinates, laying date, Commons photo name) from Wikipedia's Stolpersteine list articles; each record links the article revision used (authors: its history). Attribution: %s." % (files("cc-by-sa"), att("cc-by-sa")))
     a("- `api/v1/cc-by-sa-odbl/`%s: CC BY-SA 4.0 **and** ODbL 1.0 (both apply). Same Wikipedia Stolpersteine list rows as cc-by-sa but without coordinates in the article: the position was geocoded from the address with Nominatim (© OpenStreetMap contributors, https://www.openstreetmap.org/copyright; only house-level hits, outliers dropped). Each record links the article revision used (authors: its history). Attribution: %s." % (files("cc-by-sa-odbl"), att("cc-by-sa-odbl")))
+    for fid in sorted(f for f in added if f.startswith("partners/")):   # v48: fuentes con PERMISO escrito (solo mapa, no en api/v1)
+        a("- `%s` (map only, not in api/v1)%s: shown with the written permission of %s. Not an open licence: do not copy or redistribute these rows without that holder's permission." % (
+            fid, files(fid), att(fid) or fid))
     a("- Wikipedia biography text is never copied (links only; CC BY-SA 4.0).")
     a("- Documentation and catalogues: CC0 1.0. Each data file states its licence in `meta.license`.")
     a("- [Complete ODbL plaque database](%s): transcription of public street memorials from OSM + Wikidata, not person records, and not mixed with the municipal additions." % FULL_DOWNLOAD)

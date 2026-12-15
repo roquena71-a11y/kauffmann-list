@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"mai",
 "rows":[
 ["mai","st-n12875938673","Alfred Mai",1881,1943,"München","mai"],
@@ -19,7 +19,6 @@
 ["maier","st-n10633341745","Anna Maier",1890,null,"Dresden","mai"],
 ["maier","st-n4495395518","Arthur Maier",1899,null,"Offenburg","mai"],
 ["maier","st-n13094908244","Auguste Maier",1894,null,"Pforzheim","mai"],
-["maier","wd-Q105366354","Babette Barbara Maier",1870,1944,"Freiburg im Breisgau","mai"],
 ["maier","st-n13482087978","Babette Maier",1870,1944,"Freiburg im Breisgau","mai"],
 ["maier","st-n13784857045","Berthold Maier",1877,1942,"Lahr/Schwarzwald","mai"],
 ["maier","st-n13784857062","Carl Maier",1868,null,"Lahr/Schwarzwald","mai"],
@@ -45,7 +44,6 @@
 ["maier","st-n3217017105","Friedrich Maier",1894,1940,"Baden-Baden","mai"],
 ["maier","st-n3372940874","Fritz Isack Maier",1910,null,"Kuppenheim","mai"],
 ["maier","st-n13750682224","Gertrud Maier",1901,null,"Offenburg","mai"],
-["maier","st-Q132183512","Gottfried Maier",1877,1942,"Freiburg im Breisgau","mai"],
 ["maier","st-Q134176966","Gretchen Luzia Maier",1905,1941,"Bruchsal","mai"],
 ["maier","st-n10633341748","Hanna Maier",1915,null,"Dresden","mai"],
 ["maier","st-Q135295709","Hans Maier",1889,1937,"Frankfurt am Main","mai"],

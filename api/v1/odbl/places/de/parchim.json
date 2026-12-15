@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":14,
+"count":13,
 "country":"DE",
 "label":"Parchim",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -17,7 +17,6 @@
 ["wd-Q104858226","Kurt Ascher",1920,"memorial","Lindenstraße 12, 19370 Parchim",53.42831,11.84991],
 ["st-Q100956119","Leo Gumpert",1877,"memorial","Lindenstraße 38, 19370 Parchim",53.42832,11.85083],
 ["st-n6473958168","Lydia Wolff",1878,"memorial","Blutstraße 8",53.42658,11.84665],
-["wd-Q104858284","Lydia Wolff",1878,"memorial","Blutstraße 8, 19370 Parchim",53.4267,11.84653],
 ["st-Q100956231","Margarethe Gumpert",1888,"memorial","Lindenstraße 38, 19370 Parchim",53.42832,11.85083],
 ["st-Q100956701","Meta Rosenberg",1882,"memorial","Fichtestraße 43, 19370 Parchim",53.42174,11.84541]
 ],

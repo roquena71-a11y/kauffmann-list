@@ -1,9 +1,8 @@
 {"columns":["stone_id","name","address","locality","lat","lon","jg","person_id"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","description":"Índice ligero para buscar placas en el mapa sin descargar data/stones.json. Solo datos de la placa (nombre, dirección, año JG). person_id apunta a la ficha en api/v1/odbl si existe.","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"wu",
 "rows":[
 ["Q131313071","Robert Wuchinger","Stiftstraße 10–14, 20099 Hamburg","Hamburg",53.557231,10.01649,"1906","st-Q131313071"],
-["Q130475145","Marie Sophie Wülbers",null,"Achim",53.00301,9.08453,"1892","st-Q130475145"],
 ["n3935692927","Sophie Wülbers","Badener Dorfstraße 31","Achim",53.003009,9.084533,"1892","st-n3935692927"],
 ["n3786153080","Alfred Moritz Wulf","Spichernstraße 24, Köln","Köln",50.943435,6.937243,"1897","st-n3786153080"],
 ["n3786153081","Betty Wulf","Spichernstraße 24, Köln","Köln",50.943433,6.937242,"1871","st-n3786153081"],
@@ -17,7 +16,6 @@
 ["Q139603132","Szyja Wulf","Uferstraße 20, 09111 Chemnitz","Chemnitz",50.8313,12.93355,"1881","st-Q139603132"],
 ["Q135234922","Volker Wulf","Hafenstraße 31, 34125 Kassel","Kassel",51.31547,9.51354,"1891","wd-Q139555438"],
 ["Q131502684","Cissy Wulff","Große Straße 76, Verden (Aller)","Verden (Aller)",52.920411,9.22903,"1867","wd-Q105462490"],
-["Q52674884","Cissy Wulff","Große Straße 76, Verden","Verden",52.920411,9.22903,"1867","wd-Q105462490"],
 ["Q44181090","Doris Wulff","Uelandsgate 14","Oslo",59.926146,10.749835,null,null],
 ["Q97574970","Elisabeth Wulff","Woldsenweg 9, 20249 Hamburg","Hamburg",53.587764,9.987169,"1867","st-Q97574970"],
 ["n13584858228","Ernst Wulff","Beim Gesundbrunnen 14, Hamburg","Hamburg",53.553784,10.037265,"1872","st-n13584858228"],

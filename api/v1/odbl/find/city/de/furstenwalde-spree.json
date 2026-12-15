@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":36,
+"count":35,
 "country":"DE",
 "label":"Fürstenwalde/Spree",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -26,7 +26,6 @@
 ["st-n9414792628","Hilde Ruth Hirsch",1913,null,"Fürstenwalde/Spree","hirsch"],
 ["st-Q137415932","Hugo Fechter",1885,1940,"Fürstenwalde/Spree","fe"],
 ["st-n9414792626","Josef ´Jossel`Prager",1909,1943,"Fürstenwalde/Spree","jo"],
-["st-Q137473073","Josef Prager",1909,1943,"Fürstenwalde/Spree","pr"],
 ["st-Q137416503","Käte Naumann",1899,1941,"Fürstenwalde/Spree","na"],
 ["st-Q137381774","Klaus Marcuse",1913,null,"Fürstenwalde/Spree","mar"],
 ["st-Q137416486","Kurt Flöricke",null,1944,"Fürstenwalde/Spree","fl"],

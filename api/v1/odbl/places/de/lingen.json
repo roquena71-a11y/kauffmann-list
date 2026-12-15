@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":51,
+"count":50,
 "country":"DE",
 "label":"Lingen",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -36,7 +36,6 @@
 ["st-n6262462399","Herman Nico de Jong",1941,"memorial","Georgstraße 12, 49809 Lingen",52.52284,7.32487],
 ["st-n4452890734","Hermann Hanauer",1888,"memorial","Gymnasialstraße 1, Lingen",52.52284,7.31653],
 ["st-n4452890737","Hermann Silbermann",1856,"memorial","Georgstraße 6, Lingen",52.52291,7.32428],
-["wd-Q104420011","Ihno Brink",1932,"memorial","Lindenstraße 45, Lingen",52.51253,7.30814],
 ["st-n6262462406","Ihno ten Brink",1932,"memorial","Lindenstraße 45, 49808 Lingen",52.51251,7.30829],
 ["st-n6262521030","Johanna Lewald",1873,"memorial","Georgstraße 57, 49809 Lingen",52.52196,7.33513],
 ["st-n6262521029","Johanna Moses",1878,"memorial","Burgstraße 49, 49808 Lingen",52.52301,7.32305],

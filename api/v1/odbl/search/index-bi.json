@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"bi",
 "rows":[
 ["st-n2948047046","Karl Biack",1900,"Salzburg",47.79571,13.06303,"bi"],
@@ -116,7 +116,6 @@
 ["st-n2601627238","René Bienes",1928,"Frankfurt a.M.",50.12208,8.65239,"bi"],
 ["st-Q123022167","Hulda Bienheim",1872,"Bremen",53.06688,8.79072,"bi"],
 ["st-n3006530782","Czerna Bienstein",1876,"Hünfeld",50.67073,9.7652,"bi"],
-["st-Q132855564","Czerna Sophie Bienstein",1876,"Hünfeld",50.67073,9.7652,"bi"],
 ["st-n3006530793","Meier Bienstein",1876,"Hünfeld",50.67075,9.7652,"bi"],
 ["st-n3282494195","Albert Bier",1882,null,50.91298,6.99055,"bi"],
 ["st-n3705505415","Albert Bier",1886,"Meckenheim",50.62306,7.02173,"bi"],
@@ -175,6 +174,7 @@
 ["st-n14246514085","Flora Bilderbeek-Denneboom",1883,"Zwolle",52.51327,6.08964,"bi"],
 ["st-n14129799792","Jane Bilderbeek-Krammer",1870,"Zwolle",52.50941,6.08528,"bi"],
 ["st-n1724532764","René Billet",1914,"Schmiden",48.83174,9.2619,"bi"],
+["st-Q100320021","Anna Billian",1885,"Tornesch",53.70293,9.7139,"bi"],
 ["st-n11934603063","Oskar Billig",1893,"Kuppenheim",48.82769,8.25559,"bi"],
 ["st-n2310732546","Sigmund Billig",1890,"Karlsruhe",49.00988,8.39577,"bi"],
 ["st-n2310956955","Hannelore Billigheimer",1929,"Karlsruhe",49.00284,8.39002,"bi"],

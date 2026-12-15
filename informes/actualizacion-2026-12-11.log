@@ -1,0 +1,1045 @@
+[2026-12-11 00:54:22] rama actualizacion-placas-2026-12-11 (solo local; este script nunca hace push)
+[2026-12-11 00:54:22] parse + match Wikipedia
+('be', 'coord') 0
+('be', 'pages') 1
+('be', 'rows') 0
+('bs', 'coord') 0
+('bs', 'pages') 3
+('bs', 'rows') 0
+('ca', 'coord') 16
+('ca', 'pages') 2
+('ca', 'rows') 20
+('cs', 'coord') 1315
+('cs', 'pages') 39
+('cs', 'rows') 2574
+('da', 'coord') 0
+('da', 'pages') 1
+('da', 'rows') 0
+('de', 'coord') 60719
+('de', 'pages') 2324
+('de', 'rows') 86951
+('en', 'coord') 1317
+('en', 'pages') 88
+('en', 'rows') 1538
+('es', 'coord') 0
+('es', 'pages') 9
+('es', 'rows') 353
+('fi', 'coord') 0
+('fi', 'pages') 1
+('fi', 'rows') 0
+('fr', 'coord') 0
+('fr', 'pages') 4
+('fr', 'rows') 145
+('fy', 'coord') 0
+('fy', 'pages') 1
+('fy', 'rows') 0
+('hu', 'coord') 0
+('hu', 'pages') 6
+('hu', 'rows') 0
+('it', 'coord') 993
+('it', 'pages') 46
+('it', 'rows') 1154
+('lb', 'coord') 0
+('lb', 'pages') 2
+('lb', 'rows') 0
+('nl', 'coord') 2105
+('nl', 'pages') 253
+('nl', 'rows') 13312
+('no', 'coord') 0
+('no', 'pages') 1
+('no', 'rows') 0
+('pl', 'coord') 0
+('pl', 'pages') 1
+('pl', 'rows') 0
+('pt', 'coord') 0
+('pt', 'pages') 1
+('pt', 'rows') 0
+('sl', 'coord') 0
+('sl', 'pages') 1
+('sl', 'rows') 0
+('sr', 'coord') 0
+('sr', 'pages') 1
+('sr', 'rows') 0
+('sv', 'coord') 0
+('sv', 'pages') 2
+('sv', 'rows') 0
+('uk', 'coord') 0
+('uk', 'pages') 1
+('uk', 'rows') 0
+ca {'filas': 20, 'dup_nombre_30m': 5, 'sin_pais': 11, 'dup_dir': 1, 'nuevo_sin_coord': 2, 'dup_nombre_calle': 1}
+cs {'filas': 2574, 'dup_imagen': 1092, 'dup_nombre_30m': 598, 'dup_nombre_300m': 4, 'nombre_invalido': 31, 'nuevo_sin_coord': 838, 'dup_interno_sin_coord': 11}
+de {'filas': 86951, 'dup_nombre_30m': 20816, 'dup_nombre_300m': 867, 'dup_imagen': 51570, 'dup_nombre_calle': 2512, 'nombre_invalido': 3745, 'dup_dir': 1516, 'NUEVO': 9, 'nuevo_sin_coord': 5885, 'dup_interno_sin_coord': 31}
+en {'filas': 1538, 'dup_imagen': 959, 'dup_nombre_30m': 450, 'nombre_invalido': 26, 'dup_nombre_300m': 29, 'dup_nombre_calle': 18, 'nuevo_sin_coord': 27, 'dup_dir': 1, 'dup_interno_sin_coord': 28}
+es {'filas': 353, 'nuevo_sin_coord': 108, 'dup_dir': 33, 'dup_nombre_calle': 89, 'dup_interno_sin_coord': 123}
+fr {'filas': 145, 'dup_imagen': 93, 'nuevo_sin_coord': 18, 'nombre_invalido': 5, 'dup_nombre_calle': 3, 'dup_interno_sin_coord': 26}
+it {'filas': 1154, 'dup_nombre_30m': 195, 'dup_imagen': 829, 'dup_nombre_300m': 24, 'NUEVO': 2, 'nombre_invalido': 5, 'dup_nombre_calle': 1, 'nuevo_sin_coord': 44, 'dup_dir': 2, 'dup_interno_sin_coord': 52}
+nl {'filas': 13312, 'dup_imagen': 8235, 'dup_nombre_30m': 58, 'dup_nombre_300m': 12, 'nombre_invalido': 52, 'nuevo_sin_coord': 1552, 'dup_dir': 2726, 'dup_nombre_calle': 299, 'dup_interno_sin_coord': 378}
+nuevos con coord 11 {'DE': 8, 'IT': 2, 'NL': 1}
+sin coord 8474
+{'ya_en_el_mapa': 1284, 'excluido_o_retirado': 188, 'sin_direccion': 1201, 'a_geocodificar': 1154}
+[2026-12-11 00:56:21] geocodificación (caché; PDOK/BAG para NL, Nominatim ≤1 consulta/s)
+pdok consultas 568 pendientes 0
+nominatim consultas 3477 pendientes 4
+{'sin_resultado': 2009, 'no_es_casa': 2041, 'region_sin_localidad': 37, 'sin_direccion': 1446, 'direccion_historica': 12, 'otra_localidad_nominatim': 263, 'otra_calle_nominatim': 22, 'otro_pais': 1, 'otro_numero': 556, 'otra_calle': 197, 'otra_localidad': 137, 'ACEPTADA_nominatim-address': 1381, 'atipico_vs_articulo': 17, 'ACEPTADA_pdok-bag': 355} de 8474
+de {'filas': 1256, 'dup_nombre_30m': 1157, 'dup_nombre_300m': 91, 'NUEVO': 8}
+en {'filas': 1, 'dup_nombre_30m': 1}
+es {'filas': 29, 'dup_nombre_30m': 27, 'dup_nombre_300m': 2}
+it {'filas': 2, 'dup_nombre_30m': 1, 'dup_nombre_300m': 1}
+nl {'filas': 448, 'dup_nombre_30m': 393, 'dup_nombre_300m': 54, 'NUEVO': 1}
+nuevos con coord 9 {'DE': 6, 'BA': 1, 'FR': 1, 'NL': 1}
+sin coord 0
+nodos/ítems excluidos con nombre: 4670 Counter({'osm-node': 3078, 'wikidata-p625': 1592})
+{'sin_segunda_fuente': 6643, 'CORROBORADA_osm-node_cerca_15km': 60, 'CORROBORADA_wikidata-p625_cerca_15km': 26, 'ya_geocodificada': 1736, 'ambigua': 6, 'CORROBORADA_osm-node_calle': 3, 'descartada_nodo_repetido': 14}
+Counter({'cs': 46, 'de': 24, 'nl': 4, 'es': 1})
+cs {'filas': 46, 'dup_nombre_30m': 46}
+de {'filas': 24, 'dup_nombre_30m': 22, 'dup_nombre_300m': 2}
+es {'filas': 1, 'dup_nombre_300m': 1}
+nl {'filas': 4, 'dup_nombre_30m': 3, 'NUEVO': 1}
+nuevos con coord 1 {'NL': 1}
+sin coord 0
+[2026-12-11 00:56:32] match OSM / Wikidata / portales
+AD {'osm': 8, 'ya_id': 7, 'excluido_antes': 1}
+AT {'osm': 1502, 'excluido_antes': 415, 'ya_id': 1087}
+BA {'osm': 1, 'sin_nombre': 1}
+BE {'osm': 239, 'ya_id': 180, 'excluido_antes': 59}
+CH {'osm': 38, 'ya_id': 33, 'excluido_antes': 5}
+CZ {'osm': 2186, 'ya_id': 1072, 'excluido_antes': 1107, 'dup_nombre_coord': 7}
+DE {'osm': 38231, 'ya_id': 37520, 'dup_nombre_coord': 508, 'sin_datos': 10, 'repetido_en_otro_extracto': 7870, 'sin_nombre': 93, 'NUEVO': 4, 'ya_wd': 95, 'nombre_no_coincide_inscripcion': 1}
+DE-BE {'osm': 7864, 'ya_id': 7789, 'dup_nombre_coord': 70, 'ya_wd': 5}
+DK {'osm': 19, 'ya_id': 2, 'excluido_antes': 17}
+FI {'osm': 8, 'excluido_antes': 1, 'ya_id': 7}
+FR {'osm': 1394, 'ya_id': 1144, 'excluido_antes': 247, 'dup_nombre_coord': 1, 'sin_datos': 2}
+GB {'osm': 3, 'ya_id': 1, 'excluido_antes': 2}
+GR {'osm': 7, 'excluido_antes': 7}
+HR {'osm': 33, 'ya_id': 11, 'excluido_antes': 22}
+HU {'osm': 371, 'ya_id': 85, 'excluido_antes': 286}
+IE {'osm': 8, 'excluido_antes': 1, 'ya_id': 6, 'sin_datos': 1}
+IT {'osm': 561, 'ya_id': 384, 'excluido_antes': 176, 'dup_nombre_coord': 1}
+LI {'osm': 2, 'ya_id': 2}
+LU {'osm': 144, 'ya_id': 140, 'excluido_antes': 4, 'repetido_en_otro_extracto': 6}
+LV {'osm': 4, 'ya_id': 4}
+MK {'osm': 1, 'sin_datos': 1}
+NL {'repetido_en_otro_extracto': 8, 'osm': 2742, 'excluido_antes': 1439, 'ya_id': 1287, 'dup_nombre_coord': 8, 'sin_nombre': 8}
+NO {'osm': 164, 'excluido_antes': 86, 'ya_id': 76, 'dup_nombre_coord': 1, 'ya_wd': 1}
+PL {'osm': 50, 'excluido_antes': 20, 'ya_id': 30, 'repetido_en_otro_extracto': 3}
+RU {'osm': 47, 'sin_datos': 40, 'sin_nombre': 7}
+SE {'osm': 7, 'ya_id': 6, 'excluido_antes': 1}
+SI {'osm': 6, 'excluido_antes': 6}
+SK {'osm': 83, 'ya_id': 33, 'excluido_antes': 50}
+UA {'osm': 88, 'excluido_antes': 88}
+XK {'osm': 1, 'sin_datos': 1}
+candidatos 4
+{'CZ': 67, 'DE': 2322, 'HR': 1, 'IT': 4, 'NL': 44, 'BE': 52, 'MD': 2, 'NO': 1, 'ES': 2, 'FR': 8, 'XX': 11, 'AT': 18, 'CH': 1, 'DK': 10}
+AT {'excluido_antes': 40, 'dup_nombre_coord': 3, 'NUEVO': 2}
+CH {'dup_nombre_coord': 3, 'excluido_antes': 18}
+CZ {'excluido_antes': 1235}
+DE {'dup_nombre_coord': 1000, 'NUEVO': 230, 'nombre_no_coincide_inscripcion': 3}
+DK {'excluido_antes': 5}
+ES {'excluido_antes': 35}
+FR {'excluido_antes': 19, 'dup_nombre_coord': 5, 'NUEVO': 1}
+HU {'excluido_antes': 6}
+IT {'excluido_antes': 62, 'dup_nombre_coord': 1}
+NL {'excluido_antes': 8}
+NO {'excluido_antes': 161, 'dup_nombre_coord': 2}
+PL {'dup_nombre_coord': 3, 'excluido_antes': 2}
+RO {'excluido_antes': 1}
+SK {'excluido_antes': 1}
+XX {'dup_nombre_coord': 8, 'NUEVO': 1}
+234
+aachen {'filas': 96, 'ya_esta:misma_direccion_y_nombre': 74, 'nombre_invalido': 8, 'ya_esta:nombre_30m': 13, 'ya_esta:mismo_nombre_300m': 1}
+berlin {'filas': 11216, 'ya_esta:misma_direccion_y_nombre': 10059, 'ya_esta:nombre_30m': 544, 'ya_esta:mismo_id': 386, 'ya_esta:mismo_nombre_300m': 207, 'NUEVO': 8, 'ya_esta:errata_80m': 6, 'ya_esta:nombre_contenido_300m': 5, 'nombre_invalido': 1}
+essen {'filas': 462, 'ya_esta:mismo_nombre_300m': 34, 'ya_esta:nombre_30m': 402, 'ya_esta:mismo_id': 25, 'NUEVO': 1}
+duisburg {'filas': 304, 'ya_esta:mismo_nombre_300m': 24, 'ya_esta:nombre_30m': 270, 'ya_esta:mismo_id': 9, 'NUEVO': 1}
+schwalmtal {'filas': 7, 'ya_esta:misma_direccion_y_nombre': 5, 'ya_esta:nombre_30m': 2}
+madrid {'filas': 127, 'ya_esta:nombre_30m': 65, 'ya_esta:mismo_id': 46, 'ya_esta:mismo_nombre_300m': 14, 'NUEVO': 1, 'ya_esta:nombre_contenido_300m': 1}
+genid: 0 arreglables 0 sin arreglo []
+escritos 0
+[2026-12-11 00:56:42] dedupe central
+osm {'retirado_en_limpieza': 4}
+osmrec {'nombre_30m': 665, 'mismo_id': 553, 'mismo_nombre_300m': 22}
+wd {'retirado_en_limpieza': 233}
+opendata {'retirado_en_limpieza': 10, 'coincide_con_retirada:misma_direccion_y_nombre': 1}
+wp {'mismo_nombre_300m': 4, 'errata_80m': 2, 'nombre_30m': 2, 'coincide_con_retirada:misma_direccion_y_nombre': 1, 'no_persona_o_grupo': 1, 'NUEVO': 1}
+wpgeo {'misma_direccion_y_nombre': 4, 'NUEVO': 2, 'mismo_nombre_300m': 2, 'coincide_con_retirada:nombre_30m': 1}
+wpcorr {'NUEVO': 1}
+wdgeo {'misma_direccion_y_nombre': 505, 'nombre_30m': 215, 'NUEVO': 39, 'mismo_nombre_300m': 16, 'nombre_contenido_300m': 5}
+NUEVOS por país {'DE': 36, 'NL': 3, 'MD': 2, 'IT': 1, 'BA': 1}
+[2026-12-11 00:56:46] escribir altas
+data/osm47-added-20261206.json +0 = 823
+data/wd47-added-20261206.json +0 = 107
+data/berlin-added-20261121.json +0 = 386
+wp47-added-20261206.json + 1 = 15337 {'NL': 1}
+wpgeo47-added-20261206.json + 2 = 11427 {'BA': 1, 'NL': 1}
+descartadas {'fuera_del_pais': 1}
+ 
+altas {'osm47': 596, 'wd47': 6, 'berlin': 115, 'wp47': 770, 'wpgeo47': 199, 'essen': 26, 'duisburg': 10, 'madrid': 47} total 1769
+anuladas {} []
+[2026-12-11 00:56:47] colocar (dla/dlo de dibujo) solo las nuevas
+nuevas 1758; ocupadas previas 100368
+grupos nuevos: 883 (mayor 17)
+== NL (682 placas) ==
+  geo NL: 118915 edif, 25154 vías
+  12 grid cols=4 ang=0.00 move=3.34 ids=['wp-decef445c6', 'wp-117c49df25', 'wp-21915faaa8', 'wp-1163fa93e5', 'wp-c98e6a0751', 'wp-f771853814', 'wp-f46cf8769d', 'wp-c71e97b96a', 'wp-023864d56a', 'wp-a965fcce59', 'wp-41e7ff5ee2', 'wp-386a475ffc']
+  9 grid cols=3 ang=0.00 move=2.62 ids=['wp-648c66ac83', 'wp-9efd2ad33b', 'wp-fb5a68afe5', 'wp-f3fcc86c47', 'wp-6806533ed8', 'wp-ad0a57be41', 'wp-3ba20dc6a1', 'wp-5d26d08732', 'wp-3a5b74385c']
+  7 grid cols=7 ang=0.00 move=5.55 ids=['wp-f2278dd7f5', 'wp-a4d864d6e8', 'wp-27ca329b44', 'wp-e30e7acb7f', 'wp-ca5e25437a', 'wp-5ced6ebddd', 'wp-898e4bbf57']
+  7 grid cols=7 ang=0.00 move=5.55 ids=['wp-d2dffaecfa', 'wp-b612ba3e7c', 'wp-59142dcfd5', 'wp-4d529bd120', 'wp-4110ee4206', 'wp-172747e031', 'wp-f4dfeba368']
+  7 grid cols=7 ang=0.00 move=5.55 ids=['wp-5eb3eefdda', 'wp-08e7af847d', 'wp-8a1144984e', 'wp-2f77c2ce3d', 'wp-64b215f976', 'wp-a2266b0a1f', 'wp-e3d469d7c1']
+  7 grid cols=7 ang=0.00 move=5.55 ids=['wp-459d64e4e4', 'wp-ede268d282', 'wp-e4018ba569', 'wp-7467d8eca7', 'wp-1f8ed89348', 'wp-c2973941fe', 'wp-d3b5fe1179']
+  6 grid cols=6 ang=0.77 move=5.91 ids=['n13580701905', 'n13580701904', 'n13580701913', 'n13580701908', 'n13580701906', 'n10176906132']
+  6 grid cols=6 ang=0.00 move=4.62 ids=['wp-9c6d904e30', 'wp-33b8acff2a', 'wp-7330c44672', 'wp-f017d7b10d', 'wp-09d78287f2', 'wp-7790f39006']
+  6 grid cols=6 ang=0.00 move=4.62 ids=['wp-2b70a37680', 'wp-41b58bdf1e', 'wp-0bca2e89fc', 'wp-421371e606', 'wp-46d5b0eee7', 'wp-125f39cdec']
+  6 grid cols=6 ang=0.00 move=4.62 ids=['wp-53d2cfc438', 'wp-914ab31069', 'wp-a1b3da6251', 'wp-54b6cc9e02', 'wp-21812809b2', 'wp-52da497e6d']
+  6 grid cols=6 ang=0.00 move=4.63 ids=['wp-187db368fc', 'wp-197ee745f4', 'wp-7171a035b5', 'wp-421f7d05e7', 'wp-bd465c9dd1', 'wp-8d73503b21']
+  6 grid cols=6 ang=0.00 move=4.62 ids=['wp-572bb96bcb', 'wp-05ca3dc2c7', 'wp-72c7488cd2', 'wp-a7c0d8b453', 'wp-dcc2d258a1', 'wp-cb1dbce9f0']
+  6 grid cols=6 ang=0.00 move=4.62 ids=['wp-21612811ac', 'wp-e4e309426d', 'wp-86aab28aba', 'wp-bee5319fe7', 'wp-cd41d0afcc', 'wp-c8d25ffb55']
+  6 grid cols=6 ang=0.00 move=4.63 ids=['wp-92b5b09efd', 'wp-5edbe2611e', 'wp-a8385de940', 'wp-0f36fffb96', 'wp-a9cd87b44b', 'wp-ba2b42e8a1']
+  6 grid cols=6 ang=0.00 move=4.62 ids=['wp-362052dee7', 'wp-9b69067bac', 'wp-8aeff79bb8', 'wp-da890babcd', 'wp-a2133da5fb', 'wp-b577f084e0']
+  5 grid cols=5 ang=0.00 move=3.70 ids=['wp-f17fffdd0b', 'wp-ad69d51dfa', 'wp-3c713d5656', 'wp-cfb938c437', 'wp-50e3f56b1e']
+  5 grid cols=5 ang=0.00 move=3.70 ids=['wp-e1ce01c0d8', 'wp-388f168c48', 'wp-d82eed8ee0', 'wp-94a83932fb', 'wp-6d2e200d28']
+  5 grid cols=5 ang=0.00 move=3.70 ids=['wp-87508f69f5', 'wp-c67c53fada', 'wp-bb5a3a29b6', 'wp-0fae3962d7', 'wp-04c41b713e']
+  5 grid cols=5 ang=0.00 move=3.70 ids=['wp-435d246268', 'wp-1bb7e941e7', 'wp-d8e353614e', 'wp-2f688deaef', 'wp-390d588fe9']
+  5 grid cols=5 ang=0.00 move=3.70 ids=['wp-0c5ed705a5', 'wp-c5a9df498b', 'wp-a3c90747e3', 'wp-2ab30c5145', 'wp-8a436f17ae']
+  5 grid cols=5 ang=0.00 move=3.70 ids=['wp-db0829248d', 'wp-a8141cb906', 'wp-574f2fc03b', 'wp-24383271fb', 'wp-45fc489cd0']
+  5 grid cols=5 ang=0.00 move=3.70 ids=['wp-ee2b6857e3', 'wp-8c4dfa55f9', 'wp-b791660414', 'wp-0633d98324', 'wp-85fa5dd2bf']
+  5 grid cols=5 ang=0.00 move=3.70 ids=['wp-c3bcb02f59', 'wp-dcb01d49bb', 'wp-37a83f5b42', 'wp-16d77dd118', 'wp-fb055d205d']
+  5 grid cols=5 ang=0.00 move=3.70 ids=['wp-80394d713a', 'wp-c2d61b4691', 'wp-d859a4f27e', 'wp-b9bb16452e', 'wp-061c5085bf']
+  4 grid cols=4 ang=2.71 move=2.85 ids=['n12728049801', 'n12728049901', 'n12728050001', 'n12728049902']
+  4 grid cols=4 ang=0.00 move=2.77 ids=['wp-b1905efbd2', 'wp-3dd7920874', 'wp-cd00e9a7d8', 'wp-2691326ddc']
+  4 grid cols=4 ang=0.00 move=2.77 ids=['wp-e8d6cbd21a', 'wp-e8984fa8ae', 'wp-d2b6717c38', 'wp-efc4a272d2']
+  4 grid cols=4 ang=0.00 move=2.77 ids=['wp-cd2213784e', 'wp-ecd45ead72', 'wp-142f50b36a', 'wp-0b7f7556ed']
+  4 grid cols=4 ang=0.00 move=2.77 ids=['wp-73a033807b', 'wp-af1590347d', 'wp-bf4c29094d', 'wp-35f5a36101']
+  4 grid cols=4 ang=0.00 move=2.77 ids=['wp-66083d9af3', 'wp-2e41bd187a', 'wp-8664b9b41c', 'wp-ac483b93b3']
+  4 grid cols=4 ang=0.00 move=2.77 ids=['wp-91f3c7501d', 'wp-9c3a00d489', 'wp-67a934e3a5', 'wp-4f19aa3ce3']
+  4 grid cols=4 ang=0.00 move=2.77 ids=['wp-98d7fa142f', 'wp-a810083869', 'wp-0660e4cd87', 'wp-97dbe1cb78']
+  4 grid cols=4 ang=0.00 move=2.77 ids=['wp-3ff0a6f177', 'wp-553a3d2c17', 'wp-646543baf8', 'wp-ea07922430']
+  4 grid cols=4 ang=0.00 move=2.78 ids=['wp-3a00a7a4d5', 'wp-95e35c99bf', 'wp-b484dca21e', 'wp-86985a4dde']
+  4 grid cols=4 ang=0.00 move=2.78 ids=['wp-7ce297e1e3', 'wp-0b386c97c2', 'wp-232abd69bd', 'wp-e9ea1967b0']
+  4 grid cols=4 ang=0.00 move=2.78 ids=['wp-52a69aaaf8', 'wp-5794ab1c90', 'wp-9b190910f9', 'wp-139a2a23a6']
+  4 grid cols=4 ang=0.00 move=2.78 ids=['wp-b87e3fe493', 'wp-7f3e0b6f9e', 'wp-b45d1895dc', 'wp-409f76f826']
+  4 grid cols=4 ang=0.00 move=2.77 ids=['wp-76c6f021b6', 'wp-84901e72a8', 'wp-d0e77021ad', 'wp-8d89ae1afa']
+  4 grid cols=4 ang=0.00 move=2.77 ids=['wp-62d0a030b0', 'wp-8644443f9f', 'wp-07cca66770', 'wp-fe2ca66ce4']
+  4 grid cols=4 ang=0.00 move=2.78 ids=['wp-0e18bb94da', 'wp-4e59462f7e', 'wp-346b24f65d', 'wp-715c5ea978']
+  4 grid cols=4 ang=0.00 move=2.78 ids=['wp-34d39a8148', 'wp-77da78b593', 'wp-03b8b5cda8', 'wp-b35cbd7e33']
+  4 grid cols=4 ang=0.00 move=2.77 ids=['wp-9e7543ec51', 'wp-da1ee251e3', 'wp-63a142f02b', 'wp-4e6ccf4cc1']
+  4 grid cols=4 ang=0.00 move=2.78 ids=['wp-fc2265b446', 'wp-187f43026a', 'wp-a077e977fc', 'wp-651a8a60c7']
+  4 grid cols=4 ang=0.00 move=2.78 ids=['wp-a410c04b47', 'wp-a38039ed11', 'wp-57963ea216', 'wp-b21c7da778']
+  4 grid cols=4 ang=0.00 move=2.78 ids=['wp-757f7db7f2', 'wp-4abd28ad9f', 'wp-0b002d94b7', 'wp-4473f4a137']
+  4 grid cols=4 ang=0.00 move=2.78 ids=['wp-255fe52202', 'wp-7d10584820', 'wp-c19d2e8b42', 'wp-f25dd92b46']
+  4 grid cols=4 ang=0.00 move=2.78 ids=['wp-5295cee0da', 'wp-2c4c7aceb8', 'wp-f1ce30836e', 'wp-3d7432e75f']
+  4 grid cols=4 ang=1.33 move=2.78 ids=['wp-751fb2e310', 'wp-90b3e0f77d', 'wp-ae909c3782', 'wp-e679127e6f']
+  4 grid cols=4 ang=0.00 move=2.78 ids=['wp-bd8d4d9940', 'wp-ffd674f7df', 'wp-22fc6a58ea', 'wp-3773013d45']
+  4 grid cols=4 ang=0.00 move=2.77 ids=['wp-19ff5d4a3e', 'wp-3c14ab66b3', 'wp-e7dfa48010', 'wp-843da6e853']
+  4 grid cols=4 ang=0.00 move=2.78 ids=['wp-13e3b44841', 'wp-91c4bd7a99', 'wp-79b7e9cc51', 'wp-bd28774c41']
+  4 grid cols=4 ang=0.00 move=2.78 ids=['wp-f9fc89f6f0', 'wp-abd1d7ebb1', 'wp-077bc97a7d', 'wp-c7cd53ab76']
+  4 grid cols=4 ang=0.00 move=2.78 ids=['wp-137c54d36f', 'wp-4057b9ee5c', 'wp-8e952f6baa', 'wp-2ac6ebb370']
+  4 grid cols=4 ang=0.00 move=2.77 ids=['wp-0d572e8260', 'wp-e339a00fa7', 'wp-6e262e5b3d', 'wp-90343360cf']
+  4 grid cols=4 ang=0.00 move=2.77 ids=['wp-2d085f549f', 'wp-1d27b65266', 'wp-2609e4d2b8', 'wp-75f323d2a6']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-fc9ed27ed5', 'wp-9154a1e6ca', 'wp-b84fa9da62']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-c14cc1f5f4', 'wp-15f8fa243a', 'wp-4b9098eb9e']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-bd56499d60', 'wp-c4c692916c', 'wp-4db2a2ce7b']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-a8c8de3b34', 'wp-0ce647b253', 'wp-994a8bc0aa']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-d52332ab69', 'wp-04dd9460ab', 'wp-913ae1ddb8']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-78f644a70f', 'wp-bbcd9218f4', 'wp-3e647f2df2']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-3950da13f1', 'wp-24c927d779', 'wp-c5565d268f']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-15d4f20587', 'wp-bac039fc12', 'wp-bfadc5f1bf']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-a53708d0c0', 'wp-900d45ec59', 'wp-330deb25e7']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-aadf4f5298', 'wp-cfec44eb81', 'wp-8e17a2f083']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-061607dc77', 'wp-6794ff0dc1', 'wp-1e1c11e41a']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-b8bae3e942', 'wp-41c24f8bcd', 'wp-cbe5bb1fda']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-4eb39e8567', 'wp-b7b1437dfa', 'wp-94e0914966']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-a00da9eff4', 'wp-5899ca4598', 'wp-c7faa7ba88']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-4674e93dcf', 'wp-0328caabec', 'wp-ad89e2ad7c']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-ed8d84e6cf', 'wp-e7a3cd06aa', 'wp-774e7ce127']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-2e51b2fd45', 'wp-86034e11d4', 'wp-c71c99ff9e']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-ecffde0881', 'wp-1631a3d971', 'wp-961e034be7']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-d65f75d8d4', 'wp-826c7aa6da', 'wp-089b784696']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-1e75119f42', 'wp-7846649246', 'wp-c1961a0e27']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-7f7992084f', 'wp-9a73adf005', 'wp-5cd4d19368']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-def78ba781', 'wp-38ac7545ce', 'wp-1feb59d113']
+  3 grid cols=3 ang=1.49 move=3.31 ids=['wp-37a14ecfe7', 'wp-6a683b34b7', 'wp-4edc732558']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-60bdc79265', 'wp-44b5fa36e0', 'wp-5f7d353c9e']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-060043b4fe', 'wp-fa069398a0', 'wp-1680859206']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-ab4202d475', 'wp-8398b9ffd3', 'wp-d4795a51dc']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-fe885ab125', 'wp-13c9a1c718', 'wp-9d87df737d']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-7c510fdd26', 'wp-a7b4e430c8', 'wp-9296e65efa']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-08e67e3b86', 'wp-e1395f22a9', 'wp-d6f21906cf']
+  3 grid cols=3 ang=2.09 move=3.96 ids=['wp-63522ad63d', 'wp-cba095fb38', 'wp-6bc6caf7bc']
+  3 grid cols=3 ang=0.54 move=1.85 ids=['wp-4f535cf8e0', 'wp-388b49e7ed', 'wp-e37610ddc6']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-69bdf3aade', 'wp-7bdc681436', 'wp-b02d958615']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-8537701844', 'wp-1f7cc2af79', 'wp-bb8cc34e8a']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-ebd0751059', 'wp-c766627458', 'wp-78755887e4']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-36f51c51ce', 'wp-ce959fb76b', 'wp-28ac07031e']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-31440f050d', 'wp-dbd80f962f', 'wp-4c3cd20e45']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-3797b8c6d5', 'wp-d3121a1e0a', 'wp-2da1833c1c']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-deb890be7e', 'wp-4c6bd4f63c', 'wp-cb513a18b5']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-eaaed632f7', 'wp-6d2936f384', 'wp-9010943f0b']
+  3 grid cols=1 ang=2.94 move=4.97 ids=['wp-f8e8880e27', 'wp-be62574a07', 'wp-21f83adc4a']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-4e48cbaf84', 'wp-ba47a39bc4', 'wp-f78f762f86']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-34d36e270d', 'wp-7a5c694ce3', 'wp-c65ea3b68a']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-ba618ea0d1', 'wp-d4d063be14', 'wp-ade019a346']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-9bf6474b4a', 'wp-b58dae6a87', 'wp-4a80448bb2']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-e4e51cd689', 'wp-f190683ed4', 'wp-7be8dfab4c']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-87b6fcb9fa', 'wp-01d1d02855', 'wp-3b58cd423d']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-2420d466fd', 'wp-7347b6e2ab', 'wp-2b1af8dfa5']
+  2 grid cols=2 ang=1.42 move=1.74 ids=['n9944105266', 'n13580679452']
+  2 grid cols=2 ang=2.19 move=1.51 ids=['n13580679471', 'n13580679472']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-e0519fab0f', 'wp-fbed68ad18']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-90a96dcba8', 'wp-78ac239e5d']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-2f4c7d0dbf', 'wp-225c3e18e8']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-55880682d6', 'wp-40441ad234']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-2d84e061e9', 'wp-e8c60ecbb8']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-bc7e077786', 'wp-7582d5255e']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-7252190bb2', 'wp-6acb6571a0']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-fb54a32cff', 'wp-985d1bc883']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-cd01c7e876', 'wp-d49d12e687']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-c20865d857', 'wp-6bc099f06f']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-f0571e5945', 'wp-e2580fb452']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-b1250ce6e8', 'wp-edf7756820']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-d61c495664', 'wp-5d71e039a0']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-567ad47df3', 'wp-f3c260c1e1']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-fadea86a70', 'wp-198cc21316']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-8ffd912f73', 'wp-a9b43cbbf7']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-7e5883c0fb', 'wp-716eb0106a']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-da33535c5a', 'wp-c14b0db0fc']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-3cfe9e1ed6', 'wp-36daf7291d']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-c72876dc9c', 'wp-76bf30563e']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-566863fcd7', 'wp-3333072554']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-70e82c61e5', 'wp-8d0a48a13a']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-b57138a87a', 'wp-9a0e646744']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-ce5c363674', 'wp-a36011deda']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-c9c0b960b5', 'wp-cce0619008']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-b57d88a8aa', 'wp-cb0eb2d219']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-bbf2f4cf46', 'wp-2169de8d4d']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-d935657a7c', 'wp-d7259de2ac']
+  2 grid cols=2 ang=0.52 move=0.93 ids=['wp-415fca63b9', 'wp-428f849f7d']
+  2 grid cols=2 ang=0.53 move=0.93 ids=['wp-01a1edb502', 'wp-90a2112728']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-cbea6f712d', 'wp-402f33219e']
+  2 grid cols=2 ang=0.41 move=0.93 ids=['wp-18b0824141', 'wp-00b16df126']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-7e927a8472', 'wp-28f21a5a3e']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-cf22c8b78a', 'wp-a753b8d12c']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-289e9611cf', 'wp-914b280f5c']
+  2 grid cols=2 ang=0.52 move=0.93 ids=['wp-f41c873889', 'wp-6621ab09fa']
+  2 grid cols=2 ang=0.00 move=1.43 ids=['wp-d5eb04f9f1', 'wp-f691f273bf']
+  2 grid cols=2 ang=3.04 move=2.67 ids=['wp-11cdbf1e55', 'wp-a4e8058cfb']
+  2 grid cols=2 ang=0.23 move=0.93 ids=['wp-78280e4f98', 'wp-799f5f6262']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-24c9fef5d2', 'wp-153f9ec83d']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-ca76456583', 'wp-1485456c9e']
+  2 grid cols=2 ang=0.53 move=0.93 ids=['wp-08a2c99ea2', 'wp-01cca52079']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-f767a3045d', 'wp-19250a171b']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-3f686663d9', 'wp-bd0c43ef47']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-c6b2829283', 'wp-564792fbd0']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-61767d893b', 'wp-0e3f09361b']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-ae47e9718f', 'wp-69a4ce17a6']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-f240504a7c', 'wp-1d1ed9b33e']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-ecb55b4855', 'wp-1a6c192ec0']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-71cb9d7243', 'wp-7a68036118']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-2876a0cd51', 'wp-23d41cfed4']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-d794fb03bb', 'wp-f5c07bd62e']
+  2 grid cols=2 ang=3.06 move=0.93 ids=['wp-89fef36951', 'wp-fd481b7357']
+  2 grid cols=2 ang=0.55 move=0.93 ids=['wp-57ba587a7b', 'wp-b4e306ea22']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-8b1c7bd960', 'wp-9158b831ee']
+  2 grid cols=2 ang=0.23 move=0.93 ids=['wp-1de965498b', 'wp-0ac42402c4']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-8a2b83c930', 'wp-ee14ea91b7']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-871929a057', 'wp-51c4c925f0']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-9a0e189687', 'wp-c671e79c37']
+  2 grid cols=2 ang=0.21 move=0.93 ids=['wp-e1190682c8', 'wp-8d5cb4f581']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-dc5ee98273', 'wp-29a73fce2e']
+  2 grid cols=2 ang=2.09 move=3.14 ids=['wp-add754bcc2', 'wp-10dcefc4de']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-3cadf643bf', 'wp-51a2edc2ff']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-de0e468bf9', 'wp-24ec3ff100']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-8ffc6c99b4', 'wp-1edc4dbfe1']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-44042ddc6c', 'wp-2ecaee28c4']
+  2 grid cols=2 ang=2.84 move=0.93 ids=['wp-de6ef0ce52', 'wp-6db09d1a7a']
+  2 grid cols=2 ang=0.54 move=0.93 ids=['wp-69f6fa4140', 'wp-8cb2bbac26']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-acf1c9f7e2', 'wp-917be94c4a']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-d0a56d61c5', 'wp-24b5e4312a']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-0df7c8931b', 'wp-cc4bdeadd5']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-bb5dbc43d9', 'wp-a942608e47']
+  2 grid cols=2 ang=0.00 move=1.76 ids=['wp-a2b704eebf', 'wp-b91847b59d']
+  2 grid cols=2 ang=0.47 move=10.43 ids=['wp-fd1112bc62', 'wp-3bf0176e45']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-825a5141f3', 'wp-36bf146f49']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-e3bbcf2da7', 'wp-1ed632a592']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-02206e6f47', 'wp-d01723cd49']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-c0244b4320', 'wp-d330ff0c58']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-3871ba1c74', 'wp-4e123e5bc7']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['wp-33a18a020d', 'wp-597475685e']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-11aced9537', 'wp-fbb0f675e4']
+  2 grid cols=2 ang=1.92 move=1.04 ids=['wp-3ac55d6a4d', 'wp-c297a6b251']
+  2 grid cols=2 ang=1.85 move=1.50 ids=['wp-e46b4e7a53', 'wp-cb9941f790']
+  1 grid cols=1 ang=2.29 move=0.50 ids=['n13580701976']
+  1 grid cols=1 ang=3.07 move=1.68 ids=['n13580701991']
+  1 grid cols=1 ang=0.21 move=2.50 ids=['n14260026965']
+  1 grid cols=1 ang=1.38 move=4.50 ids=['wp-aac7b8113f']
+  1 grid cols=1 ang=0.00 move=1.58 ids=['wp-298fbef906']
+  1 grid cols=1 ang=2.11 move=6.50 ids=['wp-7fda22f401']
+  1 grid cols=1 ang=2.13 move=4.00 ids=['wp-368f080512']
+  1 grid cols=1 ang=3.04 move=5.50 ids=['wp-9b8ef200a5']
+  1 grid cols=1 ang=2.23 move=1.00 ids=['wp-11d5787c0b']
+== CZ (638 placas) ==
+  geo CZ: 33584 edif, 24091 vías
+  9 grid cols=3 ang=2.60 move=5.14 ids=['n12739050364', 'n12739063126', 'n12739063127', 'n12739066413', 'n12739070573', 'n12739066588', 'n12739062657', 'n12739087957', 'n12739087518']
+  8 grid cols=8 ang=1.41 move=6.65 ids=['n13694120538', 'n13694120540', 'n13694101057', 'n13694120539', 'n13694101058', 'n13694101056', 'n13694120541', 'n13694120537']
+  7 grid cols=7 ang=2.04 move=5.96 ids=['n13729366760', 'n13729456542', 'n13729366542', 'n13729366541', 'n13729366539', 'n13729456543', 'n13729366540']
+  7 grid cols=7 ang=0.01 move=7.04 ids=['wp-b32a2c98ea', 'wp-9e1d541e90', 'wp-f28c00027c', 'wp-bee593c5be', 'wp-cbedd64823', 'wp-fe9793d37e', 'wp-5485f3e3b6']
+  6 grid cols=6 ang=1.49 move=3.53 ids=['n14466023222', 'n14466023220', 'n14466023221', 'n14466019822', 'n14466021639', 'n14466021640']
+  6 grid cols=6 ang=1.22 move=4.26 ids=['n13753500176', 'n13753500175', 'n13753493691', 'n13753500174', 'n13753500177', 'n13753493692']
+  6 grid cols=6 ang=3.14 move=4.63 ids=['wp-180cf35e1f', 'wp-5ee95a48e7', 'wp-7c00c43a50', 'wp-b27a18ba13', 'wp-ad68735b6e', 'wp-1446415d25']
+  5 grid cols=5 ang=0.00 move=3.97 ids=['n14465964802', 'n14465964801', 'n14465964803', 'n14465954822', 'n14465964804']
+  5 grid cols=5 ang=1.80 move=3.83 ids=['n12361196227', 'n12361141428', 'n12361200821', 'n12361190560', 'n12361147370']
+  5 grid cols=5 ang=0.27 move=3.88 ids=['n12361380923', 'n12361379607', 'n12361374110', 'n12361383264', 'n12361374016']
+  5 grid cols=5 ang=1.22 move=4.02 ids=['n12776312437', 'n12776312438', 'n12776312435', 'n12776312439', 'n12776312436']
+  5 grid cols=5 ang=0.40 move=5.42 ids=['n12821108879', 'n12821108878', 'n12821108877', 'n12821108880', 'n12821108876']
+  5 grid cols=5 ang=0.85 move=3.85 ids=['n12953587023', 'n12953587024', 'n12953587020', 'n12953587022', 'n12953587021']
+  5 grid cols=5 ang=1.21 move=3.72 ids=['n13033966361', 'n13033965189', 'n13033966362', 'n13033965190', 'n13033965188']
+  5 grid cols=5 ang=1.67 move=3.94 ids=['n13055808768', 'n13055808765', 'n13055808766', 'n13055808767', 'n13055808769']
+  5 grid cols=5 ang=3.08 move=5.25 ids=['n13065195066', 'n13065219325', 'n13065196516', 'n13065217941', 'n13065193459']
+  5 grid cols=5 ang=1.82 move=4.58 ids=['n13188300478', 'n13188300476', 'n13188300477', 'n13188300474', 'n13188300475']
+  5 grid cols=5 ang=1.16 move=4.34 ids=['n13694094873', 'n13694094875', 'n13694094872', 'n13694094874', 'n13694130350']
+  5 grid cols=5 ang=0.34 move=4.32 ids=['n13719043794', 'n13719066527', 'n13719043796', 'n13719066526', 'n13719043795']
+  5 grid cols=5 ang=1.56 move=4.82 ids=['n13794103925', 'n13794130483', 'n13794132637', 'n13794139070', 'n13794130484']
+  5 grid cols=5 ang=1.54 move=5.60 ids=['n13845355423', 'n13891785183', 'n13891916324', 'n13891880710', 'n13891886928']
+  5 grid cols=5 ang=1.74 move=4.90 ids=['wp-023f99e0ad', 'wp-3917f41311', 'wp-172bb2694a', 'wp-4f6dd51a9b', 'wp-922793fe64']
+  4 grid cols=4 ang=1.58 move=2.83 ids=['n12361216794', 'n12361231930', 'n12361201717', 'n12361214797']
+  4 grid cols=4 ang=0.49 move=3.13 ids=['n12361415632', 'n12361423294', 'n12361416505', 'n12361412474']
+  4 grid cols=4 ang=0.01 move=2.93 ids=['n12361427229', 'n12361426511', 'n12361420069', 'n12361423621']
+  4 grid cols=4 ang=1.42 move=3.35 ids=['n12744457978', 'n12744457979', 'n12744457981', 'n12744457980']
+  4 grid cols=4 ang=0.42 move=3.29 ids=['n12776042108', 'n12776042109', 'n12776042106', 'n12776042107']
+  4 grid cols=4 ang=0.08 move=4.10 ids=['n13065169019', 'n13065169017', 'n13065169016', 'n13065169018']
+  4 grid cols=4 ang=1.65 move=3.44 ids=['n13165825786', 'n13165825785', 'n13165825784', 'n13165825787']
+  4 grid cols=4 ang=2.74 move=4.31 ids=['n13294662465', 'n13294701017', 'n13294701018', 'n13294662466']
+  4 grid cols=4 ang=2.43 move=3.55 ids=['n13645894611', 'n13645894614', 'n13645894612', 'n13645894613']
+  4 grid cols=4 ang=0.65 move=2.88 ids=['n13682184662', 'n13683098222', 'n13683098223', 'n13682184663']
+  4 grid cols=4 ang=0.65 move=4.14 ids=['n13682186978', 'n13682190801', 'n13682186980', 'n13682186979']
+  4 grid cols=4 ang=3.09 move=3.73 ids=['n13858338882', 'n13858338880', 'n13858338881', 'n13858366013']
+  4 grid cols=4 ang=0.69 move=4.59 ids=['n13858392634', 'n13858392635', 'n13858392633', 'n13858392632']
+  4 grid cols=4 ang=3.12 move=3.77 ids=['n14181141196', 'n14181284495', 'n14181295557', 'n14181291087']
+  4 grid cols=4 ang=0.01 move=3.23 ids=['n14181175637', 'n14181175635', 'n14181175634', 'n14181175636']
+  4 grid cols=4 ang=1.56 move=3.03 ids=['n14181417817', 'n14181417818', 'n14181417819', 'n14181417816']
+  4 grid cols=4 ang=0.00 move=2.77 ids=['wp-91854ae59d', 'wp-b1e8acbd4a', 'wp-d5ce6256ac', 'wp-9fb8cf9b77']
+  4 grid cols=4 ang=2.82 move=3.60 ids=['wp-a1d24d3fb0', 'wp-5bd563f719', 'wp-0095179ead', 'wp-b795956383']
+  4 grid cols=4 ang=0.31 move=2.78 ids=['wp-f17d901c0a', 'wp-5b4e5a4e9d', 'wp-be49eb0e65', 'wp-4aa5458165']
+  4 grid cols=4 ang=1.09 move=3.00 ids=['wp-0ec7b17052', 'wp-99ecd30f49', 'wp-a191162e1a', 'wp-ec5764fb45']
+  3 grid cols=3 ang=2.41 move=1.31 ids=['n14465803801', 'n14465747685', 'n14465759933']
+  3 grid cols=3 ang=0.00 move=1.69 ids=['n14465899141', 'n14465906009', 'n14465899136']
+  3 grid cols=3 ang=0.28 move=3.01 ids=['n12825468101', 'n12825447800', 'n7158235873']
+  3 grid cols=3 ang=2.93 move=1.93 ids=['n12144859052', 'n12144859050', 'n12144859051']
+  3 grid cols=3 ang=1.92 move=1.79 ids=['n12361266276', 'n12361287678', 'n12361271451']
+  3 grid cols=3 ang=2.64 move=1.96 ids=['n12361356474', 'n12361386323', 'n12361384503']
+  3 grid cols=3 ang=0.01 move=1.98 ids=['n12361357204', 'n12361357205', 'n12361356890']
+  3 grid cols=3 ang=2.31 move=2.22 ids=['n12368020845', 'n12368020844', 'n12368020846']
+  3 grid cols=3 ang=0.75 move=1.66 ids=['n12650410186', 'n12650410187', 'n12650410185']
+  3 grid cols=3 ang=2.27 move=1.80 ids=['n12673901877', 'n12673933436', 'n12673954513']
+  3 grid cols=3 ang=1.22 move=2.04 ids=['n12741955032', 'n12741955030', 'n12741955031']
+  3 grid cols=3 ang=2.83 move=1.93 ids=['n12741963901', 'n12741963903', 'n12741963902']
+  3 grid cols=3 ang=2.76 move=2.01 ids=['n12776363555', 'n12776363553', 'n12776363554']
+  3 grid cols=3 ang=1.23 move=1.61 ids=['n12831596688', 'n12831596687', 'n12831596686']
+  3 grid cols=3 ang=1.56 move=1.84 ids=['n12949734263', 'n12949734264', 'n12949734262']
+  3 grid cols=3 ang=2.26 move=2.43 ids=['n12956329602', 'n12956340234', 'n12956342945']
+  3 grid cols=3 ang=2.30 move=1.81 ids=['n12973581142', 'n12973581144', 'n12973581143']
+  3 grid cols=3 ang=2.19 move=2.48 ids=['n13055800190', 'n13055796451', 'n13055800189']
+  3 grid cols=3 ang=0.41 move=2.91 ids=['n13055848913', 'n13055848912', 'n13055848911']
+  3 grid cols=3 ang=2.24 move=2.01 ids=['n13137741671', 'n13137741673', 'n13137741672']
+  3 grid cols=3 ang=2.12 move=1.93 ids=['n13146990861', 'n13147038974', 'n13146990860']
+  3 grid cols=3 ang=2.00 move=2.90 ids=['n13147045681', 'n13146996272', 'n13147055860']
+  3 grid cols=3 ang=2.12 move=2.39 ids=['n13146999218', 'n13147053173', 'n13147028794']
+  3 grid cols=3 ang=0.55 move=2.63 ids=['n13270205775', 'n13270205776', 'n13270195853']
+  3 grid cols=3 ang=1.53 move=1.95 ids=['n13287037688', 'n13287037689', 'n13287037687']
+  3 grid cols=3 ang=1.40 move=2.88 ids=['n13287048216', 'n13287051552', 'n13287051551']
+  3 grid cols=3 ang=2.74 move=3.10 ids=['n13294717579', 'n13294717580', 'n13294717581']
+  3 grid cols=3 ang=3.08 move=1.99 ids=['n13343076561', 'n13343057039', 'n13343036400']
+  3 grid cols=3 ang=2.63 move=1.84 ids=['n13418379777', 'n13418379778', 'n13418414327']
+  3 grid cols=3 ang=0.91 move=2.97 ids=['n13504176468', 'n13504176466', 'n13504176467']
+  3 grid cols=3 ang=1.16 move=2.88 ids=['n13694103793', 'n13694103794', 'n13694103795']
+  3 grid cols=3 ang=0.57 move=3.26 ids=['n13729418520', 'n13729418521', 'n13729418519']
+  3 grid cols=3 ang=0.96 move=2.44 ids=['n13729426564', 'n13729426563', 'n13729426565']
+  3 grid cols=3 ang=0.57 move=2.66 ids=['n13729450904', 'n13729450905', 'n13729450903']
+  3 grid cols=3 ang=0.55 move=1.62 ids=['n13736848056', 'n13736848054', 'n13736848055']
+  3 grid cols=3 ang=2.44 move=2.57 ids=['n13831129209', 'n13831129210', 'n13831129208']
+  3 grid cols=3 ang=0.15 move=1.81 ids=['n13858229022', 'n13858229021', 'n13858229023']
+  3 grid cols=3 ang=1.68 move=2.32 ids=['n13860568424', 'n13860568423', 'n13860568425']
+  3 grid cols=3 ang=1.21 move=0.97 ids=['n13923378864', 'n13923378862', 'n13923378861']
+  3 grid cols=3 ang=0.33 move=3.08 ids=['n13923536127', 'n13923538738', 'n13923419764']
+  3 grid cols=3 ang=2.05 move=2.67 ids=['n14001276053', 'n14001274972', 'n14001276054']
+  3 grid cols=3 ang=1.72 move=2.34 ids=['n14098542829', 'n14098542828', 'n14098553684']
+  3 grid cols=3 ang=0.07 move=1.86 ids=['n14098551970', 'n14098551969', 'n14098551971']
+  3 grid cols=3 ang=1.71 move=3.06 ids=['n14122875056', 'n14122875057', 'n14122875058']
+  3 grid cols=3 ang=0.13 move=3.23 ids=['n14181413470', 'n14181415555', 'n14181367584']
+  3 grid cols=3 ang=0.38 move=1.79 ids=['n14181404253', 'n14181408003', 'n14181408004']
+  3 grid cols=3 ang=1.56 move=1.97 ids=['n14181473893', 'n14181473891', 'n14181473892']
+  3 grid cols=1 ang=1.55 move=10.17 ids=['wp-fe8d123e45', 'wp-bada7094b8', 'wp-71294981bc']
+  3 grid cols=3 ang=1.58 move=2.49 ids=['wp-d48c5c5878', 'wp-8b2db12087', 'wp-90a294fa0a']
+  3 grid cols=3 ang=1.83 move=2.22 ids=['wp-f2fe933491', 'wp-a6e951d706', 'wp-c433c17cb2']
+  3 grid cols=3 ang=1.79 move=2.98 ids=['wp-1915bc4294', 'wp-b4e58153c1', 'wp-1c546c2643']
+  3 grid cols=3 ang=1.58 move=2.19 ids=['wp-d323cdb885', 'wp-e19d466293', 'wp-faabc309c5']
+  3 grid cols=3 ang=1.83 move=2.21 ids=['wp-3d6bffd116', 'wp-2228d91647', 'wp-1d66236bdd']
+  3 grid cols=3 ang=0.17 move=2.05 ids=['wp-cef7fca19c', 'wp-b4370d1bed', 'wp-44f7b3d748']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['n14461293460', 'n14461293461']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['n14461340207', 'n14461340208']
+  2 grid cols=2 ang=0.45 move=1.09 ids=['n9798064886', 'n9798064887']
+  2 grid cols=2 ang=1.86 move=2.55 ids=['n10244438541', 'n10244438542']
+  2 grid cols=2 ang=2.93 move=1.48 ids=['n12146295513', 'n12146295514']
+  2 grid cols=2 ang=2.05 move=1.52 ids=['n12361186683', 'n12361179045']
+  2 grid cols=2 ang=1.11 move=1.02 ids=['n12361298834', 'n12361278794']
+  2 grid cols=2 ang=3.05 move=1.54 ids=['n12361370503', 'n12361321376']
+  2 grid cols=2 ang=2.90 move=1.16 ids=['n12361384506', 'n12361398333']
+  2 grid cols=2 ang=0.15 move=1.15 ids=['n12361396344', 'n12361392789']
+  2 grid cols=2 ang=1.58 move=0.97 ids=['n12361416596', 'n12361438546']
+  2 grid cols=2 ang=1.56 move=2.83 ids=['n12373908034', 'n12373908032']
+  2 grid cols=2 ang=1.58 move=2.29 ids=['n12373950297', 'n12373950296']
+  2 grid cols=2 ang=1.65 move=1.09 ids=['n12376941160', 'n12376941161']
+  2 grid cols=2 ang=0.16 move=1.01 ids=['n12595596255', 'n12595592166']
+  2 grid cols=2 ang=2.65 move=2.17 ids=['n12600611285', 'n12600611284']
+  2 grid cols=2 ang=2.17 move=1.26 ids=['n12604653013', 'n12604653014']
+  2 grid cols=2 ang=2.25 move=0.97 ids=['n12607699371', 'n12607717562']
+  2 grid cols=2 ang=2.26 move=1.09 ids=['n12673959697', 'n12673950972']
+  2 grid cols=2 ang=3.04 move=0.65 ids=['n12702353213', 'n12702353212']
+  2 grid cols=2 ang=2.22 move=2.48 ids=['n12762877022', 'n12715981861']
+  2 grid cols=2 ang=1.19 move=1.17 ids=['n12776213735', 'n12776213734']
+  2 grid cols=2 ang=1.19 move=1.54 ids=['n12776304564', 'n12776304563']
+  2 grid cols=2 ang=2.77 move=1.66 ids=['n12776365403', 'n12776365405']
+  2 grid cols=2 ang=1.16 move=1.01 ids=['n12825367129', 'n12825367128']
+  2 grid cols=2 ang=1.29 move=0.27 ids=['n12833829945', 'n12833814740']
+  2 grid cols=2 ang=2.60 move=1.51 ids=['n12833821615', 'n12833821616']
+  2 grid cols=2 ang=2.67 move=0.84 ids=['n12833845540', 'n12833845539']
+  2 grid cols=2 ang=0.24 move=1.41 ids=['n12833864676', 'n12833864675']
+  2 grid cols=2 ang=2.86 move=1.23 ids=['n12833871066', 'n12833871067']
+  2 grid cols=2 ang=2.94 move=0.91 ids=['n12833883012', 'n12833883011']
+  2 grid cols=2 ang=0.90 move=2.44 ids=['n12870208418', 'n12870215741']
+  2 grid cols=2 ang=1.60 move=1.44 ids=['n13055857563', 'n13055857564']
+  2 grid cols=2 ang=0.27 move=0.63 ids=['n13068508150', 'n13068508149']
+  2 grid cols=2 ang=1.84 move=1.03 ids=['n13146668752', 'n13146668753']
+  2 grid cols=2 ang=0.31 move=0.72 ids=['n13147069672', 'n13147039543']
+  2 grid cols=2 ang=1.83 move=1.24 ids=['n13230113046', 'n13230113045']
+  2 grid cols=2 ang=2.20 move=1.80 ids=['n13287029467', 'n13287029466']
+  2 grid cols=2 ang=1.39 move=0.33 ids=['n13287058158', 'n13287058157']
+  2 grid cols=2 ang=0.42 move=0.55 ids=['n13322092747', 'n13322092746']
+  2 grid cols=2 ang=2.65 move=2.95 ids=['wp-f4a92f1390', 'n13322100126']
+  2 grid cols=2 ang=2.47 move=0.62 ids=['n13322120684', 'n13322110194']
+  2 grid cols=2 ang=0.41 move=1.76 ids=['n13322148704', 'n13322148703']
+  2 grid cols=2 ang=2.00 move=1.27 ids=['n13353152448', 'n13353156134']
+  2 grid cols=2 ang=2.40 move=0.59 ids=['n13452814696', 'n13452814695']
+  2 grid cols=2 ang=0.42 move=0.73 ids=['n13504176987', 'n13504176988']
+  2 grid cols=2 ang=3.04 move=0.91 ids=['n13622419334', 'n13622429122']
+  2 grid cols=2 ang=3.08 move=1.54 ids=['n13670974470', 'n13670957386']
+  2 grid cols=2 ang=0.32 move=1.73 ids=['n13727274607', 'n13727282911']
+  2 grid cols=2 ang=2.39 move=0.64 ids=['n13729383846', 'n13729360066']
+  2 grid cols=2 ang=1.83 move=1.39 ids=['n13733115138', 'n13733057636']
+  2 grid cols=2 ang=2.79 move=1.40 ids=['n13845172113', 'n13845172114']
+  2 grid cols=2 ang=0.96 move=1.23 ids=['n13892046019', 'n13892046020']
+  2 grid cols=2 ang=2.90 move=0.47 ids=['n13923399646', 'n13923399645']
+  2 grid cols=2 ang=2.00 move=1.45 ids=['n13923569079', 'n13923605053']
+  2 grid cols=2 ang=1.69 move=1.30 ids=['n13926228123', 'n13926224995']
+  2 grid cols=2 ang=1.19 move=1.45 ids=['n14077225869', 'n14077225867']
+  2 grid cols=2 ang=1.08 move=0.58 ids=['n14181383231', 'n14181383230']
+  2 grid cols=2 ang=1.05 move=1.21 ids=['n14254856812', 'n14254856811']
+  2 grid cols=2 ang=2.32 move=1.52 ids=['n14254872887', 'n14254872888']
+  2 grid cols=2 ang=1.65 move=0.54 ids=['n14258188030', 'n14258188028']
+  2 grid cols=2 ang=0.58 move=10.93 ids=['wp-ec524365fb', 'wp-086d40b763']
+  2 grid cols=1 ang=2.90 move=10.04 ids=['wp-1e76b8022d', 'wp-da27d03ee4']
+  2 grid cols=2 ang=1.59 move=0.10 ids=['wp-a9817f24b7', 'wp-a15220c720']
+  2 grid cols=2 ang=0.09 move=0.62 ids=['wp-b1913f57b3', 'wp-c9c7803bf6']
+  2 grid cols=2 ang=1.67 move=1.82 ids=['wp-242d1c5e84', 'wp-eb02af0569']
+  2 grid cols=2 ang=1.67 move=1.60 ids=['wp-62fa7878d5', 'wp-746cf65b26']
+  2 grid cols=2 ang=0.09 move=0.45 ids=['wp-e30cb5a8dd', 'wp-a83561aa8d']
+  2 grid cols=2 ang=2.89 move=0.82 ids=['wp-1824f05398', 'wp-adb2d23cf0']
+  2 grid cols=2 ang=2.49 move=1.59 ids=['wp-15ea78835f', 'wp-c34f67d00a']
+  2 grid cols=2 ang=1.09 move=0.26 ids=['wp-7066ee6573', 'wp-6e0cbf9f2c']
+  2 grid cols=2 ang=0.12 move=1.52 ids=['wp-dc09fd30a8', 'wp-810cdc7111']
+  2 grid cols=2 ang=1.96 move=0.45 ids=['wp-5e83c40d7b', 'wp-8abefcdab7']
+  2 grid cols=2 ang=1.39 move=2.58 ids=['wp-abfa17af88', 'wp-16c7f26a92']
+  1 grid cols=1 ang=2.81 move=0.75 ids=['n7878881020']
+  1 grid cols=1 ang=0.98 move=1.25 ids=['n10281989542']
+  1 grid cols=1 ang=0.42 move=0.50 ids=['n10766156189']
+  1 grid cols=1 ang=0.65 move=0.25 ids=['n10766203159']
+  1 grid cols=1 ang=3.11 move=0.25 ids=['n12361233193']
+  1 grid cols=1 ang=0.25 move=1.00 ids=['n12361394374']
+  1 grid cols=1 ang=0.15 move=0.75 ids=['n12361428025']
+  1 grid cols=1 ang=1.68 move=1.80 ids=['n12367951596']
+  1 grid cols=1 ang=2.37 move=0.56 ids=['n12520296050']
+  1 grid cols=1 ang=2.51 move=2.69 ids=['n12541760909']
+  1 grid cols=1 ang=2.76 move=1.00 ids=['n12741947134']
+  1 grid cols=1 ang=1.25 move=0.75 ids=['n12741970992']
+  1 grid cols=1 ang=2.76 move=0.50 ids=['n12776102994']
+  1 grid cols=1 ang=2.68 move=0.50 ids=['n12776327790']
+  1 grid cols=1 ang=2.69 move=0.75 ids=['n12776373187']
+  1 grid cols=1 ang=2.00 move=1.00 ids=['n12821141114']
+  1 grid cols=1 ang=1.97 move=1.25 ids=['n12825857039']
+  1 grid cols=1 ang=1.79 move=1.41 ids=['n12825857041']
+  1 grid cols=1 ang=1.56 move=0.25 ids=['n12825857043']
+  1 grid cols=1 ang=2.15 move=1.50 ids=['n12825857047']
+  1 grid cols=1 ang=2.60 move=0.25 ids=['n12830945845']
+  1 grid cols=1 ang=0.93 move=0.25 ids=['n12951684457']
+  1 grid cols=1 ang=0.13 move=1.58 ids=['n13055838189']
+  1 grid cols=1 ang=2.35 move=0.75 ids=['n13065190999']
+  1 grid cols=1 ang=2.00 move=0.75 ids=['n13147000992']
+  1 grid cols=1 ang=2.74 move=1.00 ids=['n13165875037']
+  1 grid cols=1 ang=1.65 move=0.25 ids=['n13165876636']
+  1 grid cols=1 ang=1.65 move=1.00 ids=['n13165878461']
+  1 grid cols=1 ang=2.26 move=1.00 ids=['n13286947342']
+  1 grid cols=1 ang=1.04 move=1.00 ids=['n13314628878']
+  1 grid cols=1 ang=0.57 move=0.75 ids=['n13452856604']
+  1 grid cols=1 ang=2.82 move=0.50 ids=['n13452856605']
+  1 grid cols=1 ang=1.16 move=0.50 ids=['n13459978363']
+  1 grid cols=1 ang=0.35 move=0.50 ids=['n13510087649']
+  1 grid cols=1 ang=2.47 move=0.50 ids=['n13622503043']
+  1 grid cols=1 ang=2.42 move=0.50 ids=['n13696201584']
+  1 grid cols=1 ang=2.04 move=0.50 ids=['n13729480637']
+  1 grid cols=1 ang=0.14 move=1.00 ids=['n13733172073']
+  1 grid cols=1 ang=1.65 move=0.50 ids=['n13765763382']
+  1 grid cols=1 ang=2.94 move=1.00 ids=['n13800684989']
+  1 grid cols=1 ang=2.10 move=0.90 ids=['n13844949073']
+  1 grid cols=1 ang=2.87 move=1.75 ids=['n13923350795']
+  1 grid cols=1 ang=1.82 move=1.41 ids=['n13923836765']
+  1 grid cols=1 ang=1.62 move=0.50 ids=['n13923836777']
+  1 grid cols=1 ang=1.67 move=0.50 ids=['n13926203116']
+  1 grid cols=1 ang=1.88 move=0.50 ids=['n14122666637']
+  1 grid cols=1 ang=2.92 move=0.50 ids=['n14144517068']
+  1 grid cols=1 ang=0.35 move=0.50 ids=['n14145298938']
+  1 grid cols=1 ang=0.27 move=0.75 ids=['n14181353071']
+  1 grid cols=1 ang=3.04 move=0.25 ids=['n14181415564']
+  1 grid cols=1 ang=2.57 move=0.50 ids=['n14254506541']
+  1 grid cols=1 ang=0.11 move=0.25 ids=['n14254801661']
+  1 grid cols=1 ang=1.76 move=0.50 ids=['n14254816705']
+  1 grid cols=1 ang=0.54 move=0.50 ids=['n14254828505']
+  1 grid cols=1 ang=0.06 move=0.25 ids=['n14254856928']
+  1 grid cols=1 ang=1.80 move=2.75 ids=['wp-50004b704a']
+  1 grid cols=1 ang=1.95 move=0.50 ids=['wp-1ec1b21120']
+  1 grid cols=1 ang=1.10 move=0.25 ids=['wp-f76bd5beee']
+  1 grid cols=1 ang=0.02 move=0.75 ids=['wp-293523ec55']
+  1 grid cols=1 ang=0.10 move=0.50 ids=['wp-87e603b6bf']
+  1 grid cols=1 ang=0.09 move=3.00 ids=['wp-2c0cfe36ab']
+  1 grid cols=1 ang=1.95 move=0.25 ids=['wp-d9b4770a5a']
+  1 grid cols=1 ang=0.88 move=0.71 ids=['wp-7bd3c29ac9']
+  1 grid cols=1 ang=0.03 move=0.90 ids=['wp-6ab5d8635a']
+== DE (205 placas) ==
+  geo DE: 926491 edif, 454427 vías
+  17 grid cols=5 ang=0.00 move=4.63 ids=['es-48', 'es-124', 'es-70', 'es-111', 'es-83', 'es-74', 'es-142', 'es-50', 'es-162', 'es-140', 'es-160', 'es-66', 'es-87', 'es-107', 'es-131', 'es-123', 'es-125']
+  6 grid cols=6 ang=0.00 move=4.50 ids=['n14469154971', 'n14469143697', 'n14469144908', 'n14469137709', 'n14469143698', 'n14469177085']
+  5 grid cols=5 ang=0.83 move=3.70 ids=['du-18811', 'du-18808', 'du-18807', 'du-18809', 'du-18810']
+  5 grid cols=5 ang=1.20 move=3.70 ids=['wp-7051d545b7', 'wp-caf1c22581', 'wp-21943bc42e', 'wp-8f143fc8d3', 'wp-559e2751c5']
+  5 grid cols=5 ang=0.95 move=3.99 ids=['wp-09b5c31c5c', 'wp-200f3674b2', 'wp-e83511f4f1', 'wp-9b4d731e97', 'wp-260c1699b1']
+  4 grid cols=4 ang=2.90 move=2.78 ids=['ber-12384', 'ber-12387', 'ber-12385', 'ber-11628']
+  4 grid cols=4 ang=1.61 move=2.89 ids=['n14466231688', 'n14466231687', 'n14466231689', 'n14466231690']
+  4 grid cols=4 ang=0.00 move=2.77 ids=['wp-71f29a67ef', 'wp-50bf05fb59', 'wp-5a3fa5f954', 'wp-63b2efef7e']
+  3 grid cols=3 ang=2.72 move=1.85 ids=['ber-2007', 'ber-2008', 'ber-2006']
+  3 grid cols=3 ang=1.00 move=9.43 ids=['ber-8159', 'ber-8163', 'ber-8205']
+  3 grid cols=3 ang=3.05 move=6.35 ids=['ber-8877', 'ber-8875', 'ber-8876']
+  3 grid cols=3 ang=3.11 move=10.72 ids=['ber-11358', 'ber-11359', 'ber-11360']
+  3 grid cols=3 ang=0.68 move=10.65 ids=['ber-12369', 'ber-12370', 'ber-12371']
+  3 grid cols=3 ang=0.00 move=2.02 ids=['n14470255269', 'n14470236604', 'n14470235737']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-b180bcbeec', 'wp-35bce0a46d', 'wp-95106e3eb0']
+  2 grid cols=2 ang=1.41 move=9.92 ids=['ber-4677', 'ber-4676']
+  2 grid cols=2 ang=0.00 move=0.92 ids=['ber-5266', 'ber-5265']
+  2 grid cols=2 ang=0.04 move=3.10 ids=['ber-7819', 'ber-7820']
+  2 grid cols=2 ang=1.01 move=8.66 ids=['ber-9816', 'ber-9814']
+  2 grid cols=2 ang=1.70 move=3.99 ids=['ber-11717', 'ber-11896']
+  2 grid cols=2 ang=3.09 move=10.12 ids=['ber-11822', 'ber-11823']
+  2 grid cols=2 ang=2.01 move=2.43 ids=['ber-11863', 'ber-11864']
+  2 grid cols=2 ang=2.06 move=9.42 ids=['ber-12130', 'ber-12129']
+  2 grid cols=2 ang=1.06 move=3.90 ids=['ber-12153', 'ber-12151']
+  2 grid cols=2 ang=2.93 move=0.93 ids=['ber-12167', 'ber-12166']
+  2 grid cols=2 ang=1.09 move=3.85 ids=['ber-12257', 'ber-12259']
+  2 grid cols=2 ang=0.13 move=4.43 ids=['es-225', 'es-248']
+  2 grid cols=2 ang=0.00 move=1.03 ids=['n14457160958', 'n14457160959']
+  2 grid cols=2 ang=0.00 move=1.46 ids=['n14457179547', 'n14457179545']
+  2 grid cols=2 ang=0.00 move=1.19 ids=['n14470284020', 'n14470273061']
+  2 grid cols=2 ang=1.51 move=1.99 ids=['n14470348155', 'n14470370217']
+  2 grid cols=2 ang=1.81 move=0.93 ids=['wp-3329bedebc', 'wp-f1ae6867f1']
+  1 grid cols=1 ang=0.10 move=1.60 ids=['ber-24']
+  1 grid cols=1 ang=0.11 move=1.50 ids=['ber-77']
+  1 grid cols=1 ang=0.35 move=2.36 ids=['ber-467']
+  1 grid cols=1 ang=0.43 move=6.25 ids=['ber-780']
+  1 grid cols=1 ang=0.74 move=2.69 ids=['ber-882']
+  1 grid cols=1 ang=1.39 move=3.00 ids=['ber-2128']
+  1 grid cols=1 ang=1.00 move=7.65 ids=['ber-2332']
+  1 grid cols=1 ang=2.90 move=1.00 ids=['ber-2354']
+  1 grid cols=1 ang=1.58 move=0.50 ids=['ber-2442']
+  1 grid cols=1 ang=0.13 move=6.73 ids=['ber-3192']
+  1 grid cols=1 ang=1.68 move=1.60 ids=['ber-3475']
+  EXCEPCIÓN edificio ['ber-6496'] ['Rosa Cohn']
+  1 grid cols=1 ang=0.02 move=1.12 ids=['ber-6631']
+  1 grid cols=1 ang=2.59 move=4.03 ids=['ber-7388']
+  1 grid cols=1 ang=1.38 move=8.00 ids=['ber-7472']
+  1 grid cols=1 ang=1.89 move=0.75 ids=['ber-8342']
+  1 grid cols=1 ang=1.00 move=8.50 ids=['ber-8469']
+  1 grid cols=1 ang=1.58 move=5.50 ids=['ber-8720']
+  1 grid cols=1 ang=2.90 move=4.50 ids=['ber-8895']
+  1 grid cols=1 ang=3.10 move=3.13 ids=['ber-9168']
+  1 grid cols=1 ang=1.31 move=6.73 ids=['ber-9676']
+  1 grid cols=1 ang=0.20 move=8.00 ids=['ber-9826']
+  1 grid cols=1 ang=0.18 move=4.67 ids=['ber-10422']
+  1 grid cols=1 ang=1.68 move=1.41 ids=['ber-10845']
+  1 grid cols=1 ang=2.92 move=5.85 ids=['ber-11067']
+  1 grid cols=1 ang=1.56 move=3.20 ids=['ber-11085']
+  1 grid cols=1 ang=0.41 move=2.50 ids=['ber-11151']
+  1 grid cols=1 ang=2.71 move=6.08 ids=['ber-11269']
+  1 grid cols=1 ang=2.06 move=8.00 ids=['ber-11357']
+  1 grid cols=1 ang=1.59 move=3.61 ids=['ber-11380']
+  1 grid cols=1 ang=3.00 move=9.00 ids=['ber-11426']
+  1 grid cols=1 ang=0.86 move=6.00 ids=['ber-11452']
+  1 grid cols=1 ang=2.93 move=8.00 ids=['ber-11494']
+  1 grid cols=1 ang=1.81 move=7.00 ids=['ber-11535']
+  1 grid cols=1 ang=1.77 move=5.15 ids=['ber-11583']
+  EXCEPCIÓN edificio ['ber-11606'] ['Hildegard Kurländer']
+  1 grid cols=1 ang=1.22 move=9.00 ids=['ber-11621']
+  1 grid cols=1 ang=2.61 move=3.72 ids=['ber-11679']
+  1 grid cols=1 ang=2.37 move=6.00 ids=['ber-11816']
+  1 grid cols=1 ang=3.10 move=1.95 ids=['ber-11855']
+  1 grid cols=1 ang=3.05 move=1.25 ids=['ber-11894']
+  1 grid cols=1 ang=1.57 move=2.55 ids=['ber-11981']
+  EXCEPCIÓN edificio ['ber-11984'] ['Rudolf Beerwald']
+  1 grid cols=1 ang=2.55 move=3.35 ids=['ber-11985']
+  1 grid cols=1 ang=2.01 move=3.09 ids=['ber-12009']
+  1 grid cols=1 ang=2.52 move=4.27 ids=['ber-12056']
+  1 grid cols=1 ang=3.05 move=6.00 ids=['ber-12108']
+  1 grid cols=1 ang=2.94 move=6.80 ids=['ber-12128']
+  1 grid cols=1 ang=2.55 move=2.30 ids=['ber-12199']
+  1 grid cols=1 ang=0.32 move=7.50 ids=['ber-12264']
+  1 grid cols=1 ang=1.50 move=1.52 ids=['ber-12305']
+  1 grid cols=1 ang=2.67 move=7.50 ids=['ber-12307']
+  1 grid cols=1 ang=3.07 move=5.70 ids=['ber-12347']
+  1 grid cols=1 ang=1.35 move=4.37 ids=['ber-12353']
+  1 grid cols=1 ang=0.20 move=6.50 ids=['ber-12402']
+  1 grid cols=1 ang=2.68 move=4.00 ids=['ber-12403']
+  1 grid cols=1 ang=1.25 move=3.25 ids=['du-19421']
+  1 grid cols=1 ang=1.48 move=2.75 ids=['du-18745']
+  1 grid cols=1 ang=1.20 move=4.03 ids=['du-26187']
+  1 grid cols=1 ang=1.61 move=3.81 ids=['es-55']
+  1 grid cols=1 ang=1.07 move=2.25 ids=['es-72']
+  1 grid cols=1 ang=1.34 move=4.00 ids=['es-193']
+  1 grid cols=1 ang=1.46 move=2.92 ids=['wp-c647aa0b39']
+  1 grid cols=1 ang=1.33 move=1.60 ids=['wp-972a855e7c']
+== AT (62 placas) ==
+  geo AT: 18912 edif, 18831 vías
+  6 grid cols=6 ang=0.00 move=4.62 ids=['wp-d444874153', 'wp-1f293242a1', 'wp-3b630aeae3', 'wp-be6bf1dfbf', 'wp-01276a26d1', 'wp-367e787453']
+  5 grid cols=3 ang=1.92 move=10.39 ids=['wp-f441955898', 'wp-7872014875', 'wp-7993b463ab', 'wp-47bf9d8973', 'wp-02479ff1f5']
+  4 grid cols=4 ang=1.58 move=2.77 ids=['wp-001144a89b', 'wp-fbdbee4480', 'wp-21c58910fb', 'wp-36290efaa2']
+  4 grid cols=4 ang=0.00 move=2.78 ids=['wp-54839279cf', 'wp-f1f80cc670', 'wp-0e4815ff41', 'wp-ef4ec4d1d5']
+  4 grid cols=4 ang=0.00 move=2.77 ids=['wp-1c0d9ad268', 'wp-22540fec1b', 'wp-4d19ebad9c', 'wp-fbcac65c55']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-6810ef8e25', 'wp-8e0ff59d82', 'wp-4b9d3f409b']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-52221824ee', 'wp-d0469ce0ad', 'wp-592718192d']
+  3 grid cols=3 ang=1.95 move=3.74 ids=['wp-924d5018e9', 'wp-397e10da64', 'wp-2bab42cf9f']
+  3 grid cols=3 ang=0.00 move=9.88 ids=['wp-9b5138c9c5', 'wp-c7efdd5f9c', 'wp-2a0a6b6031']
+  2 grid cols=2 ang=0.18 move=0.93 ids=['wp-82ce628c72', 'wp-4676ecea70']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-74a7771d02', 'wp-913821e567']
+  2 grid cols=2 ang=0.09 move=4.90 ids=['wp-19bcbf8294', 'wp-d55ff718c2']
+  2 grid cols=2 ang=0.19 move=0.93 ids=['wp-a3dd1f5563', 'wp-5c588122d6']
+  2 grid cols=2 ang=1.55 move=0.92 ids=['wp-5c1f06bcdd', 'wp-fad660dbbb']
+  2 grid cols=2 ang=2.55 move=5.93 ids=['wp-7d5335e601', 'wp-61806d83f9']
+  2 grid cols=2 ang=1.46 move=8.43 ids=['wp-390baf4a13', 'wp-1967c7d8d7']
+  2 grid cols=2 ang=1.58 move=8.43 ids=['wp-760f12d7c4', 'wp-f7410123e2']
+  2 grid cols=2 ang=3.04 move=1.05 ids=['wp-f04f2bd93b', 'wp-f7c9d12890']
+  1 grid cols=1 ang=1.62 move=1.80 ids=['wp-dbf3e8bd1d']
+  1 grid cols=1 ang=1.57 move=2.25 ids=['wp-46d9e3bb63']
+  1 grid cols=1 ang=1.94 move=0.90 ids=['wp-be95eadba2']
+  1 grid cols=1 ang=2.48 move=3.40 ids=['wp-4c876c89df']
+== ES (58 placas) ==
+  geo ES: 23039 edif, 10760 vías
+  1 grid cols=1 ang=1.53 move=2.25 ids=['md-10']
+  1 grid cols=1 ang=1.54 move=1.25 ids=['md-34']
+  1 grid cols=1 ang=0.20 move=7.91 ids=['md-37']
+  1 grid cols=1 ang=1.70 move=5.96 ids=['md-45']
+  1 grid cols=1 ang=2.30 move=1.00 ids=['md-49']
+  1 grid cols=1 ang=1.37 move=6.00 ids=['md-51']
+  1 grid cols=1 ang=0.99 move=1.75 ids=['md-54']
+  1 grid cols=1 ang=0.17 move=1.25 ids=['md-119']
+== HR (40 placas) ==
+  geo HR: 565 edif, 987 vías
+  3 grid cols=3 ang=0.00 move=1.85 ids=['wp-f8fed8d74e', 'wp-25d8714f75', 'wp-7ad4ebd283']
+  1 grid cols=1 ang=0.16 move=0.90 ids=['n13845908781']
+  1 grid cols=1 ang=1.62 move=1.68 ids=['n13845994338']
+  1 grid cols=1 ang=1.60 move=6.50 ids=['wp-c1da04774d']
+  1 grid cols=1 ang=3.06 move=8.31 ids=['wp-84b2b0dd7f']
+  1 grid cols=1 ang=1.60 move=9.19 ids=['wp-abe767babb']
+== FR (25 placas) ==
+  geo FR: 59873 edif, 13691 vías
+  8 grid cols=8 ang=0.00 move=6.48 ids=['wp-58be84d2a9', 'wp-77a72ca9d5', 'wp-30fe8efdbd', 'wp-389d2bc80f', 'wp-124df7f79f', 'wp-5173331802', 'wp-e0325b5acd', 'wp-42fcccec19']
+  3 grid cols=3 ang=2.87 move=2.30 ids=['wp-e4bbc21a57', 'wp-62d2f9303a', 'wp-50281890dc']
+  3 grid cols=3 ang=0.07 move=1.96 ids=['wp-620ba1c99c', 'wp-14c0c98acf', 'wp-9e8fbb5d6e']
+  2 grid cols=2 ang=3.10 move=1.90 ids=['wp-03532e3a2d', 'wp-63ae8699f3']
+  2 grid cols=2 ang=3.09 move=0.90 ids=['wp-7c23acff2f', 'wp-6e53b22ac1']
+  2 grid cols=2 ang=3.11 move=0.98 ids=['wp-e86eb16e87', 'wp-46d890cec8']
+  1 grid cols=1 ang=1.65 move=0.50 ids=['wp-6cdbad4ab6']
+== BE (15 placas) ==
+  geo BE: 14939 edif, 3921 vías
+  5 grid cols=5 ang=0.00 move=3.70 ids=['wp-da052285af', 'wp-5f6f0c4f72', 'wp-b71ef7713d', 'wp-654fe33f8b', 'wp-73121f7682']
+  1 grid cols=1 ang=2.66 move=0.75 ids=['n12369305052']
+  1 grid cols=1 ang=2.75 move=1.00 ids=['n12369305260']
+  1 grid cols=1 ang=2.84 move=0.50 ids=['n12369310786']
+  1 grid cols=1 ang=1.36 move=0.50 ids=['n12369315452']
+  1 grid cols=1 ang=1.18 move=0.50 ids=['n14185595450']
+== NO (10 placas) ==
+  geo NO: 10505 edif, 10606 vías
+  3 grid cols=3 ang=1.11 move=2.28 ids=['n8805539762', 'n8805539761', 'n8805539758']
+  3 grid cols=3 ang=0.97 move=2.55 ids=['wp-5c27c094f2', 'wp-465040e97b', 'wp-3a778179f2']
+  1 grid cols=1 ang=2.54 move=5.01 ids=['wp-fd13ec3a39']
+  1 grid cols=1 ang=2.17 move=0.25 ids=['wp-25f3998009']
+  1 grid cols=1 ang=1.21 move=3.72 ids=['wp-d079ad9316']
+  1 grid cols=1 ang=0.92 move=7.38 ids=['wp-f03e751cef']
+== IT (6 placas) ==
+  geo IT: 15615 edif, 12104 vías
+  2 grid cols=2 ang=3.10 move=1.00 ids=['wp-e52fb793ce', 'wp-11290d20af']
+  1 grid cols=1 ang=2.76 move=1.75 ids=['wp-cb35c7b33d']
+== DK (5 placas) ==
+  geo DK: 1508 edif, 748 vías
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-128c46ade8', 'wp-6af66fc446']
+== BA (4 placas) ==
+  geo BA: no disponible (FALLO: falta la geometría OSM /workspace/v20-data/near/BA.json)
+  2 grid cols=2 ang=0.00 move=0.93 ids=['wp-b2618b5f24', 'wp-9a0a297b90']
+== HU (3 placas) ==
+  geo HU: 8166 edif, 5242 vías
+== PL (3 placas) ==
+  geo PL: 1915 edif, 2217 vías
+  1 grid cols=1 ang=2.26 move=1.75 ids=['n13912865690']
+  1 grid cols=1 ang=2.00 move=0.56 ids=['wp-7f8dd5c1c1']
+== CH (2 placas) ==
+  geo CH: 5426 edif, 3301 vías
+colocadas 1758  excepciones 3  (90s)
+EXCEPCIONES (sin dla, quedan en la/lo): [['ber-6496'], ['ber-11606'], ['ber-11984']]
+dla/dlo escritos en 1391 placas, archivos ['data/berlin-added-20261121.json', 'data/duisburg-added-20261210.json', 'data/essen-added-20261210.json', 'data/madrid-added-20261210.json', 'data/osm47-added-20261206.json', 'data/wp47-added-20261206.json', 'data/wpgeo47-added-20261206.json']
+verificación: apiladas=0 gap<1,55=0
+[2026-12-11 00:58:19] auditoría B (duplicados)
+101491 registros; pares candidatos 243 (id 0, nombre 210, fecha 33); revisados como distintos 243; SIN REVISAR 0
+AUDITORÍA B (duplicados): APROBADO
+align: quitados 0 quedan 29700
+[2026-12-11 00:58:34] volcado de referencia (Chrome local; contador bloqueado)
+dump ok: visibles 101490 placas 101491 luces 28557 países 31 ciudades 2482 a0 1077 align {'applied': 70940, 'entries': 29700, 'skipped': 494}
+v38 split: 1124 teselas (51.3 MB), núcleo 101491, con búfer 118932, max 3491; lite 138 KB, points 2512 KB, search 9.81 MB
+OK v38 split check: fuentes sin cambios (sha256 de 25 archivos), 1124 teselas y 64 trozos de ids idénticos al regenerarlos, 101490 puntos/entradas de búsqueda coherentes
+· berlin_opendata (generic_tabular)…
+  386 registros
+· denhaag_opendata (generic_tabular)…
+  306 registros
+· dormagen_opendata (generic_tabular)…
+  2 registros
+· dresden_opendata (generic_tabular)…
+  3 registros
+· duisburg_opendata (generic_tabular)…
+  9 registros
+· erkrath_opendata (generic_tabular)…
+  4 registros
+· essen_opendata (generic_tabular)…
+  25 registros
+· firenze_opendata (generic_tabular)…
+  95 registros
+· grevenbroich_opendata (generic_tabular)…
+  35 registros
+· koeln_opendata (generic_tabular)…
+  1248 registros
+· krefeld_opendata (generic_tabular)…
+  173 registros
+· leipzig47_opendata (generic_tabular)…
+  21 registros
+· madrid_opendata (generic_tabular)…
+  46 registros
+· memmingen_opendata (generic_tabular)…
+  7 registros
+· moenchengladbach_opendata (generic_tabular)…
+  170 registros
+· moers_opendata (generic_tabular)…
+  50 registros
+· monza_opendata (generic_tabular)…
+  162 registros
+· osm47_opendata (generic_tabular)…
+  823 registros
+· stolpersteine_de (stones)…
+  70890 registros
+· viersen_opendata (generic_tabular)…
+  122 registros
+· wd47_opendata (generic_tabular)…
+  107 registros
+· wikidata_holocaust_victims (wikidata_sparql)…
+  133301 registros
+· wp47_wikipedia (generic_tabular)…
+  15337 registros
+· wpgeo47_wikipedia_nominatim (generic_tabular)…
+  11427 registros
+· xanten_opendata (generic_tabular)…
+  43 registros
+  familia cc-by: 395 registros → 395 personas → 285 publicadas
+  familia cc-by-4: 454 registros → 454 personas → 111 publicadas
+  familia cc-by-sa: 15337 registros → 15337 personas → 9933 publicadas
+  familia cc-by-sa-odbl: 11427 registros → 11427 personas → 7080 publicadas
+  familia cc0: 133408 registros → 133408 personas → 118254 publicadas
+  familia cc0-opendata: 197 registros → 197 personas → 195 publicadas
+  familia dl-de-by: 28 registros → 28 personas → 0 publicadas
+  familia dl-de-by-odbl: 21 registros → 21 personas → 0 publicadas
+  familia dl-de-zero: 1812 registros → 1812 personas → 361 publicadas
+  familia odbl: 71713 registros → 71097 personas → 62307 publicadas
+generated=2026-12-11
+familia cc-by                        blocked_merges=0 input_records=395 people_after_merge=395 possible_duplicate_groups=0 possibly_living_excluded=110 published=285
+familia cc-by-4                      blocked_merges=0 input_records=454 people_after_merge=454 possible_duplicate_groups=0 possibly_living_excluded=343 published=111
+familia cc-by-sa                     blocked_merges=0 input_records=15337 people_after_merge=15337 possible_duplicate_groups=38 possibly_living_excluded=5404 published=9933 survivor_links_removed=37 survivor_minimized=37
+familia cc-by-sa-odbl                blocked_merges=0 input_records=11427 people_after_merge=11427 possible_duplicate_groups=17 possibly_living_excluded=4347 published=7080 survivor_links_removed=20 survivor_minimized=20
+familia cc0                          blocked_merges=27 input_records=133408 people_after_merge=133408 possible_duplicate_groups=1456 possibly_living_excluded=15154 published=118254
+familia cc0-opendata                 blocked_merges=0 input_records=197 people_after_merge=197 possible_duplicate_groups=0 possibly_living_excluded=2 published=195 survivor_links_removed=1 survivor_minimized=5
+familia dl-de-by                     blocked_merges=0 input_records=28 people_after_merge=28 possible_duplicate_groups=0 possibly_living_excluded=28 published=0
+familia dl-de-by-odbl                blocked_merges=0 input_records=21 people_after_merge=21 possible_duplicate_groups=0 possibly_living_excluded=21 published=0
+familia dl-de-zero                   blocked_merges=0 input_records=1812 people_after_merge=1812 possible_duplicate_groups=0 possibly_living_excluded=1451 published=361 survivor_links_removed=16 survivor_minimized=11
+familia odbl                         blocked_merges=20 input_records=71713 people_after_merge=71097 possible_duplicate_groups=1341 possibly_living_excluded=8790 published=62307 survivor_links_removed=1028 survivor_minimized=1239
+api: 13003 archivos, 361411561 bytes, máximo 3769188 bytes (cc0/ids/wikidata.json)
+sitio: 128 archivos, 8599222 bytes, máximo 419227 bytes
+[2026-12-11 01:00:21] total 101491 placas, 101490 visibles
+Recuento: actual 101491, base origin/main 101305, retiradas 1572, altas netas 1758 (brutas 1769, retiradas después como duplicado 11)
+Altas por país: {'NL': 682, 'CZ': 638, 'DE': 205, 'AT': 62, 'ES': 58, 'HR': 40, 'FR': 25, 'BE': 15, 'NO': 10, 'IT': 6, 'DK': 5, 'BA': 4, 'HU': 3, 'PL': 3, 'CH': 2}
+Altas por fuente: {'wp47': 770, 'osm47': 596, 'wpgeo47': 198, 'berlin': 108, 'madrid': 46, 'essen': 25, 'duisburg': 9, 'wd47': 6}
+AUDITORÍA A (recuento): APROBADO
+101491 registros; pares candidatos 243 (id 0, nombre 210, fecha 33); revisados como distintos 243; SIN REVISAR 0
+AUDITORÍA B (duplicados): APROBADO
+  1 ✓ ber-9816       berlin     Lilly Blumberg-Strom | berlin: fila ber-9816 con el mismo nombre y posición (0.0 m)
+  2 ✓ ber-2354       berlin     Gertrud Schwarzer | berlin: fila ber-2354 con el mismo nombre y posición (0.0 m)
+  3 ✓ ber-12056      berlin     Paul Goldschmidt | berlin: fila ber-12056 con el mismo nombre y posición (0.0 m)
+  4 ✓ ber-12401      berlin     Arthur Lissack | berlin: fila ber-12401 con el mismo nombre y posición (0.0 m)
+  5 ✓ ber-12387      berlin     Nathan Michael Holzer | berlin: fila ber-12387 con el mismo nombre y posición (0.0 m)
+  6 ✓ ber-11864      berlin     Toni Taube Tauba Rosenzweig | berlin: fila ber-11864 con el mismo nombre y posición (0.0 m)
+  7 ✓ ber-7472       berlin     Helene (Hela) Teitelbaum | berlin: fila ber-7472 con el mismo nombre y posición (0.0 m)
+  8 ✓ ber-11583      berlin     Susi Reitzes | berlin: fila ber-11583 con el mismo nombre y posición (0.0 m)
+  9 ✓ ber-12347      berlin     David Dagobert Schlesinger | berlin: fila ber-12347 con el mismo nombre y posición (0.0 m)
+ 10 ✓ ber-12108      berlin     Alfred Smedresman | berlin: fila ber-12108 con el mismo nombre y posición (0.0 m)
+ 11 ✓ du-18809       duisburg   Reinhold Meisels | duisburg: fila du-18809 con el mismo nombre y posición (0.0 m)
+ 12 ✓ du-18745       duisburg   Dina Daub, geb. Daniel | duisburg: fila du-18745 con el mismo nombre y posición (0.0 m)
+ 13 ✓ du-18811       duisburg   Berta Meisels | duisburg: fila du-18811 con el mismo nombre y posición (0.0 m)
+ 14 ✓ du-18807       duisburg   Jakob Meisels | duisburg: fila du-18807 con el mismo nombre y posición (0.0 m)
+ 15 ✓ du-26187       duisburg   Oskar Neumann | duisburg: fila du-26187 con el mismo nombre y posición (0.0 m)
+ 16 ✓ du-19421       duisburg   Berta Hillmann, geb. Rosenbaum | duisburg: fila du-19421 con el mismo nombre y posición (0.0 m)
+ 17 ✓ du-18810       duisburg   Werner Meisels | duisburg: fila du-18810 con el mismo nombre y posición (0.0 m)
+ 18 ✓ du-18605       duisburg   Alwin Kolski | duisburg: fila du-18605 con el mismo nombre y posición (0.0 m)
+ 19 ✓ du-18808       duisburg   Ida Meisels | duisburg: fila du-18808 con el mismo nombre y posición (0.0 m)
+ 20 ✓ es-50          essen      Ilse Kamp | essen: fila es-50 con el mismo nombre y posición (0.0 m)
+ 21 ✓ es-55          essen      Amalie Loewenstein | essen: fila es-55 con el mismo nombre y posición (0.0 m)
+ 22 ✓ es-111         essen      Erna Meyer geb. Herz | essen: fila es-111 con el mismo nombre y posición (0.0 m)
+ 23 ✓ es-48          essen      Benno Kier | essen: fila es-48 con el mismo nombre y posición (0.0 m)
+ 24 ✓ es-87          essen      Margarethe Isaack geb. Kamp | essen: fila es-87 con el mismo nombre y posición (0.0 m)
+ 25 ✓ es-123         essen      Sophie Löwinsohn geb. Leffmann | essen: fila es-123 con el mismo nombre y posición (0.0 m)
+ 26 ✓ es-142         essen      Heinz Kamp | essen: fila es-142 con el mismo nombre y posición (0.0 m)
+ 27 ✓ es-248         essen      Maria Naujokat geb. Winterstein | essen: fila es-248 con el mismo nombre y posición (0.0 m)
+ 28 ✓ es-124         essen      Elfriede Stern geb. Aaron | essen: fila es-124 con el mismo nombre y posición (0.0 m)
+ 29 ✓ es-162         essen      Israel Rosenberg | essen: fila es-162 con el mismo nombre y posición (0.0 m)
+ 30 ✓ md-40          madrid     Mariano Tost Planet | madrid: fila md-40 con el mismo nombre y posición (0.0 m)
+ 31 ✓ md-50          madrid     Manuel Cuadros Blanco | madrid: fila md-50 con el mismo nombre y posición (0.0 m)
+ 32 ✓ md-10          madrid     Enrique Martínez Barona | madrid: fila md-10 con el mismo nombre y posición (0.0 m)
+ 33 ✓ md-94          madrid     Fidel Hernández Barrigón | madrid: fila md-94 con el mismo nombre y posición (0.0 m)
+ 34 ✓ md-66          madrid     Alonso Martínez Romero | madrid: fila md-66 con el mismo nombre y posición (0.0 m)
+ 35 ✓ md-79          madrid     José Luis Álvarez Ridaura | madrid: fila md-79 con el mismo nombre y posición (0.0 m)
+ 36 ✓ md-36          madrid     Francisco Amado Covisa | madrid: fila md-36 con el mismo nombre y posición (0.0 m)
+ 37 ✓ md-45          madrid     Antonio Paredes Martinez | madrid: fila md-45 con el mismo nombre y posición (0.0 m)
+ 38 ✓ md-30          madrid     Doroteo Gordo Alonso | madrid: fila md-30 con el mismo nombre y posición (0.0 m)
+ 39 ✓ md-44          madrid     Pedro Pallares Ferrer | madrid: fila md-44 con el mismo nombre y posición (0.0 m)
+ 40 ✓ n13580679452   osm47      Philipp Andriesse | OSM nodo 13580679452: nombre y posición (0.0 m)
+ 41 ✓ n9455721278    osm47      Alessandro Schiffer | OSM nodo 9455721278: nombre y posición (0.0 m)
+ 42 ✓ n13753500175   osm47      Gertruda Weingbergová | OSM nodo 13753500175: nombre y posición (0.0 m)
+ 43 ✓ n12361278794   osm47      Lev Steiner | OSM nodo 12361278794: nombre y posición (0.0 m)
+ 44 ✓ n13683098222   osm47      František Schulhof | OSM nodo 13683098222: nombre y posición (0.0 m)
+ 45 ✓ n13729366539   osm47      Marie Kopnerová | OSM nodo 13729366539: nombre y posición (0.0 m)
+ 46 ✓ n13065169018   osm47      Pavel Lederer | OSM nodo 13065169018: nombre y posición (0.0 m)
+ 47 ✓ n12973581142   osm47      Greta Müllerová | OSM nodo 12973581142: nombre y posición (0.0 m)
+ 48 ✓ n12741947134   osm47      FRANTIŠEK ASCHERMANN | OSM nodo 12741947134: nombre y posición (0.0 m)
+ 49 ✓ n14092675058   osm47      Otto Pergamenter | OSM nodo 14092675058: nombre y posición (0.0 m)
+ 50 ✓ Q142398734     wd47       Hans Wagner | Wikidata Q142398734: nombre y P625 (0.0 m)
+ 51 ✓ Q142436642     wd47       Jonny Brandt | Wikidata Q142436642: nombre y P625 (0.0 m)
+ 52 ✓ Q142394540     wd47       dedicated to Emanuele Cavaglione | Wikidata Q142394540: nombre y P625 (0.0 m)
+ 53 ✓ Q142398708     wd47       Dr. Siegfried Baruch | Wikidata Q142398708: nombre y P625 (0.0 m)
+ 54 ✓ Q142414843     wd47       Maria Schumacher | Wikidata Q142414843: nombre y P625 (0.0 m)
+ 55 ✓ Q142434340     wd47       Ernst Hoffmann | Wikidata Q142434340: nombre y P625 (0.0 m)
+ 56 ✓ wp-061c5085bf  wp47       Rosetta Mathilde Gootdorp | Wikipedia nl oldid 71888928: nombre y calle; posición BAG/PDOK (0 m)
+ 57 ✓ wp-8664b9b41c  wp47       Corry Groenteman | Wikipedia nl oldid 71888759: nombre y calle; posición BAG/PDOK (0 m)
+ 58 ✓ wp-a1d24d3fb0  wp47       Alice Steiner | Wikipedia de oldid 271982557: nombre, calle y coordenadas
+ 59 ✓ wp-9158b831ee  wp47       Leendert Menist | Wikipedia nl oldid 71567545: nombre y calle; posición BAG/PDOK (0 m)
+ 60 ✓ wp-8d0a48a13a  wp47       Joseph Root | Wikipedia nl oldid 71888759: nombre y calle; posición BAG/PDOK (0 m)
+ 61 ✓ wp-9c6d904e30  wp47       Fanny Perel Tak-Kanarek | Wikipedia nl oldid 72232222: nombre y calle; posición BAG/PDOK (0 m)
+ 62 ✓ wp-3f686663d9  wp47       Elizabeth Haringman-Cohen | Wikipedia nl oldid 71567545: nombre y calle; posición BAG/PDOK (0 m)
+ 63 ✓ wp-3950da13f1  wp47       Anna Joëls-van Emden | Wikipedia nl oldid 71888759: nombre y calle; posición BAG/PDOK (0 m)
+ 64 ✓ wp-0660e4cd87  wp47       Sophie de Paauw-Heilbron | Wikipedia nl oldid 71888759: nombre y calle; posición BAG/PDOK (0 m)
+ 65 ✓ wp-29a73fce2e  wp47       Mommie Schwarz | Wikipedia nl oldid 71567545: nombre y calle; posición BAG/PDOK (0 m)
+ 66 ✓ wp-f4a92f1390  wpgeo47    Milada Fuchsová | Wikipedia cs oldid 26203722: nombre y calle (posición de osm-node:n13344673086 comprobada aparte)
+ 67 ✓ wp-260c1699b1  wpgeo47    Sonja Jaffe | Wikipedia de oldid 272942070: nombre y calle; posición Nominatim (0 m)
+ 68 ✓ wp-a83561aa8d  wpgeo47    Hana Ecksteinová roz. Pollaková | Wikipedia cs oldid 26091954: nombre y calle (posición de osm-node:n9763659758 comprobada aparte)
+ 69 ✓ wp-620ba1c99c  wpgeo47    Antoine Silberstein | Wikipedia de oldid 257169473: nombre y calle (posición de osm-node:n13112610338 comprobada aparte)
+ 70 ✓ wp-1d614de0de  wpgeo47    Gertruda Müllerová | Wikipedia cs oldid 26091954: nombre y calle (posición de osm-node:n9817998155 comprobada aparte)
+ 71 ✓ wp-a9817f24b7  wpgeo47    Bohumil Bondy | Wikipedia cs oldid 26091954: nombre y calle (posición de osm-node:n9873820926 comprobada aparte)
+ 72 ✓ wp-200f3674b2  wpgeo47    Josef Jaffe | Wikipedia de oldid 272942070: nombre y calle; posición Nominatim (0 m)
+ 73 ✓ wp-7066ee6573  wpgeo47    Emilie Rindová | Wikipedia cs oldid 26091954: nombre y calle (posición de osm-node:n9817203474 comprobada aparte)
+ 74 ✓ wp-140dc2a315  wpgeo47    Mario Sasson | Wikipedia de oldid 266860196: nombre y calle; posición Nominatim (0 m)
+ 75 ✓ wp-a15220c720  wpgeo47    Kamila Bondyová | Wikipedia cs oldid 26091954: nombre y calle (posición de osm-node:n9873820925 comprobada aparte)
+ 76 ✓ md-108         madrid     Esteban Milla Padilla | madrid: fila md-108 con el mismo nombre y posición (0.0 m)
+ 77 ✓ wp-4f6dd51a9b  wpgeo47    Jana Tellerová | Wikipedia cs oldid 26091954: nombre y calle (posición de osm-node:n9763588358 comprobada aparte)
+ 78 ✓ n12361298834   osm47      Gertruda Steinerová | OSM nodo 12361298834: nombre y posición (0.0 m)
+ 79 ✓ wp-9457963bc0  wp47       Philip Leonard Meerloo | Wikipedia nl oldid 71567545: nombre y calle; posición BAG/PDOK (0 m)
+ 80 ✓ wp-a41742f51a  wpgeo47    Davida Meisela | Wikipedia de oldid 264332812: nombre y calle; posición Nominatim (0 m)
+ 81 ✓ n13270223026   osm47      Pavel Simon | OSM nodo 13270223026: nombre y posición (0.0 m)
+ 82 ✓ n14465964803   osm47      Otto Weinstein | OSM nodo 14465964803: nombre y posición (0.0 m)
+ 83 ✓ wp-6e262e5b3d  wp47       Sophia Benninga-Zadoks | Wikipedia nl oldid 72309371: nombre y calle; posición BAG/PDOK (0 m)
+ 84 ✓ n12762877022   osm47      Greta Picková | OSM nodo 12762877022: nombre y posición (0.0 m)
+ 85 ✓ wp-d06bf62bce  wpgeo47    Štefan Nikolić | Wikipedia de oldid 266860196: nombre y calle; posición Nominatim (0 m)
+ 86 ✓ wp-2f4c7d0dbf  wp47       Isaac Appelboom | Wikipedia nl oldid 71888759: nombre y calle; posición BAG/PDOK (0 m)
+ 87 ✓ ber-12128      berlin     Johanna Rosenthal | berlin: fila ber-12128 con el mismo nombre y posición (0.0 m)
+ 88 ✓ wp-f04f2bd93b  wp47       Amalie Rechnitzer | Wikipedia de oldid 272408827: nombre, calle y coordenadas
+ 89 ✓ n13682186979   osm47      Rudolf Fantl | OSM nodo 13682186979: nombre y posición (0.0 m)
+ 90 ✓ n12784286414   osm47      Hermina Altschulová | OSM nodo 12784286414: nombre y posición (0.0 m)
+ 91 ✓ n13542798751   osm47      Kelemen József | OSM nodo 13542798751: nombre y posición (0.0 m)
+ 92 ✓ wp-bc59820c5b  wpgeo47    Luisa Jerusalemová | Wikipedia cs oldid 26091954: nombre y calle (posición de osm-node:n9840948622 comprobada aparte)
+ 93 ✓ n12776102994   osm47      JULIUS WEISS | OSM nodo 12776102994: nombre y posición (0.0 m)
+ 94 ✓ wp-4b3fa00490  wp47       Johanna Valensa-Sealtiël | Wikipedia nl oldid 71888759: nombre y calle; posición BAG/PDOK (0 m)
+ 95 ✓ n12595596255   osm47      Alfréd Huth | OSM nodo 12595596255: nombre y posición (0.0 m)
+ 96 ✓ n12776312437   osm47      IRENA POLLAKOVÁ | OSM nodo 12776312437: nombre y posición (0.0 m)
+ 97 ✓ wp-59142dcfd5  wp47       Barend van West | Wikipedia nl oldid 72232222: nombre y calle; posición BAG/PDOK (0 m)
+ 98 ✓ wp-9296e65efa  wp47       Rika Muller | Wikipedia nl oldid 71567545: nombre y calle; posición BAG/PDOK (0 m)
+ 99 ✓ wp-368f080512  wp47       Rudolf Jacob | Wikipedia nl oldid 71567545: nombre y calle; posición BAG/PDOK (0 m)
+100 ✓ wp-b484dca21e  wp47       Robert Walter Pinto | Wikipedia nl oldid 71888759: nombre y calle; posición BAG/PDOK (0 m)
+101 ✓ wp-c671e79c37  wp47       Judith de Raaij-Blocq | Wikipedia nl oldid 71567545: nombre y calle; posición BAG/PDOK (0 m)
+102 ✓ n13147039543   osm47      Marta Frenklová | OSM nodo 13147039543: nombre y posición (0.0 m)
+103 ✓ ber-11358      berlin     Anneliese Richards | berlin: fila ber-11358 con el mismo nombre y posición (0.0 m)
+104 ✓ n13504176468   osm47      František Wieneov | OSM nodo 13504176468: nombre y posición (0.0 m)
+105 ✓ wp-a8141cb906  wp47       Mathilda Viool | Wikipedia nl oldid 71567545: nombre y calle; posición BAG/PDOK (0 m)
+106 ✓ wp-bd28774c41  wp47       Sonja Polak-Diamant | Wikipedia nl oldid 71567545: nombre y calle; posición BAG/PDOK (0 m)
+107 ✓ n13926228123   osm47      Antonín Neumann | OSM nodo 13926228123: nombre y posición (0.0 m)
+108 ✓ wp-48b7fa1c13  wp47       Maurits van Praag | Wikipedia nl oldid 71567545: nombre y calle; posición BAG/PDOK (0 m)
+109 ✓ n13314628878   osm47      Helena Horzelová | OSM nodo 13314628878: nombre y posición (0.0 m)
+110 ✓ wp-e2580fb452  wp47       Joseph Isaac | Wikipedia nl oldid 71888759: nombre y calle; posición BAG/PDOK (0 m)
+111 ✓ wp-061607dc77  wp47       Carel Muijs | Wikipedia nl oldid 71888759: nombre y calle; posición BAG/PDOK (0 m)
+112 ✓ ber-12130      berlin     Moritz Tomski | berlin: fila ber-12130 con el mismo nombre y posición (0.0 m)
+113 ✓ wp-1446415d25  wp47       Rudolf Kafka | Wikipedia cs oldid 26463012: nombre, calle y coordenadas
+114 ✓ n13860568424   osm47      Anna Spitzerová | OSM nodo 13860568424: nombre y posición (0.0 m)
+115 ✓ wp-172747e031  wp47       Levie van West | Wikipedia nl oldid 72232222: nombre y calle; posición BAG/PDOK (0 m)
+116 ✓ wp-6af66fc446  wpgeo47    Poul Seidenfaden | Wikipedia de oldid 265371102: nombre y calle; posición Nominatim (0 m)
+117 ✓ n14181439591   osm47      Mojmír Sedláček | OSM nodo 14181439591: nombre y posición (0.0 m)
+118 ✓ n14077225867   osm47      Vladimír Miloš | OSM nodo 14077225867: nombre y posición (0.0 m)
+119 ✓ ber-1950       berlin     Pauline Frommholz | berlin: fila ber-1950 con el mismo nombre y posición (0.0 m)
+120 ✓ n14470236604   osm47      Hildegard Zabner | OSM nodo 14470236604: nombre y posición (0.0 m)
+Muestra 120 de 1758 altas (semilla 20261210); verificadas 120
+AUDITORÍA C (fuentes): APROBADO
+portal aachen filas 96 piedras del mapa sin fila en el portal 52
+portal berlin filas 11216 piedras del mapa sin fila en el portal 1094
+portal essen filas 462 piedras del mapa sin fila en el portal 28
+portal duisburg filas 304 piedras del mapa sin fila en el portal 15
+portal schwalmtal filas 7 piedras del mapa sin fila en el portal 0
+portal madrid filas 127 piedras del mapa sin fila en el portal 7
+filas 2428
+Counter({'no_en_lista_de_la_ciudad': 1196, 'variante_de_nombre': 521, 'problema_de_datos': 458, 'posible_doble_registro': 234, 'permiso_necesario': 19})
+  1094 Koordinierungsstelle Stolpersteine Berlin no_en_lista_de_la_ciudad
+  389 Wikidata (WikiProject Stolpersteine) variante_de_nombre
+  270 OpenStreetMap (comunidad) problema_de_datos
+  185 Wikidata (WikiProject Stolpersteine) problema_de_datos
+  111 NS-Dokumentationszentrum der Stadt Köln posible_doble_registro
+  63 OpenStreetMap (comunidad) posible_doble_registro
+  63 OpenStreetMap (comunidad) variante_de_nombre
+  52 Stadt Aachen (geoservice) no_en_lista_de_la_ciudad
+  29 Wikidata (WikiProject Stolpersteine) posible_doble_registro
+  28 Stolpersteine Essen (Stadt Essen, Open Data) no_en_lista_de_la_ciudad
+  26 Wikipedia (de) posible_doble_registro
+  25 Wikipedia (de) variante_de_nombre
+  16 NS-Dokumentationszentrum der Stadt Köln variante_de_nombre
+  15 Stolpersteine Duisburg (Stadt Duisburg, Geoportal OpenData) no_en_lista_de_la_ciudad
+  14 Koordinierungsstelle Stolpersteine Berlin variante_de_nombre
+  7 Placas Stolpersteine (Ayuntamiento de Madrid, datos.madrid.es) no_en_lista_de_la_ciudad
+  3 Stolpersteine Mönchengladbach (Open.NRW) posible_doble_registro
+  3 Wikipedia (en) variante_de_nombre
+  3 Wikipedia (nl) variante_de_nombre
+  2 Stolpersteine Leipzig (Stadt Leipzig, Open Data) variante_de_nombre
+  2 Wikipedia (cs) variante_de_nombre
+  2 Wikipedia (de) problema_de_datos
+  1 Bochum (GovData/Open.NRW) permiso_necesario
+  1 Initiative Stolpersteine Frankfurt am Main e.V. permiso_necesario
+  1 Initiative Stolpersteine für München e.V. permiso_necesario
+informes/actualizacion-2026-12-11.md escrito (164 líneas)
+[2026-12-11 01:03:08] commit local b31cfb9b0 en actualizacion-placas-2026-12-11. No se ha publicado nada.

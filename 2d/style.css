@@ -8,6 +8,8 @@ body{min-height:100%;min-height:100dvh;display:flex;flex-direction:column}
 h1{font-family:var(--serif);font-weight:500;font-size:1.35rem;margin:0}
 .top p{margin:.15rem 0 0;font-size:.82rem;color:#d9d3c7}
 .top a{color:#f0d48a}
+/* WCAG 1.4.1: el enlace de la atribución de Leaflet se distinguía del texto solo por el color (contraste 2,5:1 entre ambos) */
+.leaflet-control-attribution a{text-decoration:underline}
 .layout{display:flex;flex:1 1 auto;min-height:0}
 aside,.side{width:340px;max-width:100%;display:flex;flex-direction:column;border-right:1px solid #e0d6c6;background:#f7f4ee;flex:0 1 340px;min-height:0}
 #q{margin:.8rem;padding:.6rem .7rem;font:1rem var(--sans);border:1px solid #cfc4b0;border-radius:3px}

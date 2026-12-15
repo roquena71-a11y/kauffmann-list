@@ -2,7 +2,7 @@
 "count":247,
 "country":"DE",
 "label":"Bielefeld",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -62,7 +62,7 @@
 ["st-n3076395590","Erich Klever",1881,"memorial","Hammerschmidtstraße 2, 33615 Bielefeld",52.02429,8.52667],
 ["st-n679135086","Erich Wemhöner",1908,"memorial","Bossestraße 3, 33615 Bielefeld",52.02882,8.517],
 ["st-n8830956775","Erna Davidsohn",1913,"memorial","Mühlenstraße 42, Bielefeld",52.01907,8.55061],
-["wd-Q21872812","Erna Kronshage",1922,"memorial",null,51.93979,8.56949],
+["wd-Q21872812","Erna Kronshage",1922,"memorial","Verler Straße 76, Bielefeld",51.93979,8.56949],
 ["st-n795252550","Ernst Brune",1889,"memorial","Am Sudholz 31, 33613 Bielefeld",52.04116,8.52664],
 ["st-n11528177413","Ernst Cosmann",1920,"memorial","Karl-Eilers-Straße 11, Bielefeld",52.02522,8.52986],
 ["st-n7909250842","Ernst Grünewald",1908,"memorial","Westerfeldstraße 6, Bielefeld",52.05732,8.55194],

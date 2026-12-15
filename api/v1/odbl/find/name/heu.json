@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"heu",
 "rows":[
 ["heuberger","st-Q138001080","Oskar Heuberger",1902,null,"Tuttlingen","heu"],
@@ -48,7 +48,6 @@
 ["heumann","st-Q139376217","Lotte Heumann",1912,1943,"Dessau-Roßlau","heu"],
 ["heumann","st-n655332886","Minna Heumann",1879,null,"Köln","heu"],
 ["heumann","st-n3764257318","Moritz Heumann",1880,1944,"Selm","heu"],
-["heumann","wd-Q104702008","Moses Heumann",1880,1944,"Selm","heu"],
 ["heumann","st-n993824599","Netta Heumann",1877,null,"Aachen","heu"],
 ["heumann","st-n9810586036","Oscar Heumann",1913,1942,"Aachen","heu"],
 ["heumann","st-Q130535515","Rosa Heumann",1880,1943,"Bohmte","heu"],
@@ -57,7 +56,6 @@
 ["heumann","st-n734071912","Samuel Heumann",1887,null,"Bonn","heu"],
 ["heumann","st-n3256870790","Sarah Heumann",1863,1942,"Köln","heu"],
 ["heumann","wd-Q132140665","Siegfried Heumann",1894,1941,"Berlin","heu"],
-["heumann","st-n2986373681","Stolperstein, Erna Heumann, Lotte Heumann, Helene Walter, Dr.Isidor Walter, Anneliese Michaelis, Judith Michaelis, Martha Lewin",1882,1942,"Dessau-Roßlau","lew"],
 ["heumann","st-n2435554692","Walter Heumann",1937,1944,"Würzburg","heu"],
 ["heumann","st-n2435554693","Wilhelmine Heumann",1915,1944,"Würzburg","heu"],
 ["heumann","st-n3220750226","Wilhelmine Heumann",1889,null,"Wassenberg","heu"],

@@ -1,0 +1,4 @@
+pdok consultas 834 pendientes 834
+2026-12-10 22:43:10.101245 ERR <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>
+2026-12-10 22:44:44.485593 ERR <urlopen error timed out>
+2026-12-10 22:47:55.534578 ERR <urlopen error timed out>

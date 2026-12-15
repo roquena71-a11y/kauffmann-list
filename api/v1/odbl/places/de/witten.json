@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":102,
+"count":101,
 "country":"DE",
 "label":"Witten",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -42,7 +42,6 @@
 ["st-n4595294302","Gustav Eichenwald",1881,"memorial","Meesmannstraße 35, Witten",51.42336,7.28219],
 ["st-n5098720683","Hans Jakob Rosenthal",1914,"memorial","Hörder Straße 326, Witten",51.46891,7.36843],
 ["st-n6974892559","Helene Kaufmann",1867,"memorial","Steinstraße 25, Witten",51.43613,7.33377],
-["st-Q69510829","Helene Rosengarten",1909,"memorial","Kirchstraße 31, Witten",51.4186,7.2781],
 ["st-n3381320086","Helene Rosengarten",1909,"memorial","Kirchstraße 31, Witten",51.41857,7.2781],
 ["st-n3869005058","Helene Stern",1905,"memorial","Kreisstraße 3, Witten",51.44636,7.37891],
 ["wd-Q105457447","Henriette Sommer",1875,"memorial","Ruhrstraße 40, Witten",51.43686,7.3372],

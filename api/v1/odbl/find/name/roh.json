@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"roh",
 "rows":[
 ["rohatsch","st-n2309296336","Ernst Rohatsch",1909,1940,"Stuttgart","roh"],
@@ -31,7 +31,6 @@
 ["rohricht","st-n11726852595","Alfred Röhricht",1904,null,"Mittweida","roh"],
 ["rohrl","st-Q134931522","Rosina Röhrl",1891,1941,"Regensburg","roh"],
 ["rohrs","st-Q131448076","Anna Röhrs",1913,1945,"Verden (Aller)","roh"],
-["rohrs","st-Q52674112","Anna Röhrs",1913,1945,"Verden","roh"],
 ["rohrs","st-Q117468958","Christian Röhrs",1901,1940,"Hamburg","roh"],
 ["rohrs","st-Q52824040","Georg Hermann Röhrs",1904,1935,"Bremen","roh"],
 ["rohrup","st-n11327727512","Heinrich Röhrup",1914,1941,"Lüneburg","roh"]

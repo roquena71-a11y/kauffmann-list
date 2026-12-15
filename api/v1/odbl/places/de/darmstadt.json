@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":312,
+"count":311,
 "country":"DE",
 "label":"Darmstadt",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -135,7 +135,6 @@
 ["wd-Q105355104","Helene Katzmann",1876,"memorial","Elisabethenstraße 52, Darmstadt",49.86956,8.64707],
 ["wd-Q105371447","Helene Marxsohn",1900,"memorial","Weyprechtstraße 16, Darmstadt",49.86627,8.65101],
 ["st-Q134878379","Hella Landau",1909,"memorial","Schlossstraße 7, Darmstadt",49.8136,8.64734],
-["st-Q134878005","Henny Reiss",1912,"memorial","Kasinostraße 4-6",49.8728,8.64394],
 ["wd-Q104684939","Henriette Haas",1869,"memorial","Landgraf-Georg-Straße 7, Darmstadt",49.87297,8.65744],
 ["st-n9169835773","Henriette Ollendorff",1883,"memorial",null,49.8713,8.64728],
 ["st-n9422786044","Herbert Adler",1927,"memorial",null,49.88078,8.64906],

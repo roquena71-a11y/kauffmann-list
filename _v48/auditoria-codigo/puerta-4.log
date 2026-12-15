@@ -1,0 +1,47 @@
+PUERTA: commit 17abb4d30aedfbac751e285028e0bf7619217632 (2026-12-15 00:31 CET)
+[1/4] eslint
+[2/4] ruff
+All checks passed!
+[3/4] html-validate
+[4/4] batería completa tests/run-all.sh (log: /workspace/kl-mas-placas/_v48/auditoria-codigo/log/run-all-17abb4d30aedfbac751e285028e0bf7619217632.log)
+OK: malla intra-grupo de paso 1,85 m en todos los grupos de 2 o más
+OK: v21-new-render-placement
+[sin alineación = v28] Checked 1172 Batch-1 stones: pin_fail=0 (expected at aligned position: 0, pinned to file: 1172)
+OK [sin alineación = v28]: all 73,950 existing stones and all 1172 Batch-1 stones render at their expected position
+[con alineación] Compared existing 73,950 stones: moved=0 ang_only=0 (expected at aligned position: 71621)
+[con alineación] Checked 1172 Batch-1 stones: pin_fail=0 (expected at aligned position: 1170, pinned to file: 2)
+OK [con alineación]: all 73,950 existing stones and all 1172 Batch-1 stones render at their expected position
+OK: sin alineación todo idéntico a 990ddc10; con alineación cada placa en su posición de data/align-v24.json o, si no está, la de antes
+  dumped v22: n=103527 blocked=0 errs=0 t=23.9s
+Checked 1172 Batch-1 rendered stones (vs 102354 existing visible):
+  stacked=0 inside=0 col<0.5=0 road=0 gap_old=0 gap_new=0 over25=0 grid_fail=0
+OK: v22-new-render-placement passed with 0 violations
+histograma del error de ángulo fila↔tramo OSM de su calle (29744 grupos alineados con calle; 3 sin calle a <=30 m para la prueba):
+   v29 <2°: 99.97 %  <5°: 99.98 %  <10°: 99.98 %   ·   v28 <2°: 12.66 %  <5°: 23.53 %
+reglas: apiladas=0 separación<1,55=0 edificio<0,5=0 calzada=0 >25m=0 cuadrícula=0 filas_no_paralelas=0 chincheta2D<0,5=0 · excepciones documentadas usadas (placas sin mover): {'25m': 265, 'calzada': 30, 'edif': 12}
+   informativo (vía más cercana de cualquier tipo, p. ej. en esquinas): v29 <2° 82.90 %  <10° 86.79 %
+OK v24-align-check: 103526 placas visibles, 72790 alineadas en 29747 grupos, 0 reglas incumplidas (192s)
+OK: fila de países en el teléfono (6 + «Más países» plegable en vertical, con scroll propio al abrir; degradado «hay más» en horizontal bajo)
+OK: ficha de Hassall con aviso «las fuentes no coinciden» (es/de/en), enlaces a ambos lados, ruta con la coordenada de origen, axe 0
+OK: atribución visible y axe 0 en 7 tamaños con la ficha cerrada y abierta
+OK v23 UX: 412x915/360x780/1366x800 initial view (z=3.50), sheet collapse (tap/drag/keys), compass (36x36, axe 0), deferred 3D
+Traceback (most recent call last):
+  File "/workspace/kl-mas-placas/tests/v23-ux-and-perf-check.py", line 400, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 195, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.13/asyncio/base_events.py", line 725, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/workspace/kl-mas-placas/tests/v23-ux-and-perf-check.py", line 396, in main
+    await check_load_budget()
+  File "/workspace/kl-mas-placas/tests/v23-ux-and-perf-check.py", line 377, in check_load_budget
+    assert t_dcl <= 2500, f"DCL {t_dcl}ms exceeded 2500ms budget"
+           ^^^^^^^^^^^^^
+AssertionError: DCL 4297ms exceeded 2500ms budget
+PUERTA: FALLA — tests/run-all.sh

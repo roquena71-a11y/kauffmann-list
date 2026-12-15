@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":52,
+"count":51,
 "country":"DE",
 "label":"Flensburg",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -18,7 +18,6 @@
 ["st-n11215216050","Emil Jessen",1906,1944,"Flensburg","je"],
 ["wd-Q105365505","Emil Löwenthal",1857,1943,"Flensburg","lowent"],
 ["st-n11215216368","Erna Falk",1888,null,"Flensburg","fa"],
-["wd-Q104542285","Erna Hanna Falk",1888,1940,"Flensburg","fa"],
 ["st-n11900066201","Friedrich Belusa",1894,1937,"Flensburg","bel"],
 ["st-n11204963167","Gabriel Weinberger",1912,1945,"Flensburg","wein"],
 ["st-n1858243371","Gertrud Unikower",1899,null,"Flensburg","u"],

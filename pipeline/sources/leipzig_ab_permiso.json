@@ -1,0 +1,45 @@
+{
+  "id": "leipzig_ab_permiso",
+  "name": "Archiv Bürgerbewegung Leipzig e.V. (permiso escrito; solo mapa)",
+  "description": "AG Stolpersteine Leipzig (Archiv Bürgerbewegung Leipzig e.V.), con su permiso escrito.",
+  "phase": 2,
+  "enabled": false,
+  "publish_allowed": false,
+  "adapter": "generic_tabular",
+  "license": "LicenseRef-permiso-escrito",
+  "license_url": "https://www.stolpersteine-leipzig.de/",
+  "attribution": "Archiv Bürgerbewegung Leipzig e.V., AG Stolpersteine Leipzig (stolpersteine-leipzig.de), mit Erlaubnis / con permiso",
+  "homepage": "https://www.stolpersteine-leipzig.de/",
+  "license_family": "partners/leipzig_ab_permiso",
+  "id_prefix": "ablperm",
+  "priority": 90,
+  "permission": {
+    "organizacion": "Archiv Bürgerbewegung Leipzig e.V.",
+    "persona": "Achim Beier",
+    "contacto": "stolpersteine@archiv-buergerbewegung.de",
+    "fecha": "2026-12-11",
+    "gmail_id": "1a26597230b7ce1f",
+    "texto": "Sie können auch unsere Daten verwenden."
+  },
+  "input": {
+    "path": "data/leipzigab-added-20261213.json",
+    "format": "json",
+    "records_path": "stones"
+  },
+  "mapping": {
+    "name": "n",
+    "record_id": {
+      "column": "id"
+    },
+    "places": [
+      {
+        "role": "memorial",
+        "label": "a",
+        "locality": "c",
+        "lat": "la",
+        "lon": "lo",
+        "country": "cc"
+      }
+    ]
+  }
+}

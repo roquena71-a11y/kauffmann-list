@@ -1,0 +1,21 @@
+OK 5 links for Elfriede Löpert (es)
+OK audits A/B/C name parsing, anon/collective, gb encoding, safeUrl, no OSM/WD
+OK dedupe: 1 groups, 1 merged records, 70895 visible of 70896; all 47 records from audit C visible; Isestraße 69: 26
+OK wd-added: 12 coincidencias de reglas R1-R5 resueltas por revisión manual; 1244 registros nuevos (88 con coordenadas de Wikidata, 1156 geocodificados a nivel de casa); todos con Qid, todos placas de persona (P547 humano o nombre sin patrón de edificio/empresa), en Alemania, 1244 comprobados contra el bbox de su municipio, sin duplicados (nombre+dirección y nombre a <=100 m), base de 64576 intacta
+OK ie-added: 6 placas en Dublin, IE, osm+wd, base de 65820 intacta, excluido n12723562419
+OK se-added: 6 placas (Malmö 3, Estocolmo 3), SE, base de 65826 intacta, excluido n13892986434
+OK jefiro-added: Jersey 20, Finlandia 7, Rumanía 2; base 65832 intacta; 2 exclusiones con motivo
+OK v20-added: 6220 placas en 21 países, +29 de las 1.480, base v19 intacta, ids/Qid únicos, 27 países en total
+OK: v21 added berlin 386 koeln 1248 sin colisión con stones.json; máx hav() 24.9240 m koeln-562
+OK: v22 Batch 1 (13 sources, 1172 stones, zero id collisions, max hav()=23.6005m on xa-164)
+v20r2-data-check: 6236 placas nuevas; 0 fallos
+(1) placas con c = Wien/Praha/Bratislava dentro de su caja: 601
+(2) placas fronterizas comprobadas contra el límite OSM: 313 | LU 146 FR 1171
+(3) fechas b/d de las placas v20 comprobadas: 6150
+(4) excepciones >25 m: CSV 294, máximo 46.6 m
+v20r4-checks: OK
+OK sidewalk: 41 placas fuera de edificios (14 con posición de dibujo ajustada, 27 ya en la acera), columna 3D y chincheta 2D a >= 0,5 m de toda fachada, desplazamientos <= 25 m, origen intacto
+OK plaque-text (unidad): 103527 placas, 92102 con inscripción (texto = ficha en mayúsculas, 92102), 11425 en blanco; línea del nombre literal en 86030 (sin línea de nombre: 6072); ajuste sin perder palabras (no caben ni a la letra mínima y quedan lisas: 5); marcado HTML/wiki limpio en 111 inscripciones de 111 placas (37 con <br>), sin perder palabras; v33 barrido: 555972 textos de una línea (40 limpiados), 134117 trozos de fecha de data/bio (33 con marcado), 4038 historias (10 limpiadas), sin marcado ni palabras perdidas; contraste letras/cara 6.83:1
+OK counter propio (on, DNT/GPC, sin cookies, solo sección), sw v48 + SHELL, labels, focus contrast 9.98:1
+OK actualizaciones (v48: ?v en 12 archivos, red primero para HTML y datos, recarga al activar), sin 64.576, textos del teléfono
+FAIL: cambiaron app3d.js, columns.js, imagery.js, dedupe.js, mapui.js, plaquetext.js, 2d/app.js, 2d/style.css sin subir la versión (los teléfonos seguirían con la copia vieja). Ejecute: python3 tests/bump-version.py

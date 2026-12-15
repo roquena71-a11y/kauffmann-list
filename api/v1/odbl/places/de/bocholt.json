@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":49,
+"count":48,
 "country":"DE",
 "label":"Bocholt",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -51,7 +51,6 @@
 ["st-n10008192889","Selma Herzfeld",1873,"memorial","Nordstraße 19, 46399 Bocholt",51.83936,6.61509],
 ["st-n6219256999","Selma Metzger",1879,"memorial","Niederbruch 20, 46397 Bocholt",51.84024,6.61714],
 ["st-n6219257000","Simon Blumenthal",1875,"memorial","Niederbruch 20, 46397 Bocholt",51.84024,6.61714],
-["wd-Q105374458","Sofie Mühlfelder",1875,"memorial","Ludgerusstraße 4, 46399 Bocholt",51.83992,6.60677],
 ["st-n6219552394","Sophia Mühlfelder",1875,"memorial","Ludgerusstraße 4, 46399 Bocholt",51.83992,6.60677],
 ["st-n6219662426","Werner Ludwig",1910,"memorial","Feldstraße 29, 46395 Bocholt",51.82427,6.60761],
 ["st-n6218453325","Wilhelmine Löwenstein",1868,"memorial","Hemdener Weg 11, 46399 Bocholt",51.8443,6.61471]

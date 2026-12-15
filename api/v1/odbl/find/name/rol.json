@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"rol",
 "rows":[
 ["rola","st-n820883220","Rola Waldmann",1911,null,"Bonn","wa"],
@@ -34,6 +34,7 @@
 ["rolf","st-n4390207474","Hans Rolf Selbach",1930,1944,"Radevormwald","se"],
 ["rolf","st-n8808667078","Klaas Roelf Wigboldus",1919,1945,"Groningen","wi"],
 ["rolf","st-n12728488974","Oskar Rolf",1916,1944,"Telgte","rol"],
+["rolf","st-Q99227710","Peter Rolf Silberberg",1921,1942,"Hamburg","sil"],
 ["rolf","st-n839068040","Rolf Abel Wilhelm Karlsberg",1912,1945,"Kiel","kar"],
 ["rolf","st-n2281102052","Rolf Abraham Walter",1931,1942,"Köln","wa"],
 ["rolf","st-n2599358984","Rolf Adler",1931,1942,"Frankfurt am Main","ad"],
@@ -81,7 +82,6 @@
 ["rolf","st-n2147099528","Rolf Lilienfeld",1919,1942,"Düsseldorf","lil"],
 ["rolf","st-n2489096047","Rolf Ludwig Maas",1878,1940,"Karlsruhe","maa"],
 ["rolf","wd-Q73289259","Rolf Mayer",1923,1944,"Wuppertal","may"],
-["rolf","st-Q100961160","Rolf Meier",1921,null,"Friedrichstadt","mei"],
 ["rolf","st-n4865956367","Rolf Meier",1921,null,"Friedrichstadt","mei"],
 ["rolf","st-n13124818723","Rolf Melchiker",1914,null,"Berlin","mel"],
 ["rolf","wd-Q105463083","Rolf Menco",1938,1940,"Hamburg","men"],

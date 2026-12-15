@@ -1,11 +1,12 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"pu",
 "rows":[
 ["puc","st-n14065027103","Johannes Puc",1944,1944,"Hamburg","pu"],
 ["pucci","st-Q137857560","Lidia Pucci Tedeschi",null,1945,"Turin","te"],
 ["puchomirski","wd-Q132143861","Johann Puchomirski",1902,1944,"Berlin","pu"],
 ["puglisi","st-n12488250665","Giuseppe Puglisi",null,2008,"Santa Croce Camerina","pu"],
+["pugnarova","osm47-n14001265834","Alžběta Pugnarová",1886,1944,null,"pu"],
 ["puig","st-n13572387422","Martí Puig Ferrer",1906,1943,"Terrassa","fe"],
 ["puiggros","st-n13459752599","Josep Puiggròs Paloma",1909,null,"Sant Cugat del Vallès","pa"],
 ["puigmarti","st-n13617205887","Joan Gras Puigmartí",1898,1941,"Terrassa","pu"],

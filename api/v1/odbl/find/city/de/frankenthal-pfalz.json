@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":85,
+"count":84,
 "country":"DE",
 "label":"Frankenthal (Pfalz)",
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "page":1,
 "pages":1,
 "rows":[
@@ -68,7 +68,6 @@
 ["st-n9519183759","Kurt Siegfried Nachmann",1902,null,"Frankenthal (Pfalz)","na"],
 ["st-n9517420655","Lina Meisel",1866,1940,"Frankenthal (Pfalz)","mei"],
 ["st-n738878633","Lotte Eva Adler",1926,null,"Frankenthal (Pfalz)","ad"],
-["st-n9518148282","Lotte Eva Adler",1926,null,"Frankenthal (Pfalz)","ad"],
 ["st-n738878637","Ludwig Adler",1892,null,"Frankenthal (Pfalz)","ad"],
 ["st-n9510074722","Ludwig Adler",1882,1934,"Frankenthal (Pfalz)","ad"],
 ["st-n9519183760","Ludwig Nachmann",1899,null,"Frankenthal (Pfalz)","na"],

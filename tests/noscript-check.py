@@ -13,7 +13,12 @@ with sync_playwright() as p:
           const ns=document.querySelector('.noscript');out.noscript=ns?vis(ns):null;
           out.intro=getComputedStyle(document.getElementById('intro')).display;
           out.dead=[...document.querySelectorAll('.js-only, #remember, .menu-btn')].map(vis);
-          out.links=[...document.querySelectorAll('.noscript a, .foot a, .top a')].filter(a=>!a.closest('.js-only')).map(a=>{const r=a.getBoundingClientRect();const cx=r.x+r.width/2,cy=r.y+r.height/2;const el=document.elementFromPoint(cx,cy);return [a.getAttribute('href')||a.textContent, vis(a), el===a||a.contains(el)]});
+          out.links=[...document.querySelectorAll('.noscript a, .foot a, .top a')].filter(a=>!a.closest('.js-only')).map(a=>{
+            // un enlace en línea que se parte en dos renglones tiene una caja por renglón: el centro de la caja GLOBAL cae entre
+            // renglones (espacio o el enlace vecino). Se exige que el centro de CADA renglón del enlace sea el propio enlace (más estricto).
+            const frs=[...a.getClientRects()].filter(r=>r.width>0&&r.height>0);
+            const hit=frs.length>0&&frs.every(r=>{const el=document.elementFromPoint(r.x+r.width/2,r.y+r.height/2);return el===a||a.contains(el)});
+            return [a.getAttribute('href')||a.textContent, vis(a), hit]});
           out.top=vis(document.querySelector('.top'));out.foot=vis(document.querySelector('.foot'));
           out.scrollH=document.documentElement.scrollHeight;return out}""")
         print(vp['width'], res['noscript'], res['intro'], res['top'], res['foot'], res['scrollH'])

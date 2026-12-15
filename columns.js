@@ -35,7 +35,7 @@
   const GROOVE_BASE = 16.42, GROOVE_TOP = 16.44;
   const partsOf = (n) => MODELS[n].parts.concat(PLACA_PARTS);
   let loadedPlaqueBox = null, loadedGrooveBox = null;
-  let layerIds = [], sourceIds = [], firstSym = null, pendingAdd = false, loadedBox = null;
+  let layerIds = [], sourceIds = [], pendingAdd = false, loadedBox = null;
   let T = 1, animating = false;
 
   function poly(lo, la, halfM, rad, ang){
@@ -76,14 +76,16 @@
   }
   // Índice espacial ligero sobre VISIBLE para construir solo los polígonos cercanos a la vista (evita congelar el primer zoom a calle).
   const CELL = 0.05, KEY_STRIDE = 100000;
-  let indexedRows = null, grid = new Map(), indexById = new Map(), featCache = {};
+  // v48 auditoría (hallazgo 26): la caché de polígonos tiene tope; antes crecía con cada ciudad visitada hasta tumbar la pestaña.
+  const FEAT_CACHE_MAX = 40000;
+  let indexedRows = null, grid = new Map(), indexById = new Map(), featCache = {}, featN = 0;
   const cellKey = (ia, io) => (ia + 50000) * KEY_STRIDE + (io + 50000);
   function ensureIndex(rows){
     if (indexedRows === rows) return;
     indexedRows = rows;
     grid = new Map();
     indexById = new Map();
-    featCache = {};
+    featCache = {}; featN = 0;
     for (let i = 0; i < rows.length; i++){
       const s = rows[i];
       indexById.set(s.id, i);
@@ -120,12 +122,14 @@
   function fcFor(half, sides, box){
     const rows = (typeof VISIBLE !== 'undefined' && VISIBLE.length) ? VISIBLE : DATA;
     ensureIndex(rows);
+    if (featN > FEAT_CACHE_MAX){ featCache = {}; featN = 0; }
     const k = half + ':' + sides;
     const fc = featCache[k] || (featCache[k] = new Array(rows.length));
     const getFeat = i => {
       let f = fc[i];
       if (!f){
         const s = rows[i];
+        featN++;
         f = fc[i] = {type:'Feature',
           properties:{id:s.id, r: ((i * 2654435761) >>> 0) % 1000 / 1000},      // retraso fijo por columna (0–1)
           geometry:{type:'Polygon', coordinates:poly(s._dlo, s._dla, half, sides, s._ang)}};
@@ -214,7 +218,6 @@
     layerIds = []; sourceIds = []; loadedBox = null; loadedPlaqueBox = null; loadedGrooveBox = null;
   }
   function add(firstSymbol, force){
-    if (firstSymbol !== undefined) firstSym = firstSymbol;
     if (!map || !VISIBLE || !VISIBLE.length) return;
     if (!force && map.getZoom() < 12.5 && !q.has('modelos') && !selected){
       remove();
@@ -225,7 +228,8 @@
     remove();
     const tb = targetBox();
     loadedBox = tb;
-    const pb = plaqueBox();
+    // v48 auditoría (hallazgo 26): sin placas por debajo de su zoom; antes, elegir una placa desde la vista general metía las ~100 000 placas (borde, cara, surcos) en tres fuentes.
+    const pb = map.getZoom() >= PLACA_MINZOOM - 0.4 ? plaqueBox() : null;
     loadedPlaqueBox = pb;
     const parts = partsOf(current), before = map.getLayer('sel-glow') ? 'sel-glow' : undefined;
     parts.forEach((p, i) => {
@@ -325,7 +329,7 @@
   }
   // v29: las posiciones de dibujo (_dla/_dlo/_ang) cambiaron (data/align-v24.json): rehacer índice, caché y fuentes ya montadas.
   function relayout(){
-    indexedRows = null; featCache = {};
+    indexedRows = null; featCache = {}; featN = 0;
     if (!map || !sourceIds.length) return;
     loadedBox = null; loadedPlaqueBox = null; loadedGrooveBox = null;
     if (map.getZoom() >= 12.5) ensureCols();
@@ -541,7 +545,7 @@
     map.on('zoomend', () => { if (tip && !tip.hidden && map.getZoom() < 14.6){ tipPinned = false; tipHover = false; hideTip(); } });
   }
 
-  window.KLCols = { add, filterSel, relayout, setModel, rise, finish(){ animating=false; setT(1); }, hideTip(){ tipPinned=false; tipHover=false; if (tip){ tip.hidden=true; tipId=null; } }, MODELS, relabel, PLACA_MINZOOM, GROOVE_MINZOOM, BRASS_RIM, BRASS_FACE, BRASS_GROOVE,
+  window.KLCols = { add, filterSel, relayout, stats(){ return {featCached: featN, featCacheMax: FEAT_CACHE_MAX}; }, setModel, rise, finish(){ animating=false; setT(1); }, hideTip(){ tipPinned=false; tipHover=false; if (tip){ tip.hidden=true; tipId=null; } }, MODELS, relabel, PLACA_MINZOOM, GROOVE_MINZOOM, BRASS_RIM, BRASS_FACE, BRASS_GROOVE,
     topOf, setTextIds, SEL_LIFT: (typeof SEL_LIFT === 'number' ? SEL_LIFT : 1), state(){ return {T, animating, model: current, faceHalf: FACE_HALF, faceTop: PLACA_PARTS[1].top, grooveTop: GROOVE_TOP, plaqueLayers: layerIds.includes('stones-2'), textIds: textIds.slice(), selLift: (typeof SEL_LIFT === 'number' ? SEL_LIFT : 1)}; } };
   const boot = () => { if (!window.map || !map.on) return setTimeout(boot, 200);
     map.on('zoom', ensureCols); map.on('moveend', ensureCols);

@@ -42,10 +42,19 @@ function esc(s){ return String(s??'').replace(/[&<>"']/g, c => ({'&':'&amp;','<'
 
 // Posición de DIBUJO (v19): dla/dlo si existen (columna sacada de un edificio hacia la acera); la de origen (la/lo) no se toca y es la que usan los enlaces de ruta y los datos.
 const dpos = s => [s.dla ?? s.la, s.dlo ?? s.lo];
+// v48 (auditoría): cada marcador es un botón (Leaflet le pone role=button): se le da nombre accesible (nombre y dirección),
+// sin title para no añadir un globo nuevo al pasar el ratón.
+const KLMarker = L.Marker.extend({
+  _initIcon(){ L.Marker.prototype._initIcon.call(this); if (this._icon && this.options.klLabel) this._icon.setAttribute('aria-label', this.options.klLabel); }
+});
+const markerLabel = s => [plainTxt(s.n) || '—', plainTxt(s.a), s.c || s.cd].filter(Boolean).join(', ');
+// v48 (auditoría): el marcador de la placa elegida en la lista se reutiliza; antes se añadía uno nuevo en cada clic y se quedaban todos.
+let selMarker = null;
 function show(s){
-  const m = L.marker(dpos(s), {icon}).bindPopup(popup(s));
+  if (selMarker) map.removeLayer(selMarker);
+  selMarker = new KLMarker(dpos(s), {icon, klLabel: markerLabel(s)}).bindPopup(popup(s));
   map.flyTo(dpos(s), 17);
-  m.addTo(map).openPopup();
+  selMarker.addTo(map).openPopup();
 }
 function search(){
   const q = norm($('#q').value);
@@ -85,13 +94,19 @@ Promise.all([
   '../data/wd47-added-20261206.json',
   '../data/leipzig-added-20261206.json',
   '../data/wp47-added-20261206.json',
-  '../data/wpgeo47-added-20261206.json'
+  '../data/wpgeo47-added-20261206.json',
+  '../data/essen-added-20261210.json',
+  '../data/duisburg-added-20261210.json',
+  '../data/madrid-added-20261210.json',
+  '../data/muenchen-added-20261213.json',
+  '../data/wiensde-added-20261213.json',
+  '../data/leipzigab-added-20261213.json'
 ].map(u => fetch(u).then(r => r.json()))).then(parts => {
   DATA = parts.reduce((acc, p) => acc.concat((p && p.stones) || []), []);
   for (const s of DATA) {
     s._t = norm([s.n, s.a, s.c, s.cd].join(' ')).split(' ');
     byId.set(s.id, s);
-    cluster.addLayer(L.marker(dpos(s), {icon}).bindPopup(popup(s)));
+    cluster.addLayer(new KLMarker(dpos(s), {icon, klLabel: markerLabel(s)}).bindPopup(popup(s)));
   }
   map.addLayer(cluster);
   $('#status').textContent = DATA.length.toLocaleString('es') + ' placas. Escriba un nombre.';

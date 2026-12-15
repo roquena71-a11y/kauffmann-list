@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-06","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-14","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
 "prefix":"rog",
 "rows":[
 ["rogalli","wd-Q132144450","Käte Rogalli",1903,1943,"Berlin","rog"],
@@ -18,6 +18,7 @@
 ["roger","st-n13936621291","Roger Picard",1902,1942,"Herrlisheim-près-Colmar","pi"],
 ["roger","st-n13039489381","Roger Roulland",1921,1943,"L'Aiguillon-la-Presqu'île","rou"],
 ["roger","st-Q133235979","Roger Selberg",1937,null,"Bensheim","se"],
+["roger","osm47-n12369305260","Roger Stragier",1908,1945,null,"str"],
 ["roger","st-n13032352974","Roger Szymkovicz",1933,1944,"Lunéville","sz"],
 ["roger","st-n13796325176","Roger Varrey dit Victor",1923,1944,"Joigny","v"],
 ["roger","st-n13050678365","Sylvain Roger Nathan",1921,1942,"Esch-sur-Alzette","na"],

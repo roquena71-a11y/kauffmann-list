@@ -1,0 +1,25 @@
+{
+ "por_idioma": {
+  "de": {
+   "filas": 24,
+   "dup_nombre_30m": 22,
+   "dup_nombre_300m": 2
+  },
+  "nl": {
+   "filas": 4,
+   "dup_nombre_30m": 3,
+   "NUEVO": 1
+  },
+  "cs": {
+   "filas": 46,
+   "dup_nombre_30m": 46
+  },
+  "es": {
+   "filas": 1,
+   "dup_nombre_300m": 1
+  }
+ },
+ "nuevos_por_pais": {
+  "NL": 1
+ }
+}
