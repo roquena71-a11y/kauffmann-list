@@ -1,0 +1,42 @@
+{
+ "ki-52": {
+  "igual_a": "n8109193835",
+  "nota": "Adolf Isidor Metzger = «Adolf Metzger», Waisenhofstraße 34, a 6 m"
+ },
+ "ki-53": {
+  "igual_a": "n8109193836",
+  "nota": "Frymeta Metzger geb. Klapper = «Frimeta Metzger», Waisenhofstraße 34, a 6 m"
+ },
+ "ki-117": {
+  "igual_a": "Q132708655",
+  "nota": "Minna Schüratzki geb. Cohn = «Minna Cohn», Iltisstraße 36, a 6 m"
+ },
+ "ki-201": {
+  "igual_a": "Q132672436",
+  "nota": "Liselotte Berghoff geb. Blumenthal = «Liselotte Blumenthal», Scharnhorststraße 17, a 7 m"
+ },
+ "ki-225": {
+  "igual_a": "Q132800391",
+  "nota": "Minna Abramowicz = «Minna Lotte Abramowicz», Yorckstraße 1a, a 8 m"
+ },
+ "mo-392": {
+  "igual_a": "n2562729245",
+  "nota": "Helene Hella Bähr geb. Haas = «Helenen Bähr geb. Haas», Rathausplatz 1, a 1 m"
+ },
+ "we-98": {
+  "igual_a": "wp-12f1fe5536",
+  "nota": "Dr. Siegfried Falkenstein *1880: Wikipedia lo pone en Reeser Landstraße 12 (346 m), la Stadt Wesel en Fluthgrafstraße 7. Misma persona; no se duplica. Decisión de Carlos si se mueve."
+ },
+ "we-104": {
+  "igual_a": "wp-309f7a7d47",
+  "nota": "Paula Falkenstein *1879: igual que we-98 (Reeser Landstraße 12 en el mapa, Fluthgrafstraße 7 según la Stadt Wesel)."
+ },
+ "xa-95": {
+  "dudosa": true,
+  "nota": "Bernhardine Liebmann geb. Passmann *1881-01-04 (Riga): su INSCHRIFT en la fuente dice «Bernhardine Glaser, geb. Passmann» y en el mapa ya está xa-92 Bernhardine Glaser (*1881-06-09, Auschwitz) en el mismo punto. Fuente contradictoria: no se añade; consultar a la Stadt Xanten."
+ },
+ "mo-368": {
+  "readmitir": true,
+  "nota": "Helene Coppel *1889-03-30 (Kirchstraße 30) es OTRA persona que Helene Coppel geb. Abraham *1866-12-19 (misma casa; la Stadt Moers da las dos). La limpieza v48 retiró n14163347386 «Helene Coppel» como duplicado de n14163347385: error de v48 que se corrige volviendo a poner a la hija con el dato oficial."
+ }
+}

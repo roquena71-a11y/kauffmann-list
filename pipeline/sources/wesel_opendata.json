@@ -1,0 +1,56 @@
+{
+  "id": "wesel_opendata",
+  "name": "Stolpersteine in Wesel (Stadt Wesel, dl-de/zero-2-0)",
+  "description": "GeoJSON «Stolpersteine in Wesel» de la Stadt Wesel (Geodatenkatalog Niederrhein, dl-de/zero-2-0); una placa por fila con coordenadas.",
+  "phase": 1,
+  "enabled": true,
+  "publish_allowed": true,
+  "adapter": "generic_tabular",
+  "license": "dl-de/zero-2-0",
+  "license_url": "https://www.govdata.de/dl-de/zero-2-0",
+  "attribution": "Stadt Wesel, Stolpersteine in Wesel (Datenlizenz Deutschland – Zero – Version 2.0, geoportal.wesel.de/opendata)",
+  "homepage": "https://geodatenkatalog-niederrhein.de/trefferanzeige?docuuid=7d96b38d-768a-4c15-a8d4-933c9f6113f3",
+  "license_family": "dl-de-zero",
+  "id_prefix": "we",
+  "priority": 20,
+  "input": {
+    "path": "data/wesel-added-20261216.json",
+    "format": "json",
+    "records_path": "stones",
+    "retrieved": "2026-12-16"
+  },
+  "mapping": {
+    "name": "n",
+    "places": [
+      {
+        "role": "memorial",
+        "label": "a",
+        "locality": "c",
+        "lat": "la",
+        "lon": "lo",
+        "country": "cc"
+      }
+    ],
+    "record_id": {
+      "column": "id",
+      "strip_prefix": "we-"
+    },
+    "memorials": [
+      {
+        "type": "stolperstein",
+        "memorial_id": "id",
+        "address": "a",
+        "locality": "c",
+        "country": "cc",
+        "lat": "la",
+        "lon": "lo"
+      }
+    ],
+    "links": [
+      {
+        "type": "local_biography",
+        "url": "lb"
+      }
+    ]
+  }
+}

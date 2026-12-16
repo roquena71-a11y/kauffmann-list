@@ -41,10 +41,11 @@
         "Stadt Moers / KRZN (https://registry.gdi-de.org/id/de.nw/eaf69e88-5199-46d4-ae77-574fa5c9a0d4)",
         "Stadt Xanten / KRZN (https://www.govdata.de/suche/daten/stolpersteine-xanten138aa)",
         "Stadt Erkrath (https://registry.gdi-de.org/id/de.nw/6e74ad36-9ad0-488a-a5e1-95352a55b974)",
-        "Stadt Dormagen / Rhein-Kreis Neuss (https://opendata.rhein-kreis-neuss.de/explore/dataset/dormagen-stolpersteine/)"
+        "Stadt Dormagen / Rhein-Kreis Neuss (https://opendata.rhein-kreis-neuss.de/explore/dataset/dormagen-stolpersteine/)",
+        "Stadt Wesel (https://geodatenkatalog-niederrhein.de/trefferanzeige?docuuid=7d96b38d-768a-4c15-a8d4-933c9f6113f3)"
       ],
       "source_url": "https://www.govdata.de/dl-de/zero-2-0",
-      "description": "Placas añadidas de conjuntos municipales alemanes bajo Datenlizenz Deutschland – Zero – Version 2.0 (Köln, Krefeld, Mönchengladbach, Viersen, Moers [GDI-DE], Xanten, Erkrath, Dormagen). No se copian biografías; familia separada de ODbL y CC0."
+      "description": "Placas añadidas de conjuntos municipales alemanes bajo Datenlizenz Deutschland – Zero – Version 2.0 (Köln, Krefeld, Mönchengladbach, Viersen, Moers [GDI-DE], Xanten, Erkrath, Dormagen, Wesel). No se copian biografías; familia separada de ODbL y CC0."
     },
     "dl-de-by": {
       "license": "dl-de/by-2-0",
@@ -63,10 +64,11 @@
         "Gemeente Den Haag (CC BY 4.0, https://data.overheid.nl/dataset/stolpersteine)",
         "Geodaten Stadt Memmingen",
         "Comune di Firenze / Regione Toscana (CC BY 4.0, https://dati.toscana.it/dataset/pietre-d-inciampo)",
-        "Ayuntamiento de Madrid, Placas Stolpersteine (CC BY 4.0, https://datos.madrid.es/dataset/300453-0-placas-stolpersteine)"
+        "Ayuntamiento de Madrid, Placas Stolpersteine (CC BY 4.0, https://datos.madrid.es/dataset/300453-0-placas-stolpersteine)",
+        "Landeshauptstadt Kiel / Stadtarchiv Kiel, Stolpersteine in Kiel (CC BY 4.0, https://data.gov.de/suche/daten/stolpersteine-in-kiel)"
       ],
       "source_url": "https://creativecommons.org/licenses/by/4.0/",
-      "description": "Placas añadidas bajo Creative Commons Attribution 4.0 International (Den Haag, Memmingen, Firenze). Familia separada de cc-by (Berlín, versión no especificada en origen), ODbL y CC0."
+      "description": "Placas añadidas bajo Creative Commons Attribution 4.0 International (Den Haag, Memmingen, Firenze, Madrid, Kiel). Familia separada de cc-by (Berlín, versión no especificada en origen), ODbL y CC0."
     },
     "cc0-opendata": {
       "license": "CC0-1.0",

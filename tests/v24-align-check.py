@@ -26,7 +26,7 @@ import roadway20 as RWY
 from geo import hav, M_LAT
 
 BLOCK = ('kl-contador', 'workers.dev')
-N_DATA, N_VIS = 103527, 103526
+N_DATA, N_VIS = 103599, 103598
 COL_HALF, MARGIN, GAP, STEP, MAXMOVE = 0.60, 0.50, 1.55, 1.85, 25.0
 QTOL = 0.015   # «no más cerca que en v28»: el centro del archivo va en grados·1e7 (±0,6 cm por eje), así que se admite 1,5 cm
 EPS = 1e-6

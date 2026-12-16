@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Stadt Köln / NS-Dokumentationszentrum der Stadt Köln (https://open.nrw/dataset/stolpersteine-koln-k)","Stadt Krefeld (https://www.krefeld.de/de/vermessung/digitale-geodaten/)","Stadt Mönchengladbach (https://ckan.open.nrw.de/dataset/59e9bcd1-8096-42da-83ff-10d84f867093)","Stadt Viersen / KRZN (https://registry.gdi-de.org/id/de.nw/e90f5c3f-ab6b-4c12-a392-b06d617bed83)","Stadt Moers / KRZN (https://registry.gdi-de.org/id/de.nw/eaf69e88-5199-46d4-ae77-574fa5c9a0d4)","Stadt Xanten / KRZN (https://www.govdata.de/suche/daten/stolpersteine-xanten138aa)","Stadt Erkrath (https://registry.gdi-de.org/id/de.nw/6e74ad36-9ad0-488a-a5e1-95352a55b974)","Stadt Dormagen / Rhein-Kreis Neuss (https://opendata.rhein-kreis-neuss.de/explore/dataset/dormagen-stolpersteine/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/dl-de-zero/index.json","family":"dl-de-zero","generated":"2026-12-14","license":"dl-de/zero-2-0","license_url":"https://www.govdata.de/dl-de/zero-2-0","source_url":"https://www.govdata.de/dl-de/zero-2-0"},
+"meta":{"attribution":["Stadt Köln / NS-Dokumentationszentrum der Stadt Köln (https://open.nrw/dataset/stolpersteine-koln-k)","Stadt Krefeld (https://www.krefeld.de/de/vermessung/digitale-geodaten/)","Stadt Mönchengladbach (https://ckan.open.nrw.de/dataset/59e9bcd1-8096-42da-83ff-10d84f867093)","Stadt Viersen / KRZN (https://registry.gdi-de.org/id/de.nw/e90f5c3f-ab6b-4c12-a392-b06d617bed83)","Stadt Moers / KRZN (https://registry.gdi-de.org/id/de.nw/eaf69e88-5199-46d4-ae77-574fa5c9a0d4)","Stadt Xanten / KRZN (https://www.govdata.de/suche/daten/stolpersteine-xanten138aa)","Stadt Erkrath (https://registry.gdi-de.org/id/de.nw/6e74ad36-9ad0-488a-a5e1-95352a55b974)","Stadt Dormagen / Rhein-Kreis Neuss (https://opendata.rhein-kreis-neuss.de/explore/dataset/dormagen-stolpersteine/)","Stadt Wesel (https://geodatenkatalog-niederrhein.de/trefferanzeige?docuuid=7d96b38d-768a-4c15-a8d4-933c9f6113f3)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/dl-de-zero/index.json","family":"dl-de-zero","generated":"2026-12-16","license":"dl-de/zero-2-0","license_url":"https://www.govdata.de/dl-de/zero-2-0","source_url":"https://www.govdata.de/dl-de/zero-2-0"},
 "prefix":"h",
 "rows":[
 ["halperin","kr-841","Betty Kaufmann geb. Halperin",1914,null,"Krefeld","h"],
@@ -30,6 +30,7 @@
 ["heinz","mo-463","Heinz Josef Isaacson",1914,1940,"Moers","i"],
 ["heinz","kr-644","Heinz Samuel",1920,null,"Krefeld","s"],
 ["heinz","kr-431","Heinz Schriesheimer",1906,1941,"Krefeld","s"],
+["helene","mo-368","Helene Coppel",1889,1941,"Moers","c"],
 ["helene","vie-385","Helene Höhn",1914,1944,"Viersen","h"],
 ["helene","mo-409","Helene Kaufmann",1888,1941,"Moers","k"],
 ["helene","mo-418","Helene Leyser",1887,null,"Moers","l"],
@@ -77,6 +78,7 @@
 ["hirsch","vie-162","Arno Hirsch",1931,1941,"Viersen","h"],
 ["hirsch","vie-165","Elfriede Hirsch",1899,1941,"Viersen","h"],
 ["hirsch","vie-220","Emilie Minna Hirsch",1877,1942,"Viersen","h"],
+["hirsch","kr-641","Ernst Hirsch",1920,1988,"Krefeld","h"],
 ["hirsch","kr-639","Gumpert Adolf Hirsch",1885,null,"Krefeld","h"],
 ["hirsch","vie-164","Hirsch",null,1941,"Viersen","h"],
 ["hirsch","kr-640","Mathilde Hirsch",1895,null,"Krefeld","h"],

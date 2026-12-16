@@ -1,0 +1,77 @@
+[
+{
+"id": "kr-73",
+"la": 51.32662427948351,
+"lo": 6.566172757050135,
+"n": "Rosa Levy, geb. Goldberg",
+"a": "Neusser Straße 38",
+"c": "Krefeld",
+"cc": "DE",
+"b": "1864",
+"d": "1942-08-13",
+"laid": "2011-12-16",
+"lb": "https://gisdata.krzn.de/files/stolpersteine/krefeld/73.pdf",
+"w": [
+"https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Krefeld#Michael_Levy,_Rosa_Levy,_Max_Levy,_Paul_Levy,_Trude_Levy,_Hilde_Levy_und_Erich_Levy",
+"https://gisdata.krzn.de/files/Stolpersteine/Krefeld/jpg/Stolperstein_Rosa_Levy_250px.jpg"
+],
+"src": "krefeld",
+"lic": "dl-de-zero"
+},
+{
+"id": "kr-641",
+"la": 51.3256181604337,
+"lo": 6.563305469138611,
+"n": "Ernst Hirsch",
+"a": "Lewerentzstraße 34",
+"c": "Krefeld",
+"cc": "DE",
+"b": "1920",
+"d": "1988",
+"laid": "2022-06-02",
+"lb": "https://gisdata.krzn.de/files/stolpersteine/krefeld/216.pdf",
+"w": [
+"https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Krefeld#Gumpert_Adolf_Hirsch,_Mathilde_Hirsch_und_Ernst_Hirsch",
+"https://gisdata.krzn.de/files/Stolpersteine/Krefeld/jpg/Stolperstein_Ernst_Hirsch_250px.jpg"
+],
+"src": "krefeld",
+"lic": "dl-de-zero"
+},
+{
+"id": "kr-642",
+"la": 51.356054569992146,
+"lo": 6.570609029785961,
+"n": "Ernst Kaufmann",
+"a": "Hohen Dyk 109",
+"c": "Krefeld",
+"cc": "DE",
+"b": "1876",
+"d": "1961-03-01",
+"laid": "2022-06-02",
+"lb": "https://gisdata.krzn.de/files/stolpersteine/krefeld/217.pdf",
+"w": [
+"https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Krefeld#Ernst_Kaufmann",
+"https://gisdata.krzn.de/files/Stolpersteine/Krefeld/jpg/Stolperstein_Ernst_Kaufmann_250px.jpg"
+],
+"src": "krefeld",
+"lic": "dl-de-zero"
+},
+{
+"id": "kr-840",
+"la": 51.371571673003935,
+"lo": 6.510959611363716,
+"n": "Karl Kaufmann",
+"a": "Krefelder Straße 33",
+"c": "Krefeld",
+"cc": "DE",
+"b": "1904",
+"laid": "2025-12-09",
+"lb": "https://gisdata.krzn.de/files/stolpersteine/Krefeld/253.pdf",
+"w": [
+"https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Krefeld#Karl_Kaufmann_und_Betty_Kaufmann",
+"https://gisdata.krzn.de/files/Stolpersteine/Krefeld/jpg/Stolperstein_Karl_Kaufmann_250.jpg"
+],
+"src": "krefeld",
+"lic": "dl-de-zero"
+}
+]

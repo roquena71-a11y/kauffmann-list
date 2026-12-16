@@ -1,0 +1,30 @@
+nuevas 72; ocupadas previas 103527
+grupos nuevos: 32 (mayor 6)
+== DE (72 placas) ==
+  geo DE: 926491 edif, 454427 vías
+  6 grid cols=6 ang=1.63 move=14.84 ids=['we-138', 'we-139', 'we-136', 'we-137', 'we-140', 'we-141']
+  5 grid cols=5 ang=0.00 move=3.70 ids=['we-39', 'we-84', 'we-32', 'we-31', 'we-24']
+  5 grid cols=5 ang=0.01 move=3.70 ids=['we-133', 'we-131', 'we-130', 'we-132', 'we-129']
+  4 grid cols=4 ang=1.77 move=10.78 ids=['we-3', 'we-79', 'we-95', 'we-12']
+  4 grid cols=4 ang=0.00 move=2.78 ids=['we-47', 'we-103', 'we-127', 'we-35']
+  4 grid cols=4 ang=0.00 move=2.78 ids=['we-37', 'we-116', 'we-115', 'we-78']
+  4 grid cols=4 ang=0.00 move=2.77 ids=['we-110', 'we-112', 'we-51', 'we-52']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['we-1', 'we-143', 'we-73']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['we-2', 'we-7', 'we-71']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['we-38', 'we-142', 'we-125']
+  3 grid cols=3 ang=0.20 move=1.85 ids=['we-126', 'we-91', 'we-90']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['we-109', 'we-113', 'we-122']
+  3 grid cols=3 ang=0.00 move=1.85 ids=['we-150', 'we-147', 'we-149']
+  2 grid cols=2 ang=2.66 move=1.31 ids=['mo-410', 'mo-408']
+  2 grid cols=2 ang=0.20 move=0.93 ids=['we-29', 'we-43']
+  2 grid cols=2 ang=0.00 move=0.93 ids=['we-97', 'we-102']
+  1 grid cols=1 ang=2.73 move=3.50 ids=['ki-167']
+  1 grid cols=1 ang=2.75 move=4.42 ids=['ki-240']
+  1 grid cols=1 ang=2.01 move=0.50 ids=['kr-73']
+  1 grid cols=1 ang=0.01 move=0.71 ids=['kr-641']
+  1 grid cols=1 ang=0.00 move=1.03 ids=['kr-840']
+  1 grid cols=1 ang=0.16 move=3.64 ids=['we-49']
+  1 grid cols=1 ang=1.77 move=1.75 ids=['we-135']
+colocadas 72  excepciones 0  (47s)
+dla/dlo escritos en 55 placas, archivos ['data/kiel-added-20261216.json', 'data/krefeld-added-20261121.json', 'data/moers-added-20261121.json', 'data/wesel-added-20261216.json']
+verificación: apiladas=0 gap<1,55=0

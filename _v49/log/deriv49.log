@@ -1,0 +1,6 @@
+dump ok: visibles 103598 placas 103599 luces 28557 países 31 ciudades 2482 a0 1078 align {'applied': 72790, 'entries': 29747, 'skipped': 0}
+v38 split: 1125 teselas (52.2 MB), núcleo 103599, con búfer 121159, max 3491; lite 138 KB, points 2595 KB, search 10.00 MB
+OK v38 split check: fuentes sin cambios (sha256 de 30 archivos), 1125 teselas y 64 trozos de ids idénticos al regenerarlos, 103598 puntos/entradas de búsqueda coherentes
+api: 13005 archivos, 361488298 bytes, máximo 3769188 bytes (cc0/ids/wikidata.json)
+sitio: 126 archivos, 8547693 bytes, máximo 419227 bytes
+DERIV_DONE

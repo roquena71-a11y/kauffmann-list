@@ -1,7 +1,7 @@
 {
   "meta": {
     "generated": "2026-11-21T22:47:10+01:00",
-    "count": 50,
+    "count": 53,
     "license": "Datenlizenz Deutschland – Zero – Version 2.0",
     "license_url": "https://www.govdata.de/dl-de/zero-2-0",
     "attribution": [
@@ -12,7 +12,16 @@
     "placement": {
       "osm_timestamp": "2026-11-18T21:21:02Z",
       "rules": ">=0.5 m de edificios, <=25 m, >=1.55 m entre grupos (incl. 73.950 existentes), malla 1.85 m, nunca en calzada ni dentro de un edificio"
-    }
+    },
+    "added_later": [
+      {
+        "date": "2026-12-16",
+        "records": 3,
+        "source_url": "https://geodatenkatalog-niederrhein.de/trefferanzeige?docuuid=a6096575-73d5-4850-a32f-37f120977a3a",
+        "data_url": "https://geoservices.krzn.de/security-proxy/services/wfs_moer_stolpersteine?REQUEST=getfeature&SERVICE=WFS&VERSION=1.1.0&TYPENAME=gis:moer_stolpersteine&outputformat=application/geo%2bjson",
+        "method": "_v49 (build49.py): conjunto abierto releído del Geodatenkatalog Niederrhein (dl-de/zero-2-0 según su ISO 19139); dedupe común _v48/dupes.py contra todo el mapa + revisión manual"
+      }
+    ]
   },
   "stones": [
     {
@@ -946,6 +955,63 @@
       "w": [
         "https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Moers"
       ]
+    },
+    {
+      "id": "mo-368",
+      "la": 51.45253862820043,
+      "lo": 6.626466188463447,
+      "n": "Helene Coppel",
+      "a": "Kirchstraße 30",
+      "c": "Moers",
+      "cc": "DE",
+      "b": "1889",
+      "d": "1941",
+      "laid": "2015-11-26",
+      "w": [
+        "https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Moers"
+      ],
+      "src": "moers",
+      "lic": "dl-de-zero",
+      "dla": 51.45253862820043,
+      "dlo": 6.626466188463447
+    },
+    {
+      "id": "mo-408",
+      "la": 51.45131616797597,
+      "lo": 6.626796191337738,
+      "n": "Max Kaufmann",
+      "a": "Steinstraße 21",
+      "c": "Moers",
+      "cc": "DE",
+      "b": "1885",
+      "d": "1941",
+      "laid": "2015-11-26",
+      "w": [
+        "https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Moers"
+      ],
+      "src": "moers",
+      "lic": "dl-de-zero",
+      "dla": 51.45132665,
+      "dlo": 6.6267875
+    },
+    {
+      "id": "mo-410",
+      "la": 51.45131748452345,
+      "lo": 6.626792424728119,
+      "n": "Adolf Kaufmann",
+      "a": "Steinstraße 21",
+      "c": "Moers",
+      "cc": "DE",
+      "b": "1892",
+      "d": "1941",
+      "laid": "2015-11-26",
+      "w": [
+        "https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Moers"
+      ],
+      "src": "moers",
+      "lic": "dl-de-zero",
+      "dla": 51.45131895,
+      "dlo": 6.62681113
     }
   ]
 }

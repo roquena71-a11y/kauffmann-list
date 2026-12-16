@@ -1,0 +1,53 @@
+{
+ "kiel": {
+  "filas": 270,
+  "ya_esta:misma_direccion_y_nombre": 215,
+  "ya_esta:nombre_30m": 39,
+  "ya_esta:mismo_nombre_300m": 6,
+  "ya_esta:revision_manual": 5,
+  "retirado_en_limpieza": 1,
+  "ya_esta:nombre_contenido_300m": 1,
+  "NUEVO": 3
+ },
+ "moers": {
+  "filas": 128,
+  "ya_esta:misma_direccion_y_nombre": 49,
+  "ya_esta:nombre_30m": 22,
+  "retirado_en_limpieza": 1,
+  "NUEVO": 3,
+  "de_ellas_readmitida_revision_manual": 1,
+  "ya_esta:mismo_id": 50,
+  "ya_esta:revision_manual": 1,
+  "ya_esta:mismo_nombre_300m": 2
+ },
+ "krefeld": {
+  "filas": 272,
+  "ya_esta:mismo_id": 172,
+  "ya_esta:nombre_30m": 89,
+  "NUEVO": 4,
+  "ya_esta:mismo_nombre_300m": 5,
+  "ya_esta:misma_direccion_y_nombre": 1,
+  "no_es_persona": 1
+ },
+ "xanten": {
+  "filas": 47,
+  "ya_esta:mismo_id": 43,
+  "dudosa_no_se_anade": 1,
+  "ya_esta:misma_direccion_y_nombre": 2,
+  "ya_esta:nombre_30m": 1
+ },
+ "erkrath": {
+  "filas": 6,
+  "no_es_persona": 1,
+  "ya_esta:mismo_id": 4,
+  "ya_esta:misma_direccion_y_nombre": 1
+ },
+ "wesel": {
+  "filas": 150,
+  "NUEVO": 62,
+  "ya_esta:misma_direccion_y_nombre": 82,
+  "ya_esta:nombre_30m": 2,
+  "retirado_en_limpieza": 2,
+  "ya_esta:revision_manual": 2
+ }
+}

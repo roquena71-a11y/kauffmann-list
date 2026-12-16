@@ -56,6 +56,15 @@ Siguiendo la misma regla que v21, cada conjunto se guarda en su propio archivo `
 - **Posición BAG/PDOK** (filas neerlandesas de Wikipedia sin coordenadas): Basisregistratie Adressen en Gebouwen vía PDOK Locatieserver (Kadaster), CC0 1.0. Las filas siguen en `data/wp47-added-*.json` (CC BY-SA 4.0) con `geo: "pdok-bag"`. Solo se acepta la dirección con la misma calle, número y localidad.
 - Fuentes **sin** licencia abierta (no importadas, con contacto y piedras declaradas): `tools/fuentes-permiso.csv`.
 
+
+## Fuentes añadidas en v49
+
+- **Stolpersteine in Kiel (Landeshauptstadt Kiel / Stadtarchiv Kiel)** — CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Dataset: https://data.gov.de/suche/daten/stolpersteine-in-kiel (contacto: Stadtarchiv Kiel, Dr. Johannes Rosenplänter, stadtarchiv@kiel.de). Atribución: «Landeshauptstadt Kiel, Stadtarchiv Kiel, Stolpersteine in Kiel (CC BY 4.0)»; datos modificados: solo nombre, dirección, años, fecha de colocación, posición y enlace a la ficha. El WFS de ims.kiel.de estaba en mantenimiento el 14 y el 16-12-2026: se usó la copia íntegra del mismo recurso en el Internet Archive (2026-07-20). 270 entidades; 267 ya estaban en el mapa; **3 nuevas** en `data/kiel-added-20261216.json` (familia `cc-by-4`). No se copian las biografías en PDF de kiel.de ni sus fotos.
+- **Stolpersteine in Wesel (Stadt Wesel)** — `dl-de/zero-2-0` (ISO 19139 del Geodatenkatalog Niederrhein, https://geodatenkatalog-niederrhein.de/trefferanzeige?docuuid=7d96b38d-768a-4c15-a8d4-933c9f6113f3). 150 entidades; 88 ya estaban; **62 nuevas** en `data/wesel-added-20261216.json` (familia `dl-de-zero`).
+- **Moers (Stadt Moers, Geodatenkatalog Niederrhein, `dl-de/zero-2-0`)** — conjunto releído el 2026-12-16 (https://geodatenkatalog-niederrhein.de/trefferanzeige?docuuid=a6096575-73d5-4850-a32f-37f120977a3a): 128 entidades; **3 nuevas** añadidas a `data/moers-added-20261121.json` (una es Helene Coppel *1889, retirada por error en la limpieza v48 como duplicado de su madre).
+- **Krefeld (Stadt Krefeld, Geodatenkatalog Niederrhein, `dl-de/zero-2-0`)** — releído el 2026-12-16: 272 entidades; **4 nuevas** añadidas a `data/krefeld-added-20261121.json`.
+- **Xanten** (47 entidades) y **Erkrath** (6) releídos el 2026-12-16 (`dl-de/zero-2-0`): 0 nuevas. **Bottrop** no se importa: su ficha dice «Nutzung der Daten nur nach Rücksprache mit dem Dateneigentümer» (no es licencia abierta).
+
 ## Fuentes con permiso escrito (v48, rama local `mas-placas`, sin publicar)
 
 No son licencias abiertas: el titular autorizó por escrito mostrar sus datos en este mapa. Estas filas NO salen en `api/v1/` ni en descargas abiertas (fase 2, `publish_allowed: false`); no las copie ni redistribuya sin permiso del titular. Cada posición se verificó calle + número con `tools/ciclo_calidad.py` (auditorías A/B/C calle por calle).

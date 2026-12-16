@@ -1,0 +1,53 @@
+[
+{
+"id": "mo-368",
+"la": 51.45253862820043,
+"lo": 6.626466188463447,
+"n": "Helene Coppel",
+"a": "Kirchstraße 30",
+"c": "Moers",
+"cc": "DE",
+"b": "1889",
+"d": "1941",
+"laid": "2015-11-26",
+"w": [
+"https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Moers"
+],
+"src": "moers",
+"lic": "dl-de-zero"
+},
+{
+"id": "mo-408",
+"la": 51.45131616797597,
+"lo": 6.626796191337738,
+"n": "Max Kaufmann",
+"a": "Steinstraße 21",
+"c": "Moers",
+"cc": "DE",
+"b": "1885",
+"d": "1941",
+"laid": "2015-11-26",
+"w": [
+"https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Moers"
+],
+"src": "moers",
+"lic": "dl-de-zero"
+},
+{
+"id": "mo-410",
+"la": 51.45131748452345,
+"lo": 6.626792424728119,
+"n": "Adolf Kaufmann",
+"a": "Steinstraße 21",
+"c": "Moers",
+"cc": "DE",
+"b": "1892",
+"d": "1941",
+"laid": "2015-11-26",
+"w": [
+"https://de.wikipedia.org/wiki/Liste_der_Stolpersteine_in_Moers"
+],
+"src": "moers",
+"lic": "dl-de-zero"
+}
+]

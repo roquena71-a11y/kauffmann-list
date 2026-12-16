@@ -27,12 +27,12 @@ function hav(la1, lo1, la2, lo2) {
 
 const SPECS = [
   { file: 'data/denhaag-added-20261121.json',          src: 'denhaag',          lic: 'cc-by-4',      prefix: 'dh-',  cc: 'NL', count: 306, allowInsc: false },
-  { file: 'data/krefeld-added-20261121.json',          src: 'krefeld',          lic: 'dl-de-zero',   prefix: 'kr-',  cc: 'DE', count: 173, allowInsc: false },
+  { file: 'data/krefeld-added-20261121.json',          src: 'krefeld',          lic: 'dl-de-zero',   prefix: 'kr-',  cc: 'DE', count: 177, allowInsc: false },
   { file: 'data/moenchengladbach-added-20261121.json', src: 'moenchengladbach', lic: 'dl-de-zero',   prefix: 'mg-',  cc: 'DE', count: 170, allowInsc: false },
   { file: 'data/monza-added-20261121.json',            src: 'monza',            lic: 'cc0-opendata', prefix: 'mz-',  cc: 'IT', count: 162, allowInsc: false, attribution: 'Provincia di Monza e della Brianza' },
   { file: 'data/viersen-added-20261121.json',          src: 'viersen',          lic: 'dl-de-zero',   prefix: 'vie-', cc: 'DE', count: 122, allowInsc: false },
   { file: 'data/firenze-added-20261121.json',          src: 'firenze',          lic: 'cc-by-4',      prefix: 'fi-',  cc: 'IT', count: 95,  allowInsc: true },
-  { file: 'data/moers-added-20261121.json',            src: 'moers',            lic: 'dl-de-zero',   prefix: 'mo-',  cc: 'DE', count: 50,  allowInsc: false },
+  { file: 'data/moers-added-20261121.json',            src: 'moers',            lic: 'dl-de-zero',   prefix: 'mo-',  cc: 'DE', count: 53,  allowInsc: false },
   { file: 'data/xanten-added-20261121.json',           src: 'xanten',           lic: 'dl-de-zero',   prefix: 'xa-',  cc: 'DE', count: 43,  allowInsc: false },
   { file: 'data/grevenbroich-added-20261121.json',     src: 'grevenbroich',     lic: 'cc0-opendata', prefix: 'gv-',  cc: 'DE', count: 35,  allowInsc: true },
   { file: 'data/memmingen-added-20261121.json',        src: 'memmingen',        lic: 'cc-by-4',      prefix: 'mm-',  cc: 'DE', count: 7,   allowInsc: false, attribution: 'Geodaten Stadt Memmingen', exactAttr: true },
@@ -75,7 +75,7 @@ for (const sp of SPECS) {
   }
 }
 
-assert.strictEqual(total, 1172, 'expected 1172 Batch 1 stones');
+assert.strictEqual(total, 1179, 'expected 1172 Batch 1 stones + 7 added in v49 (Moers 3, Krefeld 4)');
 
 // Regression checks for Auditor A findings:
 // 1. Den Haag web titles stripped & multi-person splits clean
