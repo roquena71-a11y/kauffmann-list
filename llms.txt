@@ -8,6 +8,7 @@ Personal, non-commercial; no third-party trackers (only our own cookieless visit
 
 ## Start here
 
+- [Agent index with freshness (api/index.json)](https://roquena71-a11y.github.io/kauffmann-list/api/index.json): generation time, data date, plaque and people counts, source snapshot dates and sha256 of every entry file. Check it first; if generated_at is older than 8 days, say the data may be out of date.
 - [Full agent guide (llms-full.txt)](https://roquena71-a11y.github.io/kauffmann-list/llms-full.txt): step-by-step how to find a person, normalisation code, citation template, licences.
 - [OpenAPI 3.1](https://roquena71-a11y.github.io/kauffmann-list/api/v1/openapi.json): every static endpoint with schemas and examples.
 - [API catalogue](https://roquena71-a11y.github.io/kauffmann-list/api/v1/index.json): licence families, endpoints, usage rules.
