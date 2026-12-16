@@ -31,12 +31,18 @@ Resultado: 49 OK, 0 FALLAS (+ test de colocación v22 con 0 infracciones). **APR
 
 ## Auditoría C — carga, WCAG 2.2 AA y RGPD  (auditoria_c49.py → auditoria_c49.log; registros en c/)
 
-- Carga (412×915, 4G 20 Mbps gzip, CPU ×2; tests/v23-ux-and-perf-check.py): FCP 224 ms, DCL 1.382 ms, vista general 1.756 ms (límite 8.500),
-  capas 3.381 ms (límite 11.500), zoom a calle 1.470 ms.
+- Carga (412×915, 4G 20 Mbps gzip, CPU ×2; tests/v23-ux-and-perf-check.py): FCP 216 ms, DCL 1.267 ms, vista general 1.672 ms (límite 8.500),
+  capas 3.089 ms (límite 11.500), zoom a calle 1.383 ms.
 - WCAG 2.2 AA: axe con 0 violaciones en todas las páginas publicadas (tests/axe-pages-check.py); brújula axe 0; contenido sin JavaScript OK.
 - RGPD: único host externo tiles.openfreemap.org (teléfono y escritorio); 0 cookies; localStorage vacío; ningún rastreador en el código servido.
 
 Resultado: 13 OK, 0 FALLAS. **APROBADO**
+
+## Rebase
+
+origin/main avanzó a 87603af00 (JSON para agentes: api/index.json, vigilante, publicar.yml con push a main). La rama v49 se rebasó encima sin conflictos;
+se regeneraron llms.txt y .well-known/api-catalog; unittest del pipeline 78 OK; tools/agentes_manifest.py + tests/agentes-json-check.py --site . --full: 0 fallos
+(103.599 placas). Las tres auditorías se volvieron a ejecutar después del rebase con el mismo resultado.
 
 ## Para decisión de Carlos (no son fallos)
 
