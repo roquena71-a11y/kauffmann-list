@@ -1,0 +1,18 @@
+OK    v23: medición de carga presente
+OK    overview 1756 ms <= 8500 ms (4G 20 Mbps, CPU x2, 412x915)
+OK    overlays 3381 ms <= 11500 ms
+      fcp=224 ms dcl=1382 ms
+OK    v23 UX (vista inicial, hoja, brújula axe 0) OK
+OK    axe WCAG 2.2 AA en todas las páginas publicadas: 0 violaciones
+OK    sin JavaScript: contenido y enlaces OK
+OK    sin rastreadores en el código servido []
+OK    escritorio: hosts externos = ['tiles.openfreemap.org']
+OK    escritorio: cookies = 0
+      escritorio: claves localStorage = []
+OK    escritorio: localStorage sin identificadores
+OK    telefono: hosts externos = ['tiles.openfreemap.org']
+OK    telefono: cookies = 0
+      telefono: claves localStorage = []
+OK    telefono: localStorage sin identificadores
+
+RESUMEN C: 13 OK, 0 FALLAS

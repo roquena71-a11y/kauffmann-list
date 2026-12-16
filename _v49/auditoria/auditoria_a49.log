@@ -1,0 +1,50 @@
+OK   balance kiel: 270 filas = 270 clasificadas (nuevas 3)
+OK   balance moers: 128 filas = 128 clasificadas (nuevas 3)
+OK   balance krefeld: 272 filas = 272 clasificadas (nuevas 4)
+OK   balance xanten: 47 filas = 47 clasificadas (nuevas 0)
+OK   balance erkrath: 6 filas = 6 clasificadas (nuevas 0)
+OK   balance wesel: 150 filas = 150 clasificadas (nuevas 62)
+OK   altas v49 = 72 = suma de NUEVO
+OK   data/kiel-added-20261216.json: ids únicos (3)
+OK   data/kiel-added-20261216.json: meta.count = 3
+OK   data/kiel-added-20261216.json: 0 placas de v48 modificadas (0 anteriores)
+OK   data/kiel-added-20261216.json: altas = lista v49 (3)
+OK   data/wesel-added-20261216.json: ids únicos (62)
+OK   data/wesel-added-20261216.json: meta.count = 62
+OK   data/wesel-added-20261216.json: 0 placas de v48 modificadas (0 anteriores)
+OK   data/wesel-added-20261216.json: altas = lista v49 (62)
+OK   data/moers-added-20261121.json: ids únicos (53)
+OK   data/moers-added-20261121.json: meta.count = 53
+OK   data/moers-added-20261121.json: 0 placas de v48 modificadas (50 anteriores)
+OK   data/moers-added-20261121.json: altas = lista v49 (3)
+OK   data/krefeld-added-20261121.json: ids únicos (177)
+OK   data/krefeld-added-20261121.json: meta.count = 177
+OK   data/krefeld-added-20261121.json: 0 placas de v48 modificadas (173 anteriores)
+OK   data/krefeld-added-20261121.json: altas = lista v49 (4)
+OK   solo cambian los 4 archivos de datos previstos (stones.json, align-v24 y demás intactos): ['data/kiel-added-20261216.json', 'data/krefeld-added-20261121.json', 'data/moers-added-20261121.json', 'data/wesel-added-20261216.json']
+OK   «???» y «Ł» en los datos: v48 (1773, 2223), ahora (1773, 2223) (altas aportan 0/0)
+OK   altas solo con campos permitidos (sin inscripción, biografía ni foto): []
+OK   la/lo de las 72 altas = coordenada de la fuente (±1e-7°): []
+OK   posición de dibujo a ≤24,7 m de la registrada (máx 14.84 m)
+OK   nombre de cada alta = nombre de la fuente (solo se quita «(2)» de Wesel y se añade «, geb.» de su campo): []
+     posible: ('mo-368', 'Helene Coppel', 'n14163347385', 'Helene Coppel (geb. Abraham)', 23, 1.0)
+     posible: ('mo-368', 'Helene Coppel', 'n14163347386', 'Helene Coppel', 24, 1.0)
+OK   emparejador difuso propio: 0 duplicados posibles entre las 72 altas salvo las readmitidas documentadas (2 marcadas: ['mo-368'])
+OK   los 9 casos de revisión manual (duplicados/dudosa) no están en el mapa
+OK   ninguna alta es un id retirado en la limpieza
+OK   Kiel: los 270 nombres de kiel.de = los 270 del conjunto oficial (diferencia 0/0)
+OK   licencia moers en su ISO 19139: dl-de/zero-2-0
+OK   licencia krefeld en su ISO 19139: dl-de/zero-2-0
+OK   licencia xanten en su ISO 19139: dl-de/zero-2-0
+OK   licencia erkrath en su ISO 19139: dl-de/zero-2-0
+OK   licencia wesel en su ISO 19139: dl-de/zero-2-0
+OK   Bottrop: «Nutzung nur nach Rücksprache» → no importado
+OK   Kiel: CC BY 4.0 + atribución Stadtarchiv Kiel en meta
+OK   Wesel: dl-de/zero-2-0 + atribución en meta
+OK   ficha del mapa: etiqueta de fuente y licencia para Kiel y Wesel
+OK   LICENCIAS.md: sección v49
+OK   familias de licencia: Kiel en cc-by-4, Wesel en dl-de-zero (no se mezclan familias)
+OK   campo lic correcto en cada alta
+OK   total de registros del mapa: 103599 (= 103.527 + 72)
+
+RESUMEN A: 46 OK, 0 FALLAS

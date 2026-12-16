@@ -1,0 +1,2 @@
+OK v23 UX: 412x915/360x780/1366x800 initial view (z=3.50), sheet collapse (tap/drag/keys), compass (36x36, axe 0), deferred 3D
+OK v23 load & zoom budget (412x915 gzip 4G 20Mbps 2xCPU): fcp=224ms dcl=1382ms overview=1756ms overlays=3381ms vis=3833ms street_zoom=6ms/1470ms

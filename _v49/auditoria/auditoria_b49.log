@@ -1,0 +1,53 @@
+OK   carga completa: 103599 registros, 103598 visibles
+OK   las 72 altas están en VISIBLE (dibujadas): faltan []
+OK   las 72 se reconocen como placas añadidas de fuente abierta (isAddedStone)
+OK   sin errores de página en carga completa []
+OK   telefono: el contador dice «103.599 placas en el mapa»
+OK   telefono: ficha ki-167 «Regina Gerda Ruth Wiesner» con dirección y fuente
+OK   telefono: ficha ki-169 «Mendel Harry Hirsch» con dirección y fuente
+OK   telefono: ficha ki-240 «Josef Weitz» con dirección y fuente
+OK   telefono: ficha mo-368 «Helene Coppel» con dirección y fuente
+OK   telefono: ficha mo-408 «Max Kaufmann» con dirección y fuente
+OK   telefono: ficha mo-410 «Adolf Kaufmann» con dirección y fuente
+OK   telefono: ficha kr-641 «Ernst Hirsch» con dirección y fuente
+OK   telefono: ficha kr-642 «Ernst Kaufmann» con dirección y fuente
+OK   telefono: ficha kr-73 «Rosa Levy, geb. Goldberg» con dirección y fuente
+OK   telefono: ficha kr-840 «Karl Kaufmann» con dirección y fuente
+OK   telefono: ficha we-1 «Ilse Scherbel» con dirección y fuente
+OK   telefono: ficha we-101 «Isidor Bongartz» con dirección y fuente
+OK   telefono: ficha we-102 «Johanna Rosenheim» con dirección y fuente
+OK   telefono: ficha we-103 «Isaak Rosenbaum» con dirección y fuente
+OK   telefono: ficha we-106 «Rosa Moos, geb. Löwenstein» con dirección y fuente
+OK   telefono: ficha we-109 «Antoinette Löwenstein, geb. Mannheimer» con dirección y fuente
+OK   telefono: buscar «Wiesner» encuentra a Regina Gerda Ruth Wiesner (Kiel)
+OK   telefono: buscar «Sanders Wesel» encuentra a la familia Sanders (Wesel)
+OK   telefono: sin errores de página []
+     hosts externos pedidos (telefono): ['tiles.openfreemap.org']
+OK   escritorio: el contador dice «103.599 placas en el mapa»
+OK   escritorio: ficha ki-167 «Regina Gerda Ruth Wiesner» con dirección y fuente
+OK   escritorio: ficha ki-169 «Mendel Harry Hirsch» con dirección y fuente
+OK   escritorio: ficha ki-240 «Josef Weitz» con dirección y fuente
+OK   escritorio: ficha mo-368 «Helene Coppel» con dirección y fuente
+OK   escritorio: ficha mo-408 «Max Kaufmann» con dirección y fuente
+OK   escritorio: ficha mo-410 «Adolf Kaufmann» con dirección y fuente
+OK   escritorio: ficha kr-641 «Ernst Hirsch» con dirección y fuente
+OK   escritorio: ficha kr-642 «Ernst Kaufmann» con dirección y fuente
+OK   escritorio: ficha kr-73 «Rosa Levy, geb. Goldberg» con dirección y fuente
+OK   escritorio: ficha kr-840 «Karl Kaufmann» con dirección y fuente
+OK   escritorio: ficha we-1 «Ilse Scherbel» con dirección y fuente
+OK   escritorio: ficha we-101 «Isidor Bongartz» con dirección y fuente
+OK   escritorio: ficha we-102 «Johanna Rosenheim» con dirección y fuente
+OK   escritorio: ficha we-103 «Isaak Rosenbaum» con dirección y fuente
+OK   escritorio: ficha we-106 «Rosa Moos, geb. Löwenstein» con dirección y fuente
+OK   escritorio: ficha we-109 «Antoinette Löwenstein, geb. Mannheimer» con dirección y fuente
+OK   escritorio: buscar «Wiesner» encuentra a Regina Gerda Ruth Wiesner (Kiel)
+OK   escritorio: buscar «Sanders Wesel» encuentra a la familia Sanders (Wesel)
+OK   escritorio: sin errores de página []
+     hosts externos pedidos (escritorio): ['tiles.openfreemap.org']
+OK   mapa clásico 2D: 103599 registros, las 72 altas presentes (faltan [])
+OK   2D sin errores de página []
+OK   código cambiado solo en listas de fuentes y huellas de versión: ['2d/app.js', '2d/index.html', 'app3d.js', 'index.html', 'sw.js']
+OK   diff JS: solo entradas de fuentes Kiel/Wesel (11 líneas)
+OK   columnas (cuadradas, doradas), estilo y animaciones sin tocar: columns.js, mapui.js, mejoras.js, plaquetext.js, imagery.js, CSS idénticos a v48
+
+RESUMEN B: 49 OK, 0 FALLAS
