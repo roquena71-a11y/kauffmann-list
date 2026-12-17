@@ -23,7 +23,7 @@ ENTRY_FILES = [
     "llms.txt", "llms-full.txt", "robots.txt", "sitemap.xml", "kauffmann-list.jsonld", ".well-known/api-catalog",
     "api/v1/index.json", "api/v1/openapi.json", "api/v1/stats.json", "api/v1/schema/person.schema.json",
     "data/stones.json", "data/v38/lite.json", "data/v38/points.json", "data/v38/search.json",
-    "data/lamparas-muenchen.json", "data/lamparas-wien.json",
+    "data/lamparas/index.json",
 ]
 
 
@@ -84,11 +84,12 @@ def build(root, now):
     if os.environ.get("GITHUB_RUN_ID") and os.environ.get("GITHUB_REPOSITORY"):
         run_url = "https://github.com/%s/actions/runs/%s" % (os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_RUN_ID"])
     meta = lite.get("meta", {})
-    lamps = {}
-    for city in ("muenchen", "wien"):                   # v50: lámparas (personas CC0 de Wikidata sin placa, por ciudad)
-        p = os.path.join(root, "data", "lamparas-%s.json" % city)
-        if os.path.exists(p):
-            lamps[city] = len(load(p)["lamps"])
+    lamps, lamp_cities, lamp_total = {}, 0, 0          # v51: lámparas (personas CC0 de Wikidata sin placa) en todas sus ciudades
+    p = os.path.join(root, "data", "lamparas", "index.json")
+    if os.path.exists(p):
+        lix = load(p)["ciudades"]
+        lamp_cities, lamp_total = len(lix), sum(c["n"] for c in lix)
+        lamps = {c["k"]: c["n"] for c in sorted(lix, key=lambda c: (-c["n"], c["k"]))[:20]}
     out = {
         "schema": SCHEMA,
         "about": "Índice estable y legible por máquinas de la Lista Kauffmann. Empieza aquí: fecha y hora de generación, "
@@ -111,10 +112,14 @@ def build(root, now):
         },
         "lamps": {
             "by_city": lamps,
-            "total": sum(lamps.values()),
-            "people_on_map": lite["ndata"] + sum(lamps.values()),
-            "note": "v50: lámparas = personas de Wikidata (CC0) con residencia München o Wien y sin placa en el mapa; la lámpara "
-                    "marca la ciudad (sobre el ayuntamiento, ancla OSM, ODbL), no la casa. people_on_map = placas + lámparas.",
+            "by_city_scope": "las 20 ciudades con más lámparas (todas en data/lamparas/index.json)",
+            "cities": lamp_cities,
+            "total": lamp_total,
+            "people_on_map": lite["ndata"] + lamp_total,
+            "note": "v51: lámparas = personas de Wikidata (CC0) con residencia (P551; barrios y distritos consolidados en su ciudad, "
+                    "p. ej. Praha I…XX → Praha) y sin placa en el mapa; la lámpara marca la ciudad (sobre el ayuntamiento, ancla OSM, "
+                    "ODbL; o el centro de la ciudad según Wikidata, CC0), no la casa. Cada persona una sola vez. "
+                    "people_on_map = placas + lámparas. Datos: data/lamparas/index.json → data/lamparas/c/<k>.json.",
         },
         "snapshots": {
             "stones_json_generated": stones["meta"].get("generated"),
@@ -135,8 +140,8 @@ def build(root, now):
             "sitemap": SITE + "/sitemap.xml",
             "well_known_api_catalog": SITE + "/.well-known/api-catalog",
             "json_ld": SITE + "/kauffmann-list.jsonld",
-            "lamps_muenchen": SITE + "/data/lamparas-muenchen.json",
-            "lamps_wien": SITE + "/data/lamparas-wien.json",
+            "lamps_index": SITE + "/data/lamparas/index.json",
+            "lamps_city_template": SITE + "/data/lamparas/c/{k}.json",
         },
         "files": files,
         "digest_sha256": digest,

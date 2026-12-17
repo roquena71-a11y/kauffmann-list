@@ -1,24 +1,38 @@
 #!/usr/bin/env python3
-"""v50 — comprobación permanente de las lámparas de München y Wien (data/lamparas-*.json). Sin red, determinista.
+"""v51 — comprobación permanente de las lámparas (data/lamparas/: index.json, c/<ciudad>.json, buscar/<letra>.json). Determinista.
 
-Implementación INDEPENDIENTE del generador (tools/lamparas_v50.py): otra normalización de nombres, distancias con haversine.
-  1. formato: solo id (Q-id), n, b, d, la, lo, h por persona; meta.n = número de lámparas; Q-ids únicos en las dos ciudades
-  2. licencias: meta.licencia = CC0 (Wikidata) + ODbL (ancla OSM); ninguna clave de otra fuente
+Implementación INDEPENDIENTE del generador (tools/lamparas_v51.py): otra normalización de nombres, distancias con haversine,
+rejilla métrica propia. Con los datos del repositorio (siempre):
+  1. formato: solo id (Q-id), n, b, d, la, lo, h (+ r = barrio de Wikidata, opcional); meta.n = lámparas; índice = archivos
+  2. licencias: personas CC0 (Wikidata); ancla ODbL (OSM) o CC0 (Wikidata P625); ninguna fuente prohibida en ningún archivo
   3. ninguna lámpara a < 60 m (en planta) de cualquier placa del mapa (posición de datos y de dibujo)
-  4. ninguna persona con placa: nombre completo normalizado + año de nacimiento contra las 103.599 placas (search.json y datos)
-  5. ninguna persona excluida por el generador (campo, incierto, duplicado) aparece en los datos (_v50/lamparas-informe.json)
-  6. las lámparas están alrededor de su ayuntamiento (≤ 1 km) y la placa digital dice «Vivió en» / «Wohnte in»
+  4. cada persona una sola vez: 0 Q-ids repetidos entre ciudades; lámparas de ciudades distintas a ≥ 7,9 m
+  5. ninguna persona con placa: Q-id de la placa, o nombre completo normalizado + año de nacimiento (search.json y datos)
+  6. ninguna persona excluida por el generador (campo, incierto, duplicado) en los datos (_v51/lamparas-informe.json)
+  7. Praga es UNA ciudad (Q1085): ningún distrito de Praga (Praha I…XXII, Prag 1…, Vinohrady…) como ciudad aparte;
+     ningún nombre de ciudad repetido
+  8. el índice de búsqueda contiene a cada persona en la letra de cada palabra de su nombre, con su ciudad y fechas, y nada más
+  9. lámparas alrededor de su ancla (≤ r_max + 1 m, r_max ≤ 1.500 m); tamaños (índice ≤ 400 KB, búsqueda ≤ 1,5 MB por letra)
+ 10. textos de la placa digital («Vivió en» / «Wohnte in» / «Lived in», «la lámpara marca la ciudad, no la casa»); resultados al final
+Si están en la máquina (puerta de calidad local), además, con las fuentes CC0 originales:
+ 11. cada persona está en la lista CC0 de Wikidata (pool.jsonl) y ninguna residencia suya (P551) es un campo, gueto, lager o asilo
+ 12. ninguna persona marcada «incierto» o «possible_duplicate_of» en audits-kl/inventario/inventario-sin-placa.csv
 """
+import csv
 import glob
 import json
 import math
 import os
 import re
+import sqlite3
 import sys
 import unicodedata
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
+TODO = os.environ.get('KL_WD_TODO', '/workspace/sin-direccion-analisis/todo')
+INV = os.environ.get('KL_INVENTARIO', '/workspace/audits-kl/inventario/inventario-sin-placa.csv')
 FAIL = []
+FORBID = re.compile(r'holocaust\.cz|holocaustcz|joods|oorlogsbronnen|ushmm|arolsen|yad ?vashem', re.I)
 
 
 def bad(msg):
@@ -38,6 +52,12 @@ def key(name):
     return ' '.join(re.findall(r'[a-z]+', t))
 
 
+def js_words(name):           # como nrm() de lamparas.js
+    t = unicodedata.normalize('NFD', name or '')
+    t = ''.join(c for c in t if not ('\u0300' <= c <= '\u036f')).lower().replace('ß', 'ss')
+    return re.sub(r'[^a-z0-9]+', ' ', t).split()
+
+
 def year(rec):
     m = re.search(r'\b(1[89]\d\d)', str(rec.get('b') or ''))
     if m:
@@ -46,38 +66,97 @@ def year(rec):
     return m.group(1) if m else ''
 
 
+class Grid:                    # rejilla métrica (celdas de S metros) para buscar vecinos a < S metros
+    def __init__(self, S):
+        self.S, self.g = S, {}
+
+    def cell(self, la, lo):
+        return (math.floor(la * 111320 / self.S), math.floor(lo * 111320 * math.cos(math.radians(la)) / self.S))
+
+    def add(self, la, lo, tag=None):
+        self.g.setdefault(self.cell(la, lo), []).append((la, lo, tag))
+
+    def near(self, la, lo):
+        i, j = self.cell(la, lo)
+        for di in (-1, 0, 1):
+            for dj in (-2, -1, 0, 1, 2):          # la celda en longitud cambia algo con la latitud: margen
+                yield from self.g.get((i + di, j + dj), ())
+
+
 def main():
-    files = {'muenchen': 'data/lamparas-muenchen.json', 'wien': 'data/lamparas-wien.json'}
-    data = {}
-    for k, f in files.items():
-        p = os.path.join(ROOT, f)
+    D = os.path.join(ROOT, 'data', 'lamparas')
+    ip = os.path.join(D, 'index.json')
+    if not os.path.exists(ip):
+        bad('falta data/lamparas/index.json')
+        return 1
+    if os.path.getsize(ip) > 400_000:
+        bad(f'index.json pesa {os.path.getsize(ip)} bytes (> 400 KB)')
+    IX = json.load(open(ip, encoding='utf-8'))
+    C = IX['ciudades']
+    if FORBID.search(open(ip, encoding='utf-8').read()):
+        bad('index.json: aparece una fuente no permitida')
+    files = sorted(os.path.basename(f)[:-5] for f in glob.glob(os.path.join(D, 'c', '*.json')))
+    if sorted(e['k'] for e in C) != files:
+        bad(f'el índice ({len(C)}) y data/lamparas/c ({len(files)}) no coinciden')
+    names = {}
+    for e in C:
+        names.setdefault(e['c'], []).append(e['k'])
+    for n, ks in names.items():
+        if len(ks) > 1:
+            bad(f'ciudad repetida: {n} {ks}')
+    PRAGUE_DIST = re.compile(r'^(praha|prag|prague)\b|vinohrad|žižkov|karlín|smíchov|josefov|libeň|holešovice|nusle|vršovice|bubeneč|dejvice|'
+                            r'břevnov|michle|braník|stodůlky|hlubočepy|liboc|suchdol|lysolaje|nebušice|troja|modřany|ruzyně|zbraslav|strašnice', re.I)
+    for e in C:
+        if e['q'] != 'Q1085' and (PRAGUE_DIST.search(e['c']) or PRAGUE_DIST.search(e.get('en') or '')) and hav(e['la'], e['lo'], 50.0875, 14.4214) < 25000:
+            bad(f'distrito de Praga como ciudad aparte: {e["c"]} ({e["q"]})')
+    if [e['q'] for e in C].count('Q1085') != 1:
+        bad('Praga (Q1085) no es exactamente una ciudad')
+    data, seen = {}, {}
+    for e in C:
+        p = os.path.join(D, 'c', e['k'] + '.json')
         if not os.path.exists(p):
-            bad('falta ' + f)
             continue
-        data[k] = json.load(open(p, encoding='utf-8'))
+        raw = open(p, encoding='utf-8').read()
+        d = json.loads(raw)
+        data[e['k']] = d
+        m, L = d['meta'], d['lamps']
+        if FORBID.search(raw):
+            bad(f'{e["k"]}: aparece una fuente no permitida')
+        if m.get('n') != len(L) or e['n'] != len(L):
+            bad(f'{e["k"]}: meta.n {m.get("n")} / índice {e["n"]} ≠ {len(L)} lámparas')
+        if (m.get('lat'), m.get('lon'), m.get('ciudad_qid')) != (e['la'], e['lo'], e['q']):
+            bad(f'{e["k"]}: el ancla del índice no es la de la ciudad')
+        lic = m.get('licencia', {})
+        if 'CC0' not in lic.get('personas', ''):
+            bad(f'{e["k"]}: personas sin licencia CC0')
+        anc = lic.get('ancla', '')
+        if e.get('a') == 'osm':
+            if 'ODbL' not in anc or not re.fullmatch(r'(node|way|relation)/\d+', m.get('ancla', {}).get('osm', '')):
+                bad(f'{e["k"]}: ancla OSM sin ODbL u objeto OSM')
+        elif 'CC0' not in anc or 'Wikidata' not in anc:
+            bad(f'{e["k"]}: ancla de reserva sin Wikidata CC0')
+        if m.get('modo') != 'todos' or m.get('clear', 0) < 60:
+            bad(f'{e["k"]}: modo o distancia mínima distintos de la v50')
+        rmax = m.get('r_max', 0)
+        if rmax > 1500:
+            bad(f'{e["k"]}: radio {rmax} m > 1.500 m')
+        for q in L:
+            ks = set(q)
+            if not {'id', 'n', 'b', 'd', 'la', 'lo', 'h'} <= ks <= {'id', 'n', 'b', 'd', 'la', 'lo', 'h', 'r'}:
+                bad(f'{e["k"]}: claves inesperadas {sorted(q)}')
+                break
+            if not re.fullmatch(r'Q\d+', q['id']):
+                bad(f'{e["k"]}: id no es un Q-id: {q["id"]}')
+            if q['id'] in seen:
+                bad(f'{e["k"]}: {q["id"]} repetido (también en {seen[q["id"]]})')
+            seen[q['id']] = e['k']
+            if hav(q['la'], q['lo'], m['lat'], m['lon']) > rmax + 1:
+                bad(f'{e["k"]}: {q["id"]} fuera del radio de su ancla')
     if FAIL:
         return 1
-    seen = {}
-    for k, d in data.items():
-        m, L = d['meta'], d['lamps']
-        if m.get('n') != len(L):
-            bad(f'{k}: meta.n {m.get("n")} ≠ {len(L)} lámparas')
-        lic = json.dumps(m.get('licencia', {}), ensure_ascii=False)
-        if 'CC0' not in lic or 'ODbL' not in lic:
-            bad(f'{k}: meta.licencia sin CC0/ODbL')
-        if re.search(r'holocaust\.cz|joods|oorlogsbronnen|ushmm|arolsen', json.dumps(d, ensure_ascii=False), re.I):
-            bad(f'{k}: aparece una fuente no permitida')
-        for p in L:
-            if set(p) != {'id', 'n', 'b', 'd', 'la', 'lo', 'h'}:
-                bad(f'{k}: claves inesperadas {sorted(p)}')
-                break
-            if not re.fullmatch(r'Q\d+', p['id']):
-                bad(f'{k}: id no es un Q-id: {p["id"]}')
-            if p['id'] in seen:
-                bad(f'{k}: {p["id"]} repetido (también en {seen[p["id"]]})')
-            seen[p['id']] = k
-            if hav(p['la'], p['lo'], m['lat'], m['lon']) > 1000:
-                bad(f'{k}: {p["id"]} a más de 1 km del ayuntamiento')
+    total = sum(len(d['lamps']) for d in data.values())
+    if IX.get('n') != total:
+        bad(f'index.n {IX.get("n")} ≠ {total}')
     # placas: posiciones y nombres
     pos, recs = [], []
     for f in ['data/stones.json'] + sorted(glob.glob(os.path.join(ROOT, 'data', '*-added-*.json'))):
@@ -90,71 +169,160 @@ def main():
             if isinstance(r.get(a), (int, float)) and isinstance(r.get(b), (int, float)):
                 pos.append((r[a], r[b]))
     pts = json.load(open(os.path.join(ROOT, 'data/v38/points.json')))
-    q = pts['q']
-    pos += [(pts['pts'][i] / q, pts['pts'][i + 1] / q) for i in range(0, len(pts['pts']), 2)] + [(x[1], x[2]) for x in pts['px']]
+    q0 = pts['q']
+    pos += [(pts['pts'][i] / q0, pts['pts'][i + 1] / q0) for i in range(0, len(pts['pts']), 2)] + [(x[1], x[2]) for x in pts['px']]
     srch = json.load(open(os.path.join(ROOT, 'data/v38/search.json')))
     lite = json.load(open(os.path.join(ROOT, 'data/v38/lite.json')))
-    # 3. distancia mínima
+    # 3. distancia mínima a las placas
+    GP = Grid(60.0)
+    for a, b in pos:
+        GP.add(a, b)
+    mind, worst = 1e9, None
     for k, d in data.items():
-        m = d['meta']
-        near = [(a, b) for a, b in pos if abs(a - m['lat']) < 0.03 and abs(b - m['lon']) < 0.045]
-        grid = {}
-        for a, b in near:
-            grid.setdefault((round(a * 1000), round(b * 1000)), []).append((a, b))
-        mind = 1e9
         for p in d['lamps']:
-            ga, gb = round(p['la'] * 1000), round(p['lo'] * 1000)
-            for i in (-1, 0, 1):
-                for j in (-1, 0, 1):
-                    for a, b in grid.get((ga + i, gb + j), ()):
-                        mind = min(mind, hav(p['la'], p['lo'], a, b))
-        if mind < 60.0:
-            bad(f'{k}: una lámpara a {mind:.2f} m de una placa (< 60 m)')
-        print(f'lamparas-check: {k} {len(d["lamps"])} lámparas, mínima a una placa ' + (f'{mind:.2f} m' if mind < 1e9 else 'más de 110 m') + ' (≥ 60)')
-    # 4. duplicados con placas
-    idx = set()
-    for n, b in zip(srch['n'], srch['b']):
-        y = year({'b': b})
-        if y:
-            idx.add((key(n), y))
+            for a, b, _ in GP.near(p['la'], p['lo']):
+                h = hav(p['la'], p['lo'], a, b)
+                if h < mind:
+                    mind, worst = h, (k, p['id'])
+    if mind < 60:
+        bad(f'una lámpara a {mind:.2f} m de una placa ({worst})')
+    # 4. lámparas de ciudades distintas
+    GL = Grid(8.0)
+    for k, d in data.items():
+        for p in d['lamps']:
+            GL.add(p['la'], p['lo'], k)
+    cross = 0
+    for k, d in data.items():
+        for p in d['lamps']:
+            for a, b, t in GL.near(p['la'], p['lo']):
+                if t != k and hav(p['la'], p['lo'], a, b) < 7.9:
+                    cross += 1
+    if cross:
+        bad(f'{cross} pares de lámparas de ciudades distintas a < 7,9 m')
+    # 5. ninguna persona con placa
+    plaque_q = {r['id'] for r in srch_rows(srch) if re.fullmatch(r'Q\d+', r['id'] or '')}
     for r in recs:
-        y = year(r)
-        if r.get('n') and y:
-            idx.add((key(r['n']), y))
-    dups = [(k, p['id'], p['n']) for k, d in data.items() for p in d['lamps'] if (key(p['n']), (p['b'] or '')[:4]) in idx]
+        for v in r.values():
+            if isinstance(v, str) and re.fullmatch(r'Q\d+', v):
+                plaque_q.add(v)
+    names = {}
+    for r in recs + srch_rows(srch):
+        if r.get('n'):
+            names.setdefault(key(r['n']), set()).add(year(r))
+    dups, qd = [], []
+    for k, d in data.items():
+        for p in d['lamps']:
+            if p['id'] in plaque_q:
+                qd.append(p['id'])
+            yb = (p['b'] or '')[:4]
+            if yb and yb in names.get(key(p['n']), ()):
+                dups.append((k, p['id'], p['n'], yb))
+    if qd:
+        bad(f'{len(qd)} personas con lámpara tienen el Q-id de una placa: {qd[:5]}')
     if dups:
         bad(f'{len(dups)} personas con lámpara ya tienen placa (nombre + año): {dups[:5]}')
-    # 5. excluidas por el generador
-    inf = os.path.join(ROOT, '_v50', 'lamparas-informe.json')
+    # 6. excluidas por el generador
+    inf = os.path.join(ROOT, '_v51', 'lamparas-informe.json')
     if not os.path.exists(inf):
-        bad('falta _v50/lamparas-informe.json')
+        bad('falta _v51/lamparas-informe.json')
     else:
         I = json.load(open(inf, encoding='utf-8'))
         ex = set()
-        for c in I['ciudades'].values():
-            for kk in ('excl_campo', 'excl_incierto', 'excl_dup_placa', 'excl_dup_qid'):
-                ex |= {x[0] for x in c['detalle'][kk]}
+        for kk in ('excl_campo', 'excl_incierto', 'excl_dup_placa', 'excl_dup_qid', 'excl_sin_coord'):
+            ex |= {x[0] for x in I['detalle'][kk]}
         leak = [q for q in seen if q in ex]
         if leak:
             bad(f'{len(leak)} personas excluidas aparecen en las lámparas: {leak[:5]}')
         if I.get('placas_v49') != lite['ndata']:
             bad(f'el informe se hizo con {I.get("placas_v49")} placas, el mapa tiene {lite["ndata"]}')
+        if I.get('total_lamparas') != total:
+            bad(f'el informe dice {I.get("total_lamparas")} lámparas, los datos {total}')
         for k, d in data.items():
             if I['ciudades'][k]['lamparas'] != len(d['lamps']):
                 bad(f'{k}: el informe dice {I["ciudades"][k]["lamparas"]} lámparas, los datos {len(d["lamps"])}')
-    # 6. textos de la placa digital
+    # 8. índice de búsqueda
+    want = {}
+    ci = {e['k']: i for i, e in enumerate(C)}
+    for k, d in data.items():
+        for p in d['lamps']:
+            for w in set(js_words(p['n'])):
+                ch = w[0] if 'a' <= w[0] <= 'z' else '0'
+                want.setdefault(ch, {})[p['id']] = (p['n'], ci[k], p['b'], p['d'])
+    have = sorted(os.path.basename(f)[:-5] for f in glob.glob(os.path.join(D, 'buscar', '*.json')))
+    if have != sorted(want) or sorted(IX.get('buscar', [])) != sorted(want):
+        bad(f'letras del índice de búsqueda {have} ≠ {sorted(want)}')
+    for ch in have:
+        f = os.path.join(D, 'buscar', ch + '.json')
+        if os.path.getsize(f) > 1_500_000:
+            bad(f'buscar/{ch}.json pesa {os.path.getsize(f)} bytes (> 1,5 MB)')
+        rows = json.load(open(f, encoding='utf-8'))['p']
+        got = {r[0]: (r[1], r[2], r[3], r[4]) for r in rows}
+        if len(got) != len(rows) or got != want.get(ch, {}):
+            bad(f'buscar/{ch}.json no coincide con las lámparas ({len(rows)} filas, {len(want.get(ch, {}))} esperadas)')
+    # 10. textos
     js = open(os.path.join(ROOT, 'lamparas.js'), encoding='utf-8').read()
-    for t in ("hereLived:'Vivió en'", "hereLived:'Wohnte in'", 'la lámpara marca la ciudad, no la casa', 'Die Lampe markiert die Stadt, nicht das Haus'):
+    for t in ("hereLived:'Vivió en'", "hereLived:'Wohnte in'", "hereLived:'Lived in'", 'la lámpara marca la ciudad, no la casa',
+              'Die Lampe markiert die Stadt, nicht das Haus', 'data/lamparas/index.json', "insertAdjacentHTML('beforeend'"):
         if t.lower() not in js.lower():
             bad('lamparas.js no dice: ' + t)
     idxh = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
     if not re.search(r'src="lamparas\.js\?v=\d+"', idxh):
         bad('index.html no carga lamparas.js')
+    if re.search(r'lamparas/(index|c/|buscar)', idxh):
+        bad('index.html precarga datos de lámparas (deben cargarse bajo demanda)')
+    # 11–12. fuentes CC0 originales (si están)
+    extra = []
+    if os.path.exists(os.path.join(TODO, 'wd.sqlite')) and os.path.exists(os.path.join(TODO, 'pool.jsonl')):
+        pool = set()
+        for line in open(os.path.join(TODO, 'pool.jsonl'), encoding='utf-8'):
+            pool.add(json.loads(line)['qid'])
+        notpool = [q for q in seen if q not in pool]
+        if notpool:
+            bad(f'{len(notpool)} personas fuera de la lista CC0 de Wikidata: {notpool[:5]}')
+        con = sqlite3.connect('file:%s?mode=ro' % os.path.join(TODO, 'wd.sqlite'), uri=True)
+        PL = {q: json.loads(d) for q, d in con.execute('SELECT qid, data FROM place')}
+        CAMPRE = re.compile(r'lager|ghetto|getto|\bkz\b|konzentration|tábor v|internační|koncentrační|sběrn|terez[ií]n|theresienstadt|anstalt|'
+                            r'altersheim|altenheim|wohnheim|pflegeheim|zwangs|judenhaus|krankenhaus|hospital|deportation|obóz|asyl|villa buth|fünfbrunnen|'
+                            r'nemocnice|psychiatr|léčebn|sanatori|heilstätte|klinik', re.I)
+        CAMPT = {'Q152081', 'Q5996900', 'Q328468', 'Q628505', 'Q17362920', 'Q63725623', 'Q847950', 'Q210999', 'Q1143375', 'Q840388', 'Q4830453', 'Q811979'}
+        CAMPQ = {'Q478385', 'Q2444197', 'Q3886506', 'Q523489'}
+        leak = []
+        sq = set(seen)
+        for q, d in con.execute('SELECT qid, data FROM ent'):
+            if q not in sq:
+                continue
+            for x in json.loads(d)['claims'].get('P551', []):
+                if x.get('rank') == 'deprecated' or not x.get('v'):
+                    continue
+                pl = PL.get(x['v'], {})
+                labs = ' | '.join((pl.get('label') or {}).values())
+                if x['v'] in CAMPQ or set(pl.get('P31', [])) & CAMPT or CAMPRE.search(labs):
+                    leak.append((q, labs[:60]))
+        if leak:
+            bad(f'{len(leak)} personas con residencia en campo/gueto/lager/asilo: {leak[:5]}')
+        extra.append('CC0 y campos comprobados con wd.sqlite')
+    if os.path.exists(INV):
+        unsure = set()
+        with open(INV, newline='', encoding='utf-8') as fh:
+            for row in csv.DictReader(fh):
+                if (row.get('already_listed') or '').strip() == 'incierto' or (row.get('possible_duplicate_of') or '').strip():
+                    unsure |= set(re.findall(r'Q\d+', row.get('qid') or ''))
+        u = [q for q in seen if q in unsure]
+        if u:
+            bad(f'{len(u)} personas inciertas o posibles duplicados del inventario: {u[:5]}')
+        extra.append(f'inventario: {len(unsure)} inciertos/posibles duplicados, 0 en las lámparas')
     if FAIL:
         print(f'lamparas-check: FALLA ({len(FAIL)})')
         return 1
-    print(f'lamparas-check: OK — {sum(len(d["lamps"]) for d in data.values())} lámparas ({", ".join(f"{k} {len(d["lamps"])}" for k, d in data.items())}), 0 duplicados con {lite["ndata"]} placas, ≥ 60 m de toda placa')
+    top = sorted(data.items(), key=lambda kv: -len(kv[1]['lamps']))[:6]
+    print(f'lamparas-check: OK — {total} lámparas en {len(data)} ciudades ({", ".join(f"{k} {len(d["lamps"])}" for k, d in top)}…), '
+          f'0 duplicados con {lite["ndata"]} placas, 0 repetidos entre ciudades, ≥ 60 m de toda placa (mín. {mind:.2f} m)'
+          + ('; ' + '; '.join(extra) if extra else ''))
     return 0
+
+
+def srch_rows(s):
+    return [dict(id=s['id'][k], n=s['n'][k], b=s['b'][k], a=s['a'][k]) for k in range(len(s['id']))]
 
 
 if __name__ == '__main__':

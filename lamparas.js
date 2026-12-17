@@ -1,10 +1,15 @@
-/* Lista Kauffmann — capa «Lámparas» (v50): una lámpara pequeña flotante por persona de Wikidata (CC0) que vivió en München o en Wien
-   y NO tiene placa en el mapa. Wikidata solo da la ciudad, no la calle: la lámpara marca la CIUDAD, no la casa.
-   Modo «todos» (aprobado por Carlos): de lejos, una lámpara grande de la ciudad sobre el ayuntamiento (ancla OSM, ODbL); al acercarse
-   (z 16,1–16,9, transición suave de tamaño y brillo) se abre un cielo ordenado con la lámpara de cada persona, por apellido, en anillos
-   alrededor del ayuntamiento, a ≥ 60 m (en planta) de cualquier placa. Las placas y sus columnas doradas no se tocan.
+/* Lista Kauffmann — capa «Lámparas» (v51): una lámpara pequeña flotante por persona de Wikidata (CC0) que vivió en una ciudad
+   (residencia P551; barrios y distritos consolidados en su ciudad: Praha I…XX → Praha) y NO tiene placa en el mapa.
+   Wikidata solo da la ciudad, no la calle: la lámpara marca la CIUDAD, no la casa.
+   Modo «todos» (aprobado por Carlos, v50): de lejos, una lámpara grande de la ciudad sobre el ayuntamiento (ancla OSM, ODbL; si OSM no
+   tiene ayuntamiento, el centro de la ciudad según Wikidata, CC0); al acercarse (z 16,1–16,9, transición suave de tamaño y brillo) se abre
+   un cielo ordenado con la lámpara de cada persona, por apellido, en anillos alrededor del ancla, a ≥ 60 m (en planta) de cualquier placa.
+   Las placas y sus columnas doradas no se tocan.
    Se carga después de columns.js. Usa map, base, lang, I18N, esc, M_LAT, reduceMotion y sourceSearchItems de app3d.js.
-   Datos: data/lamparas-muenchen.json y data/lamparas-wien.json (tools/lamparas_v50.py). Se cargan solo cerca de la ciudad o al buscar. */
+   Datos (tools/lamparas_v51.py), nada en la carga inicial:
+     data/lamparas/index.json      índice compacto de ciudades (desde z 11 o al buscar) → las lámparas de ciudad;
+     data/lamparas/c/<ciudad>.json las lámparas de una ciudad (al acercarse a z ≥ 14,6, al abrir su lista o al elegir un resultado);
+     data/lamparas/buscar/<a>.json índice de búsqueda por inicial de palabra (solo al escribir en la búsqueda). */
 (function(){
   'use strict';
   const Z_MIN = 14.6;                                   // igual que las columnas
@@ -12,10 +17,9 @@
   const SKY_Z0 = 16.1, SKY_Z1 = 16.9;                   // el cielo aparece poco a poco entre 16,1 y 16,9 (centro 16,5)
   const CITY_Z0 = 16.6, CITY_Z1 = 17.3;                 // la lámpara de la ciudad se va poco a poco entre 16,6 y 17,3
   const NAMES_Z = 18.2, NAMES_MAX = 6, SKY_SC = 0.45, S_CITY = 10;
-  const CITIES = [
-    {key: 'muenchen', file: 'data/lamparas-muenchen.json', la: 48.1377881, lo: 11.5753553, r: 0.05, zmin: 9},
-    {key: 'wien', file: 'data/lamparas-wien.json', la: 48.2108257, lo: 16.3565728, r: 0.05, zmin: 9}
-  ];
+  const IDX_URL = 'data/lamparas/index.json', CDIR = 'data/lamparas/c/', SDIR = 'data/lamparas/buscar/';
+  const IDX_Z = 11, CITY_LOAD_Z = 14.6;                  // índice de ciudades desde z 11; lámparas de una ciudad desde z 14,6 (cuando se dibujan)
+  const CITIES = [];                                    // del índice: {key, file, la, lo, n, r (grados), meta, state}
 
   // ---------- textos (ES/DE/EN, los idiomas de la interfaz) ----------
   const S = {
@@ -31,6 +35,9 @@
       plaqueNote:'Esta es una placa digital conmemorativa. No es un Stolperstein ni sustituye a la piedra real: esta persona no tiene placa en el mapa.',
       plaqueFuture:'Cuando se coloque una piedra real, la lámpara se convertirá en una columna dorada.',
       plaqueSrc:'Datos: Wikidata (CC0). Lugar de la lámpara: ayuntamiento, © OpenStreetMap contributors (ODbL).',
+      resMetaWd:(c)=>`Vivió en ${c} · su lámpara en el cielo sobre el centro de la ciudad`,
+      plaqueCityWd:'La lámpara marca la ciudad, no la casa: Wikidata solo da la ciudad de residencia, no la calle. Por eso su lámpara está en el cielo, sobre el centro de la ciudad.',
+      plaqueSrcWd:'Datos: Wikidata (CC0). Lugar de la lámpara: centro de la ciudad según Wikidata (CC0).',
       tapHint:'Toca otra vez para ver la placa', plaqueClose:'Cerrar la placa' },
     de:{ lampLamparas:'Gedenklampen',
       lampLabel:(n,a)=>`Gedenklampe für ${n}, wohnte in ${a}. Eingabetaste öffnet die Gedenktafel.`,
@@ -44,6 +51,9 @@
       plaqueNote:'Dies ist eine digitale Gedenktafel. Sie ist kein Stolperstein und ersetzt den echten Stein nicht: Für diese Person gibt es keinen Stein auf der Karte.',
       plaqueFuture:'Sobald ein echter Stein verlegt wird, wird die Lampe zu einer goldenen Säule.',
       plaqueSrc:'Daten: Wikidata (CC0). Ort der Lampe: Rathaus, © OpenStreetMap contributors (ODbL).',
+      resMetaWd:(c)=>`Wohnte in ${c} · ihre Lampe im Himmel über der Stadtmitte`,
+      plaqueCityWd:'Die Lampe markiert die Stadt, nicht das Haus: Wikidata nennt nur den Wohnort, keine Straße. Deshalb schwebt ihre Lampe im Himmel über der Stadtmitte.',
+      plaqueSrcWd:'Daten: Wikidata (CC0). Ort der Lampe: Stadtmitte laut Wikidata (CC0).',
       tapHint:'Erneut tippen für die Gedenktafel', plaqueClose:'Gedenktafel schließen' },
     en:{ lampLamparas:'Memorial lamps',
       lampLabel:(n,a)=>`Memorial lamp for ${n}, lived in ${a}. Press Enter to open the plaque.`,
@@ -57,6 +67,9 @@
       plaqueNote:'This is a digital memorial plaque. It is not a Stolperstein and does not replace the real stone: this person has no plaque on the map.',
       plaqueFuture:'When a real stone is laid, the lamp becomes a golden column.',
       plaqueSrc:'Data: Wikidata (CC0). Lamp location: City Hall, © OpenStreetMap contributors (ODbL).',
+      resMetaWd:(c)=>`Lived in ${c} · their own lamp in the sky above the city centre`,
+      plaqueCityWd:'The lamp marks the city, not the house: Wikidata gives only the city of residence, not the street. That is why their lamp floats in the sky above the city centre.',
+      plaqueSrcWd:'Data: Wikidata (CC0). Lamp location: city centre from Wikidata (CC0).',
       tapHint:'Tap again to open the plaque', plaqueClose:'Close the plaque' }
   };
   for (const k of Object.keys(S)) if (typeof I18N !== 'undefined' && I18N[k]) Object.assign(I18N[k], S[k]);
@@ -244,7 +257,6 @@
   // ---------- estado ----------
   const MC = () => maplibregl.MercatorCoordinate;
   const LAMPS = [], BYID = new Map(), CITYL = [], CITY = {};      // CITY[key] = {meta, people (por apellido), lamp}
-  let ALL = [];                                                    // todas las personas (búsqueda)
   let HS = 1, HMAXD = 0, CITY_SC = S_CITY;
   let ORG = null, MU0 = 1, lastM = null, dirty = true, nA = 0, nC = 0, nInst = 0, nInstB = 0, glObj = null, MESHES = null;
   let loaded = false, hoverId = null, focusId = null, openId = null, tapId = null, raf = 0, listKey = '', glLayer = null, litKey = null, litEl = null;
@@ -254,6 +266,7 @@
   const nrm = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/ß/g, 'ss').replace(/[^a-z0-9]+/g, ' ').trim();
   const cityName = m => (lang === 'en' && m.ciudad_en) || m.ciudad || '';
   const cityOf = l => cityName(l._meta || {});
+  const osmOf = l => (l._meta || {})._osm !== false;                // ancla: ayuntamiento de OSM (true) o centro de Wikidata (false)
   const mpp = (la, z) => 78271.51696 * Math.cos(la * Math.PI / 180) / Math.pow(2, z);   // metros por píxel (teselas de 512)
   const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
   const smooth = (a, b, x) => { const t = clamp((x - a) / (b - a), 0, 1); return t * t * (3 - 2 * t); };
@@ -488,7 +501,7 @@
     });
     const upd = () => { if (tip && !tip.hidden) refreshTip(); };
     map.on('move', upd); map.on('render', paintLit); map.on('render', paintNames);
-    map.on('moveend', () => { build(); renderList(false); pickNames(); checkLazy(false); });
+    map.on('moveend', () => { build(); renderList(false); pickNames(); checkLazy(); });
     let zone = -1;
     map.on('zoom', () => {                    // al cruzar un umbral se rehace la lista de lámparas visibles; el tamaño y el brillo cambian poco a poco
       const z = map.getZoom(), k = (z >= SKY_Z0 ? 1 : 0) + (z >= CITY_Z1 ? 2 : 0);
@@ -547,17 +560,17 @@
         <h2 id="lampPlaqueName">${esc(l.n)}</h2>
         <div class="lp-rule" aria-hidden="true"><i></i></div>
         <dl class="lp-dates"><div><dt>${esc(I18N[lang].born)}</dt><dd>${esc(fmtDate(l.b))}</dd></div><div><dt>${esc(I18N[lang].died)}</dt><dd>${esc(fmtDate(l.d))}</dd></div></dl>
-        <p class="lp-place"><span class="lp-here">${esc(tr('hereLived'))}</span> ${esc(place)}</p>
+        <p class="lp-place"><span class="lp-here">${esc(tr('hereLived'))}</span> ${esc(place)}${l.r ? ' · ' + esc(l.r) : ''}</p>
         <p class="lp-wd"><a href="https://www.wikidata.org/wiki/${esc(l.id)}" target="_blank" rel="noopener">Wikidata ${esc(l.id)} (CC0)</a></p>
       </div>
-      <p class="lp-note lp-city">${esc(tr('plaqueCity'))}</p>
+      <p class="lp-note lp-city">${esc(tr(osmOf(l) ? 'plaqueCity' : 'plaqueCityWd'))}</p>
       <p class="lp-note">${esc(tr('plaqueNote'))} <span>${esc(tr('plaqueFuture'))}</span></p>
       <h3 class="lp-h">${esc(I18N[lang].research)}</h3>
-      <div class="lp-src">${items.length ? `<ul class="links">${items.join('')}</ul>` : ''}<p class="lp-small">${esc(I18N[lang].researchNote)}</p><p class="lp-small">${esc(tr('plaqueSrc'))}</p></div></div>`;
+      <div class="lp-src">${items.length ? `<ul class="links">${items.join('')}</ul>` : ''}<p class="lp-small">${esc(I18N[lang].researchNote)}</p><p class="lp-small">${esc(tr(osmOf(l) ? 'plaqueSrc' : 'plaqueSrcWd'))}</p></div></div>`;
   }
   function openPlaque(id, fromKey){
     const l = BYID.get(id); if (!l) return;
-    if (l._isCity){ openList(l._city, fromKey); return; }
+    if (l._isCity){ loadCity(l._city).then(() => openList(l._city, fromKey)).catch(() => {}); return; }
     const el = cardEl(); lastFocus = fromKey ? document.activeElement : null;
     openId = id; tapId = null; hideTip();
     placeCard(el); el.innerHTML = plaqueHtml(l); el.style.setProperty('--lp-h', map.getContainer().clientHeight + 'px'); el.hidden = false;
@@ -623,20 +636,40 @@
   }
 
   // ---------- búsqueda: la caja del sitio (#q) busca en las placas; aquí se añaden las personas de las lámparas, sin tocar app3d.js ----------
-  let pendingQ = null, sTmr = 0, injecting = false;
-  function matches(qs){
-    const toks = nrm(qs).split(' ').filter(Boolean); if (!toks.length || toks.join('').length < 2) return [];
-    return ALL.filter(l => { const w = l._nn.split(' '); return toks.every(t => w.some(x => x.startsWith(t))); });
+  let sTmr = 0, injecting = false;
+  const SH = {};                                                     // índice de búsqueda: inicial → {p: promesa, rows}
+  const qTokens = qs => { const t = nrm(qs).split(' ').filter(Boolean); return (!t.length || t.join('').length < 2) ? null : t; };
+  const shardOf = t => /[a-z]/.test(t[0][0]) ? t[0][0] : '0';
+  function loadShard(ch){
+    if (SH[ch]) return SH[ch].p;
+    const e = SH[ch] = {rows: null};
+    e.p = loadIndex().then(ix => {
+      if (!(ix.buscar || []).includes(ch)) return (e.rows = []);
+      return fetch(SDIR + ch + '.json').then(r => { if (!r.ok) throw new Error(SDIR + ch + ' ' + r.status); return r.json(); }).then(j => {
+        e.rows = (j.p || []).map(r => ({id: r[0], n: r[1], ci: r[2], b: r[3], d: r[4], _nn: nrm(r[1]), _s: nrm(sk(r[1]))}))
+          .sort((a, b) => a._s < b._s ? -1 : a._s > b._s ? 1 : (a.id < b.id ? -1 : 1));
+        return e.rows;
+      });
+    }).catch(err => { delete SH[ch]; console.warn('lamparas', err); return []; });
+    return e.p;
   }
+  function matches(qs){
+    const toks = qTokens(qs); if (!toks) return [];
+    const e = SH[shardOf(toks)]; if (!e || !e.rows) return [];
+    return e.rows.filter(l => { const w = l._nn.split(' '); return toks.every(t => w.some(x => x.startsWith(t))); });
+  }
+  const rowCity = l => IDX && IDX.ciudades[l.ci];
+  const rowCityName = l => { const c = rowCity(l); return c ? ((lang === 'en' && c.en) || c.c) : ''; };
   function injectResults(){
     const list = document.getElementById('results'); if (!list) return;
     injecting = true;
     list.querySelectorAll('li.lamp-res').forEach(e => e.remove());
     const qv = (document.getElementById('q') || {}).value || '';
-    const m = ALL.length ? matches(qv) : [];
+    const m = IDX ? matches(qv) : [];
     if (m.length){
       const top = m.slice(0, 12);
-      const html = `<li class="lamp-res lamp-res-h">${esc(tr('resHead')(fmtN(m.length)))}</li>` + top.map(l => `<li class="lamp-res"><button type="button" data-lamp="${esc(l._k)}"><div class="nm">${esc(l.n)}</div><div class="meta">${esc(tr('resMeta')(cityOf(l)))} · ${esc(fmtDate(l.b))} – ${esc(fmtDate(l.d))}</div></button></li>`).join('')
+      const html = `<li class="lamp-res lamp-res-h">${esc(tr('resHead')(fmtN(m.length)))}</li>` + top.map(l => { const c = rowCity(l) || {};
+        return `<li class="lamp-res"><button type="button" data-lamp="${esc(l.id)}" data-city="${esc(c.k || '')}"><div class="nm">${esc(l.n)}</div><div class="meta">${esc(tr(c.a === 'osm' ? 'resMeta' : 'resMetaWd')(rowCityName(l)))} · ${esc(fmtDate(l.b))} – ${esc(fmtDate(l.d))}</div></button></li>`; }).join('')
         + (m.length > top.length ? `<li class="lamp-res lamp-res-more">${esc(tr('resMore')(fmtN(m.length - top.length)))}</li>` : '');
       list.insertAdjacentHTML('beforeend', html); list.hidden = false;   // después de las placas: los resultados del sitio no cambian de orden
     }
@@ -644,14 +677,18 @@
   }
   function bindSearch(){
     const qi = document.getElementById('q'), list = document.getElementById('results'); if (!qi || !list) return;
-    const go = () => { pendingQ = qi.value; checkLazy(true); clearTimeout(sTmr); sTmr = setTimeout(injectResults, 230); };
-    qi.addEventListener('input', go); qi.addEventListener('focus', () => checkLazy(true));
+    const go = () => {
+      const v = qi.value, t = qTokens(v);
+      clearTimeout(sTmr); sTmr = setTimeout(injectResults, 230);
+      if (t) loadShard(shardOf(t)).then(() => { if (qi.value === v){ clearTimeout(sTmr); injectResults(); } });
+    };
+    qi.addEventListener('input', go); qi.addEventListener('focus', () => { loadIndex().catch(() => {}); });
     new MutationObserver(() => { if (!injecting && qi.value && !list.querySelector('li.lamp-res')){ clearTimeout(sTmr); sTmr = setTimeout(injectResults, 30); } }).observe(list, {childList: true});
     const st = document.getElementById('status'); if (st) new MutationObserver(() => { if (st.textContent !== stOut) fixStatus(); }).observe(st, {childList: true, characterData: true, subtree: true});
     list.addEventListener('click', e => {
       const b = e.target.closest('button[data-lamp]'); if (!b) return;
-      const l = BYID.get(b.dataset.lamp); if (!l) return;
-      closePlaque(false); light(l._k); flyToLamp(l);
+      const id = b.dataset.lamp;
+      loadCity(b.dataset.city).then(() => { const l = BYID.get(id); if (!l) return; closePlaque(false); light(l._k); flyToLamp(l); }).catch(() => {});
     });
   }
   // «N resultados» del sitio: se suman las personas de las lámparas encontradas (el texto lo escribe app3d.js; aquí solo se corrige el número)
@@ -696,7 +733,7 @@
   // lista de la ciudad (lámpara grande): virtualizada, con filtro
   const ROW = 46;
   function openList(key, fromKey){
-    const C = CITY[key]; if (!C || !C.people.length) return;
+    const C = CITY[key]; if (!C || !C.people || !C.people.length) return;
     const el = cardEl(); lastFocus = fromKey ? document.activeElement : null;
     openId = C.lamp._k; tapId = null; hideTip();
     const cn = cityName(C.meta), N = C.people.length;
@@ -732,30 +769,59 @@
   // ---------- datos ----------
   const coll = new Intl.Collator('de', {sensitivity: 'base'}), sk = n => { const p = String(n).trim().split(/\s+/); return p[p.length - 1] + ' ' + p.slice(0, -1).join(' '); };
   const bySurname = (a, b) => coll.compare(sk(a.n), sk(b.n)) || (a.id < b.id ? -1 : 1);
-  function addCity(c, j){
-    const meta = j.meta || {}, L = (j.lamps || []).filter(l => l && l.id && l.n && isFinite(l.la) && isFinite(l.lo) && isFinite(l.h));
-    for (const l of L){ l._meta = meta; l._la = l.la; l._lo = l.lo; l._h = l.h; l._k = BYID.has(l.id) ? l.id + '@' + (meta.ciudad_qid || c.key) : l.id; l._sky = true; l._S = 1; l._F = 1; l._nn = nrm(l.n); BYID.set(l._k, l); LAMPS.push(l); }
-    const people = L.slice().sort(bySurname);
-    const la = isFinite(meta.lat) ? meta.lat : c.la, lo = isFinite(meta.lon) ? meta.lon : c.lo;
-    const lamp = {id: 'ciudad-' + c.key, _k: 'ciudad-' + c.key, n: meta.ciudad || c.key, _isCity: true, _city: c.key, _cnt: L.length, _F: 1, _hi: true, _meta: meta, _la: la, _lo: lo, _h: 140};
-    BYID.set(lamp._k, lamp); CITYL.push(lamp);
-    CITY[c.key] = {meta, people, lamp};
-    ALL = ALL.concat(people).sort(bySurname);
-    HMAXD = Math.max(HMAXD, 140);
-    placeNew(L.concat([lamp]));
+  let IDX = null, idxP = null;
+  function loadIndex(){
+    if (idxP) return idxP;
+    idxP = fetch(IDX_URL).then(r => { if (!r.ok) throw new Error(IDX_URL + ' ' + r.status); return r.json(); }).then(j => {
+      const add = [];
+      for (const e of j.ciudades || []){
+        if (!e || !e.k || !isFinite(e.la) || !isFinite(e.lo) || CITY[e.k]) continue;
+        const meta = {ciudad: e.c, ciudad_en: e.en, ciudad_qid: e.q, lat: e.la, lon: e.lo, _osm: e.a === 'osm'};
+        const c = {key: e.k, file: CDIR + e.k + '.json', la: e.la, lo: e.lo, n: e.n, r: ((e.r || 0) + 200) / M_LAT, meta, state: null, p: null};
+        CITIES.push(c);
+        const lamp = {id: 'ciudad-' + c.key, _k: 'ciudad-' + c.key, n: e.c, _isCity: true, _city: c.key, _cnt: e.n, _F: 1, _hi: true, _meta: meta, _la: e.la, _lo: e.lo, _h: 140};
+        BYID.set(lamp._k, lamp); CITYL.push(lamp); add.push(lamp);
+        CITY[c.key] = {meta, people: null, lamp};
+      }
+      HMAXD = Math.max(HMAXD, 140);
+      placeNew(add);
+      IDX = j; loaded = true; ensure(); build(); renderList(true); checkLazy();
+      if ((document.getElementById('q') || {}).value) injectResults();
+      return j;
+    }).catch(e => { idxP = null; console.warn('lamparas', e); throw e; });
+    return idxP;
   }
-  function checkLazy(force){
+  const cityByKey = k => CITIES.find(c => c.key === k);
+  function loadCity(key){
+    return loadIndex().then(() => {
+      const c = cityByKey(key); if (!c) throw new Error('lamparas: ciudad ' + key);
+      if (!c.p){
+        c.state = 'loading';
+        c.p = fetch(c.file).then(r => { if (!r.ok) throw new Error(c.file + ' ' + r.status); return r.json(); }).then(j => {
+          addCity(c, j); c.state = 'done'; build(); renderList(true);
+        }).catch(e => { c.state = null; c.p = null; console.warn('lamparas', e); throw e; });
+      }
+      return c.p;
+    });
+  }
+  function addCity(c, j){
+    const meta = Object.assign({}, c.meta, j.meta || {}); meta._osm = /ODbL/.test(((j.meta || {}).licencia || {}).ancla || '');
+    const L = (j.lamps || []).filter(l => l && l.id && l.n && isFinite(l.la) && isFinite(l.lo) && isFinite(l.h));
+    const fresh = [];
+    for (const l of L){ if (BYID.has(l.id)) continue; l._meta = meta; l._la = l.la; l._lo = l.lo; l._h = l.h; l._k = l.id; l._sky = true; l._S = 1; l._F = 1; l._nn = nrm(l.n); BYID.set(l._k, l); LAMPS.push(l); fresh.push(l); }
+    const C = CITY[c.key]; C.meta = meta; C.lamp._meta = meta; C.lamp._cnt = fresh.length; C.people = fresh.slice().sort(bySurname);
+    placeNew(fresh);
+  }
+  function checkLazy(){
     if (!map || !map.getBounds) return;
+    const z = map.getZoom();
+    if (!IDX){ if (z >= IDX_Z) loadIndex().catch(() => {}); return; }
+    if (z < CITY_LOAD_Z) return;
     const b = map.getBounds();
     for (const c of CITIES){
       if (c.state) continue;
-      const near = force || (map.getZoom() >= c.zmin && b.getSouth() < c.la + c.r && b.getNorth() > c.la - c.r && b.getWest() < c.lo + c.r * 1.5 && b.getEast() > c.lo - c.r * 1.5);
-      if (!near) continue;
-      c.state = 'loading';
-      fetch(c.file).then(r => { if (!r.ok) throw new Error(c.file + ' ' + r.status); return r.json(); }).then(j => {
-        addCity(c, j); c.state = 'done'; loaded = true; ensure(); build(); renderList(true);
-        if (pendingQ != null && (document.getElementById('q') || {}).value) injectResults();
-      }).catch(e => { c.state = null; console.warn('lamparas', e); });
+      const near = b.getSouth() < c.la + c.r && b.getNorth() > c.la - c.r && b.getWest() < c.lo + c.r * 1.6 && b.getEast() > c.lo - c.r * 1.6;
+      if (near) loadCity(c.key).catch(() => {});
     }
   }
   function boot(){
@@ -765,11 +831,13 @@
       bindMap(); bindSearch();
       map.on('style.load', () => setTimeout(ensure, 0));
       map.on('idle', ensure);
-      checkLazy(false);
+      checkLazy();
       document.addEventListener('click', e => { if (e.target.closest('.lang button')) setTimeout(relabel, 0); });
       document.addEventListener('keydown', e => { if (e.key === 'Escape'){ if (openId) closePlaque(true); else if (tapId){ tapId = null; refreshTip(); } } });
       window.KLLamps = {open: openPlaque, close: closePlaque, light, fly: flyToLamp, lamps: LAMPS, cities: CITY, hit: hitAt, headPx, inView, skyK, cityK,
-        get openId(){ return openId; }, get litKey(){ return litKey; }, state: () => CITIES.map(c => c.key + ':' + (c.state || 'no'))};
+        loadIndex, loadCity, loadShard, matches, index: () => IDX,
+        get openId(){ return openId; }, get litKey(){ return litKey; },
+        state: () => (IDX ? 'index:done ' : 'index:no ') + CITIES.filter(c => c.state).map(c => c.key + ':' + c.state).join(' ')};
     };
     wait();
   }
