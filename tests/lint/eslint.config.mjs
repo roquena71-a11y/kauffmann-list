@@ -38,7 +38,7 @@ function pageGlobals(files, self, extra) {
   return g;
 }
 // index.html (orden de carga real) + plaquetext.js, que app3d inyecta perezosamente en la misma página.
-const INDEX = ["imagery.js", "source-links.js", "dedupe.js", "app3d.js", "columns.js", "people.js", "mapui.js", "mejoras.js", "counter.js", "plaquetext.js"];
+const INDEX = ["imagery.js", "source-links.js", "dedupe.js", "app3d.js", "columns.js", "lamparas.js", "people.js", "mapui.js", "mejoras.js", "counter.js", "plaquetext.js"];
 const P2D = ["dedupe.js", "2d/app.js", "counter.js"];
 const UMD = { module: "readonly" }; // dedupe/counter/source-links/plaquetext se exportan también para node (typeof module)
 

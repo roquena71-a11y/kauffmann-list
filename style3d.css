@@ -191,3 +191,76 @@ body.dark .kl47-stops li{border-color:#24324a}
 .kl47-portrait figcaption{font-size:.72rem;color:var(--muted);text-align:center;margin-top:.35rem;max-width:30em}
 body.dark .kl47-portrait figcaption{color:#b7c0cc}
 @media (max-width:760px){.kl47-bar{margin:.2rem 0 .45rem}.kl47-chip{min-height:36px}}
+
+/* v50: capa Lámparas (München y Wien, modo «todos»): nombre al pasar, placa digital, lista de la ciudad */
+#lampTip{position:absolute;z-index:7;pointer-events:none;max-width:min(260px,calc(100% - 12px));padding:7px 11px;border-radius:10px;background:rgba(10,16,28,.92);border:1px solid rgba(240,212,138,.55);color:#f0d48a;font:650 14px/1.35 system-ui,sans-serif;letter-spacing:.01em;box-shadow:0 4px 14px rgba(0,0,0,.4);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+body:not(.dark) #lampTip{background:rgba(255,255,255,.96);color:#5c4310;border-color:rgba(122,90,23,.4)}
+#lampTip.tap{pointer-events:auto;cursor:pointer;white-space:normal}
+#lampTip small{display:block;font:500 12px/1.3 system-ui,sans-serif;opacity:.95;margin-top:2px}
+#lampTip[hidden]{display:none}
+.lamp-sr{position:absolute;width:1px;height:1px;margin:0;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;list-style:none}
+.lamp-sr li{list-style:none}
+#lampPlaque{position:absolute;z-index:9;right:62px;top:54px;width:min(380px,calc(100% - 76px));box-sizing:border-box;
+  color:#e9edf1;font:400 14px/1.55 var(--sans, system-ui, sans-serif);border-radius:8px;background:#161b21;
+  box-shadow:0 22px 60px rgba(0,0,0,.6),0 0 0 1px rgba(255,255,255,.1);outline:none}
+#lampPlaque .lp-body{overflow:auto;max-height:calc(var(--lp-h,600px) - 78px);border-radius:8px;overscroll-behavior:contain}
+#lampPlaque[hidden]{display:none}
+#lampPlaque:focus-visible{box-shadow:0 22px 60px rgba(0,0,0,.6),0 0 0 3px #9cc3ff}
+#lampPlaque .lp-close{position:absolute;right:8px;top:6px;z-index:2;width:44px;height:44px;border-radius:50%;border:1px solid rgba(190,200,210,.5);background:rgba(22,27,33,.9);color:#e9edf1;font:400 26px/1 system-ui,sans-serif;cursor:pointer}
+#lampPlaque .lp-close:hover{background:#2b333c}
+#lampPlaque button:focus-visible,#lampPlaque a:focus-visible{outline:3px solid #9cc3ff;outline-offset:2px;box-shadow:0 0 0 2px #0b0f14}
+.lp-plate{position:relative;margin:14px 14px 10px;padding:24px 18px 20px;text-align:center;border-radius:4px;color:#eef1f4;
+  background:
+   url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"),
+   radial-gradient(130% 90% at 28% 0%,#434c57 0%,#2a3039 52%,#1d2229 100%);
+  box-shadow:inset 0 0 0 1px #b7c1cc,inset 0 0 0 5px #20262d,inset 0 0 0 6px rgba(190,200,210,.5),0 1px 0 rgba(255,255,255,.07)}
+.lp-kicker{margin:0 0 .9rem;display:flex;align-items:center;justify-content:center;gap:.45rem;font:700 11.5px/1.2 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#d0d8e0}
+.lp-ico{display:inline-flex;color:#f0d48a}
+.lp-here{font:italic 400 1.05rem/1.2 var(--serif,"Times New Roman",serif);color:#c9d1d9;letter-spacing:.03em}
+.lp-plate h2{margin:.35rem 0 .2rem;font-family:var(--serif,"Times New Roman",serif);font-weight:500;font-size:1.85rem;line-height:1.15;letter-spacing:.02em;color:#f5f7f9;text-shadow:0 1px 0 rgba(255,255,255,.14),0 -1px 0 rgba(0,0,0,.65);overflow-wrap:anywhere}
+.lp-rule{display:flex;align-items:center;justify-content:center;margin:.7rem auto .8rem;width:70%}
+.lp-rule:before,.lp-rule:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,#aeb9c5)}
+.lp-rule:after{background:linear-gradient(270deg,transparent,#aeb9c5)}
+.lp-rule i{width:7px;height:7px;margin:0 .6rem;transform:rotate(45deg);background:#f0d48a}
+.lp-dates{display:flex;justify-content:center;gap:1.6rem;margin:0 0 .7rem}
+.lp-dates div{display:flex;flex-direction:column;align-items:center}
+.lp-dates dt{font:600 11px/1.2 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#bcc6d0}
+.lp-dates dd{margin:.15rem 0 0;font:500 1.15rem/1.2 var(--serif,serif);letter-spacing:.08em;color:#f2f5f8;font-variant-numeric:tabular-nums}
+.lp-place{margin:0;font:600 1.05rem/1.35 system-ui,sans-serif;letter-spacing:.02em;color:#f2f5f8}
+.lp-note{margin:0 14px .6rem;padding:.65rem .8rem;border-left:3px solid #f0d48a;border-radius:0 4px 4px 0;background:rgba(255,255,255,.06);color:#dbe1e7;font-size:.88rem}
+.lp-note span{display:block;margin-top:.35rem;color:#c3ccd5}
+.lp-h{margin:1rem 14px .35rem;font:700 11.5px/1.2 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#c9d1d9;border-top:1px solid rgba(190,200,210,.28);padding-top:.9rem}
+.lp-src{margin:0 14px 16px}
+.lp-src .links{margin:0;padding:0 0 0 1.05rem}
+.lp-src .links li{margin:.3rem 0}
+#lampPlaque a{color:#f0d48a}
+.lp-small{margin:.6rem 0 0;font-size:.78rem;line-height:1.45;color:#b4bec8}
+@media (max-width:760px){
+  #lampPlaque{position:fixed;z-index:35;left:0;right:0;bottom:0;top:auto;width:auto;border-radius:16px 16px 0 0;padding-bottom:env(safe-area-inset-bottom,0)}
+  #lampPlaque .lp-body{max-height:60vh;border-radius:16px 16px 0 0}
+  .lp-plate{padding:20px 14px 16px}.lp-plate h2{font-size:1.6rem}
+}
+#lampPlaque .lp-wd{margin:.5rem 0 0;font-size:.82rem}
+/* v50: lista de la lámpara de la ciudad, resultados de búsqueda y nombre de la persona buscada */
+#lampPlaque .lp-listbody{display:flex;flex-direction:column}
+#lampPlaque .lp-lnote{margin:.55rem 0 0;font-size:.86rem;line-height:1.45;color:#cfd6dd}
+#lampPlaque .lp-filter{display:block;margin:12px 14px 4px}
+#lampPlaque .lp-filter input{width:100%;box-sizing:border-box;min-height:44px;padding:9px 12px;border-radius:9px;border:1px solid rgba(190,200,210,.45);background:rgba(12,16,22,.85);color:#e9edf1;font:500 15px/1.3 system-ui,sans-serif}
+#lampPlaque .lp-filter input:focus-visible{outline:3px solid #9cc3ff;outline-offset:1px}
+#lampPlaque .lp-lcount{margin:2px 16px 6px;font:600 12px/1.3 system-ui,sans-serif;color:#aeb8c2;letter-spacing:.02em}
+#lampPlaque .lp-vlist{position:relative;height:min(52vh,460px);overflow:auto;margin:0 8px 10px;border-top:1px solid rgba(190,200,210,.22);overscroll-behavior:contain}
+#lampPlaque .lp-vspace{position:relative}
+#lampPlaque .lp-row{position:absolute;left:0;right:0;height:46px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:0 10px;border:0;border-bottom:1px solid rgba(190,200,210,.12);background:transparent;color:#e9edf1;text-align:left;cursor:pointer;font:600 14px/1.25 Georgia,'Times New Roman',serif}
+#lampPlaque .lp-row:hover{background:rgba(240,212,138,.08)}
+#lampPlaque .lp-rd{font:500 12px/1.2 system-ui,sans-serif;color:#aeb8c2;letter-spacing:.02em}
+@media (max-width:760px){ #lampPlaque .lp-vlist{height:34vh} }
+#results li.lamp-res-h{padding:8px 10px 4px;font:700 12px/1.3 system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#d6a85a}
+#results li.lamp-res-more{padding:2px 10px 10px;font:500 12px/1.3 system-ui,sans-serif;color:#9aa6b2;border-bottom:1px solid rgba(214,168,90,.35)}
+#lampLit{position:absolute;left:0;top:0;z-index:6;pointer-events:none;padding:5px 11px;border-radius:10px;background:rgba(10,16,28,.9);border:1px solid rgba(240,212,138,.6);color:#f0d48a;font:650 15px/1.3 system-ui,sans-serif;white-space:nowrap;box-shadow:0 4px 14px rgba(0,0,0,.4)}
+#lampLit[hidden]{display:none}
+body:not(.dark) #lampLit{background:rgba(255,255,255,.96);color:#5c4310;border-color:rgba(122,90,23,.4)}
+/* v50: pocos nombres, discretos, solo muy cerca */
+#lampNames{position:absolute;inset:0;pointer-events:none;z-index:5}
+#lampNames[hidden]{display:none}
+#lampNames span{position:absolute;left:0;top:0;padding:2px 7px;border-radius:7px;background:rgba(10,16,28,.72);color:#e7dcc0;font:500 12px/1.3 system-ui,sans-serif;white-space:nowrap;border:1px solid rgba(240,212,138,.22)}
+body:not(.dark) #lampNames span{background:rgba(255,255,255,.9);color:#4a3a14;border-color:rgba(122,90,23,.3)}

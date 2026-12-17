@@ -32,7 +32,7 @@ HEAD=$(git rev-parse HEAD)
 STAMP_DIR="$(git rev-parse --git-dir)/kl-puerta"
 echo "PUERTA: commit $HEAD ($(date '+%Y-%m-%d %H:%M %Z'))"
 
-JS="source-links.js dedupe.js counter.js app3d.js people.js columns.js imagery.js mapui.js mejoras.js plaquetext.js sw.js 2d/app.js proyecto/proyecto.js"
+JS="source-links.js dedupe.js counter.js app3d.js people.js columns.js lamparas.js imagery.js mapui.js mejoras.js plaquetext.js sw.js 2d/app.js proyecto/proyecto.js"
 echo "[1/4] eslint"
 KL_LINT_TOOLS="$TOOLS" "$TOOLS/node_modules/.bin/eslint" -c tests/lint/eslint.config.mjs --no-config-lookup --max-warnings 0 $JS
 echo "[2/4] ruff"

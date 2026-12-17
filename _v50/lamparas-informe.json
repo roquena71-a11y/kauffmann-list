@@ -1,0 +1,2725 @@
+{
+ "placas_v49": 103599,
+ "posiciones_placa": 304781,
+ "qids_inciertos_inventario": 3343,
+ "ciudades": {
+  "muenchen": {
+   "lamparas": 827,
+   "ids_unicos": 827,
+   "huecos_saltados": 0,
+   "min_a_placa_m": 333.88,
+   "r_max_m": 224.0,
+   "anillos": 24,
+   "wikidata_residencia": 854,
+   "excl_campo": 6,
+   "excl_incierto": 17,
+   "excl_dup_placa": 3,
+   "excl_dup_qid": 0,
+   "excl_otra_ciudad": 1,
+   "detalle": {
+    "wikidata_residencia": 854,
+    "excl_campo": [
+     [
+      "Q102318350",
+      "Gertrud Oppenheimer",
+      [
+       "Heil- und Pflegeanstalt Eglfing-Haar‏"
+      ]
+     ],
+     [
+      "Q104211154",
+      "Klara Bacharach",
+      [
+       "Judenlager Milbertshofen"
+      ]
+     ],
+     [
+      "Q104211193",
+      "Leo Bacher",
+      [
+       "Judenlager Milbertshofen"
+      ]
+     ],
+     [
+      "Q104211220",
+      "Salomon Bachmann",
+      [
+       "Judenlager Milbertshofen"
+      ]
+     ],
+     [
+      "Q104218567",
+      "Fanny Baer",
+      [
+       "Judenlager Milbertshofen"
+      ]
+     ],
+     [
+      "Q104219695",
+      "Charlotte Bauernfreund",
+      [
+       "Judenlager Milbertshofen"
+      ]
+     ]
+    ],
+    "excl_incierto": [
+     [
+      "Q104549228",
+      "Julius Fackenheim"
+     ],
+     [
+      "Q104652201",
+      "Meier Friedmann"
+     ],
+     [
+      "Q104652887",
+      "Martha Geissmar"
+     ],
+     [
+      "Q104652891",
+      "Elisabeth Geissmar"
+     ],
+     [
+      "Q104652892",
+      "Jakob Geissmar"
+     ],
+     [
+      "Q104672837",
+      "Eugen Goldfisch"
+     ],
+     [
+      "Q104702785",
+      "Ludwig Hirsch"
+     ],
+     [
+      "Q105355287",
+      "Max Kaufmann"
+     ],
+     [
+      "Q105360480",
+      "Helene Kurz"
+     ],
+     [
+      "Q105371677",
+      "Emma Mayer"
+     ],
+     [
+      "Q105392554",
+      "Ida Silberschmidt"
+     ],
+     [
+      "Q105455504",
+      "Nanette Pfeiffer"
+     ],
+     [
+      "Q105457462",
+      "Karoline Sommer"
+     ],
+     [
+      "Q105459728",
+      "Julius Süsser"
+     ],
+     [
+      "Q105461000",
+      "Sofie Weil"
+     ],
+     [
+      "Q105461507",
+      "Else Wetzlar"
+     ],
+     [
+      "Q105463652",
+      "Hermann Löwenstein"
+     ]
+    ],
+    "excl_dup_placa": [
+     [
+      "Q105367247",
+      "Erna Marx",
+      "1892-06-29",
+      "vie-425",
+      "nombre+año"
+     ],
+     [
+      "Q105461001",
+      "Sofie Weil",
+      "1852-09-19",
+      "n7710507167",
+      "nombre+año"
+     ],
+     [
+      "Q105464509",
+      "Minna Salinger",
+      "1868-11-14",
+      "n14133743798",
+      "nombre+año"
+     ]
+    ],
+    "excl_dup_qid": [],
+    "excl_otra_ciudad": [
+     "Q104220434"
+    ]
+   }
+  },
+  "wien": {
+   "lamparas": 11702,
+   "ids_unicos": 11702,
+   "huecos_saltados": 1526,
+   "min_a_placa_m": 60.51,
+   "r_max_m": 600.0,
+   "anillos": 71,
+   "wikidata_residencia": 12093,
+   "excl_campo": 0,
+   "excl_incierto": 67,
+   "excl_dup_placa": 324,
+   "excl_dup_qid": 0,
+   "excl_otra_ciudad": 0,
+   "detalle": {
+    "wikidata_residencia": 12093,
+    "excl_campo": [],
+    "excl_incierto": [
+     [
+      "Q104207293",
+      "Rosa Rebecca Abeles"
+     ],
+     [
+      "Q104218733",
+      "Edith Ball"
+     ],
+     [
+      "Q104218734",
+      "Egon Ball"
+     ],
+     [
+      "Q104252587",
+      "Hedwig Bisentz"
+     ],
+     [
+      "Q104408226",
+      "Johanna Blum"
+     ],
+     [
+      "Q104409352",
+      "Klara Braun"
+     ],
+     [
+      "Q104446955",
+      "Ferdinand Diamant"
+     ],
+     [
+      "Q104447096",
+      "Hedwig Düdner"
+     ],
+     [
+      "Q104447229",
+      "Julie Ehrlich"
+     ],
+     [
+      "Q104544967",
+      "Ida Fischer"
+     ],
+     [
+      "Q104545201",
+      "Max Frank"
+     ],
+     [
+      "Q104654178",
+      "Johanna Friedmann"
+     ],
+     [
+      "Q104654532",
+      "Helene Gerstl"
+     ],
+     [
+      "Q104674680",
+      "Hermann Goldschmidt"
+     ],
+     [
+      "Q104686961",
+      "Friederike Grünwald"
+     ],
+     [
+      "Q104687166",
+      "Oskar Haas"
+     ],
+     [
+      "Q104687223",
+      "Franziska Hacker"
+     ],
+     [
+      "Q104687256",
+      "Leopold Hacker"
+     ],
+     [
+      "Q104687379",
+      "Rosa Hahn"
+     ],
+     [
+      "Q104703583",
+      "Irma Hecht"
+     ],
+     [
+      "Q104703586",
+      "Maximilian Hecht"
+     ],
+     [
+      "Q104703908",
+      "David Hirsch"
+     ],
+     [
+      "Q104808259",
+      "Johanna Hofmann"
+     ],
+     [
+      "Q104808472",
+      "Melanie Jam"
+     ],
+     [
+      "Q104808522",
+      "Gisela Jellinek"
+     ],
+     [
+      "Q105465096",
+      "Klara Kiesler"
+     ],
+     [
+      "Q105465187",
+      "Fanny Klein"
+     ],
+     [
+      "Q105465198",
+      "Heinrich Klein"
+     ],
+     [
+      "Q105465232",
+      "Moritz Klein"
+     ],
+     [
+      "Q105465282",
+      "Alfred Kleppner"
+     ],
+     [
+      "Q105465369",
+      "Alfred Koch"
+     ],
+     [
+      "Q105465537",
+      "Emma Kohn"
+     ],
+     [
+      "Q105465581",
+      "Ida Kohn"
+     ],
+     [
+      "Q105465672",
+      "Rosa Kohn"
+     ],
+     [
+      "Q105465695",
+      "Siegfried Kohn"
+     ],
+     [
+      "Q105466730",
+      "Henriette Lindner"
+     ],
+     [
+      "Q105469836",
+      "Albert Müller"
+     ],
+     [
+      "Q105469858",
+      "Else Müller"
+     ],
+     [
+      "Q105470119",
+      "Mathilde Neumann"
+     ],
+     [
+      "Q105470956",
+      "Gisela Nichtern"
+     ],
+     [
+      "Q105471000",
+      "Luise Nussbaum"
+     ],
+     [
+      "Q105471177",
+      "Julius Pasternak"
+     ],
+     [
+      "Q105471178",
+      "Margarethe Pasternak"
+     ],
+     [
+      "Q105471295",
+      "Ernst Pick"
+     ],
+     [
+      "Q105471508",
+      "Gisela Pollak"
+     ],
+     [
+      "Q105471573",
+      "Gisela Pollak"
+     ],
+     [
+      "Q105471574",
+      "Gisela Pollak"
+     ],
+     [
+      "Q105471829",
+      "Berthold Preis"
+     ],
+     [
+      "Q105472091",
+      "Emil Reich"
+     ],
+     [
+      "Q105472099",
+      "Jakob Reich"
+     ],
+     [
+      "Q105472414",
+      "Martin Richter"
+     ],
+     [
+      "Q105472836",
+      "Amalie Rosenfeld"
+     ],
+     [
+      "Q105472960",
+      "Josef Rosenthal"
+     ],
+     [
+      "Q105502936",
+      "Elisabeth Schneider"
+     ],
+     [
+      "Q105503790",
+      "Berta Schwarz"
+     ],
+     [
+      "Q105503821",
+      "Helene Schwarz"
+     ],
+     [
+      "Q105503824",
+      "Henriette Schwarz"
+     ],
+     [
+      "Q105503874",
+      "Moritz Schwarz"
+     ],
+     [
+      "Q105504490",
+      "Benno Spielmann"
+     ],
+     [
+      "Q105505198",
+      "Berta Stern"
+     ],
+     [
+      "Q105505391",
+      "Siegmund Stern"
+     ],
+     [
+      "Q105509317",
+      "Martha Weiss"
+     ],
+     [
+      "Q105509443",
+      "Samuel Weiss"
+     ],
+     [
+      "Q105510943",
+      "Josefine Wolfsholz"
+     ],
+     [
+      "Q105511050",
+      "Emma Wurmfeld"
+     ],
+     [
+      "Q110716637",
+      "Anna Malvine Kallmus"
+     ],
+     [
+      "Q22018748",
+      "Gisela Januszewska"
+     ]
+    ],
+    "excl_dup_placa": [
+     [
+      "Q104447182",
+      "Berta Beile Ehrenberg",
+      "1867-08-23",
+      "n8593130536",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105505498",
+      "Matla Steuer",
+      "1873-07-25",
+      "n8338745914",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q101574124",
+      "Johann Jellinek",
+      "1875-04-12",
+      "n2531954122",
+      "nombre+año"
+     ],
+     [
+      "Q104207159",
+      "Ernst Abeles",
+      "1865-12-25",
+      "n9278877531",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104208244",
+      "Samuel Adler",
+      "1857-01-31",
+      "sde-465-3",
+      "nombre+año"
+     ],
+     [
+      "Q104208750",
+      "Otto Albahary",
+      "1890-11-13",
+      "sde-837-3",
+      "nombre+año"
+     ],
+     [
+      "Q104209017",
+      "Hermann Allina",
+      "1872-01-01",
+      "sde-438-1",
+      "nombre+año"
+     ],
+     [
+      "Q104209348",
+      "Ing. Josef Altmann",
+      "1866-02-01",
+      "Q134591253",
+      "nombre+año"
+     ],
+     [
+      "Q104209888",
+      "Berta Arak",
+      "1870-06-26",
+      "sde-433-1",
+      "nombre+año"
+     ],
+     [
+      "Q104210766",
+      "Ernestine Auer",
+      "1885-08-16",
+      "wp-390baf4a13",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104210772",
+      "Robert Auer",
+      "1873-12-26",
+      "wp-1967c7d8d7",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104211431",
+      "Berta Bader",
+      "1881-04-03",
+      "sde-61-1",
+      "nombre+año"
+     ],
+     [
+      "Q104211442",
+      "Maximilian Bader",
+      "1874-11-04",
+      "sde-61-2",
+      "nombre+año"
+     ],
+     [
+      "Q104218806",
+      "Fanny Baltinester",
+      "1861-06-07",
+      "sde-602-2",
+      "nombre+año"
+     ],
+     [
+      "Q104220934",
+      "Josef Becker",
+      "1872-08-21",
+      "sde-164-1",
+      "nombre+año"
+     ],
+     [
+      "Q104221640",
+      "Jeanette Beer",
+      "1854-09-10",
+      "n9568233861",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104248752",
+      "Karl Benedik",
+      "1900-03-28",
+      "sde-812-10",
+      "nombre+año"
+     ],
+     [
+      "Q104249302",
+      "Hugo Berdach",
+      "1872-11-10",
+      "n8662144153",
+      "nombre+año"
+     ],
+     [
+      "Q104252444",
+      "Paul Birnbaum",
+      "1875-01-01",
+      "sde-965-3",
+      "nombre+año"
+     ],
+     [
+      "Q104252450",
+      "Rosalie Birnbaum",
+      "1906-05-17",
+      "n8443185790",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104404524",
+      "Josef Blau",
+      "1890-04-01",
+      "sde-527-1",
+      "nombre+año"
+     ],
+     [
+      "Q104404593",
+      "Simel Blaustein",
+      "1869-06-16",
+      "sde-908-2",
+      "nombre+año"
+     ],
+     [
+      "Q104404641",
+      "Emil Bledy",
+      "1871-12-12",
+      "sde-710-2",
+      "nombre+año"
+     ],
+     [
+      "Q104408272",
+      "Sidonie Blum",
+      "1886-01-22",
+      "n2538111868",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104409219",
+      "Josef Böhm",
+      "1887-06-05",
+      "n8672790025",
+      "nombre+año"
+     ],
+     [
+      "Q104409245",
+      "Mina Bondy",
+      "1870-02-21",
+      "sde-456-3",
+      "nombre+año"
+     ],
+     [
+      "Q104409246",
+      "Moses Bondy",
+      "1862-03-01",
+      "sde-456-2",
+      "nombre+año"
+     ],
+     [
+      "Q104409257",
+      "Richard Bondy",
+      "1876-07-10",
+      "sde-756-2",
+      "nombre+año"
+     ],
+     [
+      "Q104409258",
+      "Wilhelm Bondy",
+      "1875-06-08",
+      "sde-756-1",
+      "nombre+año"
+     ],
+     [
+      "Q104409319",
+      "Hudel Brandwein",
+      "1871-02-15",
+      "sde-326-3",
+      "nombre+año"
+     ],
+     [
+      "Q104409402",
+      "Moses Breitbart",
+      "1891-05-17",
+      "sde-177-1",
+      "nombre+año"
+     ],
+     [
+      "Q104420656",
+      "Max Bruckner",
+      "1873-01-11",
+      "n8911922929",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104420669",
+      "Max Brückner",
+      "1867-03-03",
+      "n8911922929",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104420691",
+      "Ernst Buchbinder",
+      "1896-07-13",
+      "n13897948813",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104420712",
+      "Elsbeth Bulla",
+      "1877-11-20",
+      "n2531849350",
+      "nombre+año"
+     ],
+     [
+      "Q104420713",
+      "Chaje Bürger",
+      "1864-01-04",
+      "sde-873-1",
+      "nombre+año"
+     ],
+     [
+      "Q104420716",
+      "Siegfried Bürger",
+      "1899-08-29",
+      "sde-873-5",
+      "nombre+año"
+     ],
+     [
+      "Q104420889",
+      "Alexander Deutsch",
+      "1873-11-19",
+      "n8596173654",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104446977",
+      "Rosa Reisel Dicker",
+      "1872-06-18",
+      "wp-2a6d23d9e2",
+      "nombre+año"
+     ],
+     [
+      "Q104447011",
+      "Arnold Donath",
+      "1887-05-28",
+      "sde-348-12",
+      "nombre+año"
+     ],
+     [
+      "Q104447036",
+      "Josefine Drach",
+      "1874-04-29",
+      "n9130451061",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104447056",
+      "Ludwig Dreichlinger",
+      "1858-01-05",
+      "sde-89-1",
+      "nombre+año"
+     ],
+     [
+      "Q104447064",
+      "Chaim Dressler",
+      "1883-06-02",
+      "sde-547-1",
+      "nombre+año"
+     ],
+     [
+      "Q104447106",
+      "Louise Dukes",
+      "1930-08-27",
+      "sde-1078-2",
+      "nombre+año"
+     ],
+     [
+      "Q104447107",
+      "Michael Dukes",
+      "1887-08-20",
+      "sde-1078-1",
+      "nombre+año"
+     ],
+     [
+      "Q104447129",
+      "Pessie Dynes",
+      "1865-10-20",
+      "sde-195-1",
+      "nombre+año"
+     ],
+     [
+      "Q104447142",
+      "Benjamin Ebner",
+      "1869-06-30",
+      "n8677297863",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104447210",
+      "Wilhelm Ehrenstein",
+      "1868-01-03",
+      "n8911922934",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104447211",
+      "Wilhelm Ehrenstein",
+      "1913-01-29",
+      "n8911922934",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104447235",
+      "Moses Ehrlich",
+      "1860-10-18",
+      "sde-826-3",
+      "nombre+año"
+     ],
+     [
+      "Q104447237",
+      "Rudolf Ehrlich",
+      "1889-10-17",
+      "n8911868496",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104447297",
+      "Erwin Eisert",
+      "1903-06-14",
+      "sde-195-3",
+      "nombre+año"
+     ],
+     [
+      "Q104447395",
+      "Samuel Ellenberger",
+      "1872-02-25",
+      "sde-355-3",
+      "nombre+año"
+     ],
+     [
+      "Q104447434",
+      "Luise Engel",
+      "1867-09-24",
+      "n10581509321",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104447435",
+      "Luise Engel",
+      "1871-10-15",
+      "n10581509321",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104447441",
+      "Theodor Engel",
+      "1877-11-19",
+      "sde-450-5",
+      "nombre+año"
+     ],
+     [
+      "Q104447442",
+      "Chaim Markus Engelberg",
+      "1869-01-01",
+      "sde-133-5",
+      "nombre+año"
+     ],
+     [
+      "Q104544669",
+      "Hersch Erdheim",
+      "1871-10-08",
+      "sde-332-4",
+      "nombre+año"
+     ],
+     [
+      "Q104544774",
+      "Helene Fein",
+      "1859-03-29",
+      "sde-376-2",
+      "nombre+año"
+     ],
+     [
+      "Q104544818",
+      "Leopold Feldstein",
+      "1861-10-03",
+      "n8914057360",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104544916",
+      "Pinkas Moritz Fisch",
+      "1869-03-29",
+      "sde-906-1",
+      "nombre+año"
+     ],
+     [
+      "Q104544942",
+      "Emilie Fischer",
+      "1885-08-27",
+      "n2531831342",
+      "nombre+año"
+     ],
+     [
+      "Q104544952",
+      "Fanni Fischer",
+      "1850-04-07",
+      "sde-464-1",
+      "nombre+año"
+     ],
+     [
+      "Q104544992",
+      "Ludwig Fischer",
+      "1868-12-31",
+      "n2531831352",
+      "nombre+año"
+     ],
+     [
+      "Q104544994",
+      "Marie Fischer",
+      "1872-02-03",
+      "n8430001466",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104544995",
+      "Marie Fischer",
+      "1881-11-20",
+      "n8430001466",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104545005",
+      "Olga Fischer",
+      "1895-01-22",
+      "sde-319-2",
+      "nombre+año"
+     ],
+     [
+      "Q104545007",
+      "Pauline Fischer",
+      "1867-12-27",
+      "sde-528-3",
+      "nombre+año"
+     ],
+     [
+      "Q104545014",
+      "Samuel Fischer",
+      "1876-05-28",
+      "sde-50-1",
+      "nombre+año"
+     ],
+     [
+      "Q104545119",
+      "Karoline Fleischner",
+      "1866-07-25",
+      "n8640403106",
+      "nombre+año"
+     ],
+     [
+      "Q104545224",
+      "Gabriel Frankl",
+      "1861-03-28",
+      "sde-133-10",
+      "nombre+año"
+     ],
+     [
+      "Q104654037",
+      "Auguste Freund",
+      "1873-03-31",
+      "sde-181-2",
+      "nombre+año"
+     ],
+     [
+      "Q104654044",
+      "Friedrich Freund",
+      "1898-10-19",
+      "Q44161830",
+      "nombre+año"
+     ],
+     [
+      "Q104654094",
+      "Ernestine Fried",
+      "1875-01-25",
+      "sde-710-10",
+      "nombre+año"
+     ],
+     [
+      "Q104654095",
+      "Ernestine Fried",
+      "1875-04-25",
+      "sde-710-10",
+      "nombre+año"
+     ],
+     [
+      "Q104654221",
+      "Max Chaim Frieser",
+      "1868-06-24",
+      "sde-418-1",
+      "nombre+año"
+     ],
+     [
+      "Q104654267",
+      "Sali Fromm",
+      "1864-06-14",
+      "sde-65-2",
+      "nombre+año"
+     ],
+     [
+      "Q104654271",
+      "Michael Frommer",
+      "1849-12-16",
+      "sde-470-1",
+      "nombre+año"
+     ],
+     [
+      "Q104654318",
+      "Rosa Fuchs",
+      "1864-11-21",
+      "Q135295051",
+      "nombre+año"
+     ],
+     [
+      "Q104654370",
+      "Chaskel Fuhrmann",
+      "1877-01-27",
+      "sde-533-1",
+      "nombre+año"
+     ],
+     [
+      "Q104654559",
+      "Klara Gilder",
+      "1871-11-10",
+      "sde-310-5",
+      "nombre+año"
+     ],
+     [
+      "Q104654598",
+      "Rudolf Glaser",
+      "1881-04-14",
+      "sde-498-1",
+      "nombre+año"
+     ],
+     [
+      "Q104654663",
+      "Johanna Glückselig",
+      "1877-08-10",
+      "sde-58-4",
+      "nombre+año"
+     ],
+     [
+      "Q104654664",
+      "Josef Moritz Glückselig",
+      "1874-09-16",
+      "sde-58-5",
+      "nombre+año"
+     ],
+     [
+      "Q104674596",
+      "Naftali Goldberg",
+      "1862-11-01",
+      "sde-366-1",
+      "nombre+año"
+     ],
+     [
+      "Q104674697",
+      "Sigmund Goldschmied",
+      "1872-06-06",
+      "n8911868498",
+      "nombre+año"
+     ],
+     [
+      "Q104674771",
+      "Anna Gottfried",
+      "1899-03-15",
+      "sde-621-2",
+      "nombre+año"
+     ],
+     [
+      "Q104675577",
+      "Samuel Gross",
+      "1860-03-17",
+      "sde-432-1",
+      "nombre+año"
+     ],
+     [
+      "Q104675736",
+      "Helene Grossmann",
+      "1898-02-12",
+      "sde-819-3",
+      "nombre+año"
+     ],
+     [
+      "Q104675873",
+      "Sofie Grossmann",
+      "1867-09-16",
+      "sde-819-2",
+      "nombre+año"
+     ],
+     [
+      "Q104686877",
+      "Moritz Grünhut",
+      "1870-10-20",
+      "n8654664394",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104687085",
+      "Cäcilie Gutfreund",
+      "1878-05-09",
+      "sde-432-2",
+      "nombre+año"
+     ],
+     [
+      "Q104687225",
+      "Franziska Hacker",
+      "1895-11-14",
+      "sde-443-2",
+      "nombre+año"
+     ],
+     [
+      "Q104687229",
+      "Hermann Hacker",
+      "1872-07-17",
+      "n9278468289",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104687231",
+      "Hermine Hacker",
+      "1898-06-25",
+      "sde-506-3",
+      "nombre+año"
+     ],
+     [
+      "Q104687247",
+      "Koloman Hacker",
+      "1896-03-08",
+      "sde-443-3",
+      "nombre+año"
+     ],
+     [
+      "Q104687289",
+      "Wilhelm Hacker",
+      "1875-11-20",
+      "sde-713-4",
+      "nombre+año"
+     ],
+     [
+      "Q104687334",
+      "Friederike Hahn",
+      "1874-09-10",
+      "sde-316-6",
+      "nombre+año"
+     ],
+     [
+      "Q104703436",
+      "Margarethe Hallwig",
+      "1884-03-25",
+      "n8672771734",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104703458",
+      "Emma Hammerschlag",
+      "1866-06-07",
+      "Q130581078",
+      "nombre+año"
+     ],
+     [
+      "Q104703558",
+      "Cäcilie Hausner",
+      "1922-11-15",
+      "sde-60-7",
+      "nombre+año"
+     ],
+     [
+      "Q104703699",
+      "Brandel Helwing",
+      "1864-12-06",
+      "sde-710-13",
+      "nombre+año"
+     ],
+     [
+      "Q104703701",
+      "Irma Hendl",
+      "1882-01-01",
+      "n8573731637",
+      "nombre+año"
+     ],
+     [
+      "Q104703704",
+      "Rudolf Hendl",
+      "1866-12-10",
+      "n8573731642",
+      "nombre+año"
+     ],
+     [
+      "Q104703722",
+      "Otto Herlinger",
+      "1895-10-17",
+      "sde-359-1",
+      "nombre+año"
+     ],
+     [
+      "Q104703814",
+      "Risa Herz",
+      "1868-11-15",
+      "n8914037558",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104703829",
+      "Josef Herzfeld",
+      "1888-04-11",
+      "sde-406-2",
+      "nombre+año"
+     ],
+     [
+      "Q104703905",
+      "Anna Hirsch",
+      "1871-04-01",
+      "n910696656",
+      "nombre+año"
+     ],
+     [
+      "Q104703923",
+      "Julius Hirsch",
+      "1874-04-05",
+      "n13143300317",
+      "nombre+año"
+     ],
+     [
+      "Q104703939",
+      "Regine Hirsch",
+      "1862-05-29",
+      "n10044869983",
+      "nombre+año"
+     ],
+     [
+      "Q104808189",
+      "Emil Hochner",
+      "1870-10-06",
+      "sde-565-3",
+      "nombre+año"
+     ],
+     [
+      "Q104808224",
+      "Karoline Hoffenreich",
+      "1873-08-02",
+      "n8596213345",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104808280",
+      "Johanna Holz",
+      "1864-04-18",
+      "sde-252-3",
+      "nombre+año"
+     ],
+     [
+      "Q104808380",
+      "Mina Hübler",
+      "1866-10-15",
+      "n9568233859",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104808404",
+      "Klementine Husserl",
+      "1863-02-10",
+      "n8936501933",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q104808493",
+      "Leopold Jedlinsky",
+      "1866-12-18",
+      "sde-868-2",
+      "nombre+año"
+     ],
+     [
+      "Q104808596",
+      "Hedwig Kaff",
+      "1867-05-21",
+      "sde-501-4",
+      "nombre+año"
+     ],
+     [
+      "Q104808603",
+      "Josef Kahane",
+      "1866-01-03",
+      "sde-317-2",
+      "nombre+año"
+     ],
+     [
+      "Q104808665",
+      "Simon Kandel",
+      "1861-08-09",
+      "sde-316-5",
+      "nombre+año"
+     ],
+     [
+      "Q104808677",
+      "Lotte Kanitzer",
+      "1861-09-30",
+      "wp-397e10da64",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105464620",
+      "Friederike Benedikt",
+      "1875-03-20",
+      "sde-251-1",
+      "nombre+año"
+     ],
+     [
+      "Q105464646",
+      "Ester Birnbaum",
+      "1867-08-11",
+      "sde-367-2",
+      "nombre+año"
+     ],
+     [
+      "Q105464955",
+      "Johanna Kaufmann",
+      "1863-03-15",
+      "n6208768501",
+      "nombre+año"
+     ],
+     [
+      "Q105464978",
+      "Friedrich Keller",
+      "1884-06-03",
+      "sde-455-3",
+      "nombre+año"
+     ],
+     [
+      "Q105464987",
+      "Rosa Keller",
+      "1889-10-14",
+      "sde-455-4",
+      "nombre+año"
+     ],
+     [
+      "Q105465097",
+      "Ludwig Kiesler",
+      "1865-06-13",
+      "n2532107229",
+      "nombre+año"
+     ],
+     [
+      "Q105465164",
+      "Leopold Klausner",
+      "1907-07-06",
+      "sde-501-2",
+      "nombre+año"
+     ],
+     [
+      "Q105465178",
+      "Bela Adalbert Klein",
+      "1893-10-20",
+      "n8417533460",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105465188",
+      "Fanny Klein",
+      "1874-10-28",
+      "n8595738648",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105465191",
+      "Fanny Klein",
+      "1863-09-03",
+      "n8595738648",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105465226",
+      "Max Klein",
+      "1871-05-30",
+      "n8595650188",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105465355",
+      "David Knoller",
+      "1882-01-03",
+      "sde-334-3",
+      "nombre+año"
+     ],
+     [
+      "Q105465486",
+      "Adolf Kohn",
+      "1869-10-06",
+      "n2538111820",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105465608",
+      "Karl Kohn",
+      "1866-06-06",
+      "n2754648113",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105465609",
+      "Karl Kohn",
+      "1869-01-28",
+      "n2754648113",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105465611",
+      "Karl Theodor Kohn",
+      "1871-12-28",
+      "n2754648113",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105465640",
+      "Markus Kohn",
+      "1862-12-17",
+      "sde-1038-1",
+      "nombre+año"
+     ],
+     [
+      "Q105465669",
+      "Rosa Kohn",
+      "1861-03-04",
+      "n2538111867",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105465670",
+      "Rosa Kohn",
+      "1871-05-01",
+      "n2538111867",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105465671",
+      "Rosa Kohn",
+      "1871-10-24",
+      "n2538111867",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105465673",
+      "Rosa Kohn",
+      "1873-04-24",
+      "n2538111867",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105465676",
+      "Rosa Kohn",
+      "1880-03-06",
+      "n2538111867",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105465677",
+      "Rosa Kohn",
+      "1915-01-05",
+      "n2538111867",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105465686",
+      "Salomon Kohn",
+      "1869-09-11",
+      "sde-250-3",
+      "nombre+año"
+     ],
+     [
+      "Q105465692",
+      "Rosa Kohn",
+      "1869-10-15",
+      "n2538111867",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105465704",
+      "Therese Kohn",
+      "1873-11-10",
+      "n8596101375",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105465705",
+      "Therese Kohn",
+      "1861-02-24",
+      "n8596101375",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105465706",
+      "Therese Kohn",
+      "1864-10-13",
+      "n8596101375",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105465749",
+      "Hedy Koller",
+      "1929-06-11",
+      "sde-478-3",
+      "nombre+año"
+     ],
+     [
+      "Q105465763",
+      "Heinrich Kollmann",
+      "1871-06-04",
+      "sde-437-2",
+      "nombre+año"
+     ],
+     [
+      "Q105465766",
+      "Marie Kollmann",
+      "1872-09-20",
+      "sde-437-1",
+      "nombre+año"
+     ],
+     [
+      "Q105465771",
+      "Pauline Kollmann",
+      "1871-03-27",
+      "sde-224-2",
+      "nombre+año"
+     ],
+     [
+      "Q105465989",
+      "Julie Kramer",
+      "1870-04-18",
+      "sde-470-5",
+      "nombre+año"
+     ],
+     [
+      "Q105466000",
+      "Gisela Kranz",
+      "1866-07-07",
+      "n12425582933",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105466075",
+      "Julie Kreilisheim",
+      "1875-07-15",
+      "sde-906-3",
+      "nombre+año"
+     ],
+     [
+      "Q105466319",
+      "Hilda Landau",
+      "1907-03-20",
+      "n9278468280",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105466334",
+      "Samuel Landau",
+      "1862-10-30",
+      "sde-599-1",
+      "nombre+año"
+     ],
+     [
+      "Q105466357",
+      "Helene Landsberger",
+      "1863-06-29",
+      "n8264330609",
+      "nombre+año"
+     ],
+     [
+      "Q105466428",
+      "Friederike Langstein",
+      "1873-07-17",
+      "n8685609963",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105466468",
+      "Ernestine Laufer",
+      "1868-02-02",
+      "sde-717-3",
+      "nombre+año"
+     ],
+     [
+      "Q105466472",
+      "Heinrich Laufer",
+      "1870-10-19",
+      "sde-897-2",
+      "nombre+año"
+     ],
+     [
+      "Q105466499",
+      "Benjamin Lazarus",
+      "1891-07-19",
+      "sde-633-2",
+      "nombre+año"
+     ],
+     [
+      "Q105466527",
+      "Otto Lederer",
+      "1872-11-25",
+      "sde-903-4",
+      "nombre+año"
+     ],
+     [
+      "Q105466545",
+      "Regina Lehrer",
+      "1904-10-01",
+      "sde-429-3",
+      "nombre+año"
+     ],
+     [
+      "Q105466580",
+      "Hermann Lemberger",
+      "1862-08-23",
+      "n8640403114",
+      "nombre+año"
+     ],
+     [
+      "Q105466581",
+      "Ida Lemberger",
+      "1861-08-21",
+      "n8640403116",
+      "nombre+año"
+     ],
+     [
+      "Q105466586",
+      "Melanie Lemberger",
+      "1870-04-08",
+      "n8640403115",
+      "nombre+año"
+     ],
+     [
+      "Q105466596",
+      "Marianne Lexmaul",
+      "1874-03-18",
+      "sde-224-3",
+      "nombre+año"
+     ],
+     [
+      "Q105466630",
+      "Simon Lewit",
+      "1858-04-21",
+      "n9568233860",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105466711",
+      "Jakob Liebster",
+      "1868-10-30",
+      "n9631631759",
+      "nombre+año"
+     ],
+     [
+      "Q105466712",
+      "Jakob Liebwerth",
+      "1858-09-26",
+      "sde-616-8",
+      "nombre+año"
+     ],
+     [
+      "Q105466767",
+      "Leo Littmann",
+      "1872-11-04",
+      "n9044111676",
+      "nombre+año"
+     ],
+     [
+      "Q105466822",
+      "Adolf Löff",
+      "1902-11-09",
+      "sde-428-3",
+      "nombre+año"
+     ],
+     [
+      "Q105466842",
+      "Alfred Löw",
+      "1870-06-23",
+      "n13845355423",
+      "nombre+año"
+     ],
+     [
+      "Q105466867",
+      "Rudolf Löw",
+      "1876-10-08",
+      "n13891785183",
+      "nombre+año"
+     ],
+     [
+      "Q105466907",
+      "Camilla Löwenthal",
+      "1876-11-21",
+      "sde-385-6",
+      "nombre+año"
+     ],
+     [
+      "Q105466979",
+      "Hans Erich Löwy",
+      "1923-06-06",
+      "sde-246-3",
+      "nombre+año"
+     ],
+     [
+      "Q105469142",
+      "Gisela Lunzer",
+      "1886-04-22",
+      "sde-509-2",
+      "nombre+año"
+     ],
+     [
+      "Q105469186",
+      "Theodor Lustig",
+      "1859-10-31",
+      "sde-437-4",
+      "nombre+año"
+     ],
+     [
+      "Q105469282",
+      "Frieda Mandl",
+      "1908-01-29",
+      "sde-549-3",
+      "nombre+año"
+     ],
+     [
+      "Q105469285",
+      "Helene Mandl",
+      "1906-05-02",
+      "sde-549-4",
+      "nombre+año"
+     ],
+     [
+      "Q105469297",
+      "Leopold Mandl",
+      "1873-05-14",
+      "sde-1071-2",
+      "nombre+año"
+     ],
+     [
+      "Q105469387",
+      "Ludwig Lazar Margulies",
+      "1872-04-11",
+      "n8575843305",
+      "nombre+año"
+     ],
+     [
+      "Q105469502",
+      "Helene Mayer",
+      "1880-03-22",
+      "n966126155",
+      "nombre+año"
+     ],
+     [
+      "Q105469507",
+      "Josef Mayer",
+      "1870-10-04",
+      "Q58045077",
+      "nombre+año"
+     ],
+     [
+      "Q105469523",
+      "Ludwig Mayer",
+      "1884-12-06",
+      "n12466778882",
+      "nombre+año"
+     ],
+     [
+      "Q105469673",
+      "Oskar Ludwig Meyer",
+      "1889-10-01",
+      "n8440785638",
+      "nombre+año"
+     ],
+     [
+      "Q105469730",
+      "Julie Moller",
+      "1873-08-22",
+      "sde-224-6",
+      "nombre+año"
+     ],
+     [
+      "Q105469741",
+      "Irma Elisabeth Monter",
+      "1878-04-19",
+      "sde-149-2",
+      "nombre+año"
+     ],
+     [
+      "Q105469742",
+      "Maximilian Johann Monter",
+      "1865-03-23",
+      "sde-149-3",
+      "nombre+año"
+     ],
+     [
+      "Q105469931",
+      "Isak Nadler",
+      "1856-01-01",
+      "sde-181-4",
+      "nombre+año"
+     ],
+     [
+      "Q105469935",
+      "Broncia Serka Nagler",
+      "1878-06-01",
+      "n2754912943",
+      "nombre+año"
+     ],
+     [
+      "Q105469951",
+      "Adolf Nass",
+      "1858-02-01",
+      "sde-181-5",
+      "nombre+año"
+     ],
+     [
+      "Q105469994",
+      "Nelli Neubauer",
+      "1903-07-17",
+      "sde-479-3",
+      "nombre+año"
+     ],
+     [
+      "Q105470061",
+      "Berta Neumann",
+      "1877-03-11",
+      "n3340836941",
+      "nombre+año"
+     ],
+     [
+      "Q105470076",
+      "Ernst Neumann",
+      "1879-01-20",
+      "n846249783",
+      "nombre+año"
+     ],
+     [
+      "Q105470130",
+      "Samuel Neumann",
+      "1866-03-27",
+      "sde-390-5",
+      "nombre+año"
+     ],
+     [
+      "Q105470937",
+      "Hermine Neustadtl",
+      "1853-09-16",
+      "n9281451483",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105470938",
+      "Hermine Neustadtl",
+      "1880-11-07",
+      "n9281451483",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105470939",
+      "Jakob Neustadtl",
+      "1879-07-13",
+      "n9153304052",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105471044",
+      "Valerie Ohrenstein",
+      "1884-03-17",
+      "sde-407-3",
+      "nombre+año"
+     ],
+     [
+      "Q105471140",
+      "Laura Papo",
+      "1862-05-11",
+      "sde-315-1",
+      "nombre+año"
+     ],
+     [
+      "Q105471146",
+      "Ettel Parille",
+      "1872-07-20",
+      "sde-244-9",
+      "nombre+año"
+     ],
+     [
+      "Q105471189",
+      "Michel Paul",
+      "1870-06-08",
+      "sde-295-1",
+      "nombre+año"
+     ],
+     [
+      "Q105471262",
+      "Hedwig Perten",
+      "1893-12-25",
+      "n11425573831",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105471264",
+      "Herbert Perten",
+      "1893-05-18",
+      "n11425573827",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105471268",
+      "Hermine Pessl",
+      "1893-09-05",
+      "sde-393-2",
+      "nombre+año"
+     ],
+     [
+      "Q105471441",
+      "Gerson Plaschkes",
+      "1866-12-09",
+      "sde-66-2",
+      "nombre+año"
+     ],
+     [
+      "Q105471456",
+      "Albertine Plechner",
+      "1870-10-27",
+      "sde-58-13",
+      "nombre+año"
+     ],
+     [
+      "Q105471476",
+      "Ella Pörner",
+      "1867-12-30",
+      "n8710107152",
+      "nombre+año"
+     ],
+     [
+      "Q105471479",
+      "Isak Pokart",
+      "1869-12-22",
+      "sde-513-3",
+      "nombre+año"
+     ],
+     [
+      "Q105471512",
+      "Agnes Pollak",
+      "1871-02-06",
+      "sde-61-4",
+      "nombre+año"
+     ],
+     [
+      "Q105471575",
+      "Gisela Pollak",
+      "1882-01-06",
+      "n10107222632",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105471783",
+      "Lieber Pordes",
+      "1865-06-20",
+      "sde-129-3",
+      "nombre+año"
+     ],
+     [
+      "Q105471786",
+      "Rachel Pordes",
+      "1863-04-10",
+      "sde-129-4",
+      "nombre+año"
+     ],
+     [
+      "Q105471877",
+      "Emilie Priester",
+      "1871-10-07",
+      "sde-859-1",
+      "nombre+año"
+     ],
+     [
+      "Q105471977",
+      "Berta Rappaport",
+      "1864-12-28",
+      "sde-143-1",
+      "nombre+año"
+     ],
+     [
+      "Q105471991",
+      "Salomon Leo Rappaport",
+      "1867-12-31",
+      "sde-143-2",
+      "nombre+año"
+     ],
+     [
+      "Q105472191",
+      "Berta Reininger",
+      "1867-04-08",
+      "n2801192880",
+      "nombre+año"
+     ],
+     [
+      "Q105472580",
+      "Josef Robinson",
+      "1870-11-15",
+      "sde-469-2",
+      "nombre+año"
+     ],
+     [
+      "Q105472654",
+      "Aron Roper",
+      "1862-01-03",
+      "sde-32-1",
+      "nombre+año"
+     ],
+     [
+      "Q105472788",
+      "Sidonie Rosenberg",
+      "1864-09-21",
+      "n8640403104",
+      "nombre+año"
+     ],
+     [
+      "Q105472992",
+      "Friederike Rosenzweig",
+      "1877-11-17",
+      "n8911922941",
+      "nombre+año"
+     ],
+     [
+      "Q105473044",
+      "Franz Rosner",
+      "1879-06-24",
+      "sde-713-2",
+      "nombre+año"
+     ],
+     [
+      "Q105473152",
+      "Schulem Roth",
+      "1890-04-03",
+      "sde-407-2",
+      "nombre+año"
+     ],
+     [
+      "Q105473165",
+      "Leopold Rothberg",
+      "1881-12-28",
+      "n9128136223",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105473457",
+      "Siegfried Salzer",
+      "1867-04-09",
+      "sde-560-3",
+      "nombre+año"
+     ],
+     [
+      "Q105473570",
+      "Markus Schächter",
+      "1863-02-26",
+      "sde-904-1",
+      "nombre+año"
+     ],
+     [
+      "Q105473656",
+      "Elieser Leib Schall",
+      "1865-11-20",
+      "sde-402-1",
+      "nombre+año"
+     ],
+     [
+      "Q105473704",
+      "Schulim Schattner",
+      "1869-08-26",
+      "sde-280-2",
+      "nombre+año"
+     ],
+     [
+      "Q105473724",
+      "Moritz Scheiber",
+      "1872-08-06",
+      "sde-533-3",
+      "nombre+año"
+     ],
+     [
+      "Q105473929",
+      "Sofie Schindler",
+      "1857-02-27",
+      "sde-560-1",
+      "nombre+año"
+     ],
+     [
+      "Q105473939",
+      "Josef Schischa",
+      "1864-01-13",
+      "sde-520-2",
+      "nombre+año"
+     ],
+     [
+      "Q105473958",
+      "Ernestine Schlegel",
+      "1862-04-29",
+      "n9153304060",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105474041",
+      "Irma Meisel",
+      "1887-08-20",
+      "sde-403-1",
+      "nombre+año"
+     ],
+     [
+      "Q105474085",
+      "Marie Rosenbaum",
+      "1861-05-24",
+      "n8338745911",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105502824",
+      "Sofie Cäcilie Schlesinger",
+      "1869-11-14",
+      "n8417533458",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105502826",
+      "Sofie Schlesinger",
+      "1871-03-30",
+      "n8417533458",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105502829",
+      "Sofie Schlesinger",
+      "1858-01-30",
+      "n8417533458",
+      "nombre+año"
+     ],
+     [
+      "Q105502841",
+      "Isidor Schlinger",
+      "1884-12-17",
+      "sde-170-2",
+      "nombre+año"
+     ],
+     [
+      "Q105502842",
+      "Olga Schlinger",
+      "1897-10-06",
+      "sde-170-3",
+      "nombre+año"
+     ],
+     [
+      "Q105502883",
+      "Schaje Schmierer",
+      "1867-07-28",
+      "n8743227729",
+      "nombre+año"
+     ],
+     [
+      "Q105502941",
+      "Jakob Schneider",
+      "1874-12-15",
+      "n10107222631",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105502945",
+      "Josef Schneider",
+      "1874-10-24",
+      "n8596101374",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105502988",
+      "Rosalie Schön",
+      "1862-07-07",
+      "sde-602-3",
+      "nombre+año"
+     ],
+     [
+      "Q105503727",
+      "Leo Schwab",
+      "1873-10-07",
+      "sde-1043-2",
+      "nombre+año"
+     ],
+     [
+      "Q105503784",
+      "Alexander Schwarz",
+      "1860-01-04",
+      "n8911909060",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105503792",
+      "Berta Schwarz",
+      "1875-12-11",
+      "sde-271-3",
+      "nombre+año"
+     ],
+     [
+      "Q105503798",
+      "David Schwarz",
+      "1861-02-15",
+      "sde-508-2",
+      "nombre+año"
+     ],
+     [
+      "Q105503823",
+      "Henriette Schwarz",
+      "1860-06-23",
+      "n2538111848",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105503870",
+      "Max Schwarz",
+      "1883-05-12",
+      "n12430275471",
+      "nombre+año"
+     ],
+     [
+      "Q105503875",
+      "Moritz Schwarz",
+      "1897-07-08",
+      "n2538111864",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105503975",
+      "Jakob Schwifcz",
+      "1871-04-15",
+      "sde-526-3",
+      "nombre+año"
+     ],
+     [
+      "Q105503977",
+      "Mina Schwifcz",
+      "1868-12-23",
+      "sde-526-2",
+      "nombre+año"
+     ],
+     [
+      "Q105504000",
+      "Josef Segall",
+      "1859-11-01",
+      "sde-188-3",
+      "nombre+año"
+     ],
+     [
+      "Q105504069",
+      "Jakob Selzer",
+      "1858-03-16",
+      "sde-485-4",
+      "nombre+año"
+     ],
+     [
+      "Q105504145",
+      "Isidor Silberschein",
+      "1874-02-10",
+      "sde-883-3",
+      "nombre+año"
+     ],
+     [
+      "Q105504229",
+      "Laura Singer",
+      "1873-02-11",
+      "sde-498-4",
+      "nombre+año"
+     ],
+     [
+      "Q105504435",
+      "Bela Baruch Spiegel",
+      "1872-04-10",
+      "n2531831339",
+      "nombre+año"
+     ],
+     [
+      "Q105504460",
+      "Therese Spiegel",
+      "1878-08-20",
+      "n2531831357",
+      "nombre+año"
+     ],
+     [
+      "Q105504466",
+      "Fanny Spiegler",
+      "1864-01-13",
+      "sde-710-27",
+      "nombre+año"
+     ],
+     [
+      "Q105504471",
+      "Paula Spiegler",
+      "1871-09-27",
+      "n8899055355",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105504537",
+      "Leopold Spiegel",
+      "1872-03-03",
+      "sde-377-4",
+      "nombre+año"
+     ],
+     [
+      "Q105504588",
+      "Adelheid Spitz",
+      "1868-09-08",
+      "sde-316-3",
+      "nombre+año"
+     ],
+     [
+      "Q105504636",
+      "Anna Gabriele Spitzer",
+      "1876-01-19",
+      "n8911683072",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105504665",
+      "Martha Spitzer",
+      "1894-01-07",
+      "sde-250-2",
+      "nombre+año"
+     ],
+     [
+      "Q105504695",
+      "Ester Sprecher",
+      "1861-01-08",
+      "sde-361-2",
+      "nombre+año"
+     ],
+     [
+      "Q105504710",
+      "Samuel Spritzer",
+      "1861-08-08",
+      "sde-882-2",
+      "nombre+año"
+     ],
+     [
+      "Q105504731",
+      "Elisabeth Stahl",
+      "1897-06-12",
+      "sde-1061-5",
+      "nombre+año"
+     ],
+     [
+      "Q105505059",
+      "Marie Steiner",
+      "1886-03-30",
+      "sde-493-3",
+      "nombre+año"
+     ],
+     [
+      "Q105505062",
+      "Max Steiner",
+      "1861-03-08",
+      "sde-493-4",
+      "nombre+año"
+     ],
+     [
+      "Q105505109",
+      "Elsa Steinherz",
+      "1888-06-30",
+      "sde-470-6",
+      "nombre+año"
+     ],
+     [
+      "Q105505112",
+      "Marie Steininger",
+      "1883-11-11",
+      "sde-388-1",
+      "nombre+año"
+     ],
+     [
+      "Q105505268",
+      "Irene Stern",
+      "1874-10-02",
+      "n8710573909",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105505338",
+      "Pauline Stern",
+      "1869-03-21",
+      "n6998095754",
+      "nombre+año"
+     ],
+     [
+      "Q105505354",
+      "Richard Stern",
+      "1874-09-19",
+      "n13124696096",
+      "nombre+año"
+     ],
+     [
+      "Q105505436",
+      "Judis Sternberg",
+      "1942-09-19",
+      "sde-615-3",
+      "nombre+año"
+     ],
+     [
+      "Q105505496",
+      "Ladislaus Steuer",
+      "1871-01-15",
+      "n8338745913",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105505503",
+      "Schapse Steuermann",
+      "1892-03-02",
+      "sde-569-3",
+      "nombre+año"
+     ],
+     [
+      "Q105505604",
+      "Rebekka Stolz",
+      "1868-10-12",
+      "sde-619-5",
+      "nombre+año"
+     ],
+     [
+      "Q105505674",
+      "Bernhard Strassberg",
+      "1882-01-02",
+      "sde-275-3",
+      "nombre+año"
+     ],
+     [
+      "Q105505801",
+      "Irene Stromek",
+      "1870-12-29",
+      "sde-920-4",
+      "nombre+año"
+     ],
+     [
+      "Q105505823",
+      "Anna Stuchly",
+      "1872-12-16",
+      "n2948046532",
+      "nombre+año"
+     ],
+     [
+      "Q105505872",
+      "Alfred Stutz",
+      "1871-11-02",
+      "n2745727669",
+      "nombre+año"
+     ],
+     [
+      "Q105505912",
+      "Siegmund Subak",
+      "1915-05-12",
+      "sde-676-3",
+      "nombre+año"
+     ],
+     [
+      "Q105505947",
+      "Maria Sühs",
+      "1857-07-28",
+      "sde-394-1",
+      "nombre+año"
+     ],
+     [
+      "Q105506314",
+      "Adele Taussig",
+      "1863-06-23",
+      "n2538111814",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105506644",
+      "Leo Thausig",
+      "1870-01-08",
+      "n8685609965",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105506756",
+      "Rosalie Timföld",
+      "1876-03-17",
+      "sde-710-32",
+      "nombre+año"
+     ],
+     [
+      "Q105507002",
+      "Olga Treuer",
+      "1912-03-02",
+      "sde-227-2",
+      "nombre+año"
+     ],
+     [
+      "Q105507407",
+      "Ernestine Urbach",
+      "1868-06-09",
+      "sde-331-2",
+      "nombre+año"
+     ],
+     [
+      "Q105507415",
+      "Emil Urich",
+      "1867-07-01",
+      "sde-504-3",
+      "nombre+año"
+     ],
+     [
+      "Q105507555",
+      "Siegfried Vogel",
+      "1886-07-01",
+      "sde-57-1",
+      "nombre+año"
+     ],
+     [
+      "Q105507560",
+      "Josefine Vogelhuth",
+      "1875-04-11",
+      "sde-465-1",
+      "nombre+año"
+     ],
+     [
+      "Q105507574",
+      "Abraham Vulkan",
+      "1862-05-06",
+      "sde-255-4",
+      "nombre+año"
+     ],
+     [
+      "Q105507758",
+      "Rifka Wagschal",
+      "1889-07-13",
+      "sde-777-2",
+      "nombre+año"
+     ],
+     [
+      "Q105507970",
+      "Wilhelm Wolf Waltuch",
+      "1889-01-26",
+      "sde-40-1",
+      "nombre+año"
+     ],
+     [
+      "Q105508390",
+      "Benjamin Weinbach",
+      "1874-11-02",
+      "sde-385-7",
+      "nombre+año"
+     ],
+     [
+      "Q105508392",
+      "Karoline Weinbach",
+      "1877-08-07",
+      "sde-385-8",
+      "nombre+año"
+     ],
+     [
+      "Q105508403",
+      "Bernhard Weinberg",
+      "1875-01-30",
+      "sde-341-1",
+      "nombre+año"
+     ],
+     [
+      "Q105508480",
+      "Franz Weinberger",
+      "1897-02-28",
+      "sde-913-1",
+      "nombre+año"
+     ],
+     [
+      "Q105508503",
+      "Johann Weinberger",
+      "1874-02-13",
+      "sde-385-2",
+      "nombre+año"
+     ],
+     [
+      "Q105508654",
+      "Max Weiner",
+      "1866-04-04",
+      "n8936501934",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105508777",
+      "Elsa Weinstein",
+      "1882-07-31",
+      "sde-450-34",
+      "nombre+año"
+     ],
+     [
+      "Q105508790",
+      "Max Weinstein",
+      "1879-08-19",
+      "sde-450-33",
+      "nombre+año"
+     ],
+     [
+      "Q105508919",
+      "Adolf Weiss",
+      "1874-03-20",
+      "n2533794183",
+      "nombre+año"
+     ],
+     [
+      "Q105508921",
+      "Adolf Weiss",
+      "1884-03-22",
+      "sde-468-2",
+      "nombre+año"
+     ],
+     [
+      "Q105509335",
+      "Paul Weisz",
+      "1866-02-01",
+      "sde-760-1",
+      "nombre+año"
+     ],
+     [
+      "Q105509483",
+      "Mordko Isak Weissberg",
+      "1883-11-22",
+      "sde-1035-2",
+      "nombre+año"
+     ],
+     [
+      "Q105510225",
+      "Fanny Winkler",
+      "1869-08-12",
+      "n8936559847",
+      "nombre, misma ciudad, placa sin año"
+     ],
+     [
+      "Q105510241",
+      "Hermine Winkler",
+      "1885-01-15",
+      "sde-484-1",
+      "nombre+año"
+     ],
+     [
+      "Q105510356",
+      "Julius Winter",
+      "1867-07-23",
+      "sde-907-2",
+      "nombre+año"
+     ],
+     [
+      "Q105510799",
+      "Helene Wolf",
+      "1913-04-19",
+      "sde-388-2",
+      "nombre+año"
+     ],
+     [
+      "Q105510976",
+      "Leopold Wollner",
+      "1871-03-28",
+      "sde-826-20",
+      "nombre+año"
+     ],
+     [
+      "Q105511009",
+      "Marianne Wottitz",
+      "1890-09-21",
+      "sde-251-3",
+      "nombre+año"
+     ],
+     [
+      "Q105511016",
+      "Margarete Wraubeck",
+      "1863-12-13",
+      "n2531831354",
+      "nombre+año"
+     ],
+     [
+      "Q105511144",
+      "Paul Zdekauer",
+      "1894-02-19",
+      "sde-898-1",
+      "nombre+año"
+     ],
+     [
+      "Q105511255",
+      "Bernhard Ziegler",
+      "1870-06-11",
+      "sde-243-5",
+      "nombre+año"
+     ],
+     [
+      "Q105511261",
+      "Regi Ziegler",
+      "1875-08-14",
+      "sde-243-6",
+      "nombre+año"
+     ],
+     [
+      "Q105652829",
+      "Adele Klausner",
+      "1909-02-24",
+      "sde-501-1",
+      "nombre+año"
+     ],
+     [
+      "Q115006460",
+      "Helene Meisel",
+      "1887-03-06",
+      "sde-545-2",
+      "nombre+año"
+     ],
+     [
+      "Q88009",
+      "Isidor Sadger",
+      "1867-10-29",
+      "sde-133-7",
+      "nombre+año"
+     ],
+     [
+      "Q88803939",
+      "Leo Grünstein",
+      "1876-07-18",
+      "sde-58-8",
+      "nombre+año"
+     ],
+     [
+      "Q98709425",
+      "Ernst Egger",
+      "1866-11-18",
+      "sde-1061-2",
+      "nombre+año"
+     ]
+    ],
+    "excl_dup_qid": [],
+    "excl_otra_ciudad": []
+   }
+  }
+ }
+}

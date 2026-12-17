@@ -12,7 +12,7 @@ port_busy(){ "$PYTHON" -c "import socket,sys; s=socket.socket(); sys.exit(0 if s
 for p in "${KL_HTTP_PORT:-8899}" "${KL_HTTP_PORT_V20:-8970}" "${KL_HTTP_PORT_V21:-8971}"; do
   if port_busy "$p"; then echo "run-all: FALLA — el puerto $p ya está ocupado (¿un servidor huérfano?). Use otro con KL_HTTP_PORT/KL_HTTP_PORT_V20/KL_HTTP_PORT_V21."; exit 1; fi
 done
-for f in source-links.js dedupe.js counter.js app3d.js people.js columns.js imagery.js mapui.js mejoras.js plaquetext.js sw.js; do node --check "$f"; done
+for f in source-links.js dedupe.js counter.js app3d.js people.js columns.js lamparas.js imagery.js mapui.js mejoras.js plaquetext.js sw.js; do node --check "$f"; done
 node tests/source-links-test.mjs
 node tests/dedupe-test.cjs
 node tests/wd-added-test.cjs
@@ -41,6 +41,8 @@ tail -1 /tmp/kl-ciclo.log
 # v38: carga rápida — el resumen data/v38 (lite, points, search, ids, teselas) coincide con los datos de origen (sha256) y se regenera
 # idéntico byte a byte (teselas e índice de ids desde data/stones.json + listas + align); sin Chrome. También en publicar.yml.
 "$PYTHON" tests/v38/split.py check
+# v50: lámparas de München y Wien (CC0 + ancla OSM): formato, ≥ 60 m de toda placa, 0 duplicados con las placas, 0 excluidas
+"$PYTHON" tests/lamparas-check.py
 # Pipeline y puerta para IA (find/, OpenAPI, llms.txt, robots, JSON-LD). Si fallan, el script falla.
 "$PYTHON" -m unittest discover -s pipeline/tests -t . > /tmp/kl-unittest.log 2>&1 || { tail -40 /tmp/kl-unittest.log; exit 1; }
 tail -3 /tmp/kl-unittest.log

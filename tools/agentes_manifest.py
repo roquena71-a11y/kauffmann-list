@@ -23,6 +23,7 @@ ENTRY_FILES = [
     "llms.txt", "llms-full.txt", "robots.txt", "sitemap.xml", "kauffmann-list.jsonld", ".well-known/api-catalog",
     "api/v1/index.json", "api/v1/openapi.json", "api/v1/stats.json", "api/v1/schema/person.schema.json",
     "data/stones.json", "data/v38/lite.json", "data/v38/points.json", "data/v38/search.json",
+    "data/lamparas-muenchen.json", "data/lamparas-wien.json",
 ]
 
 
@@ -83,6 +84,11 @@ def build(root, now):
     if os.environ.get("GITHUB_RUN_ID") and os.environ.get("GITHUB_REPOSITORY"):
         run_url = "https://github.com/%s/actions/runs/%s" % (os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_RUN_ID"])
     meta = lite.get("meta", {})
+    lamps = {}
+    for city in ("muenchen", "wien"):                   # v50: lámparas (personas CC0 de Wikidata sin placa, por ciudad)
+        p = os.path.join(root, "data", "lamparas-%s.json" % city)
+        if os.path.exists(p):
+            lamps[city] = len(load(p)["lamps"])
     out = {
         "schema": SCHEMA,
         "about": "Índice estable y legible por máquinas de la Lista Kauffmann. Empieza aquí: fecha y hora de generación, "
@@ -103,6 +109,13 @@ def build(root, now):
             "note": "plaques = placas en el mapa (fuente: data/v38/lite.json); people = fichas de la API (api/v1), "
                     "una persona puede estar en varias familias.",
         },
+        "lamps": {
+            "by_city": lamps,
+            "total": sum(lamps.values()),
+            "people_on_map": lite["ndata"] + sum(lamps.values()),
+            "note": "v50: lámparas = personas de Wikidata (CC0) con residencia München o Wien y sin placa en el mapa; la lámpara "
+                    "marca la ciudad (sobre el ayuntamiento, ancla OSM, ODbL), no la casa. people_on_map = placas + lámparas.",
+        },
         "snapshots": {
             "stones_json_generated": stones["meta"].get("generated"),
             "osm_snapshot": meta.get("osm_snapshot"),
@@ -122,6 +135,8 @@ def build(root, now):
             "sitemap": SITE + "/sitemap.xml",
             "well_known_api_catalog": SITE + "/.well-known/api-catalog",
             "json_ld": SITE + "/kauffmann-list.jsonld",
+            "lamps_muenchen": SITE + "/data/lamparas-muenchen.json",
+            "lamps_wien": SITE + "/data/lamparas-wien.json",
         },
         "files": files,
         "digest_sha256": digest,
