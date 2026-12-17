@@ -1,12 +1,13 @@
-/* Lista Kauffmann — capa «Lámparas» (v51): una lámpara pequeña flotante por persona de Wikidata (CC0) que vivió en una ciudad
-   (residencia P551; barrios y distritos consolidados en su ciudad: Praha I…XX → Praha) y NO tiene placa en el mapa.
+/* Lista Kauffmann — capa «Lámparas» (v52): una lámpara pequeña flotante por persona de Wikidata (CC0) que vivió en una ciudad
+   (residencia P551; barrios y distritos consolidados en su ciudad: Praha I…XX → Praha) y NO tiene placa en el mapa; desde la v52
+   también quien no tiene ninguna residencia en Wikidata, en su ciudad de NACIMIENTO (P19; lámpara con t = 'n', «Nació en»).
    Wikidata solo da la ciudad, no la calle: la lámpara marca la CIUDAD, no la casa.
    Modo «todos» (aprobado por Carlos, v50): de lejos, una lámpara grande de la ciudad sobre el ayuntamiento (ancla OSM, ODbL; si OSM no
    tiene ayuntamiento, el centro de la ciudad según Wikidata, CC0); al acercarse (z 16,1–16,9, transición suave de tamaño y brillo) se abre
    un cielo ordenado con la lámpara de cada persona, por apellido, en anillos alrededor del ancla, a ≥ 60 m (en planta) de cualquier placa.
    Las placas y sus columnas doradas no se tocan.
    Se carga después de columns.js. Usa map, base, lang, I18N, esc, M_LAT, reduceMotion y sourceSearchItems de app3d.js.
-   Datos (tools/lamparas_v51.py), nada en la carga inicial:
+   Datos (tools/lamparas_v52.py), nada en la carga inicial:
      data/lamparas/index.json      índice compacto de ciudades (desde z 11 o al buscar) → las lámparas de ciudad;
      data/lamparas/c/<ciudad>.json las lámparas de una ciudad (al acercarse a z ≥ 14,6, al abrir su lista o al elegir un resultado);
      data/lamparas/buscar/<a>.json índice de búsqueda por inicial de palabra (solo al escribir en la búsqueda). */
@@ -25,49 +26,67 @@
   const S = {
     es:{ lampLamparas:'Lámparas conmemorativas',
       lampLabel:(n,a)=>`Lámpara conmemorativa de ${n}, vivió en ${a}. Pulse Intro para abrir la placa.`,
+      lampLabelBorn:(n,a)=>`Lámpara conmemorativa de ${n}, nació en ${a}. Pulse Intro para abrir la placa.`,
       cityTip:(c,n)=>`${c} · ${n} nombres`, cityLabel:(c,n)=>`Lámpara de la ciudad de ${c}: ${n} personas. Pulse Intro para ver la lista.`,
       listKicker:'Lámpara de la ciudad',
       listNote:(c,n)=>`${n} personas de Wikidata (CC0) que vivieron en ${c} y no tienen placa en el mapa, por apellido. Wikidata solo da la ciudad, no la calle: la lámpara marca la ciudad, no la casa.`,
-      filterPh:'Filtrar nombres…', listCount:(k,n)=>`${k} de ${n}`, resHead:(n)=>`Lámparas (vivieron en la ciudad, sin dirección): ${n}`,
+      filterPh:'Filtrar nombres…', listCount:(k,n)=>`${k} de ${n}`, resHead:(n)=>`Lámparas (vivieron o nacieron en la ciudad, sin dirección): ${n}`,
       resMeta:(c)=>`Vivió en ${c} · su lámpara en el cielo sobre el ayuntamiento`, resMore:(n)=>`y ${n} más: escriba más letras`,
-      plaqueKicker:'Placa conmemorativa digital', hereLived:'Vivió en',
+      plaqueKicker:'Placa conmemorativa digital', hereLived:'Vivió en', hereBorn:'Nació en', rowBorn:'nació aquí',
       plaqueCity:'La lámpara marca la ciudad, no la casa: Wikidata solo da la ciudad de residencia, no la calle. Por eso su lámpara está en el cielo, sobre el ayuntamiento.',
       plaqueNote:'Esta es una placa digital conmemorativa. No es un Stolperstein ni sustituye a la piedra real: esta persona no tiene placa en el mapa.',
       plaqueFuture:'Cuando se coloque una piedra real, la lámpara se convertirá en una columna dorada.',
       plaqueSrc:'Datos: Wikidata (CC0). Lugar de la lámpara: ayuntamiento, © OpenStreetMap contributors (ODbL).',
       resMetaWd:(c)=>`Vivió en ${c} · su lámpara en el cielo sobre el centro de la ciudad`,
+      resMetaBorn:(c)=>`Nació en ${c} · su lámpara en el cielo sobre el ayuntamiento`,
+      resMetaBornWd:(c)=>`Nació en ${c} · su lámpara en el cielo sobre el centro de la ciudad`,
+      listNoteMix:(c,n,nv,nn)=>`${n} personas de Wikidata (CC0) sin placa en el mapa, por apellido: ${nv} vivieron en ${c} y ${nn} nacieron allí (Wikidata no da dónde vivieron). Wikidata solo da la ciudad, no la calle: la lámpara marca la ciudad, no la casa.`,
+      plaqueBirth:'La lámpara marca su ciudad de nacimiento, no su casa: Wikidata no da dónde vivió esta persona, solo dónde nació. Por eso su lámpara está en el cielo, sobre el ayuntamiento de su ciudad natal.',
+      plaqueBirthWd:'La lámpara marca su ciudad de nacimiento, no su casa: Wikidata no da dónde vivió esta persona, solo dónde nació. Por eso su lámpara está en el cielo, sobre el centro de su ciudad natal.',
       plaqueCityWd:'La lámpara marca la ciudad, no la casa: Wikidata solo da la ciudad de residencia, no la calle. Por eso su lámpara está en el cielo, sobre el centro de la ciudad.',
       plaqueSrcWd:'Datos: Wikidata (CC0). Lugar de la lámpara: centro de la ciudad según Wikidata (CC0).',
       tapHint:'Toca otra vez para ver la placa', plaqueClose:'Cerrar la placa' },
     de:{ lampLamparas:'Gedenklampen',
       lampLabel:(n,a)=>`Gedenklampe für ${n}, wohnte in ${a}. Eingabetaste öffnet die Gedenktafel.`,
+      lampLabelBorn:(n,a)=>`Gedenklampe für ${n}, geboren in ${a}. Eingabetaste öffnet die Gedenktafel.`,
       cityTip:(c,n)=>`${c} · ${n} Namen`, cityLabel:(c,n)=>`Lampe der Stadt ${c}: ${n} Personen. Eingabetaste öffnet die Liste.`,
       listKicker:'Lampe der Stadt',
       listNote:(c,n)=>`${n} Personen aus Wikidata (CC0), die in ${c} wohnten und keinen Stein auf der Karte haben, nach Nachnamen. Wikidata nennt nur die Stadt, keine Straße: Die Lampe markiert die Stadt, nicht das Haus.`,
-      filterPh:'Namen filtern…', listCount:(k,n)=>`${k} von ${n}`, resHead:(n)=>`Lampen (wohnten in der Stadt, ohne Adresse): ${n}`,
+      filterPh:'Namen filtern…', listCount:(k,n)=>`${k} von ${n}`, resHead:(n)=>`Lampen (wohnten oder geboren in der Stadt, ohne Adresse): ${n}`,
       resMeta:(c)=>`Wohnte in ${c} · ihre Lampe im Himmel über dem Rathaus`, resMore:(n)=>`und ${n} weitere: mehr Buchstaben eingeben`,
-      plaqueKicker:'Digitale Gedenktafel', hereLived:'Wohnte in',
+      plaqueKicker:'Digitale Gedenktafel', hereLived:'Wohnte in', hereBorn:'Geboren in', rowBorn:'hier geboren',
       plaqueCity:'Die Lampe markiert die Stadt, nicht das Haus: Wikidata nennt nur den Wohnort, keine Straße. Deshalb schwebt ihre Lampe im Himmel über dem Rathaus.',
       plaqueNote:'Dies ist eine digitale Gedenktafel. Sie ist kein Stolperstein und ersetzt den echten Stein nicht: Für diese Person gibt es keinen Stein auf der Karte.',
       plaqueFuture:'Sobald ein echter Stein verlegt wird, wird die Lampe zu einer goldenen Säule.',
       plaqueSrc:'Daten: Wikidata (CC0). Ort der Lampe: Rathaus, © OpenStreetMap contributors (ODbL).',
       resMetaWd:(c)=>`Wohnte in ${c} · ihre Lampe im Himmel über der Stadtmitte`,
+      resMetaBorn:(c)=>`Geboren in ${c} · ihre Lampe im Himmel über dem Rathaus`,
+      resMetaBornWd:(c)=>`Geboren in ${c} · ihre Lampe im Himmel über der Stadtmitte`,
+      listNoteMix:(c,n,nv,nn)=>`${n} Personen aus Wikidata (CC0) ohne Stein auf der Karte, nach Nachnamen: ${nv} wohnten in ${c}, ${nn} wurden dort geboren (Wikidata nennt keinen Wohnort). Wikidata nennt nur die Stadt, keine Straße: Die Lampe markiert die Stadt, nicht das Haus.`,
+      plaqueBirth:'Die Lampe markiert den Geburtsort, nicht das Haus: Wikidata nennt keinen Wohnort dieser Person, nur den Geburtsort. Deshalb schwebt ihre Lampe im Himmel über dem Rathaus ihrer Geburtsstadt.',
+      plaqueBirthWd:'Die Lampe markiert den Geburtsort, nicht das Haus: Wikidata nennt keinen Wohnort dieser Person, nur den Geburtsort. Deshalb schwebt ihre Lampe im Himmel über der Mitte ihrer Geburtsstadt.',
       plaqueCityWd:'Die Lampe markiert die Stadt, nicht das Haus: Wikidata nennt nur den Wohnort, keine Straße. Deshalb schwebt ihre Lampe im Himmel über der Stadtmitte.',
       plaqueSrcWd:'Daten: Wikidata (CC0). Ort der Lampe: Stadtmitte laut Wikidata (CC0).',
       tapHint:'Erneut tippen für die Gedenktafel', plaqueClose:'Gedenktafel schließen' },
     en:{ lampLamparas:'Memorial lamps',
       lampLabel:(n,a)=>`Memorial lamp for ${n}, lived in ${a}. Press Enter to open the plaque.`,
+      lampLabelBorn:(n,a)=>`Memorial lamp for ${n}, born in ${a}. Press Enter to open the plaque.`,
       cityTip:(c,n)=>`${c} · ${n} names`, cityLabel:(c,n)=>`City lamp of ${c}: ${n} people. Press Enter to open the list.`,
       listKicker:'City lamp',
       listNote:(c,n)=>`${n} people from Wikidata (CC0) who lived in ${c} and have no plaque on the map, by surname. Wikidata gives only the city, not the street: the lamp marks the city, not the house.`,
-      filterPh:'Filter names…', listCount:(k,n)=>`${k} of ${n}`, resHead:(n)=>`Lamps (lived in the city, no address): ${n}`,
+      filterPh:'Filter names…', listCount:(k,n)=>`${k} of ${n}`, resHead:(n)=>`Lamps (lived or born in the city, no address): ${n}`,
       resMeta:(c)=>`Lived in ${c} · their own lamp in the sky above the City Hall`, resMore:(n)=>`and ${n} more: type more letters`,
-      plaqueKicker:'Digital memorial plaque', hereLived:'Lived in',
+      plaqueKicker:'Digital memorial plaque', hereLived:'Lived in', hereBorn:'Born in', rowBorn:'born here',
       plaqueCity:'The lamp marks the city, not the house: Wikidata gives only the city of residence, not the street. That is why their lamp floats in the sky above the City Hall.',
       plaqueNote:'This is a digital memorial plaque. It is not a Stolperstein and does not replace the real stone: this person has no plaque on the map.',
       plaqueFuture:'When a real stone is laid, the lamp becomes a golden column.',
       plaqueSrc:'Data: Wikidata (CC0). Lamp location: City Hall, © OpenStreetMap contributors (ODbL).',
       resMetaWd:(c)=>`Lived in ${c} · their own lamp in the sky above the city centre`,
+      resMetaBorn:(c)=>`Born in ${c} · their own lamp in the sky above the City Hall`,
+      resMetaBornWd:(c)=>`Born in ${c} · their own lamp in the sky above the city centre`,
+      listNoteMix:(c,n,nv,nn)=>`${n} people from Wikidata (CC0) with no plaque on the map, by surname: ${nv} lived in ${c} and ${nn} were born there (Wikidata gives no place of residence). Wikidata gives only the city, not the street: the lamp marks the city, not the house.`,
+      plaqueBirth:'The lamp marks their town of birth, not their house: Wikidata gives no place where this person lived, only where they were born. That is why their lamp floats in the sky above the City Hall of their birthplace.',
+      plaqueBirthWd:'The lamp marks their town of birth, not their house: Wikidata gives no place where this person lived, only where they were born. That is why their lamp floats in the sky above the centre of their birthplace.',
       plaqueCityWd:'The lamp marks the city, not the house: Wikidata gives only the city of residence, not the street. That is why their lamp floats in the sky above the city centre.',
       plaqueSrcWd:'Data: Wikidata (CC0). Lamp location: city centre from Wikidata (CC0).',
       tapHint:'Tap again to open the plaque', plaqueClose:'Close the plaque' }
@@ -448,7 +467,7 @@
     const el = tipEl();
     el.classList.toggle('tap', !!hint);
     const name = l._isCity ? tr('cityTip')(cityOf(l), fmtN(l._cnt)) : (String(l.n).trim() || '—');
-    const html = esc(name) + (l._isCity ? '' : `<small>${esc(fmtDate(l.b))} – ${esc(fmtDate(l.d))} · ${esc(tr('hereLived'))} ${esc(cityOf(l))}</small>`) + (hint ? `<small>${esc(tr('tapHint'))}</small>` : '');
+    const html = esc(name) + (l._isCity ? '' : `<small>${esc(fmtDate(l.b))} – ${esc(fmtDate(l.d))} · ${esc(tr(l.t === 'n' ? 'hereBorn' : 'hereLived'))} ${esc(cityOf(l))}</small>`) + (hint ? `<small>${esc(tr('tapHint'))}</small>` : '');
     if (el.dataset.k !== name + hint + lang){ el.innerHTML = html; el.dataset.k = name + hint + lang; }
     tipFor = l._k; el.hidden = false;
     const W = map.getContainer().clientWidth, H = map.getContainer().clientHeight, p = headPx(l);
@@ -530,7 +549,7 @@
     if (!force && key === listKey) return;
     if (ul.contains(document.activeElement)) return;
     listKey = key;
-    ul.innerHTML = v.map(l => `<li><button type="button" data-id="${esc(l._k)}" aria-label="${esc(l._isCity ? tr('cityLabel')(cityOf(l), fmtN(l._cnt)) : tr('lampLabel')(l.n, cityOf(l)))}">${esc(l._isCity ? cityOf(l) : l.n)}</button></li>`).join('');
+    ul.innerHTML = v.map(l => `<li><button type="button" data-id="${esc(l._k)}" aria-label="${esc(l._isCity ? tr('cityLabel')(cityOf(l), fmtN(l._cnt)) : tr(l.t === 'n' ? 'lampLabelBorn' : 'lampLabel')(l.n, cityOf(l)))}">${esc(l._isCity ? cityOf(l) : l.n)}</button></li>`).join('');
   }
 
   // ---------- placa conmemorativa digital ----------
@@ -560,10 +579,10 @@
         <h2 id="lampPlaqueName">${esc(l.n)}</h2>
         <div class="lp-rule" aria-hidden="true"><i></i></div>
         <dl class="lp-dates"><div><dt>${esc(I18N[lang].born)}</dt><dd>${esc(fmtDate(l.b))}</dd></div><div><dt>${esc(I18N[lang].died)}</dt><dd>${esc(fmtDate(l.d))}</dd></div></dl>
-        <p class="lp-place"><span class="lp-here">${esc(tr('hereLived'))}</span> ${esc(place)}${l.r ? ' · ' + esc(l.r) : ''}</p>
+        <p class="lp-place"><span class="lp-here">${esc(tr(l.t === 'n' ? 'hereBorn' : 'hereLived'))}</span> ${esc(place)}${l.r ? ' · ' + esc(l.r) : ''}</p>
         <p class="lp-wd"><a href="https://www.wikidata.org/wiki/${esc(l.id)}" target="_blank" rel="noopener">Wikidata ${esc(l.id)} (CC0)</a></p>
       </div>
-      <p class="lp-note lp-city">${esc(tr(osmOf(l) ? 'plaqueCity' : 'plaqueCityWd'))}</p>
+      <p class="lp-note lp-city">${esc(tr(l.t === 'n' ? (osmOf(l) ? 'plaqueBirth' : 'plaqueBirthWd') : (osmOf(l) ? 'plaqueCity' : 'plaqueCityWd')))}</p>
       <p class="lp-note">${esc(tr('plaqueNote'))} <span>${esc(tr('plaqueFuture'))}</span></p>
       <h3 class="lp-h">${esc(I18N[lang].research)}</h3>
       <div class="lp-src">${items.length ? `<ul class="links">${items.join('')}</ul>` : ''}<p class="lp-small">${esc(I18N[lang].researchNote)}</p><p class="lp-small">${esc(tr(osmOf(l) ? 'plaqueSrc' : 'plaqueSrcWd'))}</p></div></div>`;
@@ -646,7 +665,7 @@
     e.p = loadIndex().then(ix => {
       if (!(ix.buscar || []).includes(ch)) return (e.rows = []);
       return fetch(SDIR + ch + '.json').then(r => { if (!r.ok) throw new Error(SDIR + ch + ' ' + r.status); return r.json(); }).then(j => {
-        e.rows = (j.p || []).map(r => ({id: r[0], n: r[1], ci: r[2], b: r[3], d: r[4], _nn: nrm(r[1]), _s: nrm(sk(r[1]))}))
+        e.rows = (j.p || []).map(r => ({id: r[0], n: r[1], ci: r[2], b: r[3], d: r[4], t: r[5] === 1 ? 'n' : '', _nn: nrm(r[1]), _s: nrm(sk(r[1]))}))
           .sort((a, b) => a._s < b._s ? -1 : a._s > b._s ? 1 : (a.id < b.id ? -1 : 1));
         return e.rows;
       });
@@ -669,7 +688,7 @@
     if (m.length){
       const top = m.slice(0, 12);
       const html = `<li class="lamp-res lamp-res-h">${esc(tr('resHead')(fmtN(m.length)))}</li>` + top.map(l => { const c = rowCity(l) || {};
-        return `<li class="lamp-res"><button type="button" data-lamp="${esc(l.id)}" data-city="${esc(c.k || '')}"><div class="nm">${esc(l.n)}</div><div class="meta">${esc(tr(c.a === 'osm' ? 'resMeta' : 'resMetaWd')(rowCityName(l)))} · ${esc(fmtDate(l.b))} – ${esc(fmtDate(l.d))}</div></button></li>`; }).join('')
+        return `<li class="lamp-res"><button type="button" data-lamp="${esc(l.id)}" data-city="${esc(c.k || '')}"><div class="nm">${esc(l.n)}</div><div class="meta">${esc(tr(l.t === 'n' ? (c.a === 'osm' ? 'resMetaBorn' : 'resMetaBornWd') : (c.a === 'osm' ? 'resMeta' : 'resMetaWd'))(rowCityName(l)))} · ${esc(fmtDate(l.b))} – ${esc(fmtDate(l.d))}</div></button></li>`; }).join('')
         + (m.length > top.length ? `<li class="lamp-res lamp-res-more">${esc(tr('resMore')(fmtN(m.length - top.length)))}</li>` : '');
       list.insertAdjacentHTML('beforeend', html); list.hidden = false;   // después de las placas: los resultados del sitio no cambian de orden
     }
@@ -760,13 +779,13 @@
     const C = CITY[key]; if (!C || !C.people || !C.people.length) return;
     const el = cardEl(); lastFocus = fromKey ? document.activeElement : null;
     openId = C.lamp._k; tapId = null; hideTip();
-    const cn = cityName(C.meta), N = C.people.length;
+    const cn = cityName(C.meta), N = C.people.length, NN = C.people.filter(l => l.t === 'n').length;
     el.innerHTML = closeBtn() + `
       <div class="lp-body lp-listbody"><div class="lp-plate">
         <p class="lp-kicker"><span class="lp-ico">${LAMP_SVG}</span>${esc(tr('listKicker'))}</p>
         <h2 id="lampPlaqueName">${esc(cn)}</h2>
         <div class="lp-rule" aria-hidden="true"><i></i></div>
-        <p class="lp-lnote">${esc(tr('listNote')(cn, fmtN(N)))}</p>
+        <p class="lp-lnote">${esc(NN ? tr('listNoteMix')(cn, fmtN(N), fmtN(N - NN), fmtN(NN)) : tr('listNote')(cn, fmtN(N)))}</p>
       </div>
       <label class="lp-filter"><span class="lamp-sr">${esc(tr('filterPh'))}</span><input id="lampFilter" type="search" autocomplete="off" spellcheck="false" placeholder="${esc(tr('filterPh'))}"></label>
       <p class="lp-lcount" id="lampLCount" aria-live="polite"></p>
@@ -779,7 +798,7 @@
       space.style.height = rows.length * ROW + 'px';
       const a = Math.max(0, Math.floor(box.scrollTop / ROW) - 6), b = Math.min(rows.length, a + Math.ceil((box.clientHeight || 400) / ROW) + 12);
       let h = '';
-      for (let i = a; i < b; i++){ const l = rows[i]; h += `<button type="button" role="listitem" class="lp-row" data-k="${esc(l._k)}" style="top:${i * ROW}px"><span class="lp-rn">${esc(l.n)}</span><span class="lp-rd">${esc(fmtDate(l.b))} – ${esc(fmtDate(l.d))}</span></button>`; }
+      for (let i = a; i < b; i++){ const l = rows[i]; h += `<button type="button" role="listitem" class="lp-row" data-k="${esc(l._k)}" style="top:${i * ROW}px"><span class="lp-rn">${esc(l.n)}</span><span class="lp-rd">${esc(fmtDate(l.b))} – ${esc(fmtDate(l.d))}${l.t === 'n' ? ' · ' + esc(tr('rowBorn')) : ''}</span></button>`; }
       space.innerHTML = h;
       cnt.textContent = tr('listCount')(fmtN(rows.length), fmtN(N));
     };

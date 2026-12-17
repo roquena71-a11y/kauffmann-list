@@ -84,11 +84,12 @@ def build(root, now):
     if os.environ.get("GITHUB_RUN_ID") and os.environ.get("GITHUB_REPOSITORY"):
         run_url = "https://github.com/%s/actions/runs/%s" % (os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_RUN_ID"])
     meta = lite.get("meta", {})
-    lamps, lamp_cities, lamp_total = {}, 0, 0          # v51: lámparas (personas CC0 de Wikidata sin placa) en todas sus ciudades
+    lamps, lamp_cities, lamp_total, lamp_birth = {}, 0, 0, 0   # v52: lámparas (personas CC0 de Wikidata sin placa): residencia y nacimiento
     p = os.path.join(root, "data", "lamparas", "index.json")
     if os.path.exists(p):
         lix = load(p)["ciudades"]
         lamp_cities, lamp_total = len(lix), sum(c["n"] for c in lix)
+        lamp_birth = sum(c.get("nn", 0) for c in lix)
         lamps = {c["k"]: c["n"] for c in sorted(lix, key=lambda c: (-c["n"], c["k"]))[:20]}
     out = {
         "schema": SCHEMA,
@@ -115,9 +116,12 @@ def build(root, now):
             "by_city_scope": "las 20 ciudades con más lámparas (todas en data/lamparas/index.json)",
             "cities": lamp_cities,
             "total": lamp_total,
+            "residence": lamp_total - lamp_birth,
+            "birth_town": lamp_birth,
             "people_on_map": lite["ndata"] + lamp_total,
-            "note": "v51: lámparas = personas de Wikidata (CC0) con residencia (P551; barrios y distritos consolidados en su ciudad, "
-                    "p. ej. Praha I…XX → Praha) y sin placa en el mapa; la lámpara marca la ciudad (sobre el ayuntamiento, ancla OSM, "
+            "note": "v52: lámparas = personas de Wikidata (CC0) sin placa en el mapa, en la ciudad de su residencia (P551, «Vivió en»; "
+                    "barrios y distritos consolidados en su ciudad, p. ej. Praha I…XX → Praha) o, si Wikidata no da ninguna residencia, "
+                    "en su ciudad de nacimiento (P19, «Nació en»; residence + birth_town = total); la lámpara marca la ciudad (sobre el ayuntamiento, ancla OSM, "
                     "ODbL; o el centro de la ciudad según Wikidata, CC0), no la casa. Cada persona una sola vez. "
                     "people_on_map = placas + lámparas. Datos: data/lamparas/index.json → data/lamparas/c/<k>.json.",
         },

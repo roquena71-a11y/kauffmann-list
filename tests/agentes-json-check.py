@@ -96,17 +96,18 @@ def check_site(root, full, max_age_days):
         err("placas: lite.ndata %s, lite.meta.count %s, api/index.json %s" % (lite["ndata"], lite["meta"]["count"], idx["counts"]["plaques"]))
     else:
         ok("placas en el mapa = %d (lite.json = api/index.json)" % lite["ndata"])
-    if "lamps" in idx:                                   # v51: lámparas de todas las ciudades (data/lamparas/index.json)
+    if "lamps" in idx:                                   # v51/v52: lámparas de todas las ciudades (data/lamparas/index.json); v52: residencia + nacimiento
         lm = idx["lamps"]
         lix = json.loads(rd("data/lamparas/index.json"))
         byk = {c["k"]: c["n"] for c in lix["ciudades"]}
         top = dict(sorted(byk.items(), key=lambda kv: (-kv[1], kv[0]))[:20])
         tot = sum(byk.values())
+        nac = sum(c.get("nn", 0) for c in lix["ciudades"])
         if (lm.get("by_city") != top or lm.get("total") != tot or lix.get("n") != tot or lm.get("cities") != len(byk)
-                or lm.get("people_on_map") != lite["ndata"] + tot):
+                or lm.get("people_on_map") != lite["ndata"] + tot or lm.get("birth_town") != nac or lm.get("residence") != tot - nac):
             err("lámparas: api/index.json %s ≠ data/lamparas/index.json (total %d, %d ciudades)" % ({k: lm.get(k) for k in ("total", "cities", "people_on_map")}, tot, len(byk)))
         else:
-            ok("lámparas = %d en %d ciudades (%s…), personas en el mapa = %d" % (tot, len(byk), ", ".join("%s %d" % kv for kv in list(top.items())[:5]), lm["people_on_map"]))
+            ok("lámparas = %d en %d ciudades (residencia %d, nacimiento %d; %s…), personas en el mapa = %d" % (tot, len(byk), tot - nac, nac, ", ".join("%s %d" % kv for kv in list(top.items())[:5]), lm["people_on_map"]))
     srch = json.loads(rd("data/v38/search.json"))
     if len(srch["n"]) != len(srch["id"]) or len(srch["n"]) != lite["n"]:
         err("search.json nombres=%s, ids=%s, lite.n=%s" % (len(srch["n"]), len(srch["id"]), lite["n"]))

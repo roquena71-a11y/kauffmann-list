@@ -1,21 +1,26 @@
 #!/usr/bin/env python3
-"""v51 — comprobación permanente de las lámparas (data/lamparas/: index.json, c/<ciudad>.json, buscar/<letra>.json). Determinista.
+"""v52 — comprobación permanente de las lámparas (data/lamparas/: index.json, c/<ciudad>.json, buscar/<letra>.json). Determinista.
 
-Implementación INDEPENDIENTE del generador (tools/lamparas_v51.py): otra normalización de nombres, distancias con haversine,
+Implementación INDEPENDIENTE del generador (tools/lamparas_v52.py): otra normalización de nombres, distancias con haversine,
 rejilla métrica propia. Con los datos del repositorio (siempre):
-  1. formato: solo id (Q-id), n, b, d, la, lo, h (+ r = barrio de Wikidata, opcional); meta.n = lámparas; índice = archivos
+  1. formato: solo id (Q-id), n, b, d, la, lo, h (+ r = barrio de Wikidata, opcional; + t = 'n' si es lámpara de nacimiento);
+     meta.n = lámparas, meta.nn = lámparas de nacimiento; índice = archivos
   2. licencias: personas CC0 (Wikidata); ancla ODbL (OSM) o CC0 (Wikidata P625); ninguna fuente prohibida en ningún archivo
   3. ninguna lámpara a < 60 m (en planta) de cualquier placa del mapa (posición de datos y de dibujo)
   4. cada persona una sola vez: 0 Q-ids repetidos entre ciudades; lámparas de ciudades distintas a ≥ 7,9 m
   5. ninguna persona con placa: Q-id de la placa, o nombre completo normalizado + año de nacimiento (search.json y datos)
-  6. ninguna persona excluida por el generador (campo, incierto, duplicado) en los datos (_v51/lamparas-informe.json)
+  6. ninguna persona excluida por el generador (campo, incierto, duplicado, nacimiento en campo o Westerbork, muerte ≥ 1946…)
+     en los datos (_v52/lamparas-informe.json); ninguna lámpara de nacimiento con el mismo nombre y año que otra lámpara
   7. Praga es UNA ciudad (Q1085): ningún distrito de Praga (Praha I…XXII, Prag 1…, Vinohrady…) como ciudad aparte;
      ningún nombre de ciudad repetido
   8. el índice de búsqueda contiene a cada persona en la letra de cada palabra de su nombre, con su ciudad y fechas, y nada más
   9. lámparas alrededor de su ancla (≤ r_max + 1 m, r_max ≤ 1.500 m); tamaños (índice ≤ 400 KB, búsqueda ≤ 1,5 MB por letra)
- 10. textos de la placa digital («Vivió en» / «Wohnte in» / «Lived in», «la lámpara marca la ciudad, no la casa»); resultados al final
+ 10. textos de la placa digital («Vivió en» / «Wohnte in» / «Lived in», «la lámpara marca la ciudad, no la casa»; «Nació en» /
+     «Geboren in» / «Born in», «la lámpara marca su ciudad de nacimiento, no su casa»); resultados al final
 Si están en la máquina (puerta de calidad local), además, con las fuentes CC0 originales:
- 11. cada persona está en la lista CC0 de Wikidata (pool.jsonl) y ninguna residencia suya (P551) es un campo, gueto, lager o asilo
+ 11. cada persona está en la lista CC0 de Wikidata (pool.jsonl o los ítems nuevos de wd-nuevos.sqlite) y ninguna residencia suya
+     (P551) es un campo, gueto, lager o asilo; lámpara de nacimiento: sin ninguna residencia, ningún P19 en un campo ni en
+     Westerbork, muerte < 1946
  12. ninguna persona marcada «incierto» o «possible_duplicate_of» en audits-kl/inventario/inventario-sin-placa.csv
 """
 import csv
@@ -31,6 +36,7 @@ import unicodedata
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 TODO = os.environ.get('KL_WD_TODO', '/workspace/sin-direccion-analisis/todo')
 INV = os.environ.get('KL_INVENTARIO', '/workspace/audits-kl/inventario/inventario-sin-placa.csv')
+NUEVOS = os.environ.get('KL_WD_NUEVOS', '/workspace/kl-seis-millones/wd-nuevos.sqlite')
 FAIL = []
 FORBID = re.compile(r'holocaust\.cz|holocaustcz|joods|oorlogsbronnen|ushmm|arolsen|yad ?vashem', re.I)
 
@@ -142,7 +148,7 @@ def main():
             bad(f'{e["k"]}: radio {rmax} m > 1.500 m')
         for q in L:
             ks = set(q)
-            if not {'id', 'n', 'b', 'd', 'la', 'lo', 'h'} <= ks <= {'id', 'n', 'b', 'd', 'la', 'lo', 'h', 'r'}:
+            if not {'id', 'n', 'b', 'd', 'la', 'lo', 'h'} <= ks <= {'id', 'n', 'b', 'd', 'la', 'lo', 'h', 'r', 't'} or q.get('t', 'n') != 'n':
                 bad(f'{e["k"]}: claves inesperadas {sorted(q)}')
                 break
             if not re.fullmatch(r'Q\d+', q['id']):
@@ -152,6 +158,9 @@ def main():
             seen[q['id']] = e['k']
             if hav(q['la'], q['lo'], m['lat'], m['lon']) > rmax + 1:
                 bad(f'{e["k"]}: {q["id"]} fuera del radio de su ancla')
+        nn = sum(1 for q in L if q.get('t') == 'n')
+        if m.get('nn', 0) != nn or m.get('nv', len(L)) != len(L) - nn or e.get('nn', 0) != nn:
+            bad(f'{e["k"]}: meta.nn/nv o índice nn no coinciden con {nn} lámparas de nacimiento')
     if FAIL:
         return 1
     total = sum(len(d['lamps']) for d in data.values())
@@ -221,14 +230,24 @@ def main():
         bad(f'{len(qd)} personas con lámpara tienen el Q-id de una placa: {qd[:5]}')
     if dups:
         bad(f'{len(dups)} personas con lámpara ya tienen placa (nombre + año): {dups[:5]}')
+    # 5b. lámparas de nacimiento: ninguna otra lámpara con el mismo nombre completo y el mismo año (misma persona, otro Q-id)
+    lampnames = {}
+    for k, d in data.items():
+        for p in d['lamps']:
+            lampnames.setdefault((key(p['n']), (p['b'] or '')[:4]), []).append(p['id'])
+    twin = [(k, p['id']) for k, d in data.items() for p in d['lamps'] if p.get('t') == 'n' and len(lampnames[(key(p['n']), (p['b'] or '')[:4])]) > 1]
+    if twin:
+        bad(f'{len(twin)} lámparas de nacimiento con el mismo nombre y año que otra lámpara: {twin[:5]}')
     # 6. excluidas por el generador
-    inf = os.path.join(ROOT, '_v51', 'lamparas-informe.json')
+    inf = os.path.join(ROOT, '_v52', 'lamparas-informe.json')
     if not os.path.exists(inf):
-        bad('falta _v51/lamparas-informe.json')
+        bad('falta _v52/lamparas-informe.json')
     else:
         I = json.load(open(inf, encoding='utf-8'))
         ex = set()
-        for kk in ('excl_campo', 'excl_incierto', 'excl_dup_placa', 'excl_dup_qid', 'excl_sin_coord'):
+        for kk in ('excl_campo', 'excl_incierto', 'excl_dup_placa', 'excl_dup_qid', 'excl_sin_coord', 'excl_nac_campo', 'excl_nac_sin_lugar', 'excl_nac_westerbork',
+                   'excl_muerte_1946', 'excl_ya_en_lista', 'excl_sin_nombre', 'excl_no_humano', 'excl_dup_nombre_lampara', 'excl_dup_interno',
+                   'excl_nac_fuera_europa', 'excl_res_fuera_europa'):
             ex |= {x[0] for x in I['detalle'][kk]}
         leak = [q for q in seen if q in ex]
         if leak:
@@ -247,7 +266,7 @@ def main():
         for p in d['lamps']:
             for w in set(js_words(p['n'])):
                 ch = w[0] if 'a' <= w[0] <= 'z' else '0'
-                want.setdefault(ch, {})[p['id']] = (p['n'], ci[k], p['b'], p['d'])
+                want.setdefault(ch, {})[p['id']] = (p['n'], ci[k], p['b'], p['d'], 1 if p.get('t') == 'n' else None)
     have = sorted(os.path.basename(f)[:-5] for f in glob.glob(os.path.join(D, 'buscar', '*.json')))
     if have != sorted(want) or sorted(IX.get('buscar', [])) != sorted(want):
         bad(f'letras del índice de búsqueda {have} ≠ {sorted(want)}')
@@ -256,12 +275,14 @@ def main():
         if os.path.getsize(f) > 1_500_000:
             bad(f'buscar/{ch}.json pesa {os.path.getsize(f)} bytes (> 1,5 MB)')
         rows = json.load(open(f, encoding='utf-8'))['p']
-        got = {r[0]: (r[1], r[2], r[3], r[4]) for r in rows}
-        if len(got) != len(rows) or got != want.get(ch, {}):
+        got = {r[0]: (r[1], r[2], r[3], r[4], r[5] if len(r) > 5 else None) for r in rows}
+        if len(got) != len(rows) or got != want.get(ch, {}) or any(len(r) not in (5, 6) or (len(r) == 6 and r[5] != 1) for r in rows):
             bad(f'buscar/{ch}.json no coincide con las lámparas ({len(rows)} filas, {len(want.get(ch, {}))} esperadas)')
     # 10. textos
     js = open(os.path.join(ROOT, 'lamparas.js'), encoding='utf-8').read()
     for t in ("hereLived:'Vivió en'", "hereLived:'Wohnte in'", "hereLived:'Lived in'", 'la lámpara marca la ciudad, no la casa',
+              "hereBorn:'Nació en'", "hereBorn:'Geboren in'", "hereBorn:'Born in'", 'La lámpara marca su ciudad de nacimiento, no su casa',
+              'Die Lampe markiert den Geburtsort, nicht das Haus', 'The lamp marks their town of birth, not their house', "l.t === 'n' ? 'hereBorn' : 'hereLived'",
               'Die Lampe markiert die Stadt, nicht das Haus', 'data/lamparas/index.json', "insertAdjacentHTML('beforeend'"):
         if t.lower() not in js.lower():
             bad('lamparas.js no dice: ' + t)
@@ -276,11 +297,24 @@ def main():
         pool = set()
         for line in open(os.path.join(TODO, 'pool.jsonl'), encoding='utf-8'):
             pool.add(json.loads(line)['qid'])
+        pool_old = set(pool)
+        ENT = {}
+        if os.path.exists(NUEVOS):
+            cn = sqlite3.connect('file:%s?mode=ro' % NUEVOS, uri=True)
+            for q, d in cn.execute('SELECT qid, data FROM ent'):
+                if q in seen and q not in pool:
+                    ENT[q] = json.loads(d)['claims']
+            pool |= set(ENT)
+            NPL = {q: json.loads(d) for q, d in cn.execute('SELECT qid, data FROM place')}
+        else:
+            NPL = {}
         notpool = [q for q in seen if q not in pool]
         if notpool:
             bad(f'{len(notpool)} personas fuera de la lista CC0 de Wikidata: {notpool[:5]}')
         con = sqlite3.connect('file:%s?mode=ro' % os.path.join(TODO, 'wd.sqlite'), uri=True)
         PL = {q: json.loads(d) for q, d in con.execute('SELECT qid, data FROM place')}
+        for q, d in NPL.items():
+            PL.setdefault(q, d)
         CAMPRE = re.compile(r'lager|ghetto|getto|\bkz\b|konzentration|tábor v|internační|koncentrační|sběrn|terez[ií]n|theresienstadt|anstalt|'
                             r'altersheim|altenheim|wohnheim|pflegeheim|zwangs|judenhaus|krankenhaus|hospital|deportation|obóz|asyl|villa buth|fünfbrunnen|'
                             r'nemocnice|psychiatr|léčebn|sanatori|heilstätte|klinik', re.I)
@@ -289,9 +323,26 @@ def main():
         leak = []
         sq = set(seen)
         for q, d in con.execute('SELECT qid, data FROM ent'):
-            if q not in sq:
-                continue
-            for x in json.loads(d)['claims'].get('P551', []):
+            if q in sq:
+                ENT[q] = json.loads(d)['claims']
+        tipo = {p['id']: p.get('t') for d in data.values() for p in d['lamps']}
+        death = {p['id']: p['d'] for d in data.values() for p in d['lamps']}
+        for q, cl in ENT.items():
+            nac = tipo.get(q) == 'n'
+            if nac or q not in pool_old:
+                if re.match(r'^(19[4-9]\d|20\d\d)', death.get(q) or '') and int(death[q][:4]) >= 1946:
+                    leak.append((q, 'muerte ≥ 1946'))
+            if nac:
+                if [x for x in cl.get('P551', []) if x.get('rank') != 'deprecated' and x.get('v')]:
+                    leak.append((q, 'nacimiento pero tiene residencia'))
+                for x in cl.get('P19', []):
+                    if x.get('rank') == 'deprecated' or not isinstance(x.get('v'), str):
+                        continue
+                    pl = PL.get(x['v'], {})
+                    labs = ' | '.join((pl.get('label') or {}).values())
+                    if x['v'] in CAMPQ or set(pl.get('P31', [])) & CAMPT or CAMPRE.search(labs) or re.search('westerbork', labs, re.I):
+                        leak.append((q, 'nació en ' + labs[:60]))
+            for x in cl.get('P551', []):
                 if x.get('rank') == 'deprecated' or not x.get('v'):
                     continue
                 pl = PL.get(x['v'], {})
@@ -299,8 +350,8 @@ def main():
                 if x['v'] in CAMPQ or set(pl.get('P31', [])) & CAMPT or CAMPRE.search(labs):
                     leak.append((q, labs[:60]))
         if leak:
-            bad(f'{len(leak)} personas con residencia en campo/gueto/lager/asilo: {leak[:5]}')
-        extra.append('CC0 y campos comprobados con wd.sqlite')
+            bad(f'{len(leak)} personas con residencia (o nacimiento) en campo/gueto/lager/asilo, o muertas en 1946 o después: {leak[:5]}')
+        extra.append(f'CC0 y campos comprobados con wd.sqlite y wd-nuevos.sqlite ({len(ENT)} personas; {sum(1 for v in tipo.values() if v == "n")} de nacimiento)')
     if os.path.exists(INV):
         unsure = set()
         with open(INV, newline='', encoding='utf-8') as fh:
