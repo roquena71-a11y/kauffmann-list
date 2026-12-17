@@ -47,3 +47,10 @@ Capturas en `/workspace/kl-lamparas-v50/local/` (navegador real, contador bloque
 - Puerta permanente ampliada: `lamparas.js` entra en eslint/node --check y `tests/lamparas-check.py` en `run-all.sh`. La puerta completa `tests/puerta-calidad.sh` se corre sobre este mismo commit antes de subir (el gancho pre-push exige su sello).
 
 Archivos de evidencia: `_v50/lamparas-informe.json`, `_v50/auditoria/audit-lamparas-local.json`, `_v50/auditoria/v23-perf-local.log`, `_v50/auditoria/axe-pages-local.log`.
+
+## Revisión tras el primer intento de puerta (01:28 CET)
+- La puerta sobre `4d07433ff` falló en `tests/attribution-check.py`: buscaba «Moses» y pulsaba el primer `#results button`; las lámparas se insertaban al principio de la lista, así que el primer botón era una lámpara y no se abría la ficha de placa `#detail`. (Un intento anterior falló solo porque el puerto 8899 estaba ocupado por otro proceso ajeno; se repitió con otros puertos.)
+- Arreglo: en `lamparas.js` el grupo «Lámparas…» se añade al final de `#results` (`beforeend`), así los resultados de placas del sitio conservan su orden y el primer resultado sigue siendo una placa. Huella actualizada con `python3 tests/bump-version.py --sync` (sigue v50).
+- Repetido: `tests/attribution-check.py` OK (7 tamaños, ficha cerrada y abierta, axe 0); `tests/lamparas-check.py` OK (12.529 lámparas, 0 duplicados, ≥ 60 m); `tests/version-test.cjs` OK; `tests/agentes-json-check.py --site .` 0 fallos.
+- Auditoría B/C repetida (`audit-lamparas-local-fix-orden.json`): axe 0 violaciones en escritorio y teléfono (placa, lista, resultados); 0 cookies; único tercero `tiles.openfreemap.org`; 0 errores de página; búsqueda «Hermine Bulling» 2 resultados, vuela a su lámpara (escritorio x 483 y 261 de 966×631; móvil x 195 y 142 de 390×844, por encima de la hoja); Escape cierra la placa. Capturas nuevas en `/workspace/kl-lamparas-v50/local-fix/` revisadas (placa móvil por encima de la hoja, lámpara de ciudad de München, resultados de búsqueda).
+- Auditorías A, B y C siguen **APROBADO** con este arreglo.

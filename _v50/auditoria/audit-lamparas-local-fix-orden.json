@@ -1,0 +1,157 @@
+{
+ "blocked": [],
+ "errors": [],
+ "hosts": {
+  "127.0.0.1": 198,
+  "tiles.openfreemap.org": 80
+ },
+ "runs": {
+  "escritorio": {
+   "ready_s": 2.39,
+   "lamps_before_city": [
+    "muenchen:no",
+    "wien:no"
+   ],
+   "wien_ready_ms_swiftshader": 42694,
+   "wien_fetch_ms": 7078,
+   "wien_bytes": 1310889,
+   "muenchen_ready_ms_swiftshader": 47967,
+   "muenchen_fetch_ms": 7402,
+   "muenchen_bytes": 95662,
+   "zoom_anim": {
+    "frames": 14,
+    "max_fade_step_per_frame": 0.673,
+    "median_frame_ms": 340.3,
+    "sky_fade_frames": 3,
+    "city_fade_frames": 4
+   },
+   "card": {
+    "h2": "Chaje Adler",
+    "place": "Vivió en Wien",
+    "note": "La lámpara marca la ciudad, no la casa: Wikidata solo da la ciudad de residencia, no la calle. Por eso su lámpara está en el cielo, sobre el ayuntamiento.",
+    "focus": "lampPlaque",
+    "dialog": "dialog"
+   },
+   "axe_card": {
+    "v": [],
+    "inc": [
+     "color-contrast",
+     "label-content-name-mismatch"
+    ]
+   },
+   "card_closed_by_escape": true,
+   "list": {
+    "h2": "Wien",
+    "rows": 17,
+    "count": "11.702 de 11.702"
+   },
+   "axe_list": {
+    "v": [],
+    "inc": [
+     "color-contrast",
+     "label-content-name-mismatch"
+    ]
+   },
+   "search": {
+    "q": "Hermine Bulling",
+    "status": "2 resultados",
+    "lamp_hits": 1
+   },
+   "axe_results": {
+    "v": [],
+    "inc": [
+     "color-contrast"
+    ]
+   },
+   "search_fly": {
+    "lit": "Q104420721",
+    "name": "Hermine Bulling",
+    "label": "Hermine Bulling",
+    "label_visible": true,
+    "x": 483,
+    "y": 261,
+    "W": 966,
+    "H": 631,
+    "inside": true,
+    "zoom": 17.6
+   },
+   "cookies": 0,
+   "axe_violations_total": 0
+  },
+  "movil": {
+   "ready_s": 2.76,
+   "lamps_before_city": [
+    "muenchen:no",
+    "wien:no"
+   ],
+   "wien_ready_ms_swiftshader": 47187,
+   "wien_fetch_ms": 6365,
+   "wien_bytes": 1310889,
+   "muenchen_ready_ms_swiftshader": 46670,
+   "muenchen_fetch_ms": 6578,
+   "muenchen_bytes": 95662,
+   "zoom_anim": {
+    "frames": 17,
+    "max_fade_step_per_frame": 0.728,
+    "median_frame_ms": 192.4,
+    "sky_fade_frames": 3,
+    "city_fade_frames": 3
+   },
+   "card": {
+    "h2": "Elsa Abeles",
+    "place": "Vivió en Wien",
+    "note": "La lámpara marca la ciudad, no la casa: Wikidata solo da la ciudad de residencia, no la calle. Por eso su lámpara está en el cielo, sobre el ayuntamiento.",
+    "focus": "lampPlaque",
+    "dialog": "dialog"
+   },
+   "axe_card": {
+    "v": [],
+    "inc": [
+     "color-contrast",
+     "label-content-name-mismatch"
+    ]
+   },
+   "card_closed_by_escape": true,
+   "list": {
+    "h2": "Wien",
+    "rows": 17,
+    "count": "11.702 de 11.702"
+   },
+   "axe_list": {
+    "v": [],
+    "inc": [
+     "color-contrast",
+     "label-content-name-mismatch"
+    ]
+   },
+   "search": {
+    "q": "Hermine Bulling",
+    "status": "2 resultados",
+    "lamp_hits": 1
+   },
+   "axe_results": {
+    "v": [],
+    "inc": [
+     "color-contrast"
+    ]
+   },
+   "search_fly": {
+    "lit": "Q104420721",
+    "name": "Hermine Bulling",
+    "label": "Hermine Bulling",
+    "label_visible": true,
+    "x": 195,
+    "y": 142,
+    "W": 390,
+    "H": 844,
+    "inside": true,
+    "zoom": 17.6
+   },
+   "cookies": 0,
+   "axe_violations_total": 0
+  }
+ },
+ "third_party_hosts": [
+  "tiles.openfreemap.org"
+ ]
+}

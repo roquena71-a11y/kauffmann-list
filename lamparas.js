@@ -638,7 +638,7 @@
       const top = m.slice(0, 12);
       const html = `<li class="lamp-res lamp-res-h">${esc(tr('resHead')(fmtN(m.length)))}</li>` + top.map(l => `<li class="lamp-res"><button type="button" data-lamp="${esc(l._k)}"><div class="nm">${esc(l.n)}</div><div class="meta">${esc(tr('resMeta')(cityOf(l)))} · ${esc(fmtDate(l.b))} – ${esc(fmtDate(l.d))}</div></button></li>`).join('')
         + (m.length > top.length ? `<li class="lamp-res lamp-res-more">${esc(tr('resMore')(fmtN(m.length - top.length)))}</li>` : '');
-      list.insertAdjacentHTML('afterbegin', html); list.hidden = false;
+      list.insertAdjacentHTML('beforeend', html); list.hidden = false;   // después de las placas: los resultados del sitio no cambian de orden
     }
     injecting = false; fixStatus(m.length);
   }
