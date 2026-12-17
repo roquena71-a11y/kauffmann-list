@@ -1469,8 +1469,8 @@ function photoHtml(s){
   return `<figure class="photo" id="photoSlot">${flag}<a href="${commonsPage(s.img)}" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="${commonsThumb(s.img,480)}" alt="${esc(s.n||'')}"></a><figcaption><a href="${commonsPage(s.img)}" target="_blank" rel="noopener noreferrer">${esc(T('photo'))}</a></figcaption></figure>`;
 }
 function paintPhotoCredit(s){
-  if (!s || !s.img) return;
-  loadPhotoCredits().then(pack => {
+  if (!s || !s.img) return Promise.resolve();
+  return loadPhotoCredits().then(pack => {
     const fig = document.querySelector('#detail figure.photo figcaption');
     if (!fig || selected !== s.id) return;
     const credits = (pack && pack.credits) || pack || {};
@@ -1573,7 +1573,7 @@ function paintStory(s, rec){
 function loadStory(s){
   const slot = $('#storySlot');
   if (slot) slot.innerHTML = '<p class="story-wait">…</p>';
-  recordFor(s).then(async rec => {
+  return recordFor(s).then(async rec => {
     if (rec && rec.wp && !rec.wp.text){
       try {
         const t = await fetch('data/bio/text/'+encodeURIComponent(s.id)+'.json');
@@ -1629,7 +1629,18 @@ function dateFactValue(s, field, structured){
   return {primary: primary, note: note};
 }
 function openStone(id, fromMap){
-  if (TILEMODE && !byId.has(id)){ ensureStone(id).then(ok => { if (ok) openStone(id, fromMap); }); return; }   // v38: primero su tesela
+  if (TILEMODE && !byId.has(id)){   // v38: primero su tesela
+    // v52: en un enlace #s= en frío, las fechas, la foto, la historia y el índice de biografías se piden A LA VEZ que la tesela
+    // (antes, uno tras otro: la ficha quedaba incompleta «…» más de un segundo después de abrirse; caso Q44430510)
+    loadManifest(); sidecarsStart();
+    ensureStone(id).then(ok => {
+      if (!ok) return;
+      const s0 = byId.get(id), p0 = s0 && s0._aliasOf ? (byId.get(s0._aliasOf) || s0) : s0;
+      if (p0){ recordFor(p0).catch(() => null); if (p0.img || ADDED_PHOTOS[p0.id]) loadPhotoCredits(); }
+      openStone(id, fromMap);
+    });
+    return;
+  }
   if (!SIDECARS_READY){ sidecarsStart().then(() => openStone(id, fromMap)); return; }   // v34: nunca se elige la fecha en silencio
   let s = byId.get(id); if (!s) return;
   if (s._aliasOf) s = byId.get(s._aliasOf) || s;
@@ -1694,8 +1705,9 @@ function openStone(id, fromMap){
   $('#back').onclick = ()=>closeDetail(true);
   $('#share').onclick = e=>{ navigator.clipboard?.writeText(location.href); e.target.textContent=T('copied'); };
   renderSourceSearch(s, null);
-  loadStory(s);
-  paintPhotoCredit(s);
+  // v52: data-ready="1" en #detail cuando la historia, las fechas de la inscripción y el pie de la foto ya están pintados
+  d.dataset.ready = '0';
+  Promise.all([loadStory(s), paintPhotoCredit(s)]).then(() => { if (selected === s.id) d.dataset.ready = '1'; });
   if (window.KLMejoras) KLMejoras.onDetail(s);   // v47: retrato (P18) y «volver a la ruta»
   if (window.KLUI && typeof KLUI.setPanel === 'function') KLUI.setPanel(true);
 }

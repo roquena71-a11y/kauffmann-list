@@ -110,6 +110,10 @@ async def main():
                 if not (pg is T and k == 'start'): await pg.evaluate("id => { closeDetail(false); openStone(id); }", sid)
                 want = await pg.evaluate("id => { const s = byId.get(id); return s && s._aliasOf ? s._aliasOf : id; }", sid) if pg is F else None
                 await pg.wait_for_function("id => selected && !document.querySelector('#detail').hidden && (selected === id || (byId.get(id) && byId.get(id)._aliasOf === selected))", arg=sid, timeout=60000)
+                # v52: se compara la ficha COMPLETA (historia, fechas de la inscripción y pie de foto ya pintados: #detail[data-ready="1"]);
+                # antes se podía comparar a medio pintar («…») si la red o la CPU iban lentas. Si nunca se completa, es un fallo.
+                try: await pg.wait_for_function("() => document.querySelector('#detail').dataset.ready === '1'", timeout=60000)
+                except Exception: fails.append(f'ficha incompleta (sin data-ready) en {"carga rápida" if pg is T else "carga completa"}: {k} {sid}')
                 await pg.wait_for_timeout(600)
                 h.append(await pg.evaluate(STABLE, '#detail'))
             if h[0] != h[1]: fails.append(f'ficha distinta: {k} {sid}')

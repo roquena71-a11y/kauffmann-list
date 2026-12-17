@@ -46,3 +46,11 @@ Auditoría de navegador (pasada 4, después del ajuste del guion de prueba para 
 - Puerta rápida `PUERTA RÁPIDA: OK` (lint, HTML, 5.574 archivos de la API, simuladores 20/20). La puerta completa `tests/puerta-calidad.sh` se corre sobre el commit final antes de subir (el gancho pre-push exige su sello).
 
 Archivos de evidencia: `_v52/lamparas-informe.json`, `_v52/auditoria/audit-local-4.json`, `_v52/auditoria/lang-cards.json`, `_v52/auditoria/v23-perf-local.log`, `_v52/auditoria/axe-pages-local.log`.
+
+
+## Puerta completa — fallo detectado y corregido (17-12-2026)
+- La primera corrida de `tests/puerta-calidad.sh` sobre `0d37dd654` falló solo en `tests/v38-tiles-ui-check.py`: «ficha distinta: start Q44430510» (Berthold Nordon, Thomasiusstraße 15, Berlín-Moabit; placa real, no una lámpara).
+- Causa: en la carga rápida, un enlace `#s=` abierto en frío pintaba la ficha y DESPUÉS pedía el índice de biografías, el paquete de Berlín (3,4 MB), los créditos de fotos y los sidecars, uno tras otro. Durante ~1,2 s la ficha quedaba a medio pintar (sin «Nacimiento: 1863 según la inscripción», pie de foto genérico, «…» en lugar de «Su historia» y sin el enlace a la biografía de Stolpersteine in Berlin). Con la máquina cargada (puerta completa), la prueba comparaba esa ficha incompleta. Pasaba sola; no lo causan las lámparas ni cambia ningún dato.
+- Arreglo (`app3d.js`): (1) en `#s=` en frío, el índice de biografías y los sidecars se piden a la vez que la tesela y, al llegar la tesela, el paquete de su ciudad y los créditos de foto antes de pintar; (2) `#detail` lleva `data-ready="1"` cuando historia, fechas de la inscripción y pie de foto ya están pintados (`loadStory` y `paintPhotoCredit` devuelven su promesa).
+- Prueba (`tests/v38-tiles-ui-check.py`): más estricta, no más débil — compara la ficha COMPLETA (espera `data-ready="1"` en ambos modos, hasta 60 s; si no llega, falla «ficha incompleta»). Las 8 fichas comparadas siguen siendo las mismas.
+- Verificado: `v38-tiles-ui-check.py` OK en directo; ficha de Q44430510 idéntica en carga rápida y completa. Ninguna placa ni lámpara cambia.
