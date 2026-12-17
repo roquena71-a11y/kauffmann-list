@@ -673,7 +673,29 @@
         + (m.length > top.length ? `<li class="lamp-res lamp-res-more">${esc(tr('resMore')(fmtN(m.length - top.length)))}</li>` : '');
       list.insertAdjacentHTML('beforeend', html); list.hidden = false;   // después de las placas: los resultados del sitio no cambian de orden
     }
+    tidyWd();
     injecting = false; fixStatus(m.length);
+  }
+  // v51: la sección del sitio «Personas registradas en Wikidata (sin placa)» (people.js) llega después y se añade al final; muchas de
+  // esas personas tienen ya su lámpara y saldrían dos veces. Se quitan de esa sección las que tienen lámpara (mismo Q-id) y el grupo de
+  // lámparas vuelve a quedar al final, así las placas conservan su orden y cada persona sale una sola vez.
+  function tidyWd(){
+    const list = document.getElementById('results'); if (!list) return;
+    const qv = (document.getElementById('q') || {}).value || '', t = qTokens(qv);
+    const e = t && SH[shardOf(t)];
+    if (e && e.rows && list.querySelector('li.wd-hit')){
+      if (!e.ids) e.ids = new Set(e.rows.map(r => r.id));
+      let gone = 0;
+      list.querySelectorAll('li.wd-hit').forEach(li => { const b = li.querySelector('button[data-pid]'); if (b && e.ids.has(String(b.dataset.pid).replace(/^wd-/, ''))){ li.remove(); gone++; } });
+      const sep = list.querySelector('li.wd-sep');
+      if (sep){
+        if (!list.querySelector('li.wd-hit')) sep.remove();
+        else if (gone){ const st = sep.querySelector('.section-t') || sep; const mm = /^(.*·\s*)([\d.,]+)(\+?)$/.exec(st.textContent.trim());
+          if (mm && !mm[3]){ const n = Math.max(0, +mm[2].replace(/[.,]/g, '') - gone); st.textContent = mm[1] + fmtN(n); } }
+      }
+    }
+    const lamps = [...list.querySelectorAll(':scope > li.lamp-res')];
+    if (lamps.length && list.lastElementChild !== lamps[lamps.length - 1]) for (const li of lamps) list.appendChild(li);
   }
   function bindSearch(){
     const qi = document.getElementById('q'), list = document.getElementById('results'); if (!qi || !list) return;
@@ -683,7 +705,9 @@
       if (t) loadShard(shardOf(t)).then(() => { if (qi.value === v){ clearTimeout(sTmr); injectResults(); } });
     };
     qi.addEventListener('input', go); qi.addEventListener('focus', () => { loadIndex().catch(() => {}); });
-    new MutationObserver(() => { if (!injecting && qi.value && !list.querySelector('li.lamp-res')){ clearTimeout(sTmr); sTmr = setTimeout(injectResults, 30); } }).observe(list, {childList: true});
+    new MutationObserver(() => { if (injecting) return;
+      if (qi.value && !list.querySelector('li.lamp-res')){ clearTimeout(sTmr); sTmr = setTimeout(injectResults, 30); }
+      else if (qi.value){ injecting = true; tidyWd(); injecting = false; } }).observe(list, {childList: true});
     const st = document.getElementById('status'); if (st) new MutationObserver(() => { if (st.textContent !== stOut) fixStatus(); }).observe(st, {childList: true, characterData: true, subtree: true});
     list.addEventListener('click', e => {
       const b = e.target.closest('button[data-lamp]'); if (!b) return;
