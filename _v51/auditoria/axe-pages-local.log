@@ -1,0 +1,205 @@
+desktop index.html violaciones: 0 incompletos: 2
+    contraste medido index.html text 13.18 ≥ 4.5
+    contraste medido index.html #introSkip None ≥ 4.5
+    contraste medido index.html .intro-kicker None ≥ 4.5
+    contraste medido index.html #introTitle None ≥ 3
+    contraste medido index.html #introBody None ≥ 4.5
+desktop 2d/ violaciones: 0 incompletos: 2
+    contraste medido 2d/ h1 17.09 ≥ 4.5
+    contraste medido 2d/ div > p 12.71 ≥ 4.5
+    contraste medido 2d/ a[href="../"] 13.07 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-small.marker-cluster.leaflet-marker-icon:nth-child(7) > div > span 9.82 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(8) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(10) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(11) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-small.marker-cluster.leaflet-marker-icon:nth-child(12) > div > span 9.82 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(13) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-small.marker-cluster.leaflet-marker-icon:nth-child(40) > div > span 9.82 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-small.marker-cluster.leaflet-marker-icon:nth-child(42) > div > span 9.82 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(44) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(45) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-small.marker-cluster.leaflet-marker-icon:nth-child(46) > div > span 9.82 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(48) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(89) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-small.marker-cluster.leaflet-marker-icon:nth-child(91) > div > span 9.82 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-small.marker-cluster.leaflet-marker-icon:nth-child(93) > div > span 9.82 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(94) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(95) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(96) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(97) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(108) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(109) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-small.marker-cluster.leaflet-marker-icon:nth-child(110) > div > span 9.82 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(118) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(122) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(123) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-small.marker-cluster.leaflet-marker-icon:nth-child(124) > div > span 9.82 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(125) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(126) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(127) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(129) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(130) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(131) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(132) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(133) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(134) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(135) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(136) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(137) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(138) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(139) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(140) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(141) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(142) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(143) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(144) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-small.marker-cluster.leaflet-marker-icon:nth-child(145) > div > span 9.82 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(146) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(147) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(148) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(149) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(150) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(151) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(152) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(153) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-small.marker-cluster.leaflet-marker-icon:nth-child(155) > div > span 9.82 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(156) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(157) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(158) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(159) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(160) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(161) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(162) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(163) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(164) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(165) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(166) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(167) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(168) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(169) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(170) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(171) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(172) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(173) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(174) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(175) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(176) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(177) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(178) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(179) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(180) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(181) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(182) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(183) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(184) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .leaflet-control-zoom-out > span[aria-hidden="true"] 21 ≥ 3
+    contraste medido 2d/ .leaflet-control-attribution 11.72 ≥ 4.5
+    contraste medido 2d/ a[href$="leafletjs.com"] 4.58 ≥ 4.5
+    contraste medido 2d/ p:nth-child(1) 6.08 ≥ 4.5
+desktop impressum.html violaciones: 0 incompletos: 1
+    contraste medido impressum.html .brand > p 17.09 ≥ 4.5
+    contraste medido impressum.html button[data-l="de"] 17.09 ≥ 4.5
+    contraste medido impressum.html button[data-l="es"] 17.09 ≥ 4.5
+    contraste medido impressum.html button[data-l="en"] 17.09 ≥ 4.5
+desktop datenschutz.html violaciones: 0 incompletos: 1
+    contraste medido datenschutz.html .brand > p 17.09 ≥ 4.5
+    contraste medido datenschutz.html button[data-l="de"] 17.09 ≥ 4.5
+    contraste medido datenschutz.html button[data-l="es"] 17.09 ≥ 4.5
+    contraste medido datenschutz.html button[data-l="en"] 17.09 ≥ 4.5
+desktop correcciones.html violaciones: 0 incompletos: 1
+    contraste medido correcciones.html .brand > p 17.09 ≥ 4.5
+    contraste medido correcciones.html button[data-l="de"] 17.09 ≥ 4.5
+    contraste medido correcciones.html button[data-l="es"] 17.09 ≥ 4.5
+    contraste medido correcciones.html button[data-l="en"] 17.09 ≥ 4.5
+desktop 404.html violaciones: 0 incompletos: 1
+    contraste medido 404.html header > a[href$="kauffmann-list/"] 17.09 ≥ 4.5
+    decorativo (aria-hidden, en ALLOW) 404.html .stone
+desktop proyecto/ violaciones: 0 incompletos: 2
+    contraste medido proyecto/ .brand > div > p 17.09 ≥ 4.5
+    contraste medido proyecto/ .status 13.07 ≥ 4.5
+    contraste medido proyecto/ button[data-lang="de"] 17.09 ≥ 4.5
+    contraste medido proyecto/ button[data-lang="en"] 17.09 ≥ 4.5
+    contraste medido proyecto/ button[data-lang="es"] 17.09 ≥ 4.5
+desktop proyecto/blatt-de.html violaciones: 0 incompletos: 0
+desktop proyecto/blatt-en.html violaciones: 0 incompletos: 0
+mobile index.html violaciones: 0 incompletos: 2
+    contraste medido index.html text 13.18 ≥ 4.5
+    contraste medido index.html #introSkip None ≥ 4.5
+    contraste medido index.html .intro-kicker None ≥ 4.5
+    contraste medido index.html #introTitle None ≥ 3
+    contraste medido index.html #introBody None ≥ 4.5
+mobile 2d/ violaciones: 1 incompletos: 2
+    contraste medido 2d/ h1 17.09 ≥ 4.5
+    contraste medido 2d/ div > p 12.71 ≥ 4.5
+    contraste medido 2d/ a[href="../"] 13.07 ≥ 4.5
+    contraste medido 2d/ #q 21 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(1) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(2) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(3) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(5) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(6) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(7) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(8) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(9) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(10) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(11) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(12) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(13) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(14) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(15) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(16) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(17) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(18) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(19) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(20) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(22) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(23) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(24) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-medium.marker-cluster.leaflet-marker-icon:nth-child(28) > div > span 10.96 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(29) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(30) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(31) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(33) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(34) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(35) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(36) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(37) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(38) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(39) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(40) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(41) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(42) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(43) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(44) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(45) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .marker-cluster-large.marker-cluster.leaflet-marker-icon:nth-child(46) > div > span 7.63 ≥ 4.5
+    contraste medido 2d/ .leaflet-control-zoom-out > span[aria-hidden="true"] 21 ≥ 3
+    contraste medido 2d/ .leaflet-control-attribution 11.72 ≥ 4.5
+    contraste medido 2d/ a[href$="leafletjs.com"] 4.58 ≥ 4.5
+mobile impressum.html violaciones: 0 incompletos: 1
+    contraste medido impressum.html .brand > p 17.09 ≥ 4.5
+    contraste medido impressum.html button[data-l="de"] 17.09 ≥ 4.5
+    contraste medido impressum.html button[data-l="es"] 17.09 ≥ 4.5
+    contraste medido impressum.html button[data-l="en"] 17.09 ≥ 4.5
+mobile datenschutz.html violaciones: 0 incompletos: 1
+    contraste medido datenschutz.html .brand > p 17.09 ≥ 4.5
+    contraste medido datenschutz.html button[data-l="de"] 17.09 ≥ 4.5
+    contraste medido datenschutz.html button[data-l="es"] 17.09 ≥ 4.5
+    contraste medido datenschutz.html button[data-l="en"] 17.09 ≥ 4.5
+mobile correcciones.html violaciones: 0 incompletos: 1
+    contraste medido correcciones.html .brand > p 17.09 ≥ 4.5
+    contraste medido correcciones.html button[data-l="de"] 17.09 ≥ 4.5
+    contraste medido correcciones.html button[data-l="es"] 17.09 ≥ 4.5
+    contraste medido correcciones.html button[data-l="en"] 17.09 ≥ 4.5
+mobile 404.html violaciones: 0 incompletos: 1
+    contraste medido 404.html header > a[href$="kauffmann-list/"] 17.09 ≥ 4.5
+    decorativo (aria-hidden, en ALLOW) 404.html .stone
+mobile proyecto/ violaciones: 0 incompletos: 2
+    contraste medido proyecto/ .brand > div > p 17.09 ≥ 4.5
+    contraste medido proyecto/ .status 13.07 ≥ 4.5
+    contraste medido proyecto/ button[data-lang="de"] 17.09 ≥ 4.5
+    contraste medido proyecto/ button[data-lang="en"] 17.09 ≥ 4.5
+    contraste medido proyecto/ button[data-lang="es"] 17.09 ≥ 4.5
+mobile proyecto/blatt-de.html violaciones: 0 incompletos: 0
+mobile proyecto/blatt-en.html violaciones: 0 incompletos: 0
+axe-pages-check: OK

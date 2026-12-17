@@ -1,0 +1,363 @@
+{
+ "blocked": [],
+ "errors": [],
+ "hosts": {
+  "127.0.0.1": 111,
+  "tiles.openfreemap.org": 145
+ },
+ "runs": {
+  "escritorio": {
+   "ready_s": 3.2,
+   "initial_zoom": 4.51,
+   "initial_lamp_requests": [],
+   "state0": "index:no ",
+   "index": {
+    "ciudades": 1868,
+    "n": 82701
+   },
+   "prag": {
+    "ready_ms_swiftshader": 48229,
+    "n": 29773,
+    "fetch": [
+     {
+      "u": "c/prag.json",
+      "ms": 36757,
+      "b": 3741833
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 29773
+   },
+   "bruenn": {
+    "ready_ms_swiftshader": 54838,
+    "n": 6489,
+    "fetch": [
+     {
+      "u": "c/bruenn.json",
+      "ms": 4946,
+      "b": 720593
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 6489
+   },
+   "frankfurt-am-main": {
+    "ready_ms_swiftshader": 54753,
+    "n": 1336,
+    "fetch": [
+     {
+      "u": "c/frankfurt-am-main.json",
+      "ms": 5042,
+      "b": 152713
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 1336
+   },
+   "berlin": {
+    "ready_ms_swiftshader": 58737,
+    "n": 2408,
+    "fetch": [
+     {
+      "u": "c/berlin.json",
+      "ms": 5057,
+      "b": 319424
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 2408
+   },
+   "hamburg": {
+    "ready_ms_swiftshader": 62707,
+    "n": 634,
+    "fetch": [
+     {
+      "u": "c/hamburg.json",
+      "ms": 5525,
+      "b": 72047
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 634
+   },
+   "wien": {
+    "ready_ms_swiftshader": 69136,
+    "n": 11702,
+    "fetch": [
+     {
+      "u": "c/wien.json",
+      "ms": 6450,
+      "b": 1310954
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 11702
+   },
+   "loaded_cities_after_tour": "index:done prag:done wien:done bruenn:done berlin:done frankfurt-am-main:done hamburg:done",
+   "zoom_anim_prag": {
+    "frames": 13,
+    "max_fade_step_per_frame": 0.749,
+    "median_frame_ms": 350.9,
+    "sky_fade_frames": 3,
+    "city_fade_frames": 2
+   },
+   "card": {
+    "id": "Q104421919",
+    "h2": "Hilda Brodavková",
+    "place": "Vivió en Praha (Prag) · Praha XII",
+    "note": "La lámpara marca la ciudad, no la casa: Wikidata solo da la ciudad de residencia, no la calle. Por eso su lámpara está en el cielo, sobre el ayuntamiento.",
+    "src": "Datos: Wikidata (CC0). Lugar de la lámpara: ayuntamiento, © OpenStreetMap contributors (ODbL).",
+    "focus": "lampPlaque",
+    "dialog": "dialog"
+   },
+   "axe_card": {
+    "v": [],
+    "inc": [
+     "color-contrast",
+     "label-content-name-mismatch"
+    ]
+   },
+   "card_closed_by_escape": true,
+   "list": {
+    "h2": "Praha (Prag)",
+    "rows": 17,
+    "count": "29.773 de 29.773"
+   },
+   "axe_list": {
+    "v": [],
+    "inc": [
+     "color-contrast",
+     "label-content-name-mismatch"
+    ]
+   },
+   "search_target": {
+    "city": "ricany",
+    "city_name": "Říčany",
+    "id": "Q104208297",
+    "n": "Anna Adlerová",
+    "loaded_before": false
+   },
+   "search": {
+    "q": "Anna Adlerová",
+    "status": "10 resultados (grafías parecidas)",
+    "lamp_hits": 8,
+    "target_hit": true,
+    "first_li_is_lamp": false,
+    "plaque_hits": 2,
+    "lamp_after_all_plaques": true,
+    "shards": [
+     {
+      "u": "buscar/a.json",
+      "ms": 25,
+      "b": 596206
+     }
+    ]
+   },
+   "axe_results": {
+    "v": [],
+    "inc": [
+     "color-contrast"
+    ]
+   },
+   "search_fly": {
+    "lit": "Q104208297",
+    "name": "Anna Adlerová",
+    "label": "Anna Adlerová",
+    "label_visible": true,
+    "x": 483,
+    "y": 261,
+    "W": 966,
+    "H": 631,
+    "inside": true,
+    "zoom": 17.6
+   },
+   "search_city_loaded": true,
+   "cookies": 0,
+   "axe_violations_total": 0
+  },
+  "movil": {
+   "ready_s": 2.98,
+   "initial_zoom": 3.41,
+   "initial_lamp_requests": [],
+   "state0": "index:no ",
+   "index": {
+    "ciudades": 1868,
+    "n": 82701
+   },
+   "prag": {
+    "ready_ms_swiftshader": 61200,
+    "n": 29773,
+    "fetch": [
+     {
+      "u": "c/prag.json",
+      "ms": 50259,
+      "b": 3741833
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 29773
+   },
+   "bruenn": {
+    "ready_ms_swiftshader": 69602,
+    "n": 6489,
+    "fetch": [
+     {
+      "u": "c/bruenn.json",
+      "ms": 4861,
+      "b": 720593
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 6489
+   },
+   "frankfurt-am-main": {
+    "ready_ms_swiftshader": 63341,
+    "n": 1336,
+    "fetch": [
+     {
+      "u": "c/frankfurt-am-main.json",
+      "ms": 5272,
+      "b": 152713
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 1336
+   },
+   "berlin": {
+    "ready_ms_swiftshader": 69334,
+    "n": 2408,
+    "fetch": [
+     {
+      "u": "c/berlin.json",
+      "ms": 5528,
+      "b": 319424
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 2408
+   },
+   "hamburg": {
+    "ready_ms_swiftshader": 67467,
+    "n": 634,
+    "fetch": [
+     {
+      "u": "c/hamburg.json",
+      "ms": 4563,
+      "b": 72047
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 634
+   },
+   "wien": {
+    "ready_ms_swiftshader": 72027,
+    "n": 11702,
+    "fetch": [
+     {
+      "u": "c/wien.json",
+      "ms": 4657,
+      "b": 1310954
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 11702
+   },
+   "loaded_cities_after_tour": "index:done prag:done wien:done bruenn:done berlin:done frankfurt-am-main:done hamburg:done",
+   "zoom_anim_prag": {
+    "frames": 19,
+    "max_fade_step_per_frame": 0.518,
+    "median_frame_ms": 233.9,
+    "sky_fade_frames": 3,
+    "city_fade_frames": 3
+   },
+   "card": {
+    "id": "Q104421919",
+    "h2": "Hilda Brodavková",
+    "place": "Vivió en Praha (Prag) · Praha XII",
+    "note": "La lámpara marca la ciudad, no la casa: Wikidata solo da la ciudad de residencia, no la calle. Por eso su lámpara está en el cielo, sobre el ayuntamiento.",
+    "src": "Datos: Wikidata (CC0). Lugar de la lámpara: ayuntamiento, © OpenStreetMap contributors (ODbL).",
+    "focus": "lampPlaque",
+    "dialog": "dialog"
+   },
+   "axe_card": {
+    "v": [],
+    "inc": [
+     "color-contrast",
+     "label-content-name-mismatch"
+    ]
+   },
+   "card_closed_by_escape": true,
+   "list": {
+    "h2": "Praha (Prag)",
+    "rows": 17,
+    "count": "29.773 de 29.773"
+   },
+   "axe_list": {
+    "v": [],
+    "inc": [
+     "color-contrast",
+     "label-content-name-mismatch"
+    ]
+   },
+   "search_target": {
+    "city": "sedlec-prcice",
+    "city_name": "Sedlec-Prčice",
+    "id": "Q104248862",
+    "n": "Anna Benešová",
+    "loaded_before": false
+   },
+   "search": {
+    "q": "Anna Benešová",
+    "status": "5 resultados (grafías parecidas)",
+    "lamp_hits": 4,
+    "target_hit": true,
+    "first_li_is_lamp": false,
+    "plaque_hits": 1,
+    "lamp_after_all_plaques": true,
+    "shards": [
+     {
+      "u": "buscar/a.json",
+      "ms": 9,
+      "b": 596206
+     }
+    ]
+   },
+   "axe_results": {
+    "v": [],
+    "inc": [
+     "color-contrast"
+    ]
+   },
+   "search_fly": {
+    "lit": "Q104248862",
+    "name": "Anna Benešová",
+    "label": "Anna Benešová",
+    "label_visible": true,
+    "x": 195,
+    "y": 142,
+    "W": 390,
+    "H": 844,
+    "inside": true,
+    "zoom": 17.6
+   },
+   "search_city_loaded": true,
+   "cookies": 0,
+   "axe_violations_total": 0
+  }
+ },
+ "third_party_hosts": [
+  "tiles.openfreemap.org"
+ ]
+}

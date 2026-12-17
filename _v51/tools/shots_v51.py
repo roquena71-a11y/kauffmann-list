@@ -37,7 +37,7 @@ async def city_run(pg, c, pre, mobile=False, close=True):
     await pg.wait_for_function("k=>KLLamps.state().includes(k+':done') && map.getLayer('lamp-light')", arg=k, timeout=180000)
     await shot(pg, f'{pre}{k}-01-ciudad-una-lampara', 9000)
     INFO[f'{pre}{k}_city_view'] = await pg.evaluate("KLLamps.inView().filter(l=>l._isCity).map(l=>l._city)")
-    r = min(c['r'] * 0.5, 160)
+    r = min(c['r'] * 0.15, 60)                                  # descentrado hacia el norte, dentro del cielo (Praga: radio 912 m)
     await pg.evaluate("c=>map.jumpTo(c)", {"center": north(c, r), "zoom": 17.4, "pitch": 52, "bearing": -12})
     await shot(pg, f'{pre}{k}-02-cerca-cielo-ordenado', 9000)
     if close:
