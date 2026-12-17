@@ -1,0 +1,116 @@
+{
+ "escritorio-es": {
+  "born": {
+   "id": "Q104652914",
+   "h2": "Erna Gellert",
+   "place": "Nació en Berlin",
+   "note": "La lámpara marca su ciudad de nacimiento, no su casa: Wikidata no da dónde vivió esta persona, solo dónde nació. Por eso su lámpara está en el cielo, sobre el ayuntamiento de su ciudad natal.",
+   "lang": "es"
+  },
+  "lived": {
+   "id": "Q106475237",
+   "h2": "Alfred Hirschfeld",
+   "place": "Vivió en Berlin · Tempelhof-Schöneberg",
+   "note": "La lámpara marca la ciudad, no la casa: Wikidata solo da la ciudad de residencia, no la calle. Por eso su lámpara está en el cielo, sobre el ayuntamiento.",
+   "lang": "es"
+  },
+  "errors": [],
+  "console_errors": [],
+  "cookies": 0
+ },
+ "escritorio-de": {
+  "born": {
+   "id": "Q104652914",
+   "h2": "Erna Gellert",
+   "place": "Geboren in Berlin",
+   "note": "Die Lampe markiert den Geburtsort, nicht das Haus: Wikidata nennt keinen Wohnort dieser Person, nur den Geburtsort. Deshalb schwebt ihre Lampe im Himmel über dem Rathaus ihrer Geburtsstadt.",
+   "lang": "de"
+  },
+  "lived": {
+   "id": "Q106475237",
+   "h2": "Alfred Hirschfeld",
+   "place": "Wohnte in Berlin · Tempelhof-Schöneberg",
+   "note": "Die Lampe markiert die Stadt, nicht das Haus: Wikidata nennt nur den Wohnort, keine Straße. Deshalb schwebt ihre Lampe im Himmel über dem Rathaus.",
+   "lang": "de"
+  },
+  "errors": [],
+  "console_errors": [],
+  "cookies": 0
+ },
+ "escritorio-en": {
+  "born": {
+   "id": "Q104652914",
+   "h2": "Erna Gellert",
+   "place": "Born in Berlin",
+   "note": "The lamp marks their town of birth, not their house: Wikidata gives no place where this person lived, only where they were born. That is why their lamp floats in the sky above the City Hall of their birthplace.",
+   "lang": "en"
+  },
+  "lived": {
+   "id": "Q106475237",
+   "h2": "Alfred Hirschfeld",
+   "place": "Lived in Berlin · Tempelhof-Schöneberg",
+   "note": "The lamp marks the city, not the house: Wikidata gives only the city of residence, not the street. That is why their lamp floats in the sky above the City Hall.",
+   "lang": "en"
+  },
+  "errors": [],
+  "console_errors": [],
+  "cookies": 0
+ },
+ "movil-es": {
+  "born": {
+   "id": "Q104652914",
+   "h2": "Erna Gellert",
+   "place": "Nació en Berlin",
+   "note": "La lámpara marca su ciudad de nacimiento, no su casa: Wikidata no da dónde vivió esta persona, solo dónde nació. Por eso su lámpara está en el cielo, sobre el ayuntamiento de su ciudad natal.",
+   "lang": "es"
+  },
+  "lived": {
+   "id": "Q106475237",
+   "h2": "Alfred Hirschfeld",
+   "place": "Vivió en Berlin · Tempelhof-Schöneberg",
+   "note": "La lámpara marca la ciudad, no la casa: Wikidata solo da la ciudad de residencia, no la calle. Por eso su lámpara está en el cielo, sobre el ayuntamiento.",
+   "lang": "es"
+  },
+  "errors": [],
+  "console_errors": [],
+  "cookies": 0
+ },
+ "movil-de": {
+  "born": {
+   "id": "Q104652914",
+   "h2": "Erna Gellert",
+   "place": "Geboren in Berlin",
+   "note": "Die Lampe markiert den Geburtsort, nicht das Haus: Wikidata nennt keinen Wohnort dieser Person, nur den Geburtsort. Deshalb schwebt ihre Lampe im Himmel über dem Rathaus ihrer Geburtsstadt.",
+   "lang": "de"
+  },
+  "lived": {
+   "id": "Q106475237",
+   "h2": "Alfred Hirschfeld",
+   "place": "Wohnte in Berlin · Tempelhof-Schöneberg",
+   "note": "Die Lampe markiert die Stadt, nicht das Haus: Wikidata nennt nur den Wohnort, keine Straße. Deshalb schwebt ihre Lampe im Himmel über dem Rathaus.",
+   "lang": "de"
+  },
+  "errors": [],
+  "console_errors": [],
+  "cookies": 0
+ },
+ "movil-en": {
+  "born": {
+   "id": "Q104652914",
+   "h2": "Erna Gellert",
+   "place": "Born in Berlin",
+   "note": "The lamp marks their town of birth, not their house: Wikidata gives no place where this person lived, only where they were born. That is why their lamp floats in the sky above the City Hall of their birthplace.",
+   "lang": "en"
+  },
+  "lived": {
+   "id": "Q106475237",
+   "h2": "Alfred Hirschfeld",
+   "place": "Lived in Berlin · Tempelhof-Schöneberg",
+   "note": "The lamp marks the city, not the house: Wikidata gives only the city of residence, not the street. That is why their lamp floats in the sky above the City Hall.",
+   "lang": "en"
+  },
+  "errors": [],
+  "console_errors": [],
+  "cookies": 0
+ }
+}

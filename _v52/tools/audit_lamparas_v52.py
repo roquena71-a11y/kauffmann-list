@@ -32,6 +32,8 @@ async def run(p, name, w, h, dpr, mobile):
     await ctx.route('**/*', block)
     await ctx.add_init_script("localStorage.setItem('kauffmann.introSeen','1');")
     pg = await ctx.new_page(); pg.on('pageerror', lambda e: R['errors'].append(f'{name}: {e}'))
+    R.setdefault('console_errors', [])
+    pg.on('console', lambda m, name=name: R['console_errors'].append(f'{name}: {m.text}') if m.type == 'error' else None)
     t0 = time.time()
     await pg.goto(BASE + '?intro=0&lang=es', wait_until='load')
     await pg.wait_for_function('window.KLLamps && window.map && map.getLayer("sel-glow")', timeout=180000)
@@ -115,8 +117,17 @@ async def run(p, name, w, h, dpr, mobile):
     out['search_fly'] = await pg.evaluate("()=>{const l=KLLamps.lamps.find(x=>x._k===KLLamps.litKey);if(!l)return {lit:KLLamps.litKey,missing:true};const h=KLLamps.headPx(l),W=map.getContainer().clientWidth,H=map.getContainer().clientHeight;const lit=document.getElementById('lampLit');return {lit:KLLamps.litKey,name:l.n,label:lit.textContent,label_visible:!lit.hidden,x:Math.round(h.x),y:Math.round(h.y),W,H,inside:h.x>0&&h.x<W&&h.y>0&&h.y<H,zoom:+map.getZoom().toFixed(2)}}")
     out['search_city_loaded'] = await pg.evaluate("k=>KLLamps.state().includes(k+':done')", small['k'])
     # v52: búsqueda de una persona con lámpara de nacimiento de una ciudad pequeña
-    smallb = [c for c in IX['ciudades'] if c['k'] not in CITIES and c.get('nn', 0) >= 1 and 3 <= c['n'] <= 40][5 if mobile else 2]
-    pb = [x for x in (await pg.evaluate("f=>fetch(f).then(r=>r.json())", 'data/lamparas/c/' + smallb['k'] + '.json'))['lamps'] if x.get('t') == 'n'][0]
+    # v52 (auditoría): la búsqueda muestra como mucho 12 lámparas («y N más: escriba más letras»); un nombre muy repetido
+    # (p. ej. «Richard Kohn», 15 lámparas) puede quedar fuera de esas 12 aunque la búsqueda funcione. Se elige la primera persona
+    # de nacimiento cuyo nombre completo coincide con ≤ 12 lámparas, para poder pulsar su resultado.
+    cands = [c for c in IX['ciudades'] if c['k'] not in CITIES and c.get('nn', 0) >= 1 and 3 <= c['n'] <= 40][5 if mobile else 2:]
+    smallb = pb = None
+    for c in cands:
+        for x in [x for x in (await pg.evaluate("f=>fetch(f).then(r=>r.json())", 'data/lamparas/c/' + c['k'] + '.json'))['lamps'] if x.get('t') == 'n']:
+            shard = await pg.evaluate("ch=>fetch('data/lamparas/buscar/' + ch + '.json').then(r=>r.json()).then(j=>j.p)", (lambda c0: c0 if 'a' <= c0 <= 'z' else '0')(x['n'].strip().lower()[0]))
+            if sum(1 for r in shard if r[1] == x['n']) <= 12:
+                smallb, pb = c, x; break
+        if pb: break
     await pg.evaluate("c=>map.jumpTo({center:c, zoom:6, pitch:0, bearing:0})", [12.5, 50.5]); await pg.wait_for_timeout(1500)
     for _ in range(4):
         if not await pg.evaluate("!!document.getElementById('q').closest('[inert]')"): break

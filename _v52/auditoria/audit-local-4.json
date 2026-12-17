@@ -1,0 +1,434 @@
+{
+ "blocked": [],
+ "errors": [],
+ "hosts": {
+  "127.0.0.1": 126,
+  "tiles.openfreemap.org": 161
+ },
+ "runs": {
+  "escritorio": {
+   "ready_s": 1.92,
+   "initial_zoom": 4.51,
+   "initial_lamp_requests": [],
+   "state0": "index:no ",
+   "index": {
+    "ciudades": 2824,
+    "n": 92057
+   },
+   "prag": {
+    "ready_ms_swiftshader": 43644,
+    "n": 29872,
+    "fetch": [
+     {
+      "u": "c/prag.json",
+      "ms": 34873,
+      "b": 3754140
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 29872
+   },
+   "bruenn": {
+    "ready_ms_swiftshader": 49772,
+    "n": 6530,
+    "fetch": [
+     {
+      "u": "c/bruenn.json",
+      "ms": 4068,
+      "b": 725732
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 6530
+   },
+   "frankfurt-am-main": {
+    "ready_ms_swiftshader": 53942,
+    "n": 1448,
+    "fetch": [
+     {
+      "u": "c/frankfurt-am-main.json",
+      "ms": 4163,
+      "b": 166310
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 1448
+   },
+   "berlin": {
+    "ready_ms_swiftshader": 57287,
+    "n": 3213,
+    "fetch": [
+     {
+      "u": "c/berlin.json",
+      "ms": 4906,
+      "b": 416891
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 3213
+   },
+   "hamburg": {
+    "ready_ms_swiftshader": 61573,
+    "n": 697,
+    "fetch": [
+     {
+      "u": "c/hamburg.json",
+      "ms": 5089,
+      "b": 79922
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 697
+   },
+   "wien": {
+    "ready_ms_swiftshader": 66343,
+    "n": 13324,
+    "fetch": [
+     {
+      "u": "c/wien.json",
+      "ms": 5514,
+      "b": 1503576
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 13324
+   },
+   "loaded_cities_after_tour": "index:done prag:done wien:done bruenn:done berlin:done frankfurt-am-main:done hamburg:done",
+   "zoom_anim_prag": {
+    "frames": 14,
+    "max_fade_step_per_frame": 0.798,
+    "median_frame_ms": 189.5,
+    "sky_fade_frames": 3,
+    "city_fade_frames": 1
+   },
+   "card": {
+    "id": "Q104421896",
+    "h2": "Rudolf Brod",
+    "place": "Vivió en Praha (Prag) · Praha I",
+    "note": "La lámpara marca la ciudad, no la casa: Wikidata solo da la ciudad de residencia, no la calle. Por eso su lámpara está en el cielo, sobre el ayuntamiento.",
+    "src": "Datos: Wikidata (CC0). Lugar de la lámpara: ayuntamiento, © OpenStreetMap contributors (ODbL).",
+    "focus": "lampPlaque",
+    "dialog": "dialog"
+   },
+   "axe_card": {
+    "v": [],
+    "inc": [
+     "color-contrast",
+     "label-content-name-mismatch"
+    ]
+   },
+   "card_closed_by_escape": true,
+   "born_lamps_loaded_berlin": 804,
+   "card_born": {
+    "id": "Q106593804",
+    "h2": "Fritz Rothstein (Rothschild)",
+    "place": "Nació en Berlin",
+    "note": "La lámpara marca su ciudad de nacimiento, no su casa: Wikidata no da dónde vivió esta persona, solo dónde nació. Por eso su lámpara está en el cielo, sobre el ayuntamiento de su ciudad natal.",
+    "src": "Datos: Wikidata (CC0). Lugar de la lámpara: ayuntamiento, © OpenStreetMap contributors (ODbL).",
+    "dialog": "dialog"
+   },
+   "axe_card_born": {
+    "v": [],
+    "inc": [
+     "color-contrast",
+     "label-content-name-mismatch"
+    ]
+   },
+   "list_berlin": {
+    "h2": "Berlin",
+    "note": "3.213 personas de Wikidata (CC0) sin placa en el mapa, por apellido: 2.409 vivieron en Berlin y 804 nacieron allí (Wikidata no da dónde vivieron). Wikidata solo da la ciudad, no la calle: la lámpara marca la ciudad, no la casa.",
+    "rows": 17,
+    "born_rows_visible": 8,
+    "count": "3.213 de 3.213"
+   },
+   "list": {
+    "h2": "Praha (Prag)",
+    "rows": 17,
+    "count": "29.872 de 29.872"
+   },
+   "axe_list": {
+    "v": [],
+    "inc": [
+     "color-contrast",
+     "label-content-name-mismatch"
+    ]
+   },
+   "search_target": {
+    "city": "bechyne",
+    "city_name": "Bechyně",
+    "id": "Q104449008",
+    "n": "Alfred Eisler",
+    "loaded_before": false
+   },
+   "search": {
+    "q": "Alfred Eisler",
+    "status": "2 resultados",
+    "lamp_hits": 1,
+    "target_hit": true,
+    "first_li_is_lamp": true,
+    "plaque_hits": 0,
+    "lamp_after_all_plaques": true,
+    "shards": [
+     {
+      "u": "buscar/a.json",
+      "ms": 10,
+      "b": 664839
+     }
+    ]
+   },
+   "axe_results": {
+    "v": [],
+    "inc": [
+     "color-contrast"
+    ]
+   },
+   "search_fly": {
+    "lit": "Q104449008",
+    "name": "Alfred Eisler",
+    "label": "Alfred Eisler",
+    "label_visible": true,
+    "x": 483,
+    "y": 261,
+    "W": 966,
+    "H": 631,
+    "inside": true,
+    "zoom": 17.6
+   },
+   "search_city_loaded": true,
+   "search_born": {
+    "q": "Gisela Österreicherová",
+    "city": "zdar-nad-sazavou",
+    "id": "Q105568030",
+    "target_meta": "Nació en Žďár nad Sázavou · su lámpara en el cielo sobre el ayuntamiento · 04.05.1873 – 13.05.1944",
+    "lamp_after_all_plaques": true
+   },
+   "search_born_fly": {
+    "lit": "Q105568030",
+    "label": "Gisela Österreicherová",
+    "visible": true
+   },
+   "cookies": 0,
+   "axe_violations_total": 0
+  },
+  "movil": {
+   "ready_s": 2.44,
+   "initial_zoom": 3.41,
+   "initial_lamp_requests": [],
+   "state0": "index:no ",
+   "index": {
+    "ciudades": 2824,
+    "n": 92057
+   },
+   "prag": {
+    "ready_ms_swiftshader": 51026,
+    "n": 29872,
+    "fetch": [
+     {
+      "u": "c/prag.json",
+      "ms": 41846,
+      "b": 3754140
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 29872
+   },
+   "bruenn": {
+    "ready_ms_swiftshader": 51848,
+    "n": 6530,
+    "fetch": [
+     {
+      "u": "c/bruenn.json",
+      "ms": 4421,
+      "b": 725732
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 6530
+   },
+   "frankfurt-am-main": {
+    "ready_ms_swiftshader": 50196,
+    "n": 1448,
+    "fetch": [
+     {
+      "u": "c/frankfurt-am-main.json",
+      "ms": 4327,
+      "b": 166310
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 1448
+   },
+   "berlin": {
+    "ready_ms_swiftshader": 55364,
+    "n": 3213,
+    "fetch": [
+     {
+      "u": "c/berlin.json",
+      "ms": 4520,
+      "b": 416891
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 3213
+   },
+   "hamburg": {
+    "ready_ms_swiftshader": 59692,
+    "n": 697,
+    "fetch": [
+     {
+      "u": "c/hamburg.json",
+      "ms": 5072,
+      "b": 79922
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 697
+   },
+   "wien": {
+    "ready_ms_swiftshader": 65423,
+    "n": 13324,
+    "fetch": [
+     {
+      "u": "c/wien.json",
+      "ms": 5307,
+      "b": 1503576
+     }
+    ],
+    "city_lamp_in_view": true,
+    "sky_lamps_in_view_z15": 0,
+    "people_loaded": 13324
+   },
+   "loaded_cities_after_tour": "index:done prag:done wien:done bruenn:done berlin:done frankfurt-am-main:done hamburg:done",
+   "zoom_anim_prag": {
+    "frames": 20,
+    "max_fade_step_per_frame": 0.481,
+    "median_frame_ms": 170.6,
+    "sky_fade_frames": 3,
+    "city_fade_frames": 3
+   },
+   "card": {
+    "id": "Q104421896",
+    "h2": "Rudolf Brod",
+    "place": "Vivió en Praha (Prag) · Praha I",
+    "note": "La lámpara marca la ciudad, no la casa: Wikidata solo da la ciudad de residencia, no la calle. Por eso su lámpara está en el cielo, sobre el ayuntamiento.",
+    "src": "Datos: Wikidata (CC0). Lugar de la lámpara: ayuntamiento, © OpenStreetMap contributors (ODbL).",
+    "focus": "lampPlaque",
+    "dialog": "dialog"
+   },
+   "axe_card": {
+    "v": [],
+    "inc": [
+     "color-contrast",
+     "label-content-name-mismatch"
+    ]
+   },
+   "card_closed_by_escape": true,
+   "born_lamps_loaded_berlin": 804,
+   "card_born": {
+    "id": "Q106593804",
+    "h2": "Fritz Rothstein (Rothschild)",
+    "place": "Nació en Berlin",
+    "note": "La lámpara marca su ciudad de nacimiento, no su casa: Wikidata no da dónde vivió esta persona, solo dónde nació. Por eso su lámpara está en el cielo, sobre el ayuntamiento de su ciudad natal.",
+    "src": "Datos: Wikidata (CC0). Lugar de la lámpara: ayuntamiento, © OpenStreetMap contributors (ODbL).",
+    "dialog": "dialog"
+   },
+   "axe_card_born": {
+    "v": [],
+    "inc": [
+     "color-contrast",
+     "label-content-name-mismatch"
+    ]
+   },
+   "list_berlin": {
+    "h2": "Berlin",
+    "note": "3.213 personas de Wikidata (CC0) sin placa en el mapa, por apellido: 2.409 vivieron en Berlin y 804 nacieron allí (Wikidata no da dónde vivieron). Wikidata solo da la ciudad, no la calle: la lámpara marca la ciudad, no la casa.",
+    "rows": 16,
+    "born_rows_visible": 8,
+    "count": "3.213 de 3.213"
+   },
+   "list": {
+    "h2": "Praha (Prag)",
+    "rows": 16,
+    "count": "29.872 de 29.872"
+   },
+   "axe_list": {
+    "v": [],
+    "inc": [
+     "color-contrast",
+     "label-content-name-mismatch"
+    ]
+   },
+   "search_target": {
+    "city": "kostelec-nad-cernymi-lesy",
+    "city_name": "Kostelec nad Černými lesy",
+    "id": "Q104208985",
+    "n": "Anna Alferiová",
+    "loaded_before": false
+   },
+   "search": {
+    "q": "Anna Alferiová",
+    "status": "2 resultados",
+    "lamp_hits": 1,
+    "target_hit": true,
+    "first_li_is_lamp": true,
+    "plaque_hits": 0,
+    "lamp_after_all_plaques": true,
+    "shards": [
+     {
+      "u": "buscar/a.json",
+      "ms": 11,
+      "b": 664839
+     }
+    ]
+   },
+   "axe_results": {
+    "v": [],
+    "inc": [
+     "color-contrast"
+    ]
+   },
+   "search_fly": {
+    "lit": "Q104208985",
+    "name": "Anna Alferiová",
+    "label": "Anna Alferiová",
+    "label_visible": true,
+    "x": 195,
+    "y": 142,
+    "W": 390,
+    "H": 844,
+    "inside": true,
+    "zoom": 17.6
+   },
+   "search_city_loaded": true,
+   "search_born": {
+    "q": "Elsa Poppert",
+    "city": "herne",
+    "id": "Q105456066",
+    "target_meta": "Nació en Herne · su lámpara en el cielo sobre el ayuntamiento · 20.09.1892 – —",
+    "lamp_after_all_plaques": true
+   },
+   "search_born_fly": {
+    "lit": "Q105456066",
+    "label": "Elsa Poppert",
+    "visible": true
+   },
+   "cookies": 0,
+   "axe_violations_total": 0
+  }
+ },
+ "console_errors": [],
+ "third_party_hosts": [
+  "tiles.openfreemap.org"
+ ]
+}
