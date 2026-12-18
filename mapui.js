@@ -74,10 +74,8 @@
   function cardPeekH(){
     const d = $('#detail'), head = side.querySelector(':scope > .detail-head');
     const hh = handle ? handle.getBoundingClientRect().height : 28;
-    const hd = head ? head.getBoundingClientRect().height : 54;
-    let nh = 44;
-    if (d){ const h2 = d.querySelector('h2'); nh = h2 ? h2.getBoundingClientRect().height : 44; }
-    return Math.max(120, Math.round(hh + hd + nh + 30));
+    const hd = head ? head.getBoundingClientRect().height : 48;
+    return Math.max(72, Math.round(hh + hd + 4));   // solo asa + línea del nombre con la X
   }
   function heightFor(st){
     const max = vh() - topH() - 6;
@@ -312,6 +310,11 @@
   q.addEventListener('focus', () => { if (isMobile() && (sheet === 'peek' || sheet === 'collapsed')) setSheet('half'); });
   const grow = () => { if (isMobile() && (sheet === 'peek' || sheet === 'collapsed')) setSheet('half'); };
   new MutationObserver(() => { const open = !$('#detail').hidden; side.classList.toggle('has-detail', open); if (open){ grow(); setPanel(true); } }).observe($('#detail'), {attributes: true, attributeFilter: ['hidden']});
+  // v53: el nombre de la cabecera fija es el título (h2) de lo que muestra la ficha; se copia al repintar #detail.
+  const syncDetailTitle = () => { const t = document.getElementById('detailTitle'), d = $('#detail'); if (!t || !d) return;
+    const h2 = d.querySelector('h2'); const txt = h2 ? h2.textContent.trim() : ''; if (t.textContent !== txt) t.textContent = txt; t.title = txt; };
+  new MutationObserver(syncDetailTitle).observe($('#detail'), {childList: true, subtree: true, characterData: true});
+  syncDetailTitle();
   new MutationObserver(() => { if ($('#results').children.length && document.activeElement === q) grow(); }).observe($('#results'), {childList: true});
 
   /* ---------- menú (teléfono) ---------- */

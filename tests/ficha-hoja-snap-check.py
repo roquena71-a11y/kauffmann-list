@@ -12,14 +12,14 @@ BASE = sys.argv[1].rstrip('/') + '/'
 SID = 'n1794209827'
 ST = r"""() => {
   const s = document.getElementById('side'), d = document.getElementById('detail'), hd = document.querySelector('#side > .detail-head');
-  const h = document.getElementById('sheetHandle'), x = document.getElementById('back'), h2 = d.querySelector('h2');
+  const h = document.getElementById('sheetHandle'), x = document.getElementById('back'), h2 = document.getElementById('detailTitle'); // v53: el nombre está en la cabecera fija, junto a la X
   const sr = s.getBoundingClientRect(), hr = h.getBoundingClientRect();
   const vis = e => { if (!e) return false; const r = e.getBoundingClientRect(); const cs = getComputedStyle(e); return r.width > 0 && r.height > 0 && cs.display !== 'none' && cs.visibility !== 'hidden' && r.bottom <= innerHeight + 1 && r.top >= 0; };
   return {sheet: s.dataset.sheet, h: Math.round(sr.height), top: Math.round(sr.top), hidden: d.hidden, vh: innerHeight,
     handle: vis(h), handleTag: h.tagName, handleLabel: h.getAttribute('aria-label'), handleExp: h.getAttribute('aria-expanded'), handleH: Math.round(hr.height),
     x: vis(x), backs: document.querySelectorAll('#back').length, heads: document.querySelectorAll('.detail-head').length,
     headTop: hd ? Math.round(hd.getBoundingClientRect().top) : null,
-    name: h2 ? h2.textContent.trim().slice(0, 30) : null, nameVisible: h2 ? (h2.getBoundingClientRect().bottom <= sr.bottom + 1 && h2.getBoundingClientRect().top >= sr.top && vis(h2)) : false,
+    name: h2 ? h2.textContent.trim().slice(0, 30) : null, headH: hd ? Math.round(hd.getBoundingClientRect().height) : null, handleBottom: Math.round(hr.bottom), titleTop: h2 ? Math.round(h2.getBoundingClientRect().top) : null, nameVisible: h2 ? (h2.getBoundingClientRect().bottom <= sr.bottom + 1 && h2.getBoundingClientRect().top >= sr.top && vis(h2)) : false,
     scroll: Math.round(d.scrollTop), search: getComputedStyle(document.querySelector('#side .search')).display};
 }"""
 async def block(route):
@@ -76,6 +76,12 @@ async def main():
             if pk['h'] > pk['vh'] * 0.25: fails.append(f'peek: la franja mide {pk["h"]} px, más del 25 % de {pk["vh"]}')
             if not pk['nameVisible']: fails.append(f'peek: el nombre «{pk["name"]}» no se ve en la franja')
             if pk['search'] != 'none': fails.append('peek: el buscador se ve en la franja de la ficha')
+            # v53: cabecera compacta = asa + línea del nombre con la X; sin franja vacía ni buscador/chips con la ficha abierta
+            for nm, s_ in (('media', st), ('completa', f), ('peek', pk)):
+                if s_['search'] != 'none': fails.append(f'{nm}: el buscador y los chips se ven con la ficha abierta')
+                if s_['headH'] is None or s_['headH'] > 56: fails.append(f'{nm}: la línea de cabecera mide {s_["headH"]} px (máximo 56)')
+                if s_['headH'] is not None and s_['headTop'] > s_['handleBottom'] + 1: fails.append(f'{nm}: hay hueco entre el asa y la línea del nombre')
+            if pk['h'] > pk['handleH'] + (pk['headH'] or 0) + 12: fails.append(f'peek: la franja mide {pk["h"]} px, más que asa + línea del nombre')
             # teclado en el asa
             await set_sheet('half')
             await pg.focus('#sheetHandle'); await pg.keyboard.press('ArrowUp'); await pg.wait_for_timeout(700); await state('ArrowUp desde media', 'full')

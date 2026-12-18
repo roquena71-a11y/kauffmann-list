@@ -119,9 +119,9 @@
       <div id="countries" class="countries" role="group" data-i18n-aria="countries" aria-label="Países"></div>
     </div>
     <ol id="results" class="results"></ol>
-    <!-- v53: cabecera fija de la ficha con la X de cerrar, fuera del área con scroll de #detail (patrón de hoja inferior:
-         cabecera fija arriba, cuerpo desplazable debajo). Visible solo con la ficha abierta. -->
-    <div class="detail-head"><button type="button" class="detail-close" id="back" data-i18n-aria="close" aria-label="Cerrar" title="Cerrar"><span aria-hidden="true">×</span></button></div>
+    <!-- v53: cabecera fija y compacta de la ficha, fuera del área con scroll de #detail (patrón de hoja inferior):
+         el nombre de la ficha y la X de cerrar en la misma línea. Visible solo con la ficha abierta. -->
+    <div class="detail-head"><span class="detail-title" id="detailTitle" aria-hidden="true"></span><button type="button" class="detail-close" id="back" data-i18n-aria="close" aria-label="Cerrar" title="Cerrar"><span aria-hidden="true">×</span></button></div>
     <article id="detail" class="detail" hidden></article>
   </aside>
   <button type="button" id="panelTab" class="panel-tab" aria-controls="side" aria-expanded="true" hidden>

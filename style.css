@@ -45,6 +45,12 @@ h1{font-family:var(--serif);font-size:1.45rem;margin:0;font-weight:500;letter-sp
    #detail es el cuerpo desplazable (flex:1; overflow:auto). Al desplazar la ficha ya no queda una barra opaca
    atravesada que tape la información. La cabecera solo se ve con la ficha abierta. */
 .side > .detail-head{display:none;position:static;flex:none;margin:0;padding:.35rem .35rem .25rem;background:var(--panel)}
+/* v53: el nombre de la ficha va en la cabecera, en la misma línea que la X (sin franja vacía); el h2 del cuerpo sigue
+   para lectores de pantalla pero no ocupa sitio. */
+.side > .detail-head{align-items:center;gap:.5rem;padding:.1rem .35rem .1rem 1.1rem}
+.side > .detail-head .detail-title{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--serif);font-weight:500;font-size:1.35rem;line-height:1.2}
+.side.has-detail #detail{position:relative}
+.side.has-detail #detail > h2:first-of-type{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
 .side:has(> #detail:not([hidden])) > .detail-head{display:flex}
 @media (min-width:901px) and (min-height:501px){
   html.js .panel-tab{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;position:absolute;left:400px;top:12px;z-index:8;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;margin:0;border:1px solid var(--brass-dark);border-radius:2px;background:linear-gradient(135deg,var(--brass-light),var(--brass) 55%,var(--brass-dark));color:#241c10;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.28),inset 0 0 0 1px rgba(0,0,0,.22);transition:left .28s ease}
