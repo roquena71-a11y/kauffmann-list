@@ -72,7 +72,7 @@
   // v53: con una ficha abierta, la posición «peek» de la hoja es la franja pequeña de la tarjeta: asa + cabecera con la X
   // + el nombre (solo ocupa lo justo y deja el mapa libre).
   function cardPeekH(){
-    const d = $('#detail'), head = side.querySelector(':scope > .detail-head');
+    const head = side.querySelector(':scope > .detail-head');
     const hh = handle ? handle.getBoundingClientRect().height : 28;
     const hd = head ? head.getBoundingClientRect().height : 48;
     return Math.max(72, Math.round(hh + hd + 4));   // solo asa + línea del nombre con la X
