@@ -89,6 +89,8 @@ body.dark .countries .n{color:#e0bc62}
   html.js .side[data-sheet=collapsed] .search,
   html.js .side[data-sheet=collapsed] .results,
   html.js .side[data-sheet=collapsed] .detail{display:none}
+  /* v53: con la hoja plegada se oculta también la cabecera fija de la ficha (gana a :has por especificidad) */
+  html.js #side.side[data-sheet=collapsed] > .detail-head{display:none}
   html.js .sheet-handle:focus-visible{outline-offset:-3px}
   html.js .search{padding:0 .75rem .6rem;touch-action:none}
   html.js .search input{font-size:16px;min-height:46px}
@@ -96,6 +98,10 @@ body.dark .countries .n{color:#e0bc62}
   html.js .side[data-sheet=peek] .filters{display:none}
   /* con una ficha abierta, solo el campo de búsqueda queda arriba */
   html.js .side.has-detail .filters,html.js .side.has-detail .status,html.js .side.has-detail .countries{display:none}
+  /* v53: ficha abierta en la franja peek: solo asa, cabecera con la X y el nombre */
+  html.js .side.has-detail .search{display:none}
+  html.js .side > .detail-head{touch-action:none}
+  html.js .side .detail{min-height:0;touch-action:pan-y}
   html.js .status{font-size:.8rem;margin-top:.4rem}
   /* v19: los países se parten en varias líneas (antes: una fila que se desliza y dejaba 3 de 6 fuera de la vista sin avisar) */
   html.js .countries{flex-wrap:wrap;overflow:visible;margin-top:.45rem;padding-bottom:2px;gap:.3rem}

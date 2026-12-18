@@ -189,6 +189,13 @@ if [ -x "$CHROME" ] && "$PYTHON" -c "import playwright" 2>/dev/null; then
   # v53: en el teléfono, la X de cerrar la ficha no deja una barra atravesada que tape la información al desplazarla
   "$PYTHON" tests/cierre-ficha-movil-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-cierreficha.log 2>&1 || { tail -15 /tmp/kl-cierreficha.log; exit 1; }
   tail -1 /tmp/kl-cierreficha.log
+  # v53: la X de cerrar sigue cerrando tras cualquier repintado de la ficha (reabrir, cambiar de placa, idioma, «Este día») y con Escape;
+  # con la hoja plegada la cabecera fija de la X queda oculta por diseño
+  "$PYTHON" tests/cierre-ficha-reabrir-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-cierrereabrir.log 2>&1 || { tail -25 /tmp/kl-cierrereabrir.log; exit 1; }
+  tail -1 /tmp/kl-cierrereabrir.log
+  # v53: en el teléfono la ficha es una hoja inferior estándar con posiciones peek / media / completa (asa, arrastres, X, Escape)
+  "$PYTHON" tests/ficha-hoja-snap-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-hojasnap.log 2>&1 || { tail -25 /tmp/kl-hojasnap.log; exit 1; }
+  tail -1 /tmp/kl-hojasnap.log
   # encuadre de países (9 tamaños + 320x568; ~7 min). SKIP_COUNTRY_BUTTONS=1 lo omite en iteraciones rápidas.
   if [ -z "$SKIP_COUNTRY_BUTTONS" ]; then
     "$PYTHON" tests/country-buttons-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-cb.log 2>&1 || { tail -25 /tmp/kl-cb.log; kill $SRV; exit 1; }

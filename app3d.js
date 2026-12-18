@@ -1805,10 +1805,11 @@ function clickStone(id){
   }
   openStone(id, true);
 }
-function detailCloseHtml(){
-  const lab = esc(T('close'));
-  return `<div class="detail-head"><button type="button" class="detail-close" id="back" aria-label="${lab}" title="${lab}"><span aria-hidden="true">×</span></button></div>`;
-}
+// v53: la X de cerrar (#back) ya no se pinta dentro de #detail. Es un único botón fijo en la cabecera
+// .detail-head de index.html, hermana de #detail dentro de .side: fila superior que no se desplaza, con el cuerpo
+// de la ficha (#detail, flex:1; overflow:auto) debajo. Así nunca hay dos #back y cada repintado de #detail deja
+// intacto el botón (y el onclick que le asigna cada vista). El nombre accesible sigue el idioma (data-i18n-aria).
+function detailCloseHtml(){ return ''; }
 function closeDetail(restore){
   const wasOpen = $('#detail') && !$('#detail').hidden;
   $('#detail').hidden = true; $('#results').hidden = false;
@@ -2065,18 +2066,3 @@ try {
 }
 catch(e){ console.error(e); document.documentElement.classList.add('intro-skip'); $('#nogl').hidden=false; $('#nogl').innerHTML=T('nogl'); }
 
-// v53: la X de cerrar la ficha (#back, dentro de .detail-head) sale del área con scroll de #detail y queda en su
-// propia fila, justo encima de la ficha. Antes .detail-head era sticky dentro de #detail y, al desplazar la ficha
-// en el teléfono, su fondo opaco formaba una barra gruesa de lado a lado que tapaba la información de la placa.
-(function liftDetailClose(){
-  const d = $('#detail'), side = d && d.parentElement;
-  if (!d || !side || typeof MutationObserver !== 'function') return;
-  const sync = () => {
-    const inside = d.querySelector(':scope > .detail-head');
-    let outside = side.querySelector(':scope > .detail-head');
-    if (inside){ if (outside) outside.remove(); side.insertBefore(inside, d); outside = inside; }
-    if (outside) outside.hidden = d.hidden;
-  };
-  new MutationObserver(sync).observe(d, {childList: true, attributes: true, attributeFilter: ['hidden']});
-  sync();
-})();

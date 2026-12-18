@@ -68,9 +68,21 @@
     peekH = Math.max(96, Math.min(peekH, Math.round(vh() * (isLand() ? 0.56 : 0.50))));   // v47: la hoja plegada cubre 6 países + «Más países» (con recuentos de 5 dígitos la fila ocupa 4 líneas en 360 px; el tope 0,50 y capSheet evitan tapar controles/atribución)
     peekH = capSheet(peekH);
   }
+  const detailOpen = () => { const d = $('#detail'); return !!(d && !d.hidden); };
+  // v53: con una ficha abierta, la posición «peek» de la hoja es la franja pequeña de la tarjeta: asa + cabecera con la X
+  // + el nombre (solo ocupa lo justo y deja el mapa libre).
+  function cardPeekH(){
+    const d = $('#detail'), head = side.querySelector(':scope > .detail-head');
+    const hh = handle ? handle.getBoundingClientRect().height : 28;
+    const hd = head ? head.getBoundingClientRect().height : 54;
+    let nh = 44;
+    if (d){ const h2 = d.querySelector('h2'); nh = h2 ? h2.getBoundingClientRect().height : 44; }
+    return Math.max(120, Math.round(hh + hd + nh + 30));
+  }
   function heightFor(st){
     const max = vh() - topH() - 6;
     if (st === 'collapsed' && !isLand()) return COLLAPSED_H;
+    if (st === 'peek' && !isLand() && detailOpen()) return Math.min(cardPeekH(), heightFor0Half());
     if (st === 'full' || (st === 'half' && isLand())) return max;
     if (st === 'half'){
       let hh = Math.min(max, Math.max(peekH + 120, Math.round(vh() * 0.5)));
@@ -79,6 +91,7 @@
     }
     return capSheet(peekH);
   }
+  function heightFor0Half(){ return Math.min(vh() - topH() - 6, Math.max(peekH + 120, Math.round(vh() * 0.5))); }
   function paintVars(h){
     root.style.setProperty('--top-h', topH() + 'px');
     root.style.setProperty('--sheet-h', (isMobile() && !isLand() ? Math.min(h, Math.max(Math.round(vh() * 0.5), heightFor('half'))) : 0) + 'px');   // v19 ronda 4: con la hoja a media altura (ficha abierta) la atribución y los controles suben con la hoja real, también en pantallas bajas (360×640: la hoja mide 353 px > 50 %)
@@ -177,13 +190,16 @@
   /* ---------- hoja inferior (teléfono) ---------- */
   function toggleTap(){
     if (isLand()) { setSheet(sheet === 'peek' ? 'full' : 'peek'); return; }
+    // v53: con la ficha abierta, tocar el asa pasa de una posición a la siguiente: peek → media → completa → peek
+    if (detailOpen() && sheet !== 'collapsed'){ setSheet(sheet === 'peek' ? 'half' : sheet === 'half' ? 'full' : 'peek'); return; }
     if (sheet === 'collapsed') setSheet(!$('#detail').hidden || ($('#q').value && $('#results').children.length) ? 'half' : 'peek');
     else setSheet('collapsed');
   }
   handle.addEventListener('click', e => { if (dragMoved) { e.preventDefault(); return; } toggleTap(); });
   handle.addEventListener('keydown', e => {
     if (e.key === 'ArrowUp'){ e.preventDefault(); setSheet(sheet === 'collapsed' ? 'peek' : sheet === 'peek' ? 'half' : 'full'); }
-    else if (e.key === 'ArrowDown'){ e.preventDefault(); setSheet(sheet === 'full' ? 'half' : sheet === 'half' ? 'peek' : 'collapsed'); }
+    // v53: con la ficha abierta, bajar desde la franja peek cierra la ficha (igual que deslizar hacia abajo desde peek)
+    else if (e.key === 'ArrowDown'){ e.preventDefault(); if (detailOpen() && !isLand() && (sheet === 'peek' || sheet === 'collapsed')) closeDetail(true); else setSheet(sheet === 'full' ? 'half' : sheet === 'half' ? 'peek' : 'collapsed'); }
     else if (e.key === 'Escape' && sheet !== 'collapsed'){ if ($('#detail') && !$('#detail').hidden) return; e.preventDefault(); setSheet('collapsed'); }
   });
   // Arrastrar la hoja (asa o cabecera de búsqueda, sin contar el campo de texto). También se puede con el botón (WCAG 2.5.7).
@@ -209,11 +225,9 @@
     paintVars(h);
     e.preventDefault();
   }
-  function onUp(e){
-    if (!drag || e.pointerId !== drag.id) return;
-    const d = drag; drag = null; side.classList.remove('dragging');
-    if (!dragMoved) return;
-    const h = side.getBoundingClientRect().height, dy = e.clientY - d.y, v = dy / Math.max(1, performance.now() - d.t);
+  // Decide la posición final tras soltar un arrastre (asa, cabecera o cuerpo de la ficha).
+  function snapAfterDrag(d, y){
+    const h = side.getBoundingClientRect().height, dy = y - d.y, v = dy / Math.max(1, performance.now() - d.t);
     const states = isLand() ? ['peek', 'full'] : ['collapsed', 'peek', 'half', 'full'];
     let st;
     if (v > 0.45){
@@ -229,10 +243,20 @@
       else if (!isLand() && d.start === 'collapsed' && dy <= -28) st = h > heightFor('half') * 0.75 ? (h > heightFor('half') + 40 ? 'full' : 'half') : 'peek';
       else st = states.map(s => [s, Math.abs(heightFor(s) - h)]).sort((a, b) => a[1] - b[1])[0][0];
     }
+    // v53: con la ficha abierta, bajar desde la franja peek (o llegar a «plegada») cierra la ficha
+    if (detailOpen() && !isLand() && st === 'collapsed' && d.start !== 'peek' && d.start !== 'collapsed') st = 'peek';   // desde media o completa, bajar llega como mucho a peek
+    if (st === 'collapsed' && detailOpen() && !isLand()){ closeDetail(true); return; }
     setSheet(st);
+  }
+  function onUp(e){
+    if (!drag || e.pointerId !== drag.id) return;
+    const d = drag; drag = null; side.classList.remove('dragging');
+    if (!dragMoved) return;
+    snapAfterDrag(d, e.clientY);
     setTimeout(() => { dragMoved = false; }, 50);
   }
-  for (const el of [handle, side.querySelector('.search')]){
+  for (const el of [handle, side.querySelector('.search'), side.querySelector(':scope > .detail-head')]){
+    if (!el) continue;
     el.addEventListener('pointerdown', onDown);
     el.addEventListener('pointermove', onMove);
     el.addEventListener('pointerup', onUp);
@@ -240,6 +264,51 @@
   }
   // Escribir, ver resultados o abrir una ficha: la hoja sube a la mitad.
   const q = $('#q');
+  // v53: desplazamiento anidado estándar de las hojas inferiores (Google Maps / Apple Maps / Material):
+  // con la ficha abierta, arrastrar el cuerpo hacia abajo cuando está arriba del todo baja la hoja; arrastrar hacia arriba
+  // mientras la hoja no está completa la sube. Si no, el cuerpo se desplaza con normalidad.
+  (function nestedScroll(){
+    const d = $('#detail'); if (!d) return;
+    let bd = null;
+    const active = () => isMobile() && !isLand() && detailOpen() && sheet !== 'collapsed';
+    d.addEventListener('pointerdown', e => {
+      bd = null;
+      if (!active() || e.button > 0 || e.isPrimary === false) return;
+      bd = {y: e.clientY, y0: e.clientY, h: side.getBoundingClientRect().height, t: performance.now(), id: e.pointerId, start: sheet, top: d.scrollTop <= 0, mode: null, type: e.pointerType};
+    });
+    d.addEventListener('pointermove', e => {
+      if (!bd || e.pointerId !== bd.id) return;
+      const dy = e.clientY - bd.y0;
+      if (!bd.mode){
+        if (Math.abs(dy) < 6) return;
+        const down = dy > 0;
+        if (down && bd.top && d.scrollTop <= 0) bd.mode = 'sheet';
+        else if (!down && bd.start !== 'full') bd.mode = 'sheet';
+        else bd.mode = 'scroll';
+        if (bd.mode === 'sheet'){
+          bd.y = e.clientY; bd.h = side.getBoundingClientRect().height;   // empezar desde aquí, sin salto
+          side.classList.add('dragging');
+          try { d.setPointerCapture(e.pointerId); } catch (_) {}
+        }
+      }
+      if (bd.mode !== 'sheet') return;
+      const m = e.clientY - bd.y;
+      const minH = Math.round(heightFor('peek') * 0.5);
+      side.style.height = Math.max(minH, Math.min(heightFor('full'), bd.h - m)) + 'px';
+      if (e.cancelable) e.preventDefault();
+    });
+    const end = e => {
+      if (!bd || e.pointerId !== bd.id) return;
+      const b = bd; bd = null;
+      if (b.mode !== 'sheet') return;
+      side.classList.remove('dragging');
+      snapAfterDrag({y: b.y, t: b.t, start: b.start}, e.clientY);
+    };
+    d.addEventListener('pointerup', end);
+    d.addEventListener('pointercancel', e => { if (bd && e.pointerId === bd.id){ const b = bd; bd = null; if (b.mode === 'sheet'){ side.classList.remove('dragging'); setSheet(b.start); } } });
+    // mientras se arrastra la hoja con el dedo, que el navegador no desplace el cuerpo
+    d.addEventListener('touchmove', e => { if (bd && bd.mode === 'sheet' && e.cancelable) e.preventDefault(); }, {passive: false});
+  })();
   q.addEventListener('focus', () => { if (isMobile() && (sheet === 'peek' || sheet === 'collapsed')) setSheet('half'); });
   const grow = () => { if (isMobile() && (sheet === 'peek' || sheet === 'collapsed')) setSheet('half'); };
   new MutationObserver(() => { const open = !$('#detail').hidden; side.classList.toggle('has-detail', open); if (open){ grow(); setPanel(true); } }).observe($('#detail'), {attributes: true, attributeFilter: ['hidden']});
