@@ -376,5 +376,104 @@ def srch_rows(s):
     return [dict(id=s['id'][k], n=s['n'][k], b=s['b'][k], a=s['a'][k]) for k in range(len(s['id']))]
 
 
+
+# v53 — regresión en navegador (móvil táctil 390×844): tras tocar una lámpara de Praga, abrir su placa y cerrarla, al saltar a
+# Berlín el tooltip #lampTip no puede seguir mostrando el nombre de Praga (ni visible ni guardado oculto), y el primer toque
+# sobre una lámpara «Nació en» de Berlín que se puede tocar muestra a esa persona. Contador y *.workers.dev bloqueados.
+def browser_tip_check():
+    import socket, subprocess, time
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        bad('regresión tooltip: falta playwright (venv de pruebas)')
+        return
+    root = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+    s = socket.socket(); s.bind(('127.0.0.1', 0)); port = s.getsockname()[1]; s.close()
+    if port in (8899, 8946, 8947, 9226):
+        s = socket.socket(); s.bind(('127.0.0.1', 0)); port = s.getsockname()[1]; s.close()
+    srv = subprocess.Popen([sys.executable, '-m', 'http.server', str(port), '--bind', '127.0.0.1'], cwd=root, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    blocked = []
+    try:
+        time.sleep(1.0)
+        with sync_playwright() as p:
+            b = p.chromium.launch(executable_path=os.environ.get('CHROME', '/usr/bin/google-chrome'), headless=True,
+                                  args=['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--disable-dev-shm-usage'])
+            ctx = b.new_context(viewport={'width': 390, 'height': 844}, device_scale_factor=2, service_workers='block', locale='es-ES', is_mobile=True, has_touch=True)
+            def route_fn(route):
+                u = route.request.url
+                if 'kl-contador' in u or 'workers.dev' in u:
+                    blocked.append(u); route.abort()
+                else:
+                    route.continue_()
+            ctx.route('**/*', route_fn)
+            ctx.add_init_script("localStorage.setItem('base','night'); localStorage.setItem('kauffmann.introSeen','1');")
+            pg = ctx.new_page()
+            pg.goto(f'http://127.0.0.1:{port}/?intro=0&lang=es', wait_until='load')
+            pg.wait_for_function('window.KLLamps && window.map && map.getLayer("sel-glow")', timeout=180000)
+            ix = {c['k']: c for c in pg.evaluate("KLLamps.loadIndex().then(j=>j.ciudades)")}
+            head = "k=>{const l=KLLamps.lamps.find(x=>x._k===k); const h=KLLamps.headPx(l), r=map.getContainer().getBoundingClientRect(); return [h.x+r.left, h.y+r.top]}"
+            tipst = "()=>{const t=document.getElementById('lampTip'); return t?{hidden:t.hidden, text:t.textContent, display:getComputedStyle(t).display}:null}"
+            c = ix['prag']
+            pg.evaluate("c=>map.jumpTo(c)", {"center": [c['lo'], c['la']], "zoom": 15.0, "pitch": 50, "bearing": 0})
+            pg.wait_for_function("k=>KLLamps.state().includes(k+':done') && map.getLayer('lamp-light')", arg='prag', timeout=180000)
+            pg.wait_for_timeout(8000)
+            r = min(c['r'] * 0.15, 60)
+            pg.evaluate("c=>map.jumpTo(c)", {"center": [c['lo'], c['la'] + r / 111320.0], "zoom": 17.4, "pitch": 52, "bearing": -12})
+            pg.wait_for_timeout(8000)
+            kk = pg.evaluate("""()=>{const W=map.getContainer().clientWidth,H=map.getContainer().clientHeight;let best=null,bd=1e9;for(const l of KLLamps.inView()){if(!l._sky)continue;const h=KLLamps.headPx(l);if(!(h.w>0))continue;const d=Math.hypot(h.x-W*0.5,h.y-H*0.45);if(d<bd){bd=d;best=l._k}}return best}""")
+            hp = pg.evaluate(head, kk)
+            pg.touchscreen.tap(hp[0], hp[1]); pg.wait_for_timeout(1200)
+            t1 = pg.tipst if hasattr(pg, 'tipst') else pg.evaluate(tipst)
+            if not t1 or t1['hidden'] or not t1['text'].strip():
+                bad(f'regresión tooltip: el 1.er toque en Praga no mostró el nombre ({t1})')
+            prag_name = pg.evaluate("k=>(KLLamps.lamps.find(x=>x._k===k)||{}).n", kk)
+            hp = pg.evaluate(head, kk); pg.touchscreen.tap(hp[0], hp[1]); pg.wait_for_timeout(2500)
+            if pg.evaluate("KLLamps.openId") != kk:
+                bad('regresión tooltip: el 2.º toque en Praga no abrió la placa')
+            pg.keyboard.press('Escape'); pg.wait_for_timeout(800)
+            cb = ix['berlin']
+            pg.evaluate("c=>map.jumpTo(c)", {"center": [cb['lo'], cb['la']], "zoom": 15.0, "pitch": 50, "bearing": 0})
+            pg.wait_for_function("KLLamps.state().includes('berlin:done') && map.getLayer('lamp-light')", timeout=180000)
+            pg.wait_for_timeout(6000)
+            tb = pg.evaluate(tipst)
+            if tb and (not tb['hidden']) and tb['display'] != 'none':
+                bad(f'regresión tooltip: tras saltar a Berlín sigue visible el tooltip anterior ({tb})')
+            if tb and prag_name and prag_name in tb['text']:
+                bad(f'regresión tooltip: tras saltar a Berlín #lampTip conserva «{prag_name}» ({tb})')
+            # vista del cielo de Berlín y toque en una lámpara «Nació en» tocable
+            bl = pg.evaluate("()=>{const L=KLLamps.lamps.filter(l=>l._sky&&l.t==='n'&&l._meta&&l._meta.key==='berlin');const l=L[Math.floor(L.length/3)];return l?{k:l._k,la:l.la,lo:l.lo}:null}")
+            pg.evaluate("c=>map.jumpTo(c)", {"center": [bl['lo'], bl['la'] - 90 / 111320.0], "zoom": 17.6, "pitch": 52, "bearing": -12})
+            pg.wait_for_timeout(8000)
+            ts = pg.evaluate(tipst)
+            if ts and (not ts['hidden']) and ts['display'] != 'none':
+                bad(f'regresión tooltip: en el cielo de Berlín sigue visible el tooltip anterior ({ts})')
+            if ts and prag_name and prag_name in ts['text']:
+                bad(f'regresión tooltip: en el cielo de Berlín #lampTip conserva «{prag_name}» ({ts})')
+            tgt = pg.evaluate("""()=>{const m=map.getContainer().getBoundingClientRect(), W=map.getContainer().clientWidth, H=map.getContainer().clientHeight; let best=null,bd=1e9;
+              for (const l of KLLamps.lamps){ if(!l._sky||l.t!=='n'||!l._meta||l._meta.key!=='berlin') continue; const h=KLLamps.headPx(l); if(!(h.w>0)) continue;
+                if(h.x<40||h.x>W-70||h.y<40||h.y>H-60) continue; const e=document.elementFromPoint(h.x+m.left,h.y+m.top); if(!e||e.tagName!=='CANVAS') continue;
+                if(KLLamps.hit({x:h.x,y:h.y})!==l._k) continue; const d=Math.hypot(h.x-W/2,h.y-H*0.45); if(d<bd){bd=d;best={k:l._k,n:l.n,x:h.x+m.left,y:h.y+m.top};} }
+              return best}""")
+            if not tgt:
+                bad('regresión tooltip: ninguna lámpara «Nació en» de Berlín tocable en la vista')
+            else:
+                pg.touchscreen.tap(tgt['x'], tgt['y']); pg.wait_for_timeout(1500)
+                tt = pg.evaluate(tipst)
+                if not tt or tt['hidden'] or tgt['n'].strip() not in tt['text'] or 'Nació en' not in tt['text']:
+                    bad(f'regresión tooltip: el 1.er toque en la lámpara «Nació en» de {tgt["n"]} no mostró su nombre ({tt})')
+                pg.touchscreen.tap(tgt['x'], tgt['y']); pg.wait_for_timeout(2500)
+                if pg.evaluate("KLLamps.openId") != tgt['k']:
+                    bad(f'regresión tooltip: el 2.º toque no abrió la placa de {tgt["n"]}')
+            b.close()
+    finally:
+        srv.terminate()
+        try: srv.wait(timeout=10)
+        except Exception: srv.kill()
+
 if __name__ == '__main__':
-    sys.exit(main())
+    rc = main()
+    browser_tip_check()
+    if FAIL and rc == 0:
+        print(f'lamparas-check: FALLA ({len(FAIL)})')
+        rc = 1
+    sys.exit(rc)

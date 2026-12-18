@@ -76,14 +76,32 @@ async def born_run(pg, pre, k, mobile=False):
     c = next(x for x in c if x['k'] == k)
     await pg.evaluate("c=>map.jumpTo(c)", {"center": [c['lo'], c['la']], "zoom": 15.0, "pitch": 50, "bearing": 0})
     await pg.wait_for_function("k=>KLLamps.state().includes(k+':done') && map.getLayer('lamp-light')", arg=k, timeout=180000)
-    bl = await pg.evaluate("k=>{const L=KLLamps.lamps.filter(l=>l._sky&&l.t==='n'&&l._meta&&l._meta.key===k);const l=L[Math.floor(L.length/3)];return l?{k:l._k,la:l.la,lo:l.lo,n:l.n}:null}", k)
+    # Lámpara «Nació en» de la ciudad cuya cabeza se puede tocar de verdad: dentro del mapa visible (no bajo la cabecera ni
+    # otros controles), no pegada al borde, y que KLLamps.hit devuelva esa misma lámpara. Se prefiere la de antes (L[len/3])
+    # si es tocable; si no, otra «Nació en» visible en la misma vista. Antes se usaba L[len/3] a ciegas: en móvil Berlín su
+    # cabeza caía bajo la cabecera (y≈37), el toque iba a HEADER y #lampTip, oculto, conservaba el texto de la lámpara
+    # anterior (Praga), que innerText devolvía sin saltos de línea.
+    pref = await pg.evaluate("k=>{const L=KLLamps.lamps.filter(l=>l._sky&&l.t==='n'&&l._meta&&l._meta.key===k);const l=L[Math.floor(L.length/3)];return l?{k:l._k,la:l.la,lo:l.lo,n:l.n}:null}", k)
+    await pg.evaluate("c=>map.jumpTo(c)", {"center": [pref['lo'], pref['la'] - 90 / 111320.0], "zoom": 17.6, "pitch": 52, "bearing": -12})
+    await pg.wait_for_timeout(8000)
+    try: await pg.wait_for_function('map.loaded() && !map.isMoving()', timeout=60000)
+    except Exception: pass
+    bl = await pg.evaluate("""a=>{const k=a[0], pref=a[1]; const m=map.getContainer().getBoundingClientRect(), W=map.getContainer().clientWidth, H=map.getContainer().clientHeight;
+      const ok=l=>{const h=KLLamps.headPx(l); if(!(h.w>0)) return false; if(h.x<40||h.x>W-70||h.y<40||h.y>H-60) return false;
+        const e=document.elementFromPoint(h.x+m.left,h.y+m.top); if(!e||e.tagName!=='CANVAS') return false; return KLLamps.hit({x:h.x,y:h.y})===l._k;};
+      const L=KLLamps.lamps.filter(l=>l._sky&&l.t==='n'&&l._meta&&l._meta.key===k);
+      const p=L.find(l=>l._k===pref); let pick = (p && ok(p)) ? p : null;
+      if(!pick){ let bd=1e9; for (const l of L){ if(!ok(l)) continue; const h=KLLamps.headPx(l); const d=Math.hypot(h.x-W/2,h.y-H*0.45); if(d<bd){bd=d;pick=l;} } }
+      return pick?{k:pick._k,la:pick.la,lo:pick.lo,n:pick.n,preferida:pick._k===pref}:null}""", [k, pref['k']])
+    if not bl: raise SystemExit(f'{pre}{k}: ninguna lámpara «Nació en» tocable en la vista')
     INFO[f'{pre}{k}_born_lamp'] = bl
-    await pg.evaluate("c=>map.jumpTo(c)", {"center": [bl['lo'], bl['la'] - 90 / 111320.0], "zoom": 17.6, "pitch": 52, "bearing": -12})
     await shot(pg, f'{pre}{k}-10-cielo-con-nacidos', 8000)
     hp = await pg.evaluate(HEAD, bl['k'])
     if mobile:
+        INFO[f'{pre}{k}_born_tap_bajo'] = await pg.evaluate("p=>{const e=document.elementFromPoint(p[0],p[1]); return e?(e.id||e.tagName+'.'+e.className):null}", hp)
         await pg.touchscreen.tap(hp[0], hp[1]); await pg.wait_for_timeout(1200)
         INFO[f'{pre}{k}_born_tap1'] = await pg.evaluate("(document.getElementById('lampTip')||{}).innerText")
+        INFO[f'{pre}{k}_born_tap1_oculto'] = await pg.evaluate("(()=>{const t=document.getElementById('lampTip'); return t ? t.hidden : null})()")
         hp = await pg.evaluate(HEAD, bl['k']); await pg.touchscreen.tap(hp[0], hp[1]); await pg.wait_for_timeout(2500)
     else:
         await pg.mouse.move(hp[0] - 30, hp[1] + 10); await pg.mouse.move(hp[0], hp[1], steps=5); await pg.wait_for_timeout(1500)

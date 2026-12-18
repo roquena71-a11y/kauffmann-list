@@ -475,10 +475,15 @@
     el.style.left = clamp(p.x - tw / 2, 6, W - tw - 6) + 'px';
     el.style.top = clamp(p.y - sizes().head * SC(l) - th - 6, 6, H - th - 6) + 'px';
   }
-  function hideTip(){ if (tip){ tip.hidden = true; tipFor = null; } }
+  function hideTip(){ if (tip){ tip.hidden = true; tipFor = null; if (tip.innerHTML) tip.innerHTML = ''; tip.dataset.k = ''; } }   // oculto = vacío: nunca queda el nombre de otra lámpara
+  // la lámpara del tooltip sigue a la vista (su cabeza dentro del mapa): si el mapa se fue a otra ciudad, no se muestra su nombre
+  function lampInView(l){
+    const W = map.getContainer().clientWidth, H = map.getContainer().clientHeight, p = headPx(l);
+    return p.w > 0 && p.x >= 0 && p.x <= W && p.y >= 0 && p.y <= H && map.getBounds().contains([l._lo, l._la]);
+  }
   function refreshTip(){
     const id = hoverId || focusId || tapId, l = id && BYID.get(id);
-    if (l && map.getZoom() >= Z_MIN) showTip(l, id === tapId && !hoverId && !focusId && touchOnly()); else hideTip();
+    if (l && map.getZoom() >= Z_MIN && lampInView(l)) showTip(l, id === tapId && !hoverId && !focusId && touchOnly()); else hideTip();
   }
   function setHover(id){ if (hoverId === id) return; hoverId = id; paintHighlight(); refreshTip(); }
 
@@ -518,9 +523,9 @@
         if (tapId === id) openPlaque(id); else { tapId = id; refreshTip(); }   // 1.er toque: nombre · 2.º toque: placa
       } else openPlaque(id);
     });
-    const upd = () => { if (tip && !tip.hidden) refreshTip(); };
+    const upd = () => { if (tip && (!tip.hidden || tapId || focusId)) refreshTip(); };   // también oculto: un toque o foco cuya lámpara vuelve a la vista
     map.on('move', upd); map.on('render', paintLit); map.on('render', paintNames);
-    map.on('moveend', () => { build(); renderList(false); pickNames(); checkLazy(); });
+    map.on('moveend', () => { build(); renderList(false); pickNames(); checkLazy(); refreshTip(); });
     let zone = -1;
     map.on('zoom', () => {                    // al cruzar un umbral se rehace la lista de lámparas visibles; el tamaño y el brillo cambian poco a poco
       const z = map.getZoom(), k = (z >= SKY_Z0 ? 1 : 0) + (z >= CITY_Z1 ? 2 : 0);

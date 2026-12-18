@@ -1,5 +1,5 @@
 {
- "version": 52,
+ "version": 53,
  "note": "Fuente \u00fanica de la versi\u00f3n. Cambiar solo con tests/bump-version.py",
  "hashes": {
   "2d/app.js": "18deba56a5a04386",
@@ -24,7 +24,7 @@
   "icons/icon.svg": "29fc36e971afb115",
   "icons/logo-cabecera.webp": "1204fc78efe06b83",
   "imagery.js": "a34ab3910eac5067",
-  "lamparas.js": "c34a278a04f1a523",
+  "lamparas.js": "384fc9e634e62371",
   "legal.css": "99ddb35fca5d2f02",
   "mapui.css": "8bcf780088a1c26e",
   "mapui.js": "2e89f6f4b4bbdbd7",
