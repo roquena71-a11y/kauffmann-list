@@ -2064,3 +2064,19 @@ try {
   if (shouldIntro()) openIntro();
 }
 catch(e){ console.error(e); document.documentElement.classList.add('intro-skip'); $('#nogl').hidden=false; $('#nogl').innerHTML=T('nogl'); }
+
+// v53: la X de cerrar la ficha (#back, dentro de .detail-head) sale del área con scroll de #detail y queda en su
+// propia fila, justo encima de la ficha. Antes .detail-head era sticky dentro de #detail y, al desplazar la ficha
+// en el teléfono, su fondo opaco formaba una barra gruesa de lado a lado que tapaba la información de la placa.
+(function liftDetailClose(){
+  const d = $('#detail'), side = d && d.parentElement;
+  if (!d || !side || typeof MutationObserver !== 'function') return;
+  const sync = () => {
+    const inside = d.querySelector(':scope > .detail-head');
+    let outside = side.querySelector(':scope > .detail-head');
+    if (inside){ if (outside) outside.remove(); side.insertBefore(inside, d); outside = inside; }
+    if (outside) outside.hidden = d.hidden;
+  };
+  new MutationObserver(sync).observe(d, {childList: true, attributes: true, attributeFilter: ['hidden']});
+  sync();
+})();

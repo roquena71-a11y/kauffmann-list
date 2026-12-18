@@ -41,6 +41,10 @@ h1{font-family:var(--serif);font-size:1.45rem;margin:0;font-weight:500;letter-sp
 .detail-close{box-sizing:border-box;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;margin:0;display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--brass-dark);border-radius:2px;background:linear-gradient(135deg,var(--brass-light),var(--brass) 55%,var(--brass-dark));color:#241c10;font:700 1.45rem/1 var(--sans);cursor:pointer;box-shadow:inset 0 0 0 1px rgba(0,0,0,.22)}
 .detail-close:hover{filter:brightness(1.08)}
 .detail-close:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+/* v53: en pantallas .detail-head vive fuera de #detail (liftDetailClose en app3d.js), en su propia fila sobre la ficha:
+   al desplazar la ficha ya no queda una barra opaca atravesada que tape la información. */
+.side > .detail-head{position:static;flex:none;margin:0;padding:.35rem .35rem .25rem;background:var(--panel)}
+.side > .detail-head[hidden]{display:none}
 @media (min-width:901px) and (min-height:501px){
   html.js .panel-tab{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;position:absolute;left:400px;top:12px;z-index:8;width:44px;height:44px;min-width:44px;min-height:44px;padding:0;margin:0;border:1px solid var(--brass-dark);border-radius:2px;background:linear-gradient(135deg,var(--brass-light),var(--brass) 55%,var(--brass-dark));color:#241c10;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.28),inset 0 0 0 1px rgba(0,0,0,.22);transition:left .28s ease}
   html.js.panel-collapsed .panel-tab,html.js .layout.panel-collapsed .panel-tab{left:0;transform:none}
