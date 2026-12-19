@@ -118,6 +118,13 @@ GESTURE_SETUP = r"""() => {
   return {cx: r.left + r.width * 0.62, cy: r.top + r.height * 0.55, w: r.width, h: r.height};
 }"""
 
+SETTLE_JS = r"""() => new Promise(res => {
+  let last = map.getZoom(), same = 0; const t0 = performance.now();
+  const tick = () => { const z = map.getZoom();
+    same = (Math.abs(z - last) < 1e-6 && !map.isMoving()) ? same + 1 : 0; last = z;
+    if (same >= 3 || performance.now() - t0 > 3000) res(); else requestAnimationFrame(tick); };
+  requestAnimationFrame(tick); })"""
+
 FIRE_TOUCH = r"""([type, pts]) => {
   const el = map.getCanvasContainer();
   const canvas = map.getCanvas();
@@ -229,6 +236,10 @@ async def check_gestures(pg, name, mobile, fails):
     await pg.mouse.wheel(0, -120)
     await pg.keyboard.up('Control')
     await pg.wait_for_timeout(200)
+    # v54: MapLibre eases the wheel zoom over several frames; under CPU load +200 ms caught it mid-animation
+    # (dz 0.0495 at +200 ms, 0.057 once settled; also seen on v53). Wait for the camera to settle (zoom stable
+    # 3 frames and not moving, max 3 s). The thresholds below are unchanged.
+    await pg.evaluate(SETTLE_JS)
     zCe, bCe = await pg.evaluate("() => [map.getZoom(), map.getBearing()]")
     g['ctrlWheel'] = {'z0': zC, 'z1': zCe, 'dz': zCe - zC, 'b0': bC, 'b1': bCe}
 

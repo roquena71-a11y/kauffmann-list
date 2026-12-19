@@ -691,6 +691,15 @@ function buildAgg(levels, rowsArg){
 }
 
 /* ---------- base maps ---------- */
+/* Vistas extra del selector «Mapa base»: «Hoy» (ortofoto oficial) y «2016» (satélite Sentinel-2 de EOX).
+   Carlos, 2026-12-10 / 2026-12-19: dejar solo «Noche» y «Día»; el satélite vuelve «el día que tengamos una mejor».
+   El código de ambas sigue aquí. Para restaurarlas: KL_EXTRA_BASES = true (los botones se muestran solos). */
+const KL_EXTRA_BASES = false;
+window.KL_EXTRA_BASES = KL_EXTRA_BASES;
+function baseAllowed(b){ return b === 'night' || b === 'day' || (KL_EXTRA_BASES && (b === 'sat' || b === 'hoy')); }
+function syncExtraBaseButtons(){
+  document.querySelectorAll('.basemaps button[data-base=hoy], .basemaps button[data-base=sat]').forEach(x => { x.hidden = !KL_EXTRA_BASES; });
+}
 const OFM = 'https://tiles.openfreemap.org/styles/';
 function satStyle(){
   return {version:8, glyphs:'https://tiles.openfreemap.org/fonts/{fontstack}/{range}.pbf',
@@ -833,7 +842,7 @@ function ensureVectorStyle(done){
 }
 function ensureAllAgg(){ if (TILEMODE){ if (AGG && AGG.length === 1 && OVROWS){ const a0 = AGG[0]; buildAgg(LEVELS.slice(1), OVROWS); AGG = [a0, ...AGG]; } return; }
   if (AGG && AGG.length === 1 && DATA && DATA.length){ const a0 = AGG[0]; buildAgg(LEVELS.slice(1)); AGG = [a0, ...AGG]; } }
-function setBase(b){ ensureAllAgg();
+function setBase(b){ if (!baseAllowed(b)) b = 'night'; ensureAllAgg();
   if (b==='hoy') {
     base = 'hoy'; localStorage.setItem('base', base); paintBaseButtons();
     ensureVectorStyle(() => { if (window.KLImagery) KLImagery.setHoy(true); });
@@ -928,7 +937,9 @@ function initMap(){
   const intro = shouldIntro();
   const qBase = new URLSearchParams(location.search).get('base');
   base = intro ? 'night' : (qBase || localStorage.getItem('base') || 'night');
-  if (base !== 'night' && base !== 'day' && base !== 'sat' && base !== 'hoy') base = 'night';
+  // Preferencia guardada (localStorage «base») o ?base= con una vista quitada → Noche. No se borra lo guardado.
+  if (!baseAllowed(base)) base = 'night';
+  syncExtraBaseButtons();
   paintBaseButtons();
   const styleKey = (base === 'hoy' || base === 'sat') ? (base === 'sat' ? 'sat' : 'night') : base;
   const mapOpts = {
@@ -2058,7 +2069,7 @@ try {
     getLang: () => lang,
     reduce: () => reduceMotion,
     buildings: setBuildingsVisible,
-    markHoy: () => { base = 'hoy'; localStorage.setItem('base','hoy'); paintBaseButtons(); },
+    markHoy: () => { if (!baseAllowed('hoy')) return; base = 'hoy'; localStorage.setItem('base','hoy'); paintBaseButtons(); },
     needNightStyle: () => ensureVectorStyle(() => KLImagery.onStyle())
   });
   load();

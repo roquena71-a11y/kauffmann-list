@@ -39,9 +39,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
-<link rel="stylesheet" href="style.css?v=53">
-<link rel="stylesheet" href="style3d.css?v=53">
-<link rel="stylesheet" href="mapui.css?v=53">
+<link rel="stylesheet" href="style.css?v=54">
+<link rel="stylesheet" href="style3d.css?v=54">
+<link rel="stylesheet" href="mapui.css?v=54">
 <noscript><style>
   /* Sin JavaScript no hay intro ni mapa: se muestra el texto, la cabecera, los enlaces a los datos y el pie */
   .intro,html:not(.intro-skip) body .side,html:not(.intro-skip) body .mapwrap,html:not(.intro-skip) body .topright{display:none!important}
@@ -145,8 +145,9 @@
     <div class="basemaps" id="basemapsPanel" role="group" aria-label="Mapa base" data-i18n-aria="basemapsLabel">
       <button data-base="night" data-i18n="baseNight">Noche</button>
       <button data-base="day" data-i18n="baseDay">Día</button>
-      <button data-base="hoy" data-i18n="baseHoy">Hoy</button>
-      <button data-base="sat" data-i18n="baseSat" title="Sentinel-2, 2016, vista general">2016</button>
+      <!-- Vistas extra ocultas (Carlos, 2026-12-10 / 2026-12-19: solo Noche y Día). Se vuelven a mostrar con KL_EXTRA_BASES = true en app3d.js. -->
+      <button data-base="hoy" data-i18n="baseHoy" hidden>Hoy</button>
+      <button data-base="sat" data-i18n="baseSat" title="Sentinel-2, 2016, vista general" hidden>2016</button>
       <button type="button" id="sourcesBtn" data-i18n="sourcesBtn">Fuentes</button>
     </div>
     <div id="vigil" class="vigil" hidden>
@@ -726,16 +727,16 @@
 }
 </script>
 <script src="vendor/maplibre/maplibre-gl.js"></script>
-<script src="imagery.js?v=53"></script>
-<script src="source-links.js?v=53"></script>
-<script src="dedupe.js?v=53"></script>
-<script src="app3d.js?v=53"></script>
-<script src="columns.js?v=53"></script>
-<script src="lamparas.js?v=53"></script>
-<script src="people.js?v=53"></script>
-<script src="mapui.js?v=53"></script>
-<script src="mejoras.js?v=53"></script>
-<script src="counter.js?v=53"></script>
+<script src="imagery.js?v=54"></script>
+<script src="source-links.js?v=54"></script>
+<script src="dedupe.js?v=54"></script>
+<script src="app3d.js?v=54"></script>
+<script src="columns.js?v=54"></script>
+<script src="lamparas.js?v=54"></script>
+<script src="people.js?v=54"></script>
+<script src="mapui.js?v=54"></script>
+<script src="mejoras.js?v=54"></script>
+<script src="counter.js?v=54"></script>
 <script>
 /* Service worker: la página nueva llega siempre (HTML y datos primero de la red; ver sw.js).
    Si se activa una versión nueva mientras la página está abierta, se recarga una sola vez. */

@@ -7,10 +7,10 @@
    · Archivos de la app → con ?v=N en index.html y en SHELL; nueva versión = URL nueva, nunca mezcla de versiones.
    · Al activarse una versión nueva sobre una anterior, las pestañas abiertas se recargan una vez (también las de una versión
      antigua, que no saben escuchar 'controllerchange'). */
-const VERSION = 'kauffmann-v53-pages';   // v47 local: «Este día», rutas, retratos, globo encima, columnas HD
+const VERSION = 'kauffmann-v54-pages';   // v47 local: «Este día», rutas, retratos, globo encima, columnas HD
 const SHELL = ['./','index.html',
-  // index.html pide estos archivos con ?v=53: así una página nueva nunca se mezcla con archivos viejos de la caché.
-  'style.css?v=53','style3d.css?v=53','mapui.css?v=53','app3d.js?v=53','people.js?v=53','columns.js?v=53','lamparas.js?v=53','imagery.js?v=53','source-links.js?v=53','dedupe.js?v=53','counter.js?v=53','mapui.js?v=53','plaquetext.js?v=53','mejoras.js?v=53',
+  // index.html pide estos archivos con ?v=54: así una página nueva nunca se mezcla con archivos viejos de la caché.
+  'style.css?v=54','style3d.css?v=54','mapui.css?v=54','app3d.js?v=54','people.js?v=54','columns.js?v=54','lamparas.js?v=54','imagery.js?v=54','source-links.js?v=54','dedupe.js?v=54','counter.js?v=54','mapui.js?v=54','plaquetext.js?v=54','mejoras.js?v=54',
   'manifest.webmanifest',
   'kauffmann-list.jsonld','robots.txt','sitemap.xml','data/bio/manifest.json','data/v38/lite.json','data/v47/retratos.json','data/v47/rutas-hamburg.json',
   'proyecto/','proyecto/index.html','proyecto/proyecto.css','proyecto/proyecto.js',
@@ -28,7 +28,7 @@ const SHELL = ['./','index.html',
   'fonts/NGS6v5_NC0k9P9H4TbFzsQ.woff2',
   'geo/de-states.json',
   'vendor/maplibre/maplibre-gl.js','vendor/maplibre/maplibre-gl.css',
-  '2d/','2d/index.html','2d/app.js?v=53','2d/style.css?v=53',
+  '2d/','2d/index.html','2d/app.js?v=54','2d/style.css?v=54',
   'vendor/leaflet/leaflet.js','vendor/leaflet/leaflet.css','vendor/leaflet.markercluster/leaflet.markercluster.js','vendor/leaflet.markercluster/MarkerCluster.css','vendor/leaflet.markercluster/MarkerCluster.Default.css',
   'icons/icon-192.png','icons/icon-512.png','icons/apple-touch-icon.png','icons/icon.svg','icons/favicon-32.png','icons/logo-cabecera.webp','media/logo-mapa.webp'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting())); });

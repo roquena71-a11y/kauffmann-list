@@ -196,6 +196,9 @@ if [ -x "$CHROME" ] && "$PYTHON" -c "import playwright" 2>/dev/null; then
   # v53: en el teléfono la ficha es una hoja inferior estándar con posiciones peek / media / completa (asa, arrastres, X, Escape)
   "$PYTHON" tests/ficha-hoja-snap-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-hojasnap.log 2>&1 || { tail -25 /tmp/kl-hojasnap.log; exit 1; }
   tail -1 /tmp/kl-hojasnap.log
+  # v54: solo las vistas Noche y Día (ES/DE/EN, escritorio y móvil); «Hoy» y «2016» ocultas y fallback limpio a Noche
+  "$PYTHON" tests/vistas-noche-dia-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-vistas.log 2>&1 || { tail -25 /tmp/kl-vistas.log; kill $SRV; exit 1; }
+  tail -1 /tmp/kl-vistas.log
   # encuadre de países (9 tamaños + 320x568; ~7 min). SKIP_COUNTRY_BUTTONS=1 lo omite en iteraciones rápidas.
   if [ -z "$SKIP_COUNTRY_BUTTONS" ]; then
     "$PYTHON" tests/country-buttons-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-cb.log 2>&1 || { tail -25 /tmp/kl-cb.log; kill $SRV; exit 1; }

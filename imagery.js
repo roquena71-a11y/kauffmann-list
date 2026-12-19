@@ -277,6 +277,9 @@
   };
 
   let hooks = {}, POLYS = [], aerial = false, epoch = 'hoy', region = null;
+  // Vistas aéreas («Hoy» ortofoto, «2016» satélite, 1945/comparar). Apagadas mientras app3d.js tenga KL_EXTRA_BASES = false
+  // (Carlos, 2026-12-10 / 2026-12-19: solo Noche y Día). Con KL_EXTRA_BASES = true vuelven el botón «Hoy», «2016», «Ver»/«Ver 1945» de Fuentes y el HUD 1945.
+  const extraBases = () => window.KL_EXTRA_BASES === true;
   let mapHist = null, swipeP = 0.5, dimmed = false, hiddenIds = [];
   let moveTimer = 0, histBound = false, colsFC = null, dopKey = '';
 
@@ -567,7 +570,7 @@
     const m = map();
     if (m && POLYS.length) region = regionAt(m.getCenter().lng, m.getCenter().lat);
     const inB = region === 'BHV';
-    hud.hidden = !(aerial || inB);
+    hud.hidden = !extraBases() || !(aerial || inB);
     hint.textContent = hintText();
     bar.replaceChildren();
     if (!inB) return;
@@ -609,7 +612,7 @@
     else m.once('idle', fn);
   }
   function setEpoch(mode) {
-    const m = map(); if (!m) return;
+    const m = map(); if (!m || !extraBases()) return;
     epoch = mode;
     aerial = true;
     if (hooks.markHoy) hooks.markHoy();
@@ -623,6 +626,7 @@
     whenReady(go);
   }
   function setHoy(on) {
+    if (on && !extraBases()) return;
     if (!on) { aerial = false; epoch = 'hoy'; whenReady(applyView); return; }
     aerial = true;
     if (epoch !== '1945' && epoch !== 'swipe') epoch = 'hoy';
@@ -657,12 +661,12 @@
       a.href = capsUrl(src.endpoint); a.target = '_blank'; a.rel = 'noopener';
       a.textContent = T('endpoint');
       li.append(a);
-      if (src.usable !== false) {
+      if (extraBases() && src.usable !== false) {
         const b = document.createElement('button'); b.type = 'button'; b.textContent = T('open');
         b.onclick = () => { $('#sourcesDlg').close(); fly(src); };
         li.append(b);
       }
-      if (src.hist) {
+      if (extraBases() && src.hist) {
         const b = document.createElement('button'); b.type = 'button'; b.textContent = T('see1945');
         b.onclick = () => { $('#sourcesDlg').close(); setEpoch('1945'); };
         li.append(b);
@@ -676,7 +680,7 @@
     const tagR = $('#swipeTagR'); if (tagR) tagR.textContent = T('hoy');
   }
   function fly(src) {
-    const m = map(); if (!m || !src.center) return;
+    const m = map(); if (!m || !src.center || !extraBases()) return;
     if (!aerial && hooks.markHoy) { aerial = true; epoch = 'hoy'; hooks.markHoy(); }
     else { aerial = true; if (epoch !== '1945' && epoch !== 'swipe') epoch = 'hoy'; }
     m.flyTo({center:src.center, zoom:src.zoom || 14.5, pitch:epoch === 'hoy' ? Math.max(m.getPitch(), 48) : 0,
