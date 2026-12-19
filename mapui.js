@@ -473,22 +473,20 @@
   /* ---------- placas a cualquier escala: cuadros dorados agrupados ---------- */
   const CLU_MAX = 14.6;   // desde aquí se ven las columnas una a una (columns.js)
   let CLU_FC = null;
-  function badge(size, border, fill){
+  function goldSquare(size){
     const r = 2, px = size * r, c = document.createElement('canvas'); c.width = c.height = px;
-    const g = c.getContext('2d');
-    g.fillStyle = border; g.fillRect(0, 0, px, px);
-    g.fillStyle = fill; const b = Math.round(2.5 * r); g.fillRect(b, b, px - 2 * b, px - 2 * b);
+    const g = c.getContext('2d'), b = Math.round(1.5 * r);
+    g.fillStyle = '#1a140c'; g.fillRect(0, 0, px, px);
+    const gr = g.createLinearGradient(0, 0, px, px);
+    gr.addColorStop(0, '#f5dc96'); gr.addColorStop(0.55, '#d4af5e'); gr.addColorStop(1, '#9b7536');
+    g.fillStyle = gr; g.fillRect(b, b, px - 2 * b, px - 2 * b);
+    g.strokeStyle = 'rgba(255,248,220,0.45)'; g.lineWidth = r;
+    g.strokeRect(b + r * 0.5, b + r * 0.5, px - 2 * b - r, px - 2 * b - r);
     return {img: g.getImageData(0, 0, px, px), r};
   }
   function addImages(){
-    if (!map.hasImage('kl-badge')){ const b = badge(40, '#e0bc62', 'rgba(7,17,31,0.86)'); map.addImage('kl-badge', b.img, {pixelRatio: b.r}); }
-    if (!map.hasImage('kl-one')){
-      const r = 2, px = 18 * r, c = document.createElement('canvas'); c.width = c.height = px; const g = c.getContext('2d');
-      g.fillStyle = '#1a140c'; g.fillRect(0, 0, px, px);
-      const gr = g.createLinearGradient(0, 0, px, px); gr.addColorStop(0, '#f0d48a'); gr.addColorStop(.55, '#c6a15b'); gr.addColorStop(1, '#8d6a32');
-      g.fillStyle = gr; g.fillRect(3 * r / 2, 3 * r / 2, px - 3 * r, px - 3 * r);
-      map.addImage('kl-one', g.getImageData(0, 0, px, px), {pixelRatio: r});
-    }
+    if (!map.hasImage('kl-badge')){ const b = goldSquare(22); map.addImage('kl-badge', b.img, {pixelRatio: b.r}); }
+    if (!map.hasImage('kl-one')){ const b = goldSquare(16); map.addImage('kl-one', b.img, {pixelRatio: b.r}); }
   }
   function addClusters(){
     if (!window.map || !((VISIBLE && VISIBLE.length) || window.KL_OV) || map.getSource('kl-clu')) return;
@@ -498,15 +496,13 @@
     addImages();
     map.addSource('kl-clu', {type: 'geojson', data: CLU_FC, cluster: true, clusterRadius: 56, clusterMaxZoom: 13.5, maxzoom: 14});
     const big = ['coalesce', ['get', 'point_count'], 1];
-    // A escala de país, los grupos grandes ya se ven como campo de luz y columnas doradas: su cuadro aparece desde el zoom 6.
-    // Los grupos pequeños y las placas sueltas (p. ej. Dublín) se ven siempre.
+    // v55: cero números sobre el mapa — cuadros dorados limpios (sin cifras); los totales quedan en el panel.
     map.addLayer({id: 'kl-clu', type: 'symbol', source: 'kl-clu', maxzoom: CLU_MAX,
       filter: ['all', ['has', 'point_count'], ['any', ['<', ['get', 'point_count'], 50], ['>=', ['zoom'], 6]]],
-      layout: {'icon-image': 'kl-badge', 'icon-allow-overlap': true, 'icon-ignore-placement': true, 'text-allow-overlap': true, 'text-ignore-placement': true,
-        'icon-size': ['step', big, 0.7, 10, 0.76, 100, 0.86, 1000, 0.96],
-        'text-field': ['get', 'point_count_abbreviated'], 'text-font': ['Noto Sans Regular'],
-        'text-size': ['step', big, 12.5, 100, 12, 1000, 11.5], 'symbol-sort-key': ['-', 0, big]},
-      paint: {'text-color': '#f0d48a', 'icon-opacity': ['interpolate', ['linear'], ['zoom'], 13.6, 1, CLU_MAX, 0.4], 'text-opacity': ['interpolate', ['linear'], ['zoom'], 13.6, 1, CLU_MAX, 0.4]}});
+      layout: {'icon-image': 'kl-badge', 'icon-allow-overlap': true, 'icon-ignore-placement': true,
+        'icon-size': ['step', big, 0.78, 10, 0.88, 100, 1.0, 1000, 1.12],
+        'symbol-sort-key': ['-', 0, big]},
+      paint: {'icon-opacity': ['interpolate', ['linear'], ['zoom'], 13.6, 1, CLU_MAX, 0.4]}});
     map.addLayer({id: 'kl-one', type: 'symbol', source: 'kl-clu', maxzoom: CLU_MAX, filter: ['!', ['has', 'point_count']],
       layout: {'icon-image': 'kl-one', 'icon-allow-overlap': true, 'icon-ignore-placement': true, 'icon-size': ['interpolate', ['linear'], ['zoom'], 6, 0.9, 13, 1.1]}});
   }

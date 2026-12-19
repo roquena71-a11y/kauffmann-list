@@ -17,7 +17,7 @@
   const LAYER_ID = 'lamp-light';
   const SKY_Z0 = 16.1, SKY_Z1 = 16.9;                   // el cielo aparece poco a poco entre 16,1 y 16,9 (centro 16,5)
   const CITY_Z0 = 16.6, CITY_Z1 = 17.3;                 // la lámpara de la ciudad se va poco a poco entre 16,6 y 17,3
-  const NAMES_Z = 18.2, NAMES_MAX = 6, SKY_SC = 0.45, S_CITY = 10;
+  const NAMES_Z = 18.2, NAMES_MAX = 6, SKY_SC = 0.45, REBASE_M = 15000;
   const IDX_URL = 'data/lamparas/index.json', CDIR = 'data/lamparas/c/', SDIR = 'data/lamparas/buscar/';
   const IDX_Z = 11, CITY_LOAD_Z = 14.6;                  // índice de ciudades desde z 11; lámparas de una ciudad desde z 14,6 (cuando se dibujan)
   const CITIES = [];                                    // del índice: {key, file, la, lo, n, r (grados), meta, state}
@@ -27,7 +27,7 @@
     es:{ lampLamparas:'Lámparas conmemorativas',
       lampLabel:(n,a)=>`Lámpara conmemorativa de ${n}, vivió en ${a}. Pulse Intro para abrir la placa.`,
       lampLabelBorn:(n,a)=>`Lámpara conmemorativa de ${n}, nació en ${a}. Pulse Intro para abrir la placa.`,
-      cityTip:(c,n)=>`${c} · ${n} nombres`, cityLabel:(c,n)=>`Lámpara de la ciudad de ${c}: ${n} personas. Pulse Intro para ver la lista.`,
+      cityTip:(c)=>c, cityLabel:(c,n)=>`Lámpara de la ciudad de ${c}: ${n} personas. Pulse Intro para ver la lista.`,
       listKicker:'Lámpara de la ciudad',
       listNote:(c,n)=>`${n} personas de Wikidata (CC0) que vivieron en ${c} y no tienen placa en el mapa, por apellido. Wikidata solo da la ciudad, no la calle: la lámpara marca la ciudad, no la casa.`,
       filterPh:'Filtrar nombres…', listCount:(k,n)=>`${k} de ${n}`, resHead:(n)=>`Lámparas (vivieron o nacieron en la ciudad, sin dirección): ${n}`,
@@ -49,7 +49,7 @@
     de:{ lampLamparas:'Gedenklampen',
       lampLabel:(n,a)=>`Gedenklampe für ${n}, wohnte in ${a}. Eingabetaste öffnet die Gedenktafel.`,
       lampLabelBorn:(n,a)=>`Gedenklampe für ${n}, geboren in ${a}. Eingabetaste öffnet die Gedenktafel.`,
-      cityTip:(c,n)=>`${c} · ${n} Namen`, cityLabel:(c,n)=>`Lampe der Stadt ${c}: ${n} Personen. Eingabetaste öffnet die Liste.`,
+      cityTip:(c)=>c, cityLabel:(c,n)=>`Lampe der Stadt ${c}: ${n} Personen. Eingabetaste öffnet die Liste.`,
       listKicker:'Lampe der Stadt',
       listNote:(c,n)=>`${n} Personen aus Wikidata (CC0), die in ${c} wohnten und keinen Stein auf der Karte haben, nach Nachnamen. Wikidata nennt nur die Stadt, keine Straße: Die Lampe markiert die Stadt, nicht das Haus.`,
       filterPh:'Namen filtern…', listCount:(k,n)=>`${k} von ${n}`, resHead:(n)=>`Lampen (wohnten oder geboren in der Stadt, ohne Adresse): ${n}`,
@@ -71,7 +71,7 @@
     en:{ lampLamparas:'Memorial lamps',
       lampLabel:(n,a)=>`Memorial lamp for ${n}, lived in ${a}. Press Enter to open the plaque.`,
       lampLabelBorn:(n,a)=>`Memorial lamp for ${n}, born in ${a}. Press Enter to open the plaque.`,
-      cityTip:(c,n)=>`${c} · ${n} names`, cityLabel:(c,n)=>`City lamp of ${c}: ${n} people. Press Enter to open the list.`,
+      cityTip:(c)=>c, cityLabel:(c,n)=>`City lamp of ${c}: ${n} people. Press Enter to open the list.`,
       listKicker:'City lamp',
       listNote:(c,n)=>`${n} people from Wikidata (CC0) who lived in ${c} and have no plaque on the map, by surname. Wikidata gives only the city, not the street: the lamp marks the city, not the house.`,
       filterPh:'Filter names…', listCount:(k,n)=>`${k} of ${n}`, resHead:(n)=>`Lamps (lived or born in the city, no address): ${n}`,
@@ -102,12 +102,15 @@
   const VS = `
     uniform mat4 u_m; uniform vec2 u_vp; uniform float u_hs; uniform float u_skyK, u_cityK, u_cityS; uniform float u_ratio, u_beamPx, u_haloPx, u_spotM, u_ringM, u_topOff, u_haloOff, u_bloomPull, u_bloomPx; uniform vec3 u_eye;
     attribute vec3 a_p0; attribute vec3 a_p1; attribute vec2 a_c; attribute float a_kind; attribute float a_hl;
-    varying vec2 v_c; varying float v_kind; varying float v_hl; varying float v_f; varying float v_fade;
+    varying vec2 v_c; varying float v_kind; varying float v_hl; varying float v_f; varying float v_fade; varying float v_isSky;
     void main(){
-      float F = floor(a_hl / 128.0), r0 = a_hl - 128.0 * F;            // F = 1: lámpara de un prototipo alto (candelabro/techo)
-      float S = floor(r0 * 0.5); float hl = r0 - 2.0 * S; float fd = S < 0.5 ? 1.0 : (S < 1.5 ? u_skyK : (S > 2.5 ? u_cityK : 1.0)); S = S < 0.5 ? 1.0 : (S < 1.5 ? 0.45 : (S > 2.5 ? u_cityS : S)); S *= max(fd, 0.02);   // prototipo «letras»: lámpara de letra = S veces mayor
-      vec3 P1 = vec3(a_p1.xy, a_p1.z * mix(1.0, u_hs, F));             // alturas comprimidas para que la cámara no quede por debajo de ellas
-      v_c = a_c; v_kind = a_kind; v_hl = hl; v_f = F; v_fade = fd;
+      float F = floor(a_hl / 128.0), r0 = a_hl - 128.0 * F;
+      float Sc = floor(r0 * 0.5); float hl = r0 - 2.0 * Sc;
+      float isSky = (Sc > 0.5 && Sc < 1.5) ? 1.0 : 0.0;
+      float fd = Sc < 0.5 ? 1.0 : (Sc < 1.5 ? u_skyK : (Sc > 2.5 ? u_cityK : 1.0));
+      float S = Sc < 0.5 ? 1.0 : (Sc < 1.5 ? 0.45 : (Sc > 2.5 ? u_cityS : Sc)); S *= max(fd, 0.02);
+      vec3 P1 = vec3(a_p1.xy, a_p1.z * mix(1.0, u_hs, F));
+      v_c = a_c; v_kind = a_kind; v_hl = hl; v_f = F; v_fade = fd; v_isSky = isSky;
       vec3 p1 = P1 + vec3(0.0, 0.0, u_topOff * S);
       vec4 pos;
       if (a_kind < 0.5){
@@ -116,13 +119,15 @@
         vec2 d = s1 - s0; float L = length(d); d = L > 0.0001 ? d / L : vec2(0.0, 1.0);
         vec2 nrm = vec2(-d.y, d.x);
         vec4 c = mix(c0, c1, a_c.y);
-        float hw = u_beamPx * u_ratio * (1.0 + 0.9 * hl) * (S > 1.0 ? 1.6 : 1.0);
+        float topW = u_beamPx * S;
+        float spread = isSky > 0.5 ? 2.6 : 3.4;
+        float hw = mix(topW * spread, topW, a_c.y) * u_ratio * (1.0 + 0.28 * hl);
         pos = c; pos.xy += nrm * a_c.x * hw / (u_vp * 0.5) * c.w;
-      } else if ((a_kind > 4.5 && a_kind < 5.5) || a_kind > 6.5){   // (tipo 7: el brillo tenue de una lámpara del cielo «todos»)         // brillo de la bombilla por delante de su pantalla (hacia la cámara)
+      } else if ((a_kind > 4.5 && a_kind < 5.5) || a_kind > 6.5){   // brillo de la bombilla por delante de su pantalla (hacia la cámara)
         vec3 b = P1 + vec3(0.0, 0.0, u_topOff * S); b += normalize(u_eye - b) * u_bloomPull * S;
         vec4 c = u_m * vec4(b, 1.0);
         pos = c; pos.xy += a_c * u_bloomPx * S * u_ratio / (u_vp * 0.5) * c.w;
-      } else if ((a_kind < 2.5 && a_kind > 1.5) || (a_kind > 5.5 && a_kind < 6.5)){         // halo (y, tipo 6, el brillo tenue de «buscar»)
+      } else if ((a_kind < 2.5 && a_kind > 1.5) || (a_kind > 5.5 && a_kind < 6.5)){         // halo
         vec4 c = u_m * vec4(P1 + vec3(0.0, 0.0, u_haloOff * S), 1.0);
         pos = c; pos.xy += a_c * u_haloPx * S * u_ratio / (u_vp * 0.5) * c.w;
       } else {
@@ -133,8 +138,8 @@
     }`;
   const FS = `
     precision mediump float;
-    uniform vec3 u_core, u_glow, u_ink; uniform float u_night, u_beamFade;
-    varying vec2 v_c; varying float v_kind; varying float v_hl; varying float v_f; varying float v_fade;
+    uniform vec3 u_core, u_glow, u_ink; uniform float u_night;
+    varying vec2 v_c; varying float v_kind; varying float v_hl; varying float v_f; varying float v_fade; varying float v_isSky;
     void main(){
       vec3 col = vec3(0.0); float a = 0.0;
       if (v_kind > 6.5){                                  // «todos»: brillo pequeño y tenue, igual para todas
@@ -145,18 +150,25 @@
         float r = length(v_c);
         col = mix(u_glow, vec3(1.0, 0.96, 0.85), exp(-r * r * 20.0));
         a = (exp(-r * r * 4.0) * 0.22 + exp(-r * r * 22.0) * 0.18) * (1.0 - smoothstep(0.85, 1.0, r)) * mix(0.6, 1.0, u_night);
-      } else if (v_kind < 0.5){                                  // haz: núcleo fino + resplandor tenue, de ancho fijo en píxeles
+      } else if (v_kind < 0.5){                                  // haz cónico cálido hacia el suelo
         float x = abs(v_c.x);
-        float core = 1.0 - smoothstep(0.10, 0.20, x);
-        float glow = exp(-x * x * 8.0) * 0.55;
-        col = mix(u_glow, u_core, core); a = max(core, glow);
-        col = mix(col, vec3(1.0), v_hl * core * 0.5);
-        a *= mix(1.0, smoothstep(0.45, 1.0, v_c.y), min(u_beamFade, 1.0) * v_f * (u_beamFade > 1.5 ? 1.0 : 1.0 - v_hl));   // «calma» (2): también al pasar el ratón   // prototipos candelabro/techo: la luz se apaga antes del suelo
-      } else if (v_kind < 1.5){                           // mancha de luz suave en el suelo
+        float cone = pow(max(0.0, 1.0 - x), 1.65);
+        float core = exp(-x * x * 12.0);
+        float vert = v_isSky > 0.5
+          ? mix(0.08, 1.0, pow(clamp(v_c.y, 0.0, 1.0), 1.35))
+          : mix(0.28, 1.0, pow(clamp(v_c.y, 0.0, 1.0), 0.72));
+        col = mix(u_glow, u_core, core * 0.75);
+        col = mix(col, vec3(1.0), v_hl * core * 0.35);
+        float baseA = v_isSky > 0.5
+          ? mix(0.06, 0.095, u_night) * (1.0 + 2.8 * v_hl)
+          : mix(0.42, 0.56, u_night) * (1.0 + 0.3 * v_hl);
+        a = (cone * 0.65 + core * 0.45) * vert * baseA;
+      } else if (v_kind < 1.5){                           // mancha de luz cálida en el suelo
         float r = length(v_c);
-        float core = 1.0 - smoothstep(0.06, 0.16, r);
-        float halo = exp(-r * r * 5.5) * (1.0 - smoothstep(0.7, 1.0, r));
-        col = mix(u_glow, u_core, core); a = clamp(core * 0.9 + halo * 0.55, 0.0, 1.0);
+        float core = 1.0 - smoothstep(0.08, 0.30, r);
+        float halo = exp(-r * r * 3.8) * (1.0 - smoothstep(0.65, 1.0, r));
+        col = mix(u_glow, u_core, core * 0.7);
+        a = clamp((core * 0.42 + halo * 0.48) * mix(0.65, 0.92, u_night), 0.0, 0.85);
       } else if (v_kind > 4.5){                           // brillo de la bombilla (se ve desde arriba y de lado)
         float r = length(v_c);
         float g = exp(-r * r * 9.0) * 0.45 + exp(-r * r * 70.0) * 0.75;
@@ -276,7 +288,7 @@
   // ---------- estado ----------
   const MC = () => maplibregl.MercatorCoordinate;
   const LAMPS = [], BYID = new Map(), CITYL = [], CITY = {};      // CITY[key] = {meta, people (por apellido), lamp}
-  let HS = 1, HMAXD = 0, CITY_SC = S_CITY;
+  const HS = 1; let CITY_SC = 4.5;
   let ORG = null, MU0 = 1, lastM = null, dirty = true, nA = 0, nC = 0, nInst = 0, nInstB = 0, glObj = null, MESHES = null;
   let loaded = false, hoverId = null, focusId = null, openId = null, tapId = null, raf = 0, listKey = '', glLayer = null, litKey = null, litEl = null;
   const touchOnly = () => matchMedia('(hover: none)').matches;
@@ -293,10 +305,27 @@
   const BULB_UP = 0.10;
   const SC = l => l._isCity ? CITY_SC : l._S === 1 ? SKY_SC : (l._S || 1);   // escala de una lámpara
 
+  function projectLamps(L){
+    for (const l of L){ const m = MC().fromLngLat([l._lo, l._la]); l._x = (m.x - ORG.x) / MU0; l._y = (m.y - ORG.y) / MU0; l._zs = m.meterInMercatorCoordinateUnits() / MU0; }
+  }
+  function maybeRebaseOrigin(){
+    if (!window.map || !map.getCenter) return false;
+    const c = map.getCenter(), m = MC().fromLngLat([c.lng, c.lat]);
+    if (ORG && Math.hypot((m.x - ORG.x) / MU0, (m.y - ORG.y) / MU0) <= REBASE_M) return false;
+    ORG = m; MU0 = m.meterInMercatorCoordinateUnits();
+    if (CITYL.length) projectLamps(CITYL);
+    if (LAMPS.length) projectLamps(LAMPS);
+    dirty = true;
+    return true;
+  }
   function placeNew(L){
     if (!L.length) return;
-    if (!ORG){ ORG = MC().fromLngLat([L[0]._lo, L[0]._la]); MU0 = ORG.meterInMercatorCoordinateUnits(); }
-    for (const l of L){ const m = MC().fromLngLat([l._lo, l._la]); l._x = (m.x - ORG.x) / MU0; l._y = (m.y - ORG.y) / MU0; l._zs = m.meterInMercatorCoordinateUnits() / MU0; }
+    if (!ORG){
+      if (window.map && map.getCenter){ const c = map.getCenter(); ORG = MC().fromLngLat([c.lng, c.lat]); }
+      else ORG = MC().fromLngLat([L[0]._lo, L[0]._la]);
+      MU0 = ORG.meterInMercatorCoordinateUnits();
+    }
+    projectLamps(L);
   }
   function inView(){
     const b = map.getBounds(), padLa = (b.getNorth() - b.getSouth()) * 0.3, padLo = (b.getEast() - b.getWest()) * 0.3;
@@ -313,7 +342,7 @@
   const paintHighlight = build;
   function sizes(){
     const la = map.getCenter().lat, m = mpp(la, map.getZoom()), k = MC().fromLngLat([map.getCenter().lng, la]).meterInMercatorCoordinateUnits() / MU0;
-    const head = clamp(2.7 / m, 5, 30);                         // radio de la pantalla en píxeles CSS (5–30)
+    const head = clamp(3.4 / m, 5.5, 32);                       // radio de la pantalla en píxeles CSS (5,5–32)
     return { head, k, sM: head * m * k };
   }
   function fillGeometry(gl){
@@ -324,8 +353,9 @@
     };
     for (const l of inView()){
       const g = [l._x, l._y, 0], t = [l._x, l._y, l._h * l._zs], hl = (l._k === id ? 1 : 0) + 2 * (l._isCity ? 3 : (l._S || 0)) + 128;
-      if (l._sky && l._S === 1 && l._k !== id){ quad(C, g, t, 7, hl, false); INST.push(t[0], t[1], t[2], hl); continue; }   // cielo: sin haz ni halo, solo un brillo tenue
-      quad(A, g, t, 0, hl, true);         // haz (se apaga antes del suelo)
+      if (l._sky && l._S === 1 && l._k !== id){ quad(A, g, t, 0, hl, true); quad(C, g, t, 7, hl, false); INST.push(t[0], t[1], t[2], hl); continue; }   // cielo: haz cónico suave + brillo
+      quad(A, g, t, 0, hl, true);         // haz cónico cálido hacia el suelo
+      quad(A, g, t, 1, hl, false);        // mancha de luz cálida en el suelo
       quad(A, g, t, 2, hl, false);        // halo de la bombilla
       quad(C, g, t, 5, hl, false);        // brillo de la bombilla (después de la malla)
       (l._hi ? INSTB : INST).push(t[0], t[1], t[2], hl);              // _hi: lámpara grande (ciudad / persona buscada) con la malla fina
@@ -368,7 +398,7 @@
         try {
           const p = program(gl, VS, FS);
           glObj = {gl, p, buf: gl.createBuffer(), u: {}, a: {}};
-          for (const n of ['u_m','u_vp','u_ratio','u_beamPx','u_haloPx','u_spotM','u_ringM','u_topOff','u_haloOff','u_bloomPull','u_bloomPx','u_eye','u_core','u_glow','u_ink','u_night','u_beamFade','u_hs','u_skyK','u_cityK','u_cityS']) glObj.u[n] = gl.getUniformLocation(p, n);
+          for (const n of ['u_m','u_vp','u_ratio','u_beamPx','u_haloPx','u_spotM','u_ringM','u_topOff','u_haloOff','u_bloomPull','u_bloomPx','u_eye','u_core','u_glow','u_ink','u_night','u_hs','u_skyK','u_cityK','u_cityS']) glObj.u[n] = gl.getUniformLocation(p, n);
           for (const n of ATTR) glObj.a[n] = gl.getAttribLocation(p, n);
           if (gl.drawElementsInstanced && gl.createVertexArray){           // WebGL2: malla 3D instanciada
             MESHES = MESHES || [buildMesh(false), buildMesh(true), buildMesh(true, true)];
@@ -385,6 +415,7 @@
       },
       render(gl, args){
         if (!glObj || !(LAMPS.length + CITYL.length)) return;
+        maybeRebaseOrigin();
         const P = args.defaultProjectionData.mainMatrix, mu = MU0, M = new Float64Array(16);
         for (let c = 0; c < 3; c++) for (let r = 0; r < 4; r++) M[c * 4 + r] = P[c * 4 + r] * mu;
         for (let r = 0; r < 4; r++) M[12 + r] = P[r] * ORG.x + P[4 + r] * ORG.y + P[12 + r];
@@ -393,18 +424,18 @@
         if (dirty) fillGeometry(gl);
         if (z < Z_MIN || !(nA + nC + nInst + nInstB)) return;
         const sz = sizes(), Mf = new Float32Array(M), kS = skyK(z), kC = cityK(z);
-        CITY_SC = clamp(50 / sz.head, 3, S_CITY);                 // la lámpara de la ciudad: ~50 px de radio a cualquier zoom, sin saltos
-        // 1) luz: haz y halo (aditivos de noche)
+        const cityPx = clamp(22 + (z - Z_MIN) * 8, 20, 38);       // crecimiento suave al acercarse, sin deformación
+        CITY_SC = clamp(cityPx / sz.head, 1.8, 7.6);
+        // 1) luz: haz cónico, mancha en el suelo y halo (aditivos de noche)
         gl.useProgram(glObj.p);
         gl.uniformMatrix4fv(u.u_m, false, Mf);
         gl.uniform2f(u.u_vp, gl.drawingBufferWidth, gl.drawingBufferHeight);
-        gl.uniform1f(u.u_ratio, ratio); gl.uniform1f(u.u_beamPx, 5.0); gl.uniform1f(u.u_haloPx, sz.head * 2.1); gl.uniform1f(u.u_topOff, BULB_UP * sz.sM); gl.uniform1f(u.u_haloOff, BULB_UP * sz.sM); gl.uniform1f(u.u_bloomPull, 1.6 * sz.sM); gl.uniform1f(u.u_bloomPx, sz.head * 1.15);
+        gl.uniform1f(u.u_ratio, ratio); gl.uniform1f(u.u_beamPx, sz.head * 0.85); gl.uniform1f(u.u_haloPx, sz.head * 2.1); gl.uniform1f(u.u_topOff, BULB_UP * sz.sM); gl.uniform1f(u.u_haloOff, BULB_UP * sz.sM); gl.uniform1f(u.u_bloomPull, 1.6 * sz.sM); gl.uniform1f(u.u_bloomPx, sz.head * 1.15);
         const EYE = new Float32Array(eyeOf(M)); gl.uniform3fv(u.u_eye, EYE);
-        HS = HMAXD ? clamp(0.45 * (EYE[2] / sz.k) / HMAXD, 0.05, 1) : 1; gl.uniform1f(u.u_hs, HS);
+        gl.uniform1f(u.u_hs, HS);
         gl.uniform1f(u.u_skyK, kS); gl.uniform1f(u.u_cityK, kC); gl.uniform1f(u.u_cityS, CITY_SC);
-        gl.uniform1f(u.u_spotM, 1); gl.uniform1f(u.u_ringM, 1); gl.uniform1f(u.u_night, night ? 1 : 0);
-        gl.uniform3fv(u.u_core, night ? hex('#fff3cf') : hex('#d68a00')); gl.uniform3fv(u.u_glow, night ? hex('#ffd36e') : hex('#f5b82e'));
-        gl.uniform1f(u.u_beamFade, 2);
+        gl.uniform1f(u.u_spotM, sz.sM * 3.2); gl.uniform1f(u.u_ringM, sz.sM * 1.8); gl.uniform1f(u.u_night, night ? 1 : 0);
+        gl.uniform3fv(u.u_core, night ? hex('#fff3cf') : hex('#ffe9a6')); gl.uniform3fv(u.u_glow, night ? hex('#ffd36e') : hex('#e09a1e'));
         gl.uniform3fv(u.u_ink, night ? hex('#ffffff') : hex('#2b1d00'));
         gl.bindBuffer(gl.ARRAY_BUFFER, glObj.buf);
         const ST = 40, set = (n, size, off) => { gl.enableVertexAttribArray(a[n]); gl.vertexAttribPointer(a[n], size, gl.FLOAT, false, ST, off); };
@@ -466,7 +497,7 @@
   function showTip(l, hint){
     const el = tipEl();
     el.classList.toggle('tap', !!hint);
-    const name = l._isCity ? tr('cityTip')(cityOf(l), fmtN(l._cnt)) : (String(l.n).trim() || '—');
+    const name = l._isCity ? tr('cityTip')(cityOf(l)) : (String(l.n).trim() || '—');
     const html = esc(name) + (l._isCity ? '' : `<small>${esc(fmtDate(l.b))} – ${esc(fmtDate(l.d))} · ${esc(tr(l.t === 'n' ? 'hereBorn' : 'hereLived'))} ${esc(cityOf(l))}</small>`) + (hint ? `<small>${esc(tr('tapHint'))}</small>` : '');
     if (el.dataset.k !== name + hint + lang){ el.innerHTML = html; el.dataset.k = name + hint + lang; }
     tipFor = l._k; el.hidden = false;
@@ -479,7 +510,9 @@
   // la lámpara del tooltip sigue a la vista (su cabeza dentro del mapa): si el mapa se fue a otra ciudad, no se muestra su nombre
   function lampInView(l){
     const W = map.getContainer().clientWidth, H = map.getContainer().clientHeight, p = headPx(l);
-    return p.w > 0 && p.x >= 0 && p.x <= W && p.y >= 0 && p.y <= H && map.getBounds().contains([l._lo, l._la]);
+    if (!(p.w > 0 && p.x >= 0 && p.x <= W && p.y >= 0 && p.y <= H)) return false;
+    const b = map.getBounds(), padLa = (b.getNorth() - b.getSouth()) * 0.35, padLo = (b.getEast() - b.getWest()) * 0.35;
+    return l._la > b.getSouth() - padLa && l._la < b.getNorth() + padLa && l._lo > b.getWest() - padLo && l._lo < b.getEast() + padLo;
   }
   function refreshTip(){
     const id = hoverId || focusId || tapId, l = id && BYID.get(id);
@@ -645,9 +678,8 @@
   // centrar la cabeza de la lámpara (que cuelga a l._h·HS metros) y no su punto del suelo
   function flyToLamp(l, o){
     o = o || {};
-    const z = o.keepZoom ? clamp(map.getZoom(), 17.2, 18.4) : Math.max(map.getZoom(), 17.6), pit = Math.max(map.getPitch(), 50), b = map.getBearing() * Math.PI / 180, H = map.getContainer().clientHeight;
-    const alt = 1.5 * H * mpp(l._la, z) * Math.cos(pit * Math.PI / 180), hs = HMAXD ? clamp(0.45 * alt / HMAXD, 0.05, 1) : 1;
-    const d = l._h * hs * Math.tan(pit * Math.PI / 180) * 0.8;
+    const z = o.keepZoom ? clamp(map.getZoom(), 17.2, 18.4) : Math.max(map.getZoom(), 17.6), pit = Math.max(map.getPitch(), 50), b = map.getBearing() * Math.PI / 180;
+    const d = l._h * HS * Math.tan(pit * Math.PI / 180) * 0.8;
     const la = l._la + d * Math.cos(b) / M_LAT, lo = l._lo + d * Math.sin(b) / (M_LAT * Math.cos(l._la * Math.PI / 180));
     const e = {center: [lo, la], zoom: z, pitch: pit, duration: o.duration != null ? o.duration : (reduceMotion ? 0 : 900), essential: true};
     if (o.padding) e.padding = o.padding;
@@ -831,7 +863,6 @@
         BYID.set(lamp._k, lamp); CITYL.push(lamp); add.push(lamp);
         CITY[c.key] = {meta, people: null, lamp};
       }
-      HMAXD = Math.max(HMAXD, 140);
       placeNew(add);
       IDX = j; loaded = true; ensure(); build(); renderList(true); checkLazy();
       if ((document.getElementById('q') || {}).value) injectResults();
