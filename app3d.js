@@ -1065,9 +1065,16 @@ async function loadTiled(){
   route();
   tileTick();
 }
+let mountRestPending = false;
 function mountRestAgg(){
   ensureAllAgg();
   if (!map || !map.getStyle() || !AGG || AGG.length < 2) return;
+  // 'zoom' llega dentro del cuadro de animación de MapLibre (flyTo): si el estilo aún no terminó de cargar,
+  // addSource/addLayer lanzan «Style is not done loading.» y dejan la cola de render atascada; se reintenta en 'idle'.
+  if (!map.isStyleLoaded()){
+    if (!mountRestPending){ mountRestPending = true; map.once('idle', () => { mountRestPending = false; mountRestAgg(); }); }
+    return;
+  }
   for (const {L, fc} of AGG) if (!map.getSource(L.id)) {
     if (L.min >= 7.5 && map.getZoom() < 6.5) continue;
     map.addSource(L.id, {type:'geojson', data:fc});
