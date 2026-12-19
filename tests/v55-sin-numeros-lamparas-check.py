@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """v55: regresión — cero números sobre el mapa (3D y 2D) y lámparas 3D estables con haz visible en Noche y Día."""
 import os
+import struct
 import sys
-from PIL import Image
+import zlib
+
 from playwright.sync_api import sync_playwright
 
 BASE = sys.argv[1] if len(sys.argv) > 1 else "http://127.0.0.1:8899/"
@@ -11,6 +13,71 @@ if not BASE.endswith("/"):
 CHROME = os.environ.get("CHROME_BIN", "/usr/bin/google-chrome")
 OUT_DIR = "/workspace/diag-lamparas/v55-check" if os.path.isdir("/workspace") else "/tmp/v55-check"
 os.makedirs(OUT_DIR, exist_ok=True)
+
+
+class PngRGB:
+    """Lector PNG mínimo (stdlib): 8-bit RGB/RGBA, no entrelazado, filtros 0-4. Expone width/height/getpixel como PIL RGB."""
+
+    def __init__(self, path):
+        with open(path, "rb") as f:
+            buf = f.read()
+        if buf[:8] != b"\x89PNG\r\n\x1a\n":
+            raise ValueError(f"no es PNG: {path}")
+        pos = 8
+        idat = b""
+        w = h = ctype = None
+        while pos < len(buf):
+            (n,) = struct.unpack(">I", buf[pos:pos + 4])
+            typ = buf[pos + 4:pos + 8]
+            data = buf[pos + 8:pos + 8 + n]
+            pos += 12 + n
+            if typ == b"IHDR":
+                w, h, depth, ctype, _comp, _filt, interlace = struct.unpack(">IIBBBBB", data)
+                if depth != 8 or ctype not in (2, 6) or interlace != 0:
+                    raise ValueError(f"PNG no soportado: depth={depth} ctype={ctype} interlace={interlace}")
+            elif typ == b"IDAT":
+                idat += data
+            elif typ == b"IEND":
+                break
+        bpp = 3 if ctype == 2 else 4
+        stride = w * bpp
+        raw = zlib.decompress(idat)
+        rows = []
+        prev = bytearray(stride)
+        i = 0
+        for _ in range(h):
+            ft = raw[i]
+            line = bytearray(raw[i + 1:i + 1 + stride])
+            i += 1 + stride
+            if ft == 1:
+                for x in range(bpp, stride):
+                    line[x] = (line[x] + line[x - bpp]) & 255
+            elif ft == 2:
+                for x in range(stride):
+                    line[x] = (line[x] + prev[x]) & 255
+            elif ft == 3:
+                for x in range(stride):
+                    a = line[x - bpp] if x >= bpp else 0
+                    line[x] = (line[x] + ((a + prev[x]) >> 1)) & 255
+            elif ft == 4:
+                for x in range(stride):
+                    a = line[x - bpp] if x >= bpp else 0
+                    b = prev[x]
+                    c = prev[x - bpp] if x >= bpp else 0
+                    pa, pb, pc = abs(b - c), abs(a - c), abs(a + b - 2 * c)
+                    pr = a if (pa <= pb and pa <= pc) else (b if pb <= pc else c)
+                    line[x] = (line[x] + pr) & 255
+            elif ft != 0:
+                raise ValueError(f"filtro PNG desconocido: {ft}")
+            rows.append(line)
+            prev = line
+        self.width, self.height, self._bpp, self._rows = w, h, bpp, rows
+
+    def getpixel(self, xy):
+        x, y = xy
+        o = x * self._bpp
+        r = self._rows[y]
+        return (r[o], r[o + 1], r[o + 2])
 
 
 def sample_box(im, cx, cy, scale=1, r=5):
@@ -46,8 +113,7 @@ def measure_lamp_width_px(im, hx, hy, scale=1):
         while rx + 1 < im.width and (rx - cx) < int(65 * scale) and is_gold(im.getpixel((rx + 1, y))):
             rx += 1
         span = (rx - lx + 1) / scale
-        if span > max_span:
-            max_span = span
+        max_span = max(max_span, span)
     return max_span
 
 
@@ -122,7 +188,7 @@ def main():
                 const W = map.getContainer().clientWidth, H = map.getContainer().clientHeight;
                 return {x: h.x, y: h.y, w: h.w, gx: g.x, gy: g.y, W, H, cityK: KLLamps.cityK(map.getZoom()), z: map.getZoom()};
             }""")
-            im = Image.open(shot_path).convert("RGB")
+            im = PngRGB(shot_path)
             s["headWidthPx"] = measure_lamp_width_px(im, s["x"], s["y"], scale=2)
             if shot_path != night_shot and os.path.exists(shot_path):
                 os.remove(shot_path)
@@ -145,7 +211,7 @@ def main():
 
         # Visibilidad del haz de luz en Noche (z=15.6)
         s_mid = samples[1]
-        im_n = Image.open(night_shot).convert("RGB")
+        im_n = PngRGB(night_shot)
         mid_y = (s_mid["y"] + s_mid["gy"]) / 2
         beam_n = sample_box(im_n, s_mid["x"], mid_y, scale=2)
         bg_n = sample_box(im_n, s_mid["x"] + 90, mid_y, scale=2)
@@ -236,7 +302,7 @@ def main():
             const g = map.project([c.lamp._lo, c.lamp._la]);
             return {x: h.x, y: h.y, gy: g.y, dark: document.body.classList.contains('dark')};
         }""")
-        im_d = Image.open(day_shot).convert("RGB")
+        im_d = PngRGB(day_shot)
         mid_yd = (st_d["y"] + st_d["gy"]) / 2
         beam_d = sample_box(im_d, st_d["x"], mid_yd, scale=2)
         bg_d = sample_box(im_d, st_d["x"] + 90, mid_yd, scale=2)
