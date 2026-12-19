@@ -56,7 +56,7 @@
   (function () {
     var q = new URLSearchParams(location.search);
     var force = q.get('intro') === '1';
-    var skip = q.get('intro') === '0' || location.hash.indexOf('#s=') === 0 || q.get('vigil') || q.get('q');
+    var skip = q.get('intro') === '0' || location.hash.indexOf('#s=') === 0 || location.hash.indexOf('#p=') === 0 || q.get('vigil') || q.get('q');
     var seen = false;
     try { seen = localStorage.getItem('kauffmann.introSeen') === '1'; } catch (e) {}
     if ((seen && !force) || skip) document.documentElement.classList.add('intro-skip');

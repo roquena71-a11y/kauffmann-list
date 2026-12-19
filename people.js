@@ -206,11 +206,12 @@
 
   // Enlaces directos a una persona: #p=wd-Q…
   const _route = route;
-  route = function(){
+  route = function(fromHash){
     const m = /#p=([^&]+)/.exec(location.hash);
-    if (m){ openPerson(decodeURIComponent(m[1])).then(ok => { if (!ok) _route(); }); return; }
-    _route();
+    if (m){ openPerson(decodeURIComponent(m[1])).then(ok => { if (!ok) _route(fromHash); }); return; }
+    _route(fromHash);
   };
+  if (/#p=([^&]+)/.test(location.hash) && $('#detail') && $('#detail').hidden) route();
 
 
   /* ---------- capa «Dónde murieron»: lugares de muerte de las personas de Wikidata ---------- */

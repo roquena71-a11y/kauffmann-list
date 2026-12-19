@@ -857,7 +857,7 @@ function setBase(b){ if (!baseAllowed(b)) b = 'night'; ensureAllAgg();
 /* ---------- map ---------- */
 function shouldIntro(){
   const q = new URLSearchParams(location.search);
-  if (q.get('intro') === '0' || location.hash.startsWith('#s=') || q.get('vigil') || q.get('q')) return false;
+  if (q.get('intro') === '0' || location.hash.startsWith('#s=') || location.hash.startsWith('#p=') || q.get('vigil') || q.get('q')) return false;
   if (q.get('intro') === '1') return true;
   try { return localStorage.getItem('kauffmann.introSeen') !== '1'; } catch (e) { return false; }
 }
@@ -1835,9 +1835,10 @@ function closeDetail(restore){
   if (wasOpen && window.KLUI && typeof KLUI.setPanel === 'function') KLUI.setPanel(false);
   if (wasOpen && window.KLUI && typeof KLUI.focusAfterClose === 'function') KLUI.focusAfterClose();
 }
-function route(){
+function route(fromHash){
   const m = /#s=([^&]+)/.exec(location.hash);
   if (m && (TILEMODE || byId.has(decodeURIComponent(m[1])))) { openStone(decodeURIComponent(m[1])); return; }   // v38: en modo teselas openStone baja la tesela
+  if (fromHash && $('#detail') && !$('#detail').hidden) { closeDetail(false); return; }
   const p = new URLSearchParams(location.search);
   if (p.get('q')){ $('#q').value = p.get('q'); search(); }
   if (p.get('vigil')) startVigil();
@@ -1910,7 +1911,7 @@ $('#results').addEventListener('click',e=>{const b=e.target.closest('button[data
 document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{lang=b.dataset.lang; localStorage.setItem('lang',lang); applyI18n(); if (window.KLImagery) KLImagery.refresh(); if(selected) openStone(selected,true); else search();});
 document.querySelectorAll('.basemaps button[data-base]').forEach(b=>b.onclick=()=>setBase(b.dataset.base));
 $('#aboutLink').onclick=e=>{e.preventDefault(); paintOffSave(); $('#aboutBody').innerHTML=T('aboutHtml')({...META,count:fmtNum(META.count||DATA.length),odbl_count:fmtNum(META.odbl_count||0),berlin_count:fmtNum(META.berlin_count||0),koeln_count:fmtNum(META.koeln_count||0),v22_count:fmtNum(META.v22_new_count||0)})+T('privacyHtml')(typeof KLCounter!=='undefined' && KLCounter.isOn())+'<p>'+T('legalLinksHtml')+'</p>'; $('#about').showModal();};
-window.addEventListener('hashchange', route);
+window.addEventListener('hashchange', () => route(true));
 function stoneProps(s){
   return {id:s.id, name:s.n||'', inscription:s.i||'', address:s.a||'', city:s.c||'', city_derived:s.cd||'', country:s.cc||'DE',
     district:s.sub||'', birth:s.b||'', death:s.d||'', laid:s.laid||'', wikidata:s.wd||'', person:s.p||''};

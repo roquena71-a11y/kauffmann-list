@@ -193,6 +193,9 @@ if [ -x "$CHROME" ] && "$PYTHON" -c "import playwright" 2>/dev/null; then
   # con la hoja plegada la cabecera fija de la X queda oculta por diseño
   "$PYTHON" tests/cierre-ficha-reabrir-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-cierrereabrir.log 2>&1 || { tail -25 /tmp/kl-cierrereabrir.log; exit 1; }
   tail -1 /tmp/kl-cierrereabrir.log
+  # v54: enlace directo #p= en carga fría (móvil/escritorio), hashchange, Atrás y Adelante (#p= y #s=)
+  "$PYTHON" tests/person-deeplink-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-pdeeplink.log 2>&1 || { tail -25 /tmp/kl-pdeeplink.log; kill $SRV; exit 1; }
+  tail -1 /tmp/kl-pdeeplink.log
   # v53: en el teléfono la ficha es una hoja inferior estándar con posiciones peek / media / completa (asa, arrastres, X, Escape)
   "$PYTHON" tests/ficha-hoja-snap-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-hojasnap.log 2>&1 || { tail -25 /tmp/kl-hojasnap.log; exit 1; }
   tail -1 /tmp/kl-hojasnap.log
