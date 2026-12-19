@@ -1323,17 +1323,6 @@ async function loadFull(){
   $('#status').textContent = T('ready')(fmtNum(DATA.length));
   route();
   document.dispatchEvent(new CustomEvent('kl:data'));   // mapui.js: países, vista inicial con todos los países y clusters
-  const mountRestAgg = () => {
-    ensureAllAgg();
-    if (!map || !map.getStyle() || !AGG || AGG.length < 2) return;
-    for (const {L, fc} of AGG) {
-      if (!map.getSource(L.id)) {
-        map.addSource(L.id, {type:'geojson', data:fc});
-        map.addLayer({id:L.id, type:'fill-extrusion', source:L.id, minzoom:L.min, maxzoom:L.max,
-          paint:{'fill-extrusion-color':GOLD, 'fill-extrusion-height':['get','h'], 'fill-extrusion-opacity':0.92, 'fill-extrusion-vertical-gradient':true}});
-      }
-    }
-  };
   startAlign();
   // v31: la inscripción escrita en la placa (plaquetext.js) se pide solo al acercarse (zoom >= 19,5), nunca en la carga inicial.
   const wantText = () => { const z0 = narrowScreen ? 19.0 : 19.5; if (map.getZoom() >= z0 && !window.KLPlaqueText && !document.getElementById('kl-plaquetext')) loadPlaqueText(); };
