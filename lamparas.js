@@ -160,8 +160,8 @@
         col = mix(u_glow, u_core, core * 0.75);
         col = mix(col, vec3(1.0), v_hl * core * 0.35);
         float baseA = v_isSky > 0.5
-          ? mix(0.06, 0.095, u_night) * (1.0 + 2.8 * v_hl)
-          : mix(0.42, 0.56, u_night) * (1.0 + 0.3 * v_hl);
+          ? mix(0.10, 0.095, u_night) * (1.0 + 2.8 * v_hl)
+          : mix(0.58, 0.56, u_night) * (1.0 + 0.3 * v_hl);
         a = (cone * 0.65 + core * 0.45) * vert * baseA;
       } else if (v_kind < 1.5){                           // mancha de luz cálida en el suelo
         float r = length(v_c);
@@ -288,7 +288,7 @@
   // ---------- estado ----------
   const MC = () => maplibregl.MercatorCoordinate;
   const LAMPS = [], BYID = new Map(), CITYL = [], CITY = {};      // CITY[key] = {meta, people (por apellido), lamp}
-  const HS = 1; let CITY_SC = 4.5;
+  const H_REF = 140; let HS = 1, CITY_SC = 4.5;
   let ORG = null, MU0 = 1, lastM = null, dirty = true, nA = 0, nC = 0, nInst = 0, nInstB = 0, glObj = null, MESHES = null;
   let loaded = false, hoverId = null, focusId = null, openId = null, tapId = null, raf = 0, listKey = '', glLayer = null, litKey = null, litEl = null;
   const touchOnly = () => matchMedia('(hover: none)').matches;
@@ -432,10 +432,10 @@
         gl.uniform2f(u.u_vp, gl.drawingBufferWidth, gl.drawingBufferHeight);
         gl.uniform1f(u.u_ratio, ratio); gl.uniform1f(u.u_beamPx, sz.head * 0.85); gl.uniform1f(u.u_haloPx, sz.head * 2.1); gl.uniform1f(u.u_topOff, BULB_UP * sz.sM); gl.uniform1f(u.u_haloOff, BULB_UP * sz.sM); gl.uniform1f(u.u_bloomPull, 1.6 * sz.sM); gl.uniform1f(u.u_bloomPx, sz.head * 1.15);
         const EYE = new Float32Array(eyeOf(M)); gl.uniform3fv(u.u_eye, EYE);
-        gl.uniform1f(u.u_hs, HS);
+        HS = clamp(0.45 * (EYE[2] / sz.k) / H_REF, 0.12, 1); gl.uniform1f(u.u_hs, HS);
         gl.uniform1f(u.u_skyK, kS); gl.uniform1f(u.u_cityK, kC); gl.uniform1f(u.u_cityS, CITY_SC);
         gl.uniform1f(u.u_spotM, sz.sM * 3.2); gl.uniform1f(u.u_ringM, sz.sM * 1.8); gl.uniform1f(u.u_night, night ? 1 : 0);
-        gl.uniform3fv(u.u_core, night ? hex('#fff3cf') : hex('#ffe9a6')); gl.uniform3fv(u.u_glow, night ? hex('#ffd36e') : hex('#e09a1e'));
+        gl.uniform3fv(u.u_core, night ? hex('#fff3cf') : hex('#f5b82e')); gl.uniform3fv(u.u_glow, night ? hex('#ffd36e') : hex('#c47605'));
         gl.uniform3fv(u.u_ink, night ? hex('#ffffff') : hex('#2b1d00'));
         gl.bindBuffer(gl.ARRAY_BUFFER, glObj.buf);
         const ST = 40, set = (n, size, off) => { gl.enableVertexAttribArray(a[n]); gl.vertexAttribPointer(a[n], size, gl.FLOAT, false, ST, off); };
@@ -678,8 +678,9 @@
   // centrar la cabeza de la lámpara (que cuelga a l._h·HS metros) y no su punto del suelo
   function flyToLamp(l, o){
     o = o || {};
-    const z = o.keepZoom ? clamp(map.getZoom(), 17.2, 18.4) : Math.max(map.getZoom(), 17.6), pit = Math.max(map.getPitch(), 50), b = map.getBearing() * Math.PI / 180;
-    const d = l._h * HS * Math.tan(pit * Math.PI / 180) * 0.8;
+    const z = o.keepZoom ? clamp(map.getZoom(), 17.2, 18.4) : Math.max(map.getZoom(), 17.6), pit = Math.max(map.getPitch(), 50), b = map.getBearing() * Math.PI / 180, H = map.getContainer().clientHeight;
+    const alt = 1.5 * H * mpp(l._la, z) * Math.cos(pit * Math.PI / 180), hs = clamp(0.45 * alt / H_REF, 0.12, 1);
+    const d = l._h * hs * Math.tan(pit * Math.PI / 180) * 0.8;
     const la = l._la + d * Math.cos(b) / M_LAT, lo = l._lo + d * Math.sin(b) / (M_LAT * Math.cos(l._la * Math.PI / 180));
     const e = {center: [lo, la], zoom: z, pitch: pit, duration: o.duration != null ? o.duration : (reduceMotion ? 0 : 900), essential: true};
     if (o.padding) e.padding = o.padding;

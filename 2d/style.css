@@ -27,3 +27,7 @@ aside,.side{width:340px;max-width:100%;display:flex;flex-direction:column;border
 .foot p{margin:0}
 :focus-visible{outline:2px solid #1f4f86;outline-offset:2px}
 .top a:focus-visible{outline-color:#f0d48a}
+.marker-cluster.kl-cluster{background:none;border-radius:2px}
+.kl-cluster-sq{display:block;width:100%;height:100%;background:linear-gradient(135deg,#f3d991,#c69c47);border:1.5px solid #523d14;border-radius:2px;box-shadow:0 1px 4px rgba(7,17,31,.42)}
+.kl-cluster:focus-visible .kl-cluster-sq{outline:2px solid #1f4f86;outline-offset:2px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}

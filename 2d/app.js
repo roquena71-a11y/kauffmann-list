@@ -11,7 +11,29 @@ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
   maxZoom: 19,
   attribution: '&copy; OpenStreetMap'
 }).addTo(map);
-const cluster = L.markerClusterGroup({chunkedLoading:true, maxClusterRadius:48, spiderfyOnMaxZoom:true});
+function clusterLabel(){
+  let L='es';
+  try { L = (localStorage.getItem('lang') || (navigator.language||'es')).slice(0,2); } catch (e) {}
+  if (L==='de') return 'Gruppe von Stolpersteinen';
+  if (L==='en') return 'Group of Stolpersteine';
+  return 'Grupo de placas';
+}
+const cluster = L.markerClusterGroup({
+  chunkedLoading:true,
+  maxClusterRadius:48,
+  spiderfyOnMaxZoom:true,
+  iconCreateFunction(c){
+    const n = c.getChildCount();
+    const sz = n >= 1000 ? 34 : n >= 200 ? 28 : n >= 20 ? 22 : 16;
+    const tier = n >= 1000 ? 'xl' : n >= 200 ? 'lg' : n >= 20 ? 'md' : 'sm';
+    return L.divIcon({
+      className:'marker-cluster kl-cluster kl-cluster-'+tier,
+      iconSize:[sz,sz],
+      iconAnchor:[sz/2,sz/2],
+      html:'<span class="kl-cluster-sq" aria-hidden="true"></span><span class="sr-only">'+esc(clusterLabel())+'</span>'
+    });
+  }
+});
 const icon = L.divIcon({className:'', iconSize:[12,12], iconAnchor:[6,6],
   html:'<span style="display:block;width:12px;height:12px;background:linear-gradient(135deg,#f0d48a,#c6a15b);border:1px solid #6b5424"></span>'});
 
