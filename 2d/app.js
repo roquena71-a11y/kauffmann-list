@@ -24,13 +24,13 @@ const cluster = L.markerClusterGroup({
   spiderfyOnMaxZoom:true,
   iconCreateFunction(c){
     const n = c.getChildCount();
-    const sz = n >= 1000 ? 34 : n >= 200 ? 28 : n >= 20 ? 22 : 16;
+    const sz = n >= 1000 ? 40 : n >= 200 ? 34 : n >= 20 ? 28 : 24; // ≥ 24 px (WCAG 2.5.8)
     const tier = n >= 1000 ? 'xl' : n >= 200 ? 'lg' : n >= 20 ? 'md' : 'sm';
     return L.divIcon({
-      className:'marker-cluster kl-cluster kl-cluster-'+tier,
+      className:'marker-cluster kl-cluster',
       iconSize:[sz,sz],
       iconAnchor:[sz/2,sz/2],
-      html:'<span class="kl-cluster-sq" aria-hidden="true"></span><span class="sr-only">'+esc(clusterLabel())+'</span>'
+      html:'<span class="kl-cluster-sq kl-cluster-'+tier+'" aria-hidden="true"></span><span class="sr-only">'+esc(clusterLabel())+'</span>'
     });
   }
 });
