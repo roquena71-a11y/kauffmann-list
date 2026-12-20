@@ -138,9 +138,10 @@ async def check_ux(base_url: str):
         assert init['rotHidden'] is True, "compass should be hidden when north-up"
         assert init['colDeferred'] is True, "3D stones layer should be deferred at overview zoom"
 
-        # Tap handle -> collapse
+        # Tap handle -> collapse (la hoja anima height .22s; con SwiftShader bajo carga los fotogramas llegan tarde)
         await pg.click('#sheetHandle')
         await pg.wait_for_timeout(300)
+        await pg.wait_for_function("side.getAnimations().length === 0", timeout=2000)
         col = await pg.evaluate("""() => {
             const a = document.querySelector('.maplibregl-ctrl-attrib').getBoundingClientRect();
             const s = side.getBoundingClientRect();
