@@ -88,7 +88,8 @@ body.dark .countries .n{color:#e0bc62}
   html.js .side[data-sheet=collapsed] .sheet-handle .sheet-lbl{display:block}
   html.js .side[data-sheet=collapsed] .search,
   html.js .side[data-sheet=collapsed] .results,
-  html.js .side[data-sheet=collapsed] .detail{display:none}
+  html.js .side[data-sheet=collapsed] .detail,
+  html.js .side[data-sheet=collapsed] .klc{display:none}
   /* v53: con la hoja plegada se oculta también la cabecera fija de la ficha (gana a :has por especificidad) */
   html.js #side.side[data-sheet=collapsed] > .detail-head{display:none}
   html.js .sheet-handle:focus-visible{outline-offset:-3px}
