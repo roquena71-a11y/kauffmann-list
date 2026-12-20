@@ -21176,6 +21176,14 @@
 "bd": null
 },
 {
+"id": "hh-3468",
+"motivo": "revision_manual:misma_persona_anio_distinto_osm",
+"existente": "n3089057256",
+"n": "Frieda Laura Frank",
+"lb": "https://stolpersteine-hamburg.de/item/frieda-laura-frank--3468",
+"bd": null
+},
+{
 "id": "hh-3469",
 "motivo": "misma_direccion_y_nombre",
 "existente": "Q99227499",
@@ -24733,6 +24741,14 @@
 "existente": "n1688801095",
 "n": "Anna Bollhagen",
 "lb": "https://stolpersteine-hamburg.de/item/anna-bollhagen--3880",
+"bd": null
+},
+{
+"id": "hh-3881",
+"motivo": "revision_manual:misma_persona_anio_distinto_osm",
+"existente": "n1699767168",
+"n": "Bertha Löwensohn",
+"lb": "https://stolpersteine-hamburg.de/item/bertha-loewensohn--3881",
 "bd": null
 },
 {
@@ -29512,6 +29528,14 @@
 "bd": null
 },
 {
+"id": "hh-4427",
+"motivo": "revision_manual:misma_persona_anio_distinto_osm",
+"existente": "n2429175189",
+"n": "Betty Levy",
+"lb": "https://stolpersteine-hamburg.de/item/betty-levy--4427",
+"bd": null
+},
+{
 "id": "hh-4428",
 "motivo": "misma_direccion_y_nombre",
 "existente": "Q99658848",
@@ -33853,6 +33877,14 @@
 "existente": "Q99584338",
 "n": "Sophie Oljenick",
 "lb": "https://stolpersteine-hamburg.de/item/sophie-oljenick--4943",
+"bd": null
+},
+{
+"id": "hh-4944",
+"motivo": "revision_manual:misma_persona_variante_nombre",
+"existente": "Q99658825",
+"n": "Röschen Rosenbaum",
+"lb": "https://stolpersteine-hamburg.de/item/roeschen-rosenbaum--4944",
 "bd": null
 },
 {
@@ -46240,6 +46272,14 @@
 "bd": null
 },
 {
+"id": "hh-6393",
+"motivo": "revision_manual:misma_persona_inscripcion_duplicada",
+"existente": "Q111685633",
+"n": "Sara Delmonte",
+"lb": "https://stolpersteine-hamburg.de/item/sara-delmonte--6393",
+"bd": null
+},
+{
 "id": "hh-6394",
 "motivo": "misma_direccion_y_nombre",
 "existente": "Q111633947",
@@ -46821,6 +46861,14 @@
 "existente": "n684805282",
 "n": "Dr. Robert Bachmann",
 "lb": "https://stolpersteine-hamburg.de/item/dr-robert-bachmann--646",
+"bd": null
+},
+{
+"id": "hh-6461",
+"motivo": "revision_manual:misma_persona_otra_direccion",
+"existente": "n13639550650",
+"n": "Hugo Leon",
+"lb": "https://stolpersteine-hamburg.de/item/hugo-leon--6461",
 "bd": null
 },
 {

@@ -1,14 +1,14 @@
 {
 "version": 52,
-"placas_v49": 103620,
-"posiciones_placa": 304861,
+"placas_v49": 103614,
+"posiciones_placa": 304837,
 "qids_inciertos_inventario": 3346,
 "global": {
 "wikidata_residencia": 88829,
 "excl_campo": 1167,
 "excl_incierto": 2532,
-"excl_dup_placa": 2403,
-"excl_dup_qid": 62,
+"excl_dup_placa": 2402,
+"excl_dup_qid": 63,
 "excl_sin_coord": 23,
 "varias_ciudades": 1201,
 "wikidata_nacimiento": 10173,
@@ -247,9 +247,9 @@
 "r_max_m": 280.0,
 "anillos": 31,
 "ancla": "osm",
-"wikidata_residencia": 649,
+"wikidata_residencia": 648,
 "wikidata_nacimiento": 66,
-"excl_dup_placa": 19
+"excl_dup_placa": 18
 },
 "nuernberg": {
 "qid": "Q2090",
@@ -68934,13 +68934,6 @@ null
 "nombre, misma ciudad, placa sin año"
 ],
 [
-"Q104424736",
-"Sara Delmonte",
-"Q1055",
-"hh-6393",
-"nombre+año"
-],
-[
 "Q104446252",
 "Max Eckstein",
 "Q1085",
@@ -84090,6 +84083,11 @@ null
 "Q105374910",
 "Elsa Nachum",
 "Q64"
+],
+[
+"Q105460507",
+"Rieke Vries",
+"Q1055"
 ],
 [
 "Q105518020",

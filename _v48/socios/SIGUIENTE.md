@@ -5,7 +5,7 @@ Lo regenera tools/ciclo_calidad.py tras cada calle. Nada de esto está publicado
 - **muenchen** (München): 132/132 calles APROBADO, 15 placas escritas; 0 NO APROBADO; 0 pendientes. Cableada en el mapa: sí.
 - **wien_sde** (Wien): 432/432 calles APROBADO, 1966 placas escritas; 0 NO APROBADO; 0 pendientes. Cableada en el mapa: sí.
 - **leipzig_ab** (Leipzig): 161/161 calles APROBADO, 49 placas escritas; 0 NO APROBADO; 0 pendientes. Cableada en el mapa: sí.
-- **hamburg** (Hamburg): 1167/1167 calles APROBADO, 21 placas escritas; 0 NO APROBADO; 0 pendientes. Cableada en el mapa: sí.
+- **hamburg** (Hamburg): 1167/1167 calles APROBADO, 15 placas escritas; 0 NO APROBADO; 0 pendientes. Cableada en el mapa: sí.
 
 ## Mediciones de carga (tests/v23-ux-and-perf-check.py, 412x915 gzip 4G 2xCPU)
 

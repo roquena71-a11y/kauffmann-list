@@ -25,6 +25,36 @@
    "motivo": "misma_persona_anio_distinto",
    "existente": "Q106118260",
    "detalle": "Mathilde Rothschild, Bornstraße 27: el campo año de la fuente dice 1925 pero su propia inscripción dice «JG. 1923»; el mapa ya tiene a Mathilde Tirzah Rothschild *13.11.1923 a 7 m."
+  },
+  "hh-3468": {
+   "motivo": "misma_persona_anio_distinto_osm",
+   "existente": "n3089057256",
+   "detalle": "Frieda Laura Frank *1911 (Agathenstraße 3): ya en el mapa como n3089057256 (Frieda Frank, campo b=1878 erróneo en OSM pero inscripción idéntica «Frieda Frank geb. Schmits - Jg. 1911 - Deportiert 1941 Minsk»)."
+  },
+  "hh-3881": {
+   "motivo": "misma_persona_anio_distinto_osm",
+   "existente": "n1699767168",
+   "detalle": "Bertha Löwensohn *1861 (Isestraße 50): ya en el mapa como n1699767168 (Bertha Lewensohn geb. Michelsohn, campo b=1885 erróneo en OSM pero inscripción idéntica «Bertha Löwensohn geb. Michelsohn Jg. 1861»)."
+  },
+  "hh-4427": {
+   "motivo": "misma_persona_anio_distinto_osm",
+   "existente": "n2429175189",
+   "detalle": "Betty Levy *1891 (Kirchenstraße 5): ya en el mapa como n2429175189 (Betty Levi geb. Koppel, campo b=1875 erróneo en OSM pero inscripción idéntica «Betty Levy geb. Koppel Jg. 1891»)."
+  },
+  "hh-4944": {
+   "motivo": "misma_persona_variante_nombre",
+   "existente": "Q99658825",
+   "detalle": "Röschen Rosenbaum *1873 (Grindelhof 45): ya en el mapa como Q99658825 (Rosa Rosenbaum *1873-12-30, inscripción idéntica «Röschen Rosenbaum geb. Falkenthal Jg. 1873»)."
+  },
+  "hh-6393": {
+   "motivo": "misma_persona_inscripcion_duplicada",
+   "existente": "Q111685633",
+   "detalle": "Sara Delmonte *1860 (Bundesstraße 35): ya en el mapa en Q111685633 (etiquetada Moses Delmonte en Wikidata pero con inscripción «Hier wohnte Sara Delmonte geb. Delmonte Jg. 1860 deportiert 1942 Theresienstadt»)."
+  },
+  "hh-6461": {
+   "motivo": "misma_persona_otra_direccion",
+   "existente": "n13639550650",
+   "detalle": "Hugo Leon *1871 (Moltkestraße 55): ya en el mapa como n13639550650 (Hugo Leon *1871-06-16, Bernadottestraße 55, inscripción idéntica «Hugo Leon Jg. 1871 deportiert 1942 Theresienstadt ermordet 9.4.1944»)."
   }
  },
  "sin_colocar": {
@@ -36,5 +66,8 @@
    "motivo": "sin_hueco_fuera_de_edificio",
    "detalle": "Jane Heymann-Emden, Oderfelder Straße 21: mismo caso (coordenada dentro del edificio, sin hueco en la acera a ≤24,7 m)."
   }
+ },
+ "persona_wd": {
+  "hh-5887": "Q105460507"
  }
 }

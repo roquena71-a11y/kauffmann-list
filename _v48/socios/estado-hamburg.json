@@ -111,15 +111,15 @@
    "ya_esta": 13
   },
   "Agathenstraße": {
-   "colocadas": 1,
+   "colocadas": 0,
    "correcciones": [],
    "estado": "APROBADO",
    "excluidas": 0,
    "filas": 10,
-   "huella": "a157e1d7983071e8",
+   "huella": "4f53cda18c2baa0c",
    "sin_colocar": 0,
    "vueltas": 1,
-   "ya_esta": 9
+   "ya_esta": 10
   },
   "Agnesstraße": {
    "colocadas": 0,
@@ -1970,15 +1970,15 @@
    "ya_esta": 1
   },
   "Bundesstraße": {
-   "colocadas": 1,
+   "colocadas": 0,
    "correcciones": [],
    "estado": "APROBADO",
    "excluidas": 0,
    "filas": 37,
-   "huella": "3cd9fe58c7e142c0",
+   "huella": "4f53cda18c2baa0c",
    "sin_colocar": 0,
    "vueltas": 1,
-   "ya_esta": 36
+   "ya_esta": 37
   },
   "Bundesweg": {
    "colocadas": 0,
@@ -4225,15 +4225,15 @@
    "ya_esta": 43
   },
   "Grindelhof": {
-   "colocadas": 1,
+   "colocadas": 0,
    "correcciones": [],
    "estado": "APROBADO",
    "excluidas": 0,
    "filas": 123,
-   "huella": "b5b475d57a13cbf9",
+   "huella": "4f53cda18c2baa0c",
    "sin_colocar": 0,
    "vueltas": 1,
-   "ya_esta": 122
+   "ya_esta": 123
   },
   "Grindelweg": {
    "colocadas": 0,
@@ -6205,15 +6205,15 @@
    "ya_esta": 10
   },
   "Isestraße": {
-   "colocadas": 4,
+   "colocadas": 3,
    "correcciones": [],
    "estado": "APROBADO",
    "excluidas": 0,
    "filas": 324,
-   "huella": "205c99b5f8c5a1d7",
+   "huella": "11ba2f0c2a937eda",
    "sin_colocar": 0,
    "vueltas": 1,
-   "ya_esta": 320
+   "ya_esta": 321
   },
   "Jakob-Kaiser-Straße": {
    "colocadas": 0,
@@ -6777,15 +6777,15 @@
    "ya_esta": 3
   },
   "Kirchenstraße": {
-   "colocadas": 1,
+   "colocadas": 0,
    "correcciones": [],
    "estado": "APROBADO",
    "excluidas": 0,
    "filas": 5,
-   "huella": "ef41394d40e0fad8",
+   "huella": "4f53cda18c2baa0c",
    "sin_colocar": 0,
    "vueltas": 1,
-   "ya_esta": 4
+   "ya_esta": 5
   },
   "Kirchenweg": {
    "colocadas": 0,
@@ -8317,15 +8317,15 @@
    "ya_esta": 3
   },
   "Moltkestraße": {
-   "colocadas": 1,
+   "colocadas": 0,
    "correcciones": [],
    "estado": "APROBADO",
    "excluidas": 0,
    "filas": 14,
-   "huella": "14fffbe25981b91f",
+   "huella": "4f53cda18c2baa0c",
    "sin_colocar": 0,
    "vueltas": 1,
-   "ya_esta": 13
+   "ya_esta": 14
   },
   "Moorende": {
    "colocadas": 0,
