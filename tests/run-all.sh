@@ -202,6 +202,10 @@ if [ -x "$CHROME" ] && "$PYTHON" -c "import playwright" 2>/dev/null; then
   # v55: cero números sobre el mapa (cuadros dorados limpios) y lámparas 3D estables sobre Hamburgo
   "$PYTHON" tests/v55-sin-numeros-lamparas-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-v55.log 2>&1 || { tail -25 /tmp/kl-v55.log; kill $SRV 2>/dev/null || true; exit 1; }
   tail -1 /tmp/kl-v55.log
+  # v57: contador interactivo (personas = placas + lámparas) y filtro Todo ↔ Solo lámparas ↔ Solo placas (escritorio y 412×915,
+  # aria-pressed, Noche↔Día y zoom con el filtro activo, ES/DE/EN, 0 errores de consola, 0 infracciones axe)
+  KL_V57_SHOTS=/tmp/kl-v57-check "$PYTHON" tests/v57-contador-filtro-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-v57.log 2>&1 || { tail -25 /tmp/kl-v57.log; kill $SRV 2>/dev/null || true; exit 1; }
+  tail -1 /tmp/kl-v57.log
   # v54: solo las vistas Noche y Día (ES/DE/EN, escritorio y móvil); «Hoy» y «2016» ocultas y fallback limpio a Noche
   "$PYTHON" tests/vistas-noche-dia-check.py http://127.0.0.1:${PORT}/ > /tmp/kl-vistas.log 2>&1 || { tail -25 /tmp/kl-vistas.log; kill $SRV; exit 1; }
   tail -1 /tmp/kl-vistas.log

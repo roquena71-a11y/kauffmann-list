@@ -620,4 +620,121 @@
   applyI18n();
   layout();
   if ((VISIBLE && VISIBLE.length) || window.KL_OV) buildCountries();
+  /* ---------- v57: contador interactivo y filtro del mapa (Todo · Solo placas · Solo lámparas) ----------
+     «N personas en el mapa» = placas en el mapa (los mismos datos que «N placas en el mapa») + lámparas (data/lamparas/index.json, campo n).
+     Las dos fichas son botones con aria-pressed: pulsar una deja solo esa capa en el mapa; pulsarla otra vez vuelve a Todo.
+     El filtro se aplica con visibility (nunca se quitan capas ni datos) y se vuelve a aplicar cada vez que el estilo cambia
+     (Noche/Día, columnas que se montan al acercarse, inscripciones), siempre con el estilo cargado (mapStyleReady). Sin números sobre el mapa. */
+  (function(){
+    const KT = {
+      es: {total: n => n + ' personas en el mapa', hint: 'Toca para filtrar', onlyP: 'Solo placas', onlyL: 'Solo lámparas', p: 'placas', l: 'lámparas', on: 'ACTIVO',
+           pT: 'Mostrar solo las placas en el mapa (pulse otra vez para ver todo)', lT: 'Mostrar solo las lámparas en el mapa (pulse otra vez para ver todo)'},
+      de: {total: n => n + ' Menschen auf der Karte', hint: 'Zum Filtern tippen', onlyP: 'Nur Steine', onlyL: 'Nur Lampen', p: 'Steine', l: 'Lampen', on: 'AKTIV',
+           pT: 'Nur die Stolpersteine auf der Karte zeigen (erneut tippen für alle)', lT: 'Nur die Lampen auf der Karte zeigen (erneut tippen für alle)'},
+      en: {total: n => n + ' people on the map', hint: 'Tap to filter', onlyP: 'Stones only', onlyL: 'Lamps only', p: 'stones', l: 'lamps', on: 'ACTIVE',
+           pT: 'Show only the stones on the map (tap again to show all)', lT: 'Show only the lamps on the map (tap again to show all)'}
+    };
+    const kt = () => KT[lang] || KT.es;
+    const box = $('#klCount'), st = $('#status'), bP = $('#klcPlaques'), bL = $('#klcLamps');
+    if (!box || !st || !bP || !bL) return;
+    // capas de las placas (app3d.js, columns.js, mapui.js, plaquetext.js) y de las lámparas (lamparas.js y las luces de ciudad de aquí)
+    const PLAQUE_RE = /^(a[0-3]|stone-dots|glow|house-lights|stones|stones-\d+|stones-grooves|kl-clu|kl-one|plaque-text|sel|sel-glow)$/;
+    const LAMP_IDS = ['lamp-light'], CUSTOM_PLAQUE = ['plaque-text'];
+    const LC_SRC = 'kl-lampc', LC_HALO = 'kl-lampc-halo', LC_DOT = 'kl-lampc', LC_MAX = 14.6;   // desde z 14,6 se dibujan las lámparas 3D (lamparas.js)
+    let mode = 'all', nLamps = null, applying = false;
+    const nPlaques = () => (typeof TILEMODE !== 'undefined' && TILEMODE && window.KL_OV) ? window.KL_OV.ndata : ((typeof DATA !== 'undefined' && DATA && DATA.length) || 0);
+    const readyText = () => { const n = nPlaques(); return n ? T('ready')(fmtNum(n)) : null; };
+
+    function paint(){
+      const n = nPlaques(), k = kt();
+      if (!n || nLamps == null){ box.hidden = true; st.classList.remove('klc-quiet'); return; }
+      $('#klcTotal').textContent = k.total(fmtNum(n + nLamps));
+      $('#klcHint').textContent = mode === 'lamps' ? k.onlyL : mode === 'plaques' ? k.onlyP : k.hint;
+      $('#klcNP').textContent = fmtNum(n); $('#klcLP').textContent = k.p;
+      $('#klcNL').textContent = fmtNum(nLamps); $('#klcLL').textContent = k.l;
+      bP.title = k.pT; bL.title = k.lT;
+      bP.setAttribute('aria-pressed', String(mode === 'plaques')); bL.setAttribute('aria-pressed', String(mode === 'lamps'));
+      box.querySelectorAll('.klc-badge').forEach(b => { b.textContent = k.on; });
+      box.hidden = false;
+      quietStatus();
+    }
+    // el aviso «N placas en el mapa. Escriba un nombre…» lo dice ya el contador: se oculta a la vista (sigue para lectores de pantalla);
+    // los demás textos de #status (resultados, cargando, sin conexión) se ven como siempre.
+    function quietStatus(){ st.classList.toggle('klc-quiet', !box.hidden && st.textContent === readyText()); }
+    new MutationObserver(quietStatus).observe(st, {childList: true, characterData: true, subtree: true});
+
+    function cityFC(){
+      const idx = window.KLLamps && KLLamps.index && KLLamps.index();
+      const feats = [];
+      for (const e of (idx && idx.ciudades) || []) if (e && isFinite(e.la) && isFinite(e.lo)) feats.push({type: 'Feature', properties: {k: e.k, n: e.n || 1}, geometry: {type: 'Point', coordinates: [e.lo, e.la]}});
+      return {type: 'FeatureCollection', features: feats};
+    }
+    // luces de ciudad (solo con «Solo lámparas» y por debajo de z 14,6): un punto dorado por ciudad con lámparas, sin números
+    function ensureCityLights(){
+      if (map.getLayer(LC_DOT) || !(window.KLLamps && KLLamps.index && KLLamps.index())) return;
+      if (!map.getSource(LC_SRC)) map.addSource(LC_SRC, {type: 'geojson', data: cityFC()});
+      const vis = mode === 'lamps' ? 'visible' : 'none', sz = ['interpolate', ['linear'], ['ln', ['max', 1, ['get', 'n']]], 0, 1, 10, 2];
+      const zr = (a, b, c) => ['interpolate', ['linear'], ['zoom'], 3, ['*', sz, a], 8, ['*', sz, b], 14, ['*', sz, c]];   // el zoom, arriba del todo (regla de MapLibre)
+      map.addLayer({id: LC_HALO, type: 'circle', source: LC_SRC, maxzoom: LC_MAX, layout: {visibility: vis},
+        paint: {'circle-radius': zr(3.2, 6, 12), 'circle-color': '#ffd56b', 'circle-opacity': base === 'day' ? 0.35 : 0.3, 'circle-blur': 1}});
+      map.addLayer({id: LC_DOT, type: 'circle', source: LC_SRC, maxzoom: LC_MAX, layout: {visibility: vis},
+        paint: {'circle-radius': zr(1.3, 2.3, 4.5), 'circle-color': '#f0d48a',
+                'circle-stroke-color': base === 'day' ? '#5c4310' : '#1a140c', 'circle-stroke-width': 1}});
+    }
+    function setVis(id, v){ if (map.getLayer(id) && (map.getLayoutProperty(id, 'visibility') || 'visible') !== v) map.setLayoutProperty(id, 'visibility', v); }
+    function apply(){
+      if (applying || !window.map || typeof mapStyleReady !== 'function' || !mapStyleReady()) return;
+      const style = map.getStyle(); if (!style || !style.layers) return;
+      applying = true;
+      try {
+        if (mode === 'lamps') ensureCityLights();
+        // las capas WebGL propias (type 'custom': inscripciones, lámparas) no salen en getStyle(): se nombran aparte
+        for (const l of style.layers.concat(CUSTOM_PLAQUE.map(id => ({id})))){
+          if (PLAQUE_RE.test(l.id)){
+            // de día las luces de las casas están apagadas (app3d.js): al volver a Todo se respeta
+            const natural = (l.id === 'house-lights' && base === 'day') ? 'none' : 'visible';
+            setVis(l.id, mode === 'lamps' ? 'none' : natural);
+          }
+        }
+        for (const id of LAMP_IDS) setVis(id, mode === 'plaques' ? 'none' : 'visible');
+        setVis(LC_HALO, mode === 'lamps' ? 'visible' : 'none'); setVis(LC_DOT, mode === 'lamps' ? 'visible' : 'none');
+      } catch (e) { console.warn('filtro', e); }
+      applying = false;
+    }
+    function setMode(m){
+      m = (m === 'lamps' || m === 'plaques') ? m : 'all';
+      if (m === mode) return;
+      mode = m; paint(); apply();
+      if (window.KLLamps && KLLamps.refreshFilter) KLLamps.refreshFilter();
+      if (mode === 'lamps' && window.KLLamps && KLLamps.loadIndex) KLLamps.loadIndex().then(() => apply()).catch(() => {});
+      if (window.map && map.triggerRepaint) map.triggerRepaint();
+    }
+    window.KLFilter = {get mode(){ return mode; }, set: setMode, apply, get lamps(){ return nLamps; }};
+    bP.addEventListener('click', () => setMode(mode === 'plaques' ? 'all' : 'plaques'));
+    bL.addEventListener('click', () => setMode(mode === 'lamps' ? 'all' : 'lamps'));
+    // coherencia: abrir una placa (búsqueda, enlace, «Este día», rutas) la deja ver; elegir una lámpara en la búsqueda, también
+    new MutationObserver(() => { if (mode === 'lamps' && !$('#detail').hidden) setMode('all'); }).observe($('#detail'), {attributes: true, attributeFilter: ['hidden']});
+    $('#results').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; if (b.closest('[data-lamp]') || b.dataset.lamp){ if (mode === 'plaques') setMode('all'); } else if (mode === 'lamps') setMode('all'); }, true);
+    ['#kl47RutasBtn', '#remember'].forEach(s => { const b = $(s); if (b) b.addEventListener('click', () => { if (mode !== 'all') setMode('all'); }, true); });
+    document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setTimeout(paint, 0)));
+
+    // el número de lámparas sale del índice de las lámparas; se pide cuando el mapa ya está quieto, para no frenar la carga inicial
+    function wantCount(){
+      if (nLamps != null) return;
+      if (!(window.KLLamps && KLLamps.loadIndex)) return void setTimeout(wantCount, 500);
+      KLLamps.loadIndex().then(j => { if (j && isFinite(j.n)){ nLamps = j.n; paint(); apply(); } }).catch(() => {});
+    }
+    function hookMap(){
+      if (!window.map || !map.on) return setTimeout(hookMap, 200);
+      map.on('styledata', apply); map.on('style.load', () => setTimeout(apply, 0)); map.on('idle', apply);
+      map.once('idle', () => setTimeout(wantCount, 1200));
+      const go = e => { const f = e.features && e.features[0]; if (!f) return; map.flyTo({center: f.geometry.coordinates, zoom: Math.max(map.getZoom() + 0.01, 15.2), pitch: Math.max(map.getPitch(), 55), duration: reduceMotion ? 0 : 1800, essential: true}); };
+      map.on('click', LC_DOT, go);
+      map.on('mouseenter', LC_DOT, () => { map.getCanvas().style.cursor = 'pointer'; });
+      map.on('mouseleave', LC_DOT, () => { map.getCanvas().style.cursor = ''; });
+    }
+    hookMap();
+    document.addEventListener('kl:data', () => { paint(); setTimeout(wantCount, 4000); });
+    paint();
+  })();
 })();

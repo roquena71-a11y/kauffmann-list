@@ -39,9 +39,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
-<link rel="stylesheet" href="style.css?v=56">
-<link rel="stylesheet" href="style3d.css?v=56">
-<link rel="stylesheet" href="mapui.css?v=56">
+<link rel="stylesheet" href="style.css?v=57">
+<link rel="stylesheet" href="style3d.css?v=57">
+<link rel="stylesheet" href="mapui.css?v=57">
 <noscript><style>
   /* Sin JavaScript no hay intro ni mapa: se muestra el texto, la cabecera, los enlaces a los datos y el pie */
   .intro,html:not(.intro-skip) body .side,html:not(.intro-skip) body .mapwrap,html:not(.intro-skip) body .topright{display:none!important}
@@ -115,6 +115,15 @@
         <datalist id="cities"></datalist>
       </div>
       <p id="status" class="status" aria-live="polite"></p>
+      <!-- v57: contador interactivo (placas + lámparas = personas en el mapa). Los números salen de los datos al cargar (mapui.js);
+           cada ficha es un botón que filtra el mapa (Solo placas / Solo lámparas) y, pulsada otra vez, vuelve a Todo. -->
+      <div id="klCount" class="klc" hidden>
+        <p class="klc-head"><span id="klcTotal" class="klc-total"></span><span id="klcHint" class="klc-hint" aria-hidden="true"></span></p>
+        <div class="klc-grid" role="group" aria-labelledby="klcTotal">
+          <button type="button" id="klcPlaques" class="klc-chip" data-f="plaques" aria-pressed="false"><svg class="klc-ic" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false"><rect x="2" y="2" width="16" height="16" fill="#1a140c"/><rect x="3.5" y="3.5" width="13" height="13" fill="#d4af5e"/><rect x="4.6" y="4.6" width="10.8" height="10.8" fill="none" stroke="#fff3c4" stroke-opacity=".55"/></svg><span class="klc-txt"><span class="klc-n" id="klcNP"></span><span class="klc-l" id="klcLP"></span></span><span class="klc-badge" aria-hidden="true"></span></button>
+          <button type="button" id="klcLamps" class="klc-chip" data-f="lamps" aria-pressed="false"><svg class="klc-ic" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 2v3" stroke="#d4af5e" stroke-width="1.6" stroke-linecap="round"/><path d="M8 6h8l2 6H6z" fill="#d4af5e"/><rect x="10.8" y="12.6" width="2.4" height="2.4" rx="1.2" fill="#fff3c4"/><path d="M12 16v6" stroke="#d4af5e" stroke-width="1.4" stroke-linecap="round"/></svg><span class="klc-txt"><span class="klc-n" id="klcNL"></span><span class="klc-l" id="klcLL"></span></span><span class="klc-badge" aria-hidden="true"></span></button>
+        </div>
+      </div>
       <div class="kl47-bar" role="group"><button type="button" id="kl47DiaBtn" class="kl47-chip" data-i18n="x47Dia">Este día</button><button type="button" id="kl47RutasBtn" class="kl47-chip" data-i18n="x47Rutas">Rutas a pie</button></div>
       <div id="countries" class="countries" role="group" data-i18n-aria="countries" aria-label="Países"></div>
     </div>
@@ -727,16 +736,16 @@
 }
 </script>
 <script src="vendor/maplibre/maplibre-gl.js"></script>
-<script src="imagery.js?v=56"></script>
-<script src="source-links.js?v=56"></script>
-<script src="dedupe.js?v=56"></script>
-<script src="app3d.js?v=56"></script>
-<script src="columns.js?v=56"></script>
-<script src="lamparas.js?v=56"></script>
-<script src="people.js?v=56"></script>
-<script src="mapui.js?v=56"></script>
-<script src="mejoras.js?v=56"></script>
-<script src="counter.js?v=56"></script>
+<script src="imagery.js?v=57"></script>
+<script src="source-links.js?v=57"></script>
+<script src="dedupe.js?v=57"></script>
+<script src="app3d.js?v=57"></script>
+<script src="columns.js?v=57"></script>
+<script src="lamparas.js?v=57"></script>
+<script src="people.js?v=57"></script>
+<script src="mapui.js?v=57"></script>
+<script src="mejoras.js?v=57"></script>
+<script src="counter.js?v=57"></script>
 <script>
 /* Service worker: la página nueva llega siempre (HTML y datos primero de la red; ver sw.js).
    Si se activa una versión nueva mientras la página está abierta, se recarga una sola vez. */

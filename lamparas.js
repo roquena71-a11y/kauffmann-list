@@ -290,6 +290,8 @@
   const LAMPS = [], BYID = new Map(), CITYL = [], CITY = {};      // CITY[key] = {meta, people (por apellido), lamp}
   const H_REF = 140; let HS = 1, CITY_SC = 4.5;
   let ORG = null, MU0 = 1, lastM = null, dirty = true, nA = 0, nC = 0, nInst = 0, nInstB = 0, glObj = null, MESHES = null;
+  // v57: con el filtro «Solo placas» del contador (mapui.js, window.KLFilter) las lámparas no se dibujan ni se pueden pulsar
+  const lampsOff = () => !!(window.KLFilter && window.KLFilter.mode === 'plaques');
   let loaded = false, hoverId = null, focusId = null, openId = null, tapId = null, raf = 0, listKey = '', glLayer = null, litKey = null, litEl = null;
   const touchOnly = () => matchMedia('(hover: none)').matches;
   const isNight = () => (typeof base === 'undefined') || base !== 'day';
@@ -422,7 +424,7 @@
         lastM = M;
         const z = map.getZoom(), night = isNight(), u = glObj.u, a = glObj.a, ratio = map.getPixelRatio ? map.getPixelRatio() : (window.devicePixelRatio || 1);
         if (dirty) fillGeometry(gl);
-        if (z < Z_MIN || !(nA + nC + nInst + nInstB)) return;
+        if (z < Z_MIN || lampsOff() || !(nA + nC + nInst + nInstB)) return;
         const sz = sizes(), Mf = new Float32Array(M), kS = skyK(z), kC = cityK(z);
         const cityPx = clamp(22 + (z - Z_MIN) * 8, 20, 38);       // crecimiento suave al acercarse, sin deformación
         CITY_SC = clamp(cityPx / sz.head, 1.8, 7.6);
@@ -516,14 +518,14 @@
   }
   function refreshTip(){
     const id = hoverId || focusId || tapId, l = id && BYID.get(id);
-    if (l && map.getZoom() >= Z_MIN && lampInView(l)) showTip(l, id === tapId && !hoverId && !focusId && touchOnly()); else hideTip();
+    if (l && !lampsOff() && map.getZoom() >= Z_MIN && lampInView(l)) showTip(l, id === tapId && !hoverId && !focusId && touchOnly()); else hideTip();
   }
   function setHover(id){ if (hoverId === id) return; hoverId = id; paintHighlight(); refreshTip(); }
 
   // ---------- detección de lámparas bajo el cursor / el dedo ----------
   function hitAt(pt){
     const z = map.getZoom();
-    if (z < Z_MIN || !glLayer) return null;
+    if (z < Z_MIN || !glLayer || lampsOff()) return null;
     const pad = touchOnly() ? 18 : 9, sz = sizes(), kS = skyK(z), kC = cityK(z);
     let best = null, bd = 1e9;
     for (const l of inView()){
@@ -581,7 +583,7 @@
       map.getContainer().appendChild(ul);
     }
     ul.setAttribute('aria-label', tr('lampLamparas'));
-    const z = map.getZoom(), show = z >= Z_MIN && (LAMPS.length + CITYL.length) > 0;
+    const z = map.getZoom(), show = z >= Z_MIN && !lampsOff() && (LAMPS.length + CITYL.length) > 0;
     ul.hidden = !show; if (!show){ listKey = ''; return; }
     const v = inView().filter(l => l._isCity ? cityK(z) >= 0.35 : (l._k === litKey || skyK(z) >= 0.35)).slice(0, 80), key = v.map(l => l._k).join() + '|' + lang;
     if (!force && key === listKey) return;
@@ -669,7 +671,7 @@
   }
   function paintLit(){
     if (!litEl){ litEl = document.createElement('div'); litEl.id = 'lampLit'; litEl.setAttribute('aria-hidden', 'true'); map.getContainer().appendChild(litEl); }
-    const l = litKey && BYID.get(litKey), show = !!l && map.getZoom() >= Z_MIN && !(openId && openId === litKey) && hoverId !== litKey;
+    const l = litKey && BYID.get(litKey), show = !!l && !lampsOff() && map.getZoom() >= Z_MIN && !(openId && openId === litKey) && hoverId !== litKey;
     litEl.hidden = !show; if (!show) return;
     if (litEl.dataset.k !== litKey){ litEl.textContent = l.n; litEl.dataset.k = litKey; }
     const p = headPx(l), hd = sizes().head * SC(l);
@@ -805,7 +807,7 @@
   }
   function paintNames(){
     if (!namesEl){ namesEl = document.createElement('div'); namesEl.id = 'lampNames'; namesEl.setAttribute('aria-hidden', 'true'); map.getContainer().appendChild(namesEl); }
-    const show = names.length > 0 && map.getZoom() >= NAMES_Z; namesEl.hidden = !show; if (!show) return;
+    const show = names.length > 0 && !lampsOff() && map.getZoom() >= NAMES_Z; namesEl.hidden = !show; if (!show) return;
     const key = names.map(l => l._k).join();
     if (namesEl.dataset.k !== key){ namesEl.innerHTML = names.map(l => `<span>${esc(l.n)}</span>`).join(''); namesEl.dataset.k = key; }
     const hd = sizes().head * SKY_SC;
@@ -917,6 +919,8 @@
       window.KLLamps = {open: openPlaque, close: closePlaque, light, fly: flyToLamp, lamps: LAMPS, cities: CITY, hit: hitAt, headPx, inView, skyK, cityK,
         loadIndex, loadCity, loadShard, matches, index: () => IDX,
         get openId(){ return openId; }, get litKey(){ return litKey; },
+        // v57: el filtro del contador cambió: rehacer lo que no es WebGL (nombre al pasar, lista accesible, luz y nombres fijos)
+        refreshFilter(){ if (lampsOff()){ tapId = null; hoverId = null; focusId = null; if (openId) closePlaque(false); } paintHighlight(); renderList(true); refreshTip(); paintLit(); paintNames(); if (map.triggerRepaint) map.triggerRepaint(); },
         state: () => (IDX ? 'index:done ' : 'index:no ') + CITIES.filter(c => c.state).map(c => c.key + ':' + c.state).join(' ')};
     };
     wait();
