@@ -682,6 +682,11 @@
                 'circle-stroke-color': base === 'day' ? '#5c4310' : '#1a140c', 'circle-stroke-width': 1}});
     }
     function setVis(id, v){ if (map.getLayer(id) && (map.getLayoutProperty(id, 'visibility') || 'visible') !== v) map.setLayoutProperty(id, 'visibility', v); }
+    // el filtro solo deshace lo que él mismo ocultó: así nunca pisa la visibilidad que ponen otros módulos
+    // (luces de casa de día, foto aérea de imagery.js, pruebas) ni la fuerza a 'visible' en cada 'idle'/'styledata'
+    const hidByFilter = new Set();
+    function hide(id){ if (map.getLayer(id) && (map.getLayoutProperty(id, 'visibility') || 'visible') !== 'none'){ map.setLayoutProperty(id, 'visibility', 'none'); hidByFilter.add(id); } }
+    function restore(id){ if (!hidByFilter.has(id)) return; hidByFilter.delete(id); if (map.getLayer(id)) map.setLayoutProperty(id, 'visibility', 'visible'); }
     function apply(){
       if (applying || !window.map || typeof mapStyleReady !== 'function' || !mapStyleReady()) return;
       const style = map.getStyle(); if (!style || !style.layers) return;
@@ -690,13 +695,9 @@
         if (mode === 'lamps') ensureCityLights();
         // las capas WebGL propias (type 'custom': inscripciones, lámparas) no salen en getStyle(): se nombran aparte
         for (const l of style.layers.concat(CUSTOM_PLAQUE.map(id => ({id})))){
-          if (PLAQUE_RE.test(l.id)){
-            // de día las luces de las casas están apagadas (app3d.js): al volver a Todo se respeta
-            const natural = (l.id === 'house-lights' && base === 'day') ? 'none' : 'visible';
-            setVis(l.id, mode === 'lamps' ? 'none' : natural);
-          }
+          if (PLAQUE_RE.test(l.id)){ if (mode === 'lamps') hide(l.id); else restore(l.id); }
         }
-        for (const id of LAMP_IDS) setVis(id, mode === 'plaques' ? 'none' : 'visible');
+        for (const id of LAMP_IDS){ if (mode === 'plaques') hide(id); else restore(id); }
         setVis(LC_HALO, mode === 'lamps' ? 'visible' : 'none'); setVis(LC_DOT, mode === 'lamps' ? 'visible' : 'none');
       } catch (e) { console.warn('filtro', e); }
       applying = false;
@@ -722,11 +723,12 @@
     function wantCount(){
       if (nLamps != null) return;
       if (!(window.KLLamps && KLLamps.loadIndex)) return void setTimeout(wantCount, 500);
-      KLLamps.loadIndex().then(j => { if (j && isFinite(j.n)){ nLamps = j.n; paint(); apply(); } }).catch(() => {});
+      KLLamps.loadIndex().then(j => { if (j && isFinite(j.n)){ nLamps = j.n; paint(); if (mode !== 'all') apply(); } }).catch(() => {});
     }
     function hookMap(){
       if (!window.map || !map.on) return setTimeout(hookMap, 200);
-      map.on('styledata', apply); map.on('style.load', () => setTimeout(apply, 0)); map.on('idle', apply);
+      const onStyle = () => { if (mode !== 'all') apply(); };
+      map.on('styledata', onStyle); map.on('style.load', () => { hidByFilter.clear(); setTimeout(onStyle, 0); }); map.on('idle', onStyle);
       map.once('idle', () => setTimeout(wantCount, 1200));
       const go = e => { const f = e.features && e.features[0]; if (!f) return; map.flyTo({center: f.geometry.coordinates, zoom: Math.max(map.getZoom() + 0.01, 15.2), pitch: Math.max(map.getPitch(), 55), duration: reduceMotion ? 0 : 1800, essential: true}); };
       map.on('click', LC_DOT, go);
