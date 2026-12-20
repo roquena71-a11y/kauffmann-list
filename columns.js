@@ -212,9 +212,20 @@
     return ['+', scaled, ['*', liftExpr(), t]];
   };
 
+  let waitStyle = false;
+  function styleReady(){
+    return !!(map && map.style && (map.style._loaded || map.isStyleLoaded()));
+  }
+  function onStyleReady(){
+    if (waitStyle || !map) return;
+    waitStyle = true;
+    map.once('style.load', () => { waitStyle = false; if (pendingAdd) ensureCols(); });
+  }
   function remove(){
-    for (const id of layerIds) if (map.getLayer(id)) map.removeLayer(id);
-    for (const id of sourceIds) if (map.getSource(id)) map.removeSource(id);
+    if (styleReady()){
+      for (const id of layerIds) if (map.getLayer(id)) map.removeLayer(id);
+      for (const id of sourceIds) if (map.getSource(id)) map.removeSource(id);
+    }
     layerIds = []; sourceIds = []; loadedBox = null; loadedPlaqueBox = null; loadedGrooveBox = null;
   }
   function add(firstSymbol, force){
@@ -222,6 +233,13 @@
     if (!force && map.getZoom() < 12.5 && !q.has('modelos') && !selected){
       remove();
       pendingAdd = true;
+      return;
+    }
+    // 'zoom' llega dentro de _onEaseFrame (flyTo): si el estilo aún no terminó de cargar, addSource/addLayer
+    // lanzan «Style is not done loading.» y dejan atascada la cola de render de MapLibre.
+    if (!styleReady()){
+      pendingAdd = true;
+      onStyleReady();
       return;
     }
     pendingAdd = false;
@@ -256,6 +274,7 @@
   }
   function setT(t){
     T = t;
+    if (!styleReady()) return;
     partsOf(current).forEach((p, i) => { const id = i === 0 ? 'stones' : 'stones-' + i;
       if (map.getLayer(id)){ map.setPaintProperty(id, 'fill-extrusion-base', grow(p.base)); map.setPaintProperty(id, 'fill-extrusion-height', grow(p.top)); } });
     if (map.getLayer('stones-grooves')){
@@ -292,7 +311,7 @@
       if (z >= 12.5 || selected || q.has('modelos')) add(undefined, true);
       return;
     }
-    if (!sourceIds.length || z < 12.5) return;
+    if (!sourceIds.length || z < 12.5 || !styleReady()) return;
     let b;
     try { b = map.getBounds(); } catch (_) { return; }
     const shaftsOk = loadedBox && (loadedBox.full || z < 14.0) && boxContains(loadedBox, b);
@@ -345,7 +364,7 @@
     const next = (ids || []).slice().sort();
     if (next.length === textIds.length && next.every((x, i) => x === textIds[i])) return;
     textIds = next;
-    if (map && map.getLayer('stones-grooves')) map.setFilter('stones-grooves', grooveFilter(null));
+    if (styleReady() && map.getLayer('stones-grooves')) map.setFilter('stones-grooves', grooveFilter(null));
   }
   // Altura real (m) de la cara de latón de una placa en este fotograma (misma fórmula que grow() con su retraso r).
   function topOf(id){
@@ -359,9 +378,11 @@
   }
   function filterSel(){
     if (pendingAdd && selected && map && map.getZoom() >= 12.5) add(undefined, true);
-    // v35 C1: la columna seleccionada se queda (placa, surcos y texto); el resalte es el marco de oro, no un fuste pálido
-    for (const id of layerIds) if (map.getLayer(id)) map.setFilter(id, id === 'stones-grooves' ? grooveFilter(null) : null);
-    if (map) setT(T);   // v40: aplicar o quitar el levantamiento de la columna elegida
+    if (styleReady()){
+      // v35 C1: la columna seleccionada se queda (placa, surcos y texto); el resalte es el marco de oro, no un fuste pálido
+      for (const id of layerIds) if (map.getLayer(id)) map.setFilter(id, id === 'stones-grooves' ? grooveFilter(null) : null);
+      setT(T);   // v40: aplicar o quitar el levantamiento de la columna elegida
+    }
     if (selected && map.getZoom() >= 14.6){
       const s = byId.get(selected); if (s){ tipPinned = true; showTip(s); return; }
     }

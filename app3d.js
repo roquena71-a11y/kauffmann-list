@@ -720,10 +720,10 @@ const GOLD = ['interpolate',['linear'],['zoom'], 5,'#c6a15b', 12,'#e0bc62', 17,'
 // calle un punto más luminoso desde z17 hasta z18,5 para que el fuste no se apague a contraluz ni de noche.
 const LIGHT = {anchor:'map', position:[1.35, 210, 35], color:'#fff4dc', intensity:0.5};
 function setBuildingsVisible(on){
-  if (map && map.getLayer('bldg3d')) map.setLayoutProperty('bldg3d', 'visibility', on ? 'visible' : 'none');
+  if (mapStyleReady() && map.getLayer('bldg3d')) map.setLayoutProperty('bldg3d', 'visibility', on ? 'visible' : 'none');
 }
 function tryAddOverlays(){
-  if (!map || !map.getStyle() || !map.getStyle().layers || !POINTS_FC || (!STONES_FC && !(typeof window!=='undefined' && window.KLCols)) || !AGG || !AGG.length){ if (map) map._pendingOverlays=true; return; }
+  if (!mapStyleReady() || !map.getStyle() || !map.getStyle().layers || !POINTS_FC || (!STONES_FC && !(typeof window!=='undefined' && window.KLCols)) || !AGG || !AGG.length){ if (map) map._pendingOverlays=true; return; }
   if (map.getSource('pts')) return;
   try { addOverlays(); map._pendingOverlays=false; }
   catch (e) { console.warn('addOverlays', e); map._pendingOverlays=true; }
@@ -803,16 +803,19 @@ function selFC(){
   return {type:'FeatureCollection', features:feats};
 }
 let selPulseT = 0, selPulseId = 0;
+function mapStyleReady(){
+  return !!(map && map.style && (map.style._loaded || map.isStyleLoaded()));
+}
 function stopSelPulse(){
   if (selPulseId){ cancelAnimationFrame(selPulseId); selPulseId = 0; }
-  if (map && map.getLayer('sel-glow')){
+  if (mapStyleReady() && map.getLayer('sel-glow')){
     map.setPaintProperty('sel-glow', 'circle-radius', ['interpolate',['linear'],['zoom'],8,16,14.6,28,18,44]);
     map.setPaintProperty('sel-glow', 'circle-opacity', 0.45);
   }
 }
 function tickSelPulse(){
   selPulseId = 0;
-  if (!map || !map.getLayer('sel-glow') || !selected || map.getZoom() >= 14.6){ stopSelPulse(); return; }
+  if (!mapStyleReady() || !map.getLayer('sel-glow') || !selected || map.getZoom() >= 14.6){ stopSelPulse(); return; }
   if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches){ stopSelPulse(); return; }
   selPulseT += 0.05;
   const k = 0.5 + 0.5 * Math.sin(selPulseT);
@@ -821,9 +824,10 @@ function tickSelPulse(){
   selPulseId = requestAnimationFrame(tickSelPulse);
 }
 function refreshSel(){
-  const src = map.getSource('sel'); if (src) src.setData(selFC());
+  const ready = mapStyleReady();
+  const src = ready && map.getSource('sel'); if (src) src.setData(selFC());
   if (window.KLCols) KLCols.filterSel();
-  else if (map.getLayer('stones')){
+  else if (ready && map.getLayer('stones')){
     map.setFilter('stones', null);
     map.setPaintProperty('stones', 'fill-extrusion-height',
       ['+', COL_H, ['case', ['==', ['to-string', ['get','id']], selected ? String(selected) : ''], SEL_LIFT, 0]]);
