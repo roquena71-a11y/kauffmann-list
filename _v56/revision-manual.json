@@ -1,0 +1,40 @@
+{
+ "nota": "v56: revisión manual de las altas de Hamburgo (stolpersteine-hamburg.de) frente al mapa. «filas»: misma persona ya en el mapa (van a «ya está»). «sin_colocar»: piedras reales que no se pueden dibujar con las reglas del mapa (van a «sin colocar»). No se toca ninguna placa existente.",
+ "filas": {
+  "hh-4807": {
+   "motivo": "misma_persona_direccion_intercambiada",
+   "existente": "Q98421465",
+   "detalle": "Fanny Littmann *1875: el mapa ya la tiene (Wikidata, Eppendorfer Landstraße 12); la fuente la pone en Altonaer Straße 8, donde el mapa tiene a Mayer y Minna Littmann. Las dos parejas parecen intercambiadas; se avisa a la fuente/Wikidata, no se duplica."
+  },
+  "hh-4808": {
+   "motivo": "misma_persona_direccion_intercambiada",
+   "existente": "Q98421556",
+   "detalle": "Joseph (Josef) Littmann *1869: ya en el mapa (Q98421556, Eppendorfer Landstraße 12); la fuente lo pone en Altonaer Straße 8."
+  },
+  "hh-4836": {
+   "motivo": "misma_persona_direccion_intercambiada",
+   "existente": "Q64224735",
+   "detalle": "Minna Littmann *1869: ya en el mapa (Q64224735, junto a Altonaer Straße 8); la fuente la pone en Eppendorfer Landstraße 12."
+  },
+  "hh-4837": {
+   "motivo": "misma_persona_direccion_intercambiada",
+   "existente": "Q64224742",
+   "detalle": "(Simon) Mayer Max Littmann *1870: ya en el mapa (Q64224742, junto a Altonaer Straße 8); la fuente lo pone en Eppendorfer Landstraße 12."
+  },
+  "hh-6112": {
+   "motivo": "misma_persona_anio_distinto",
+   "existente": "Q106118260",
+   "detalle": "Mathilde Rothschild, Bornstraße 27: el campo año de la fuente dice 1925 pero su propia inscripción dice «JG. 1923»; el mapa ya tiene a Mathilde Tirzah Rothschild *13.11.1923 a 7 m."
+  }
+ },
+ "sin_colocar": {
+  "hh-3852": {
+   "motivo": "sin_hueco_fuera_de_edificio",
+   "detalle": "Carl Danziger, Stadthausbrücke 1-3: la coordenada de la fuente cae dentro del edificio (Stadthöfe) y _v48/place48.py no encuentra hueco en la acera a ≤24,7 m; tests/v24-align-check.py la rechaza (edificio <0,5 m). Queda fuera hasta decidir una posición verificada o una excepción documentada."
+  },
+  "hh-7124": {
+   "motivo": "sin_hueco_fuera_de_edificio",
+   "detalle": "Jane Heymann-Emden, Oderfelder Straße 21: mismo caso (coordenada dentro del edificio, sin hueco en la acera a ≤24,7 m)."
+  }
+ }
+}

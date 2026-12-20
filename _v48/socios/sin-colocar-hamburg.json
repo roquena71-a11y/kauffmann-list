@@ -1,0 +1,970 @@
+[
+{
+"id": "hh-1012",
+"motivo": "sin_geocodigo_casa",
+"n": "Walther Lüders",
+"a": "Steindamm 76, Hamburg",
+"sla": 53.55637307262418,
+"slo": 10.018400065554216,
+"geo": {
+"calle": "Steindamm",
+"no": "76"
+}
+},
+{
+"id": "hh-1018",
+"motivo": "sin_geocodigo_casa",
+"n": "Rudolf Karl Ladewig",
+"a": "Blumenstraße 32, Hamburg",
+"sla": 53.58259244307568,
+"slo": 10.000825590174017,
+"geo": {
+"calle": "Blumenstraße",
+"no": "32"
+}
+},
+{
+"id": "hh-1228",
+"motivo": "sin_geocodigo_casa",
+"n": "Julius Sachs",
+"a": "Hammer Landstraße 59, Hamburg",
+"sla": 53.55528014864158,
+"slo": 10.0535275125674,
+"geo": {
+"calle": "Hammer Landstraße",
+"no": "59"
+}
+},
+{
+"id": "hh-1706",
+"motivo": "auditoria_B:dudoso_con_n707708852_20m",
+"n": "Wassily Szewczuk",
+"a": "Norderstraße 71, Hamburg",
+"sla": 53.54921375000001,
+"slo": 10.011636103352764
+},
+{
+"id": "hh-1907",
+"motivo": "sin_geocodigo_casa",
+"n": "Frieda Sternheim",
+"a": "Marienthaler Straße 77, Hamburg",
+"sla": 53.56141423602053,
+"slo": 10.040718421966977,
+"geo": {
+"calle": "Marienthaler Straße",
+"no": "77"
+}
+},
+{
+"id": "hh-2143",
+"motivo": "sin_geocodigo_casa",
+"n": "Meta Michelson",
+"a": "Carl-Petersen-Straße 96, Hamburg",
+"sla": 53.558703256273255,
+"slo": 10.041562559921156,
+"geo": {
+"calle": "Carl-Petersen-Straße",
+"no": "96"
+}
+},
+{
+"id": "hh-2149",
+"motivo": "sin_geocodigo_casa",
+"n": "Frieda Ottenheimer",
+"a": "Carl-Petersen-Straße 78, Hamburg",
+"sla": 53.558703256273255,
+"slo": 10.041562559921156,
+"geo": {
+"calle": "Carl-Petersen-Straße",
+"no": "78"
+}
+},
+{
+"id": "hh-2150",
+"motivo": "sin_numero",
+"n": "Paul Prechner",
+"a": "Hammer Landstraße, Hamburg",
+"sla": 53.55528014864158,
+"slo": 10.0535275125674
+},
+{
+"id": "hh-2365",
+"motivo": "sin_geocodigo_casa",
+"n": "Werner Beit",
+"a": "Grindelberg 90, Hamburg",
+"sla": 53.57361200229602,
+"slo": 9.977776593730082,
+"geo": {
+"calle": "Grindelberg",
+"no": "90"
+}
+},
+{
+"id": "hh-2366",
+"motivo": "sin_geocodigo_casa",
+"n": "Bertha Beit",
+"a": "Grindelberg 90, Hamburg",
+"sla": 53.57361200229602,
+"slo": 9.977776593730082,
+"geo": {
+"calle": "Grindelberg",
+"no": "90"
+}
+},
+{
+"id": "hh-2371",
+"motivo": "sin_geocodigo_casa",
+"n": "Paula Stoppelmann",
+"a": "Grindelberg 90, Hamburg",
+"sla": 53.57361200229602,
+"slo": 9.977776593730082,
+"geo": {
+"calle": "Grindelberg",
+"no": "90"
+}
+},
+{
+"id": "hh-2632",
+"motivo": "sin_geocodigo_casa",
+"n": "Dr. Erich Brill",
+"a": "Brahmsallee 47, Hamburg",
+"sla": 53.574892407494296,
+"slo": 9.98182345949367,
+"geo": {
+"calle": "Brahmsallee",
+"no": "47"
+}
+},
+{
+"id": "hh-2685",
+"motivo": "discrepancia_414m",
+"n": "Selig Seligmann",
+"a": "Grevenweg 89, Hamburg",
+"sla": 53.547721083713164,
+"slo": 10.044220376575955,
+"geo": {
+"m": 413.8,
+"osm": "n9392251205",
+"calle": "Grevenweg",
+"no": "89"
+}
+},
+{
+"id": "hh-2687",
+"motivo": "sin_geocodigo_casa",
+"n": "Johanna Laser",
+"a": "Billhorner Deich 89, Hamburg",
+"sla": 53.532960846584714,
+"slo": 10.041391083247424,
+"geo": {
+"calle": "Billhorner Deich",
+"no": "89"
+}
+},
+{
+"id": "hh-2767",
+"motivo": "discrepancia_1306m",
+"n": "Zuzana Glaserová",
+"a": "Falkenbergsweg 62, Hamburg",
+"sla": 53.45197379683191,
+"slo": 9.867410326421851,
+"geo": {
+"m": 1306.1,
+"osm": "w148220122",
+"calle": "Falkenbergsweg",
+"no": "62"
+}
+},
+{
+"id": "hh-2804",
+"motivo": "sin_geocodigo_casa",
+"n": "Dr. Carl Stamm",
+"a": "Marckmannstraße 135, Hamburg",
+"sla": 53.53401262424266,
+"slo": 10.0486886003225,
+"geo": {
+"calle": "Marckmannstraße",
+"no": "135"
+}
+},
+{
+"id": "hh-2816",
+"motivo": "sin_geocodigo_casa",
+"n": "Brunhild Stobbe",
+"a": "Marckmannstraße 135, Hamburg",
+"sla": 53.53401262424266,
+"slo": 10.0486886003225,
+"geo": {
+"calle": "Marckmannstraße",
+"no": "135"
+}
+},
+{
+"id": "hh-2820",
+"motivo": "sin_geocodigo_casa",
+"n": "Antje Hinrichs",
+"a": "Marckmannstraße 135, Hamburg",
+"sla": 53.53401262424266,
+"slo": 10.0486886003225,
+"geo": {
+"calle": "Marckmannstraße",
+"no": "135"
+}
+},
+{
+"id": "hh-2822",
+"motivo": "sin_geocodigo_casa",
+"n": "Agnes Petersen",
+"a": "Marckmannstraße 135, Hamburg",
+"sla": 53.53401262424266,
+"slo": 10.0486886003225,
+"geo": {
+"calle": "Marckmannstraße",
+"no": "135"
+}
+},
+{
+"id": "hh-2825",
+"motivo": "sin_geocodigo_casa",
+"n": "Jürgen Dobbert",
+"a": "Marckmannstraße 135, Hamburg",
+"sla": 53.53401262424266,
+"slo": 10.0486886003225,
+"geo": {
+"calle": "Marckmannstraße",
+"no": "135"
+}
+},
+{
+"id": "hh-2826",
+"motivo": "sin_geocodigo_casa",
+"n": "Lisa Huesmann",
+"a": "Marckmannstraße 135, Hamburg",
+"sla": 53.53401262424266,
+"slo": 10.0486886003225,
+"geo": {
+"calle": "Marckmannstraße",
+"no": "135"
+}
+},
+{
+"id": "hh-2827",
+"motivo": "sin_geocodigo_casa",
+"n": "Werner Nohr",
+"a": "Marckmannstraße 135, Hamburg",
+"sla": 53.53401262424266,
+"slo": 10.0486886003225,
+"geo": {
+"calle": "Marckmannstraße",
+"no": "135"
+}
+},
+{
+"id": "hh-2828",
+"motivo": "sin_geocodigo_casa",
+"n": "Renate Müller",
+"a": "Marckmannstraße 135, Hamburg",
+"sla": 53.53401262424266,
+"slo": 10.0486886003225,
+"geo": {
+"calle": "Marckmannstraße",
+"no": "135"
+}
+},
+{
+"id": "hh-2829",
+"motivo": "sin_geocodigo_casa",
+"n": "Harald Noll",
+"a": "Marckmannstraße 135, Hamburg",
+"sla": 53.53401262424266,
+"slo": 10.0486886003225,
+"geo": {
+"calle": "Marckmannstraße",
+"no": "135"
+}
+},
+{
+"id": "hh-2830",
+"motivo": "sin_geocodigo_casa",
+"n": "Dagmar Schulz",
+"a": "Marckmannstraße 135, Hamburg",
+"sla": 53.53401262424266,
+"slo": 10.0486886003225,
+"geo": {
+"calle": "Marckmannstraße",
+"no": "135"
+}
+},
+{
+"id": "hh-2831",
+"motivo": "sin_geocodigo_casa",
+"n": "Gretel Schwieger",
+"a": "Marckmannstraße 135, Hamburg",
+"sla": 53.53401262424266,
+"slo": 10.0486886003225,
+"geo": {
+"calle": "Marckmannstraße",
+"no": "135"
+}
+},
+{
+"id": "hh-2833",
+"motivo": "sin_geocodigo_casa",
+"n": "Peter Timm",
+"a": "Marckmannstraße 135, Hamburg",
+"sla": 53.53401262424266,
+"slo": 10.0486886003225,
+"geo": {
+"calle": "Marckmannstraße",
+"no": "135"
+}
+},
+{
+"id": "hh-2834",
+"motivo": "sin_geocodigo_casa",
+"n": "Heinz Weidenhausen",
+"a": "Marckmannstraße 135, Hamburg",
+"sla": 53.53401262424266,
+"slo": 10.0486886003225,
+"geo": {
+"calle": "Marckmannstraße",
+"no": "135"
+}
+},
+{
+"id": "hh-2835",
+"motivo": "sin_geocodigo_casa",
+"n": "Renate Wilken",
+"a": "Marckmannstraße 135, Hamburg",
+"sla": 53.53401262424266,
+"slo": 10.0486886003225,
+"geo": {
+"calle": "Marckmannstraße",
+"no": "135"
+}
+},
+{
+"id": "hh-2836",
+"motivo": "sin_geocodigo_casa",
+"n": "Horst Willhöft",
+"a": "Marckmannstraße 135, Hamburg",
+"sla": 53.53401262424266,
+"slo": 10.0486886003225,
+"geo": {
+"calle": "Marckmannstraße",
+"no": "135"
+}
+},
+{
+"id": "hh-2837",
+"motivo": "sin_geocodigo_casa",
+"n": "Ute Conrad",
+"a": "Marckmannstraße 135, Hamburg",
+"sla": 53.53401262424266,
+"slo": 10.0486886003225,
+"geo": {
+"calle": "Marckmannstraße",
+"no": "135"
+}
+},
+{
+"id": "hh-3400",
+"motivo": "discrepancia_1306m",
+"n": "Elisabeth Polach",
+"a": "Falkenbergsweg 62, Hamburg",
+"sla": 53.45197379683191,
+"slo": 9.867410326421851,
+"geo": {
+"m": 1306.1,
+"osm": "w148220122",
+"calle": "Falkenbergsweg",
+"no": "62"
+}
+},
+{
+"id": "hh-3484",
+"motivo": "sin_numero",
+"n": "Ursula Geistlich",
+"a": "Wexstraße, Hamburg",
+"sla": 53.551099851760746,
+"slo": 9.981927809898346
+},
+{
+"id": "hh-3755",
+"motivo": "sin_numero",
+"n": "Otto Mende",
+"a": "Billhorner Mühlenweg, Hamburg",
+"sla": 53.53599019804341,
+"slo": 10.033201096247184
+},
+{
+"id": "hh-3756",
+"motivo": "sin_geocodigo_casa",
+"n": "Hans Tammling",
+"a": "Marckmannstraße 135, Hamburg",
+"sla": 53.53401262424266,
+"slo": 10.0486886003225,
+"geo": {
+"calle": "Marckmannstraße",
+"no": "135"
+}
+},
+{
+"id": "hh-3757",
+"motivo": "sin_geocodigo_casa",
+"n": "Anneliese Drost",
+"a": "Marckmannstraße 135, Hamburg",
+"sla": 53.53401262424266,
+"slo": 10.0486886003225,
+"geo": {
+"calle": "Marckmannstraße",
+"no": "135"
+}
+},
+{
+"id": "hh-3766",
+"motivo": "sin_numero",
+"n": "Lola Hartkäse",
+"a": "Wandsbeker Marktstraße, Hamburg",
+"sla": 53.57369704888692,
+"slo": 10.07188198391893
+},
+{
+"id": "hh-3783",
+"motivo": "discrepancia_1306m",
+"n": "Nina Müller",
+"a": "Falkenbergsweg 62, Hamburg",
+"sla": 53.45197379683191,
+"slo": 9.867410326421851,
+"geo": {
+"m": 1306.1,
+"osm": "w148220122",
+"calle": "Falkenbergsweg",
+"no": "62"
+}
+},
+{
+"id": "hh-381",
+"motivo": "auditoria_B:seguro_con_n1706048464_11m",
+"n": "Gerhard August Albert Trzebiatowsky",
+"a": "Sillemstraße 40, Hamburg",
+"sla": 53.5763819,
+"slo": 9.946423938292181
+},
+{
+"id": "hh-3852",
+"motivo": "revision_manual:sin_hueco_fuera_de_edificio",
+"n": "Carl Danziger",
+"a": "Stadthausbrücke 1-3, Hamburg",
+"sla": 53.55007105,
+"slo": 9.985535497564811
+},
+{
+"id": "hh-3855",
+"motivo": "sin_numero",
+"n": "Margarethe Müller",
+"a": "Dessauer Straße, Hamburg",
+"sla": 53.52686568791204,
+"slo": 10.011499613319371
+},
+{
+"id": "hh-3870",
+"motivo": "sin_geocodigo_casa",
+"n": "Wilhelm Krüger",
+"a": "Börnestraße 73, Hamburg",
+"sla": 53.57193705214847,
+"slo": 10.057917301047153,
+"geo": {
+"calle": "Börnestraße",
+"no": "73"
+}
+},
+{
+"id": "hh-3887",
+"motivo": "sin_geocodigo_casa",
+"n": "Ruth Birmann",
+"a": "Fruchtallee 89, Hamburg",
+"sla": 53.57222367544859,
+"slo": 9.950960707187853,
+"geo": {
+"calle": "Fruchtallee",
+"no": "89"
+}
+},
+{
+"id": "hh-3922",
+"motivo": "sin_numero",
+"n": "Max Ring",
+"a": "Immenhof, Hamburg",
+"sla": 53.56723619400796,
+"slo": 10.02410634855285
+},
+{
+"id": "hh-4152",
+"motivo": "sin_numero",
+"n": "Henriette Weiss",
+"a": "Eilbeker Weg, Hamburg",
+"sla": 53.572611581540315,
+"slo": 10.053794806564621
+},
+{
+"id": "hh-4521",
+"motivo": "sin_geocodigo_casa",
+"n": "Siegmund Schenk",
+"a": "Hasselbrookstraße 154, Hamburg",
+"sla": 53.56295306659291,
+"slo": 10.040802764938206,
+"geo": {
+"calle": "Hasselbrookstraße",
+"no": "154"
+}
+},
+{
+"id": "hh-458",
+"motivo": "sin_geocodigo_casa",
+"n": "Laura Mosbach",
+"a": "Grindelallee 6, Hamburg",
+"sla": 53.568436416541445,
+"slo": 9.97990807036598,
+"geo": {
+"calle": "Grindelallee",
+"no": "6"
+}
+},
+{
+"id": "hh-4630",
+"motivo": "sin_numero",
+"n": "Frieda Hamlet",
+"a": "Caffamacherreihe, Hamburg",
+"sla": 53.554523304014175,
+"slo": 9.984512875433122
+},
+{
+"id": "hh-4699",
+"motivo": "varias_personas",
+"n": "Sohn von Hermann und Lydia Hoffmann",
+"a": "Rappstraße 16, Hamburg"
+},
+{
+"id": "hh-5087",
+"motivo": "sin_numero",
+"n": "Leon Daniel Cohen",
+"a": "Breite Straße, Hamburg",
+"sla": 53.546249063277244,
+"slo": 9.948267592899581
+},
+{
+"id": "hh-5088",
+"motivo": "sin_numero",
+"n": "Adele Cohen",
+"a": "Breite Straße, Hamburg",
+"sla": 53.546249063277244,
+"slo": 9.948267592899581
+},
+{
+"id": "hh-5089",
+"motivo": "sin_numero",
+"n": "Daniel Leo Cohen",
+"a": "Breite Straße, Hamburg",
+"sla": 53.546249063277244,
+"slo": 9.948267592899581
+},
+{
+"id": "hh-5090",
+"motivo": "sin_numero",
+"n": "Betty Cohen",
+"a": "Breite Straße, Hamburg",
+"sla": 53.546249063277244,
+"slo": 9.948267592899581
+},
+{
+"id": "hh-5397",
+"motivo": "sin_numero",
+"n": "Dr. Hans Bloch",
+"a": "ohne Hamburger Adresse, Hamburg",
+"sla": null,
+"slo": null
+},
+{
+"id": "hh-5398",
+"motivo": "sin_numero",
+"n": "Felix Cohn",
+"a": "ohne Hamburger Adresse, Hamburg",
+"sla": null,
+"slo": null
+},
+{
+"id": "hh-5399",
+"motivo": "sin_numero",
+"n": "Moraka Farbstein",
+"a": "ohne Hamburger Adresse, Hamburg",
+"sla": null,
+"slo": null
+},
+{
+"id": "hh-5400",
+"motivo": "sin_numero",
+"n": "Erland Walter Friedmann",
+"a": "ohne Hamburger Adresse, Hamburg",
+"sla": null,
+"slo": null
+},
+{
+"id": "hh-5401",
+"motivo": "sin_numero",
+"n": "Richard Guth",
+"a": "ohne Hamburger Adresse, Hamburg",
+"sla": null,
+"slo": null
+},
+{
+"id": "hh-5402",
+"motivo": "sin_numero",
+"n": "Martha Havelland",
+"a": "ohne Hamburger Adresse, Hamburg",
+"sla": null,
+"slo": null
+},
+{
+"id": "hh-5403",
+"motivo": "sin_numero",
+"n": "Albert Hirsch",
+"a": "ohne Hamburger Adresse, Hamburg",
+"sla": null,
+"slo": null
+},
+{
+"id": "hh-5404",
+"motivo": "sin_numero",
+"n": "Auguste Hirschkowitz",
+"a": "ohne Hamburger Adresse, Hamburg",
+"sla": null,
+"slo": null
+},
+{
+"id": "hh-5405",
+"motivo": "sin_numero",
+"n": "Sophie Kasarnowsky",
+"a": "ohne Hamburger Adresse, Hamburg",
+"sla": null,
+"slo": null
+},
+{
+"id": "hh-5406",
+"motivo": "sin_numero",
+"n": "Ernestine Levy",
+"a": "ohne Hamburger Adresse, Hamburg",
+"sla": null,
+"slo": null
+},
+{
+"id": "hh-5407",
+"motivo": "sin_numero",
+"n": "Richard Levy",
+"a": "ohne Hamburger Adresse, Hamburg",
+"sla": null,
+"slo": null
+},
+{
+"id": "hh-5408",
+"motivo": "sin_numero",
+"n": "Hannchen Lewin",
+"a": "ohne Hamburger Adresse, Hamburg",
+"sla": null,
+"slo": null
+},
+{
+"id": "hh-5409",
+"motivo": "sin_numero",
+"n": "Bronislawa Luise Dorothea Mattersdorf",
+"a": "ohne Hamburger Adresse, Hamburg",
+"sla": null,
+"slo": null
+},
+{
+"id": "hh-5410",
+"motivo": "sin_numero",
+"n": "Karl Friedrich Michael",
+"a": "ohne Hamburger Adresse, Hamburg",
+"sla": null,
+"slo": null
+},
+{
+"id": "hh-5411",
+"motivo": "sin_numero",
+"n": "Lucie Rothschild",
+"a": "ohne Hamburger Adresse, Hamburg",
+"sla": null,
+"slo": null
+},
+{
+"id": "hh-5412",
+"motivo": "sin_numero",
+"n": "Dorothea Dorthy Silberberg",
+"a": "ohne Hamburger Adresse, Hamburg",
+"sla": null,
+"slo": null
+},
+{
+"id": "hh-5414",
+"motivo": "sin_numero",
+"n": "Wilhelm Süsser",
+"a": "ohne Hamburger Adresse, Hamburg",
+"sla": null,
+"slo": null
+},
+{
+"id": "hh-5415",
+"motivo": "sin_numero",
+"n": "Anna Luise (Louise Hedwig) Weimann",
+"a": "ohne Hamburger Adresse, Hamburg",
+"sla": null,
+"slo": null
+},
+{
+"id": "hh-5416",
+"motivo": "sin_numero",
+"n": "Salo Weinberg",
+"a": "ohne Hamburger Adresse, Hamburg",
+"sla": null,
+"slo": null
+},
+{
+"id": "hh-5459",
+"motivo": "discrepancia_470m",
+"n": "Gottfried Sax",
+"a": "Hallerstraße 72, Hamburg",
+"sla": 53.57235866227389,
+"slo": 9.979040414324286,
+"geo": {
+"m": 470.5,
+"osm": "w34590810",
+"calle": "Hallerstraße",
+"no": "72"
+}
+},
+{
+"id": "hh-5489",
+"motivo": "sin_geocodigo_casa",
+"n": "Julius Hirtz",
+"a": "Bei der Osterkirche 8, Hamburg",
+"sla": 53.5551736011336,
+"slo": 9.933135199507035,
+"geo": {
+"calle": "Bei der Osterkirche",
+"no": "8"
+}
+},
+{
+"id": "hh-5596",
+"motivo": "sin_geocodigo_casa",
+"n": "Norbert Nathan Cohen",
+"a": "Rentzelstraße 5, Hamburg",
+"sla": 53.56641551845243,
+"slo": 9.979967893811926,
+"geo": {
+"calle": "Rentzelstraße",
+"no": "5"
+}
+},
+{
+"id": "hh-5815",
+"motivo": "sin_numero",
+"n": "Margarethe Heudenfeld",
+"a": "Große Bäckerstraße, Hamburg",
+"sla": 53.54900558840301,
+"slo": 9.992832020906077
+},
+{
+"id": "hh-6310",
+"motivo": "sin_numero",
+"n": "Albrecht Garbers",
+"a": "Buxtehuder Straße, Hamburg",
+"sla": 53.465765878439335,
+"slo": 9.975061637459953
+},
+{
+"id": "hh-6460",
+"motivo": "discrepancia_263m",
+"n": "Hilde Dublon",
+"a": "Hallerstraße 45, Hamburg",
+"sla": 53.57235866227389,
+"slo": 9.979040414324286,
+"geo": {
+"m": 263.0,
+"osm": "w37911314",
+"calle": "Hallerstraße",
+"no": "45"
+}
+},
+{
+"id": "hh-6468",
+"motivo": "sin_geocodigo_casa",
+"n": "Elsa Breslauer",
+"a": "Rostocker Straße 44, Hamburg",
+"sla": 53.55576331909144,
+"slo": 10.013342255493093,
+"geo": {
+"calle": "Rostocker Straße",
+"no": "44"
+}
+},
+{
+"id": "hh-6906",
+"motivo": "sin_numero",
+"n": "Minna Lang",
+"a": "Neanderstraße, Hamburg",
+"sla": 53.550956165870595,
+"slo": 9.977560711787422
+},
+{
+"id": "hh-6928",
+"motivo": "sin_numero",
+"n": "Henriette Jonas",
+"a": "Wexstraße, Hamburg",
+"sla": 53.551099851760746,
+"slo": 9.981927809898346
+},
+{
+"id": "hh-694",
+"motivo": "sin_geocodigo_casa",
+"n": "Selma Blumenthal",
+"a": "Heußweg 11, Hamburg",
+"sla": 53.578897749999996,
+"slo": 9.95482705,
+"geo": {
+"calle": "Heußweg",
+"no": "11"
+}
+},
+{
+"id": "hh-6987",
+"motivo": "sin_geocodigo_casa",
+"n": "Ernestyne Hersslik",
+"a": "Hallerstraße 3, Hamburg",
+"sla": 53.5741612,
+"slo": 9.9799769,
+"geo": {
+"calle": "Hallerstraße",
+"no": "3"
+}
+},
+{
+"id": "hh-701",
+"motivo": "discrepancia_217m",
+"n": "Emmy Schweedt",
+"a": "Hoheluftchaussee 40, Hamburg",
+"sla": 53.57877095960255,
+"slo": 9.9758301912872,
+"geo": {
+"m": 217.4,
+"osm": "w38378800",
+"calle": "Hoheluftchaussee",
+"no": "40"
+}
+},
+{
+"id": "hh-7124",
+"motivo": "revision_manual:sin_hueco_fuera_de_edificio",
+"n": "Jane Heymann-Emden",
+"a": "Oderfelder Straße 21, Hamburg",
+"sla": 53.5842283,
+"slo": 9.987802571857577
+},
+{
+"id": "hh-7191",
+"motivo": "auditoria_B:dudoso_con_Q131313039_17m",
+"n": "Johanna Schreiber",
+"a": "Pulverteich 37, Hamburg",
+"sla": 53.553191999999996,
+"slo": 10.015711200077888
+},
+{
+"id": "hh-7322",
+"motivo": "sin_geocodigo_casa",
+"n": "Elise Kramer",
+"a": "Borstelmannsweg 70, Hamburg",
+"sla": 53.553475977985045,
+"slo": 10.055524009417795,
+"geo": {
+"calle": "Borstelmannsweg",
+"no": "70"
+}
+},
+{
+"id": "hh-766",
+"motivo": "discrepancia_504m",
+"n": "Dr. Joseph Zwi Carlebach",
+"a": "Hallerstraße 76, Hamburg",
+"sla": 53.57235866227389,
+"slo": 9.979040414324286,
+"geo": {
+"m": 504.2,
+"osm": "r17408863",
+"calle": "Hallerstraße",
+"no": "76"
+}
+},
+{
+"id": "hh-770",
+"motivo": "discrepancia_504m",
+"n": "Gertrud Dammann",
+"a": "Hallerstraße 76, Hamburg",
+"sla": 53.57235866227389,
+"slo": 9.979040414324286,
+"geo": {
+"m": 504.2,
+"osm": "r17408863",
+"calle": "Hallerstraße",
+"no": "76"
+}
+},
+{
+"id": "hh-7741",
+"motivo": "sin_coordenada_de_la_fuente",
+"n": "Feiga Feuer",
+"a": "Grindelallee 139, Hamburg",
+"sla": null,
+"slo": null
+},
+{
+"id": "hh-7747",
+"motivo": "sin_direccion",
+"n": "Henni Völker",
+"a": "",
+"sla": 53.56255389896137,
+"slo": 9.963756164915281
+},
+{
+"id": "hh-7758",
+"motivo": "sin_geocodigo_casa",
+"n": "Stefan Chyb",
+"a": "Horster Damm 295, Hamburg",
+"sla": 53.46235819332625,
+"slo": 10.267486879259053,
+"geo": {
+"calle": "Horster Damm",
+"no": "295"
+}
+},
+{
+"id": "hh-7759",
+"motivo": "sin_numero",
+"n": "Josiane Landry",
+"a": "Warwischer Hauptdeich, Hamburg",
+"sla": 53.426812181223,
+"slo": 10.132129868967098
+},
+{
+"id": "hh-874",
+"motivo": "sin_geocodigo_casa",
+"n": "Siegmund Libis",
+"a": "Industriestraße 160, Hamburg",
+"sla": 53.51215283210167,
+"slo": 9.982463369613772,
+"geo": {
+"calle": "Industriestraße",
+"no": "160"
+}
+}
+]

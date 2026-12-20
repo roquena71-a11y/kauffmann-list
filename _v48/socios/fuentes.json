@@ -110,5 +110,41 @@
   "refrescar": [
    "raw/le-stones-*.json"
   ]
+ },
+ {
+  "key": "hamburg",
+  "city": "Hamburg",
+  "cc": "DE",
+  "prefijo": "hh-",
+  "candidatos": "hamburg-candidatos.json",
+  "lector": "python3 _v48/socios/fuente_hamburg.py",
+  "archivo": "data/hamburg-added-20261220.json",
+  "estado_ok": null,
+  "caja": [
+   53.39,
+   9.73,
+   53.75,
+   10.33
+  ],
+  "lic": "permiso-escrito",
+  "licencia": "Permiso escrito del titular (no es una licencia abierta; uso solo en este mapa)",
+  "licencia_url": null,
+  "atribucion": "Stolpersteine in Hamburg (stolpersteine-hamburg.de), mit Erlaubnis / con permiso",
+  "etiqueta_mapa": "Stolpersteine in Hamburg (con permiso)",
+  "url": "https://stolpersteine-hamburg.de/",
+  "permiso": {
+   "organizacion": "Stolpersteine in Hamburg",
+   "persona": "Maria Koser",
+   "contacto": "kontakt@stolpersteine-hamburg.de",
+   "fecha": "2026-12-19",
+   "gmail_id": "1a28dc7c9fd7f6c5",
+   "hilo": "1a2627ddb772d949",
+   "texto": "Consultó al grupo: están «sehr einverstanden» con que se enlacen los Stolpersteine de Hamburgo en la Lista Kauffmann."
+  },
+  "nota": "Placas de Stolpersteine in Hamburg (stolpersteine-hamburg.de), con su permiso escrito. Solo nombre, dirección, coordenada de su mapa, año de nacimiento, texto de la piedra (espacio público) y enlace a su ficha; no se copian biografías ni fotos. Cada posición verificada calle+número (tools/ciclo_calidad.py).",
+  "cableada": true,
+  "refrescar": [
+   "raw/hh-typesense-20261220.json"
+  ]
  }
 ]

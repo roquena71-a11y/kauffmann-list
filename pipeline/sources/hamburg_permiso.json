@@ -1,0 +1,46 @@
+{
+  "id": "hamburg_permiso",
+  "name": "Stolpersteine in Hamburg (permiso escrito; solo mapa)",
+  "description": "Placas de Stolpersteine in Hamburg (stolpersteine-hamburg.de), con su permiso escrito. Solo nombre, dirección, coordenada de su mapa, año de nacimiento, texto de la piedra (espacio público) y enlace a su ficha; no se copian biografías ni fotos. Cada posición verificada calle+número (tools/ciclo_calidad.py).",
+  "phase": 2,
+  "enabled": false,
+  "publish_allowed": false,
+  "adapter": "generic_tabular",
+  "license": "LicenseRef-permiso-escrito",
+  "license_url": "https://stolpersteine-hamburg.de/",
+  "attribution": "Stolpersteine in Hamburg (stolpersteine-hamburg.de), mit Erlaubnis / con permiso",
+  "homepage": "https://stolpersteine-hamburg.de/",
+  "license_family": "partners/hamburg_permiso",
+  "id_prefix": "hhperm",
+  "priority": 90,
+  "permission": {
+    "organizacion": "Stolpersteine in Hamburg",
+    "persona": "Maria Koser",
+    "contacto": "kontakt@stolpersteine-hamburg.de",
+    "fecha": "2026-12-19",
+    "gmail_id": "1a28dc7c9fd7f6c5",
+    "hilo": "1a2627ddb772d949",
+    "texto": "Consultó al grupo: están «sehr einverstanden» con que se enlacen los Stolpersteine de Hamburgo en la Lista Kauffmann."
+  },
+  "input": {
+    "path": "data/hamburg-added-20261220.json",
+    "format": "json",
+    "records_path": "stones"
+  },
+  "mapping": {
+    "name": "n",
+    "record_id": {
+      "column": "id"
+    },
+    "places": [
+      {
+        "role": "memorial",
+        "label": "a",
+        "locality": "c",
+        "lat": "la",
+        "lon": "lo",
+        "country": "cc"
+      }
+    ]
+  }
+}

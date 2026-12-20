@@ -1,10 +1,10 @@
 {
- "version": 55,
+ "version": 56,
  "note": "Fuente \u00fanica de la versi\u00f3n. Cambiar solo con tests/bump-version.py",
  "hashes": {
-  "2d/app.js": "a7de74b6d842efbe",
+  "2d/app.js": "4f127b8c29418aab",
   "2d/style.css": "40a93c53e2989308",
-  "app3d.js": "f65631c02d5f9313",
+  "app3d.js": "84a30f9ffe24f094",
   "columns.js": "f777107c154dfd68",
   "counter.js": "782dba7a77e0b611",
   "dedupe.js": "7d9e6c8c5fc79a4c",

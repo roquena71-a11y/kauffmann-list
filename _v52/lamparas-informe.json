@@ -1,13 +1,13 @@
 {
 "version": 52,
-"placas_v49": 103599,
-"posiciones_placa": 304781,
+"placas_v49": 103620,
+"posiciones_placa": 304861,
 "qids_inciertos_inventario": 3346,
 "global": {
 "wikidata_residencia": 88829,
 "excl_campo": 1167,
 "excl_incierto": 2532,
-"excl_dup_placa": 2401,
+"excl_dup_placa": 2403,
 "excl_dup_qid": 62,
 "excl_sin_coord": 23,
 "varias_ciudades": 1201,
@@ -238,10 +238,10 @@
 "hamburg": {
 "qid": "Q1055",
 "ciudad": "Hamburg",
-"lamparas": 697,
-"residencia": 634,
+"lamparas": 695,
+"residencia": 632,
 "nacimiento": 63,
-"ids_unicos": 697,
+"ids_unicos": 695,
 "huecos_saltados": 833,
 "min_a_placa_m": 60.51,
 "r_max_m": 280.0,
@@ -249,7 +249,7 @@
 "ancla": "osm",
 "wikidata_residencia": 649,
 "wikidata_nacimiento": 66,
-"excl_dup_placa": 17
+"excl_dup_placa": 19
 },
 "nuernberg": {
 "qid": "Q2090",
@@ -45212,7 +45212,7 @@
 "excl_dup_placa": 0
 }
 },
-"total_lamparas": 92057,
+"total_lamparas": 92055,
 "ciudades_n": 2824,
 "detalle": {
 "excl_campo": [
@@ -68934,6 +68934,13 @@ null
 "nombre, misma ciudad, placa sin año"
 ],
 [
+"Q104424736",
+"Sara Delmonte",
+"Q1055",
+"hh-6393",
+"nombre+año"
+],
+[
 "Q104446252",
 "Max Eckstein",
 "Q1085",
@@ -75456,6 +75463,13 @@ null
 "Q715",
 "wp-c114417429",
 "nombre, misma ciudad, placa sin año"
+],
+[
+"Q105460489",
+"Aron Vries",
+"Q1055",
+"hh-5886",
+"nombre+año"
 ],
 [
 "Q105460554",

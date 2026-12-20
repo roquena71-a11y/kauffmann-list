@@ -4,7 +4,7 @@
 
 Este archivo es informativo y NO tiene valor jurídico propio: lo que obliga son las licencias de los datos.
 
-Site: https://roquena71-a11y.github.io/kauffmann-list/ · API root: https://roquena71-a11y.github.io/kauffmann-list/api/v1/ · Data date: 2026-12-16 · Static files only (GitHub Pages): no keys, no rate limit of our own, GET only. Please be polite: fetch only the files you need, cache them, and prefer `find/` over crawling `people/`.
+Site: https://roquena71-a11y.github.io/kauffmann-list/ · API root: https://roquena71-a11y.github.io/kauffmann-list/api/v1/ · Data date: 2026-12-20 · Static files only (GitHub Pages): no keys, no rate limit of our own, GET only. Please be polite: fetch only the files you need, cache them, and prefer `find/` over crawling `people/`.
 
 ## 1. What is here
 
