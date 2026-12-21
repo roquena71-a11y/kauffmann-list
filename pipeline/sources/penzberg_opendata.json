@@ -1,0 +1,50 @@
+{
+  "id": "penzberg_opendata",
+  "name": "Stolpersteine der Stadt Penzberg (Stadt Penzberg / open.bydata, CC BY 4.0)",
+  "description": "Stolpersteine_Penzberg.csv de la Stadt Penzberg (open.bydata / GovData, CC BY 4.0); una persona por fila; posición geocodificada por dirección (Nominatim, © OpenStreetMap contributors, ODbL 1.0).",
+  "phase": 1,
+  "enabled": true,
+  "publish_allowed": true,
+  "adapter": "generic_tabular",
+  "license": "CC-BY-4.0 AND ODbL-1.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Stadt Penzberg, «Stolpersteine der Stadt Penzberg» (CC BY 4.0, https://www.govdata.de/suche/daten/stolpersteine-der-stadt-penzberg; Daten verändert: Position per Adresse geokodiert); Geokodierung © OpenStreetMap contributors, ODbL 1.0",
+  "homepage": "https://www.govdata.de/suche/daten/stolpersteine-der-stadt-penzberg",
+  "license_family": "cc-by-4-odbl",
+  "id_prefix": "pb",
+  "priority": 20,
+  "input": {
+    "path": "data/penzberg-added-20261221.json",
+    "format": "json",
+    "records_path": "stones",
+    "retrieved": "2026-12-21"
+  },
+  "mapping": {
+    "name": "n",
+    "places": [
+      {
+        "role": "memorial",
+        "label": "a",
+        "locality": "c",
+        "lat": "la",
+        "lon": "lo",
+        "country": "cc"
+      }
+    ],
+    "record_id": {
+      "column": "id",
+      "strip_prefix": "pb-"
+    },
+    "memorials": [
+      {
+        "type": "stolperstein",
+        "memorial_id": "id",
+        "address": "a",
+        "locality": "c",
+        "country": "cc",
+        "lat": "la",
+        "lon": "lo"
+      }
+    ]
+  }
+}

@@ -369,9 +369,9 @@ function principalAngle(pts){
 const ADDED_SRCS = new Set([
   'berlin', 'koeln', 'moenchengladbach', 'denhaag', 'krefeld', 'monza', 'viersen',
   'memmingen', 'moers', 'grevenbroich', 'firenze', 'xanten', 'dresden', 'erkrath', 'dormagen',
-  'osm47', 'wd47', 'leipzig47', 'wp47', 'wpgeo47', 'essen', 'duisburg', 'madrid', 'muenchen', 'wien_sde', 'leipzig_ab', 'kiel', 'wesel', 'hamburg'
+  'osm47', 'wd47', 'leipzig47', 'wp47', 'wpgeo47', 'essen', 'duisburg', 'madrid', 'muenchen', 'wien_sde', 'leipzig_ab', 'kiel', 'wesel', 'hamburg', 'penzberg'
 ]);
-const ADDED_ID_RE = /^(ber-|koeln-|mg-|dh-|kr-|mz-|vie-|mm-|mo-|gv-|fi-|xa-|dr-|erk-|dor-|es-|du-|md-|mu-|sde-|abl-|ki-|we-|hh-)/;
+const ADDED_ID_RE = /^(ber-|koeln-|mg-|dh-|kr-|mz-|vie-|mm-|mo-|gv-|fi-|xa-|dr-|erk-|dor-|es-|du-|md-|mu-|sde-|abl-|ki-|we-|hh-|pb-)/;
 const ADDED_SOURCE_META = {
   berlin: { label: 'Liste der Stolpersteine Berlin (Open Data, CC BY)', url: 'https://daten.berlin.de/datensaetze/liste-der-stolpersteine-berlin', lbLabel: 'berlinBio' },
   koeln: { label: 'Stolpersteine Köln (Open.NRW, dl-de/zero-2-0)', url: 'https://open.nrw/dataset/stolpersteine-koln-k', lbName: 'NS-Dokumentationszentrum der Stadt Köln' },
@@ -401,7 +401,8 @@ const ADDED_SOURCE_META = {
   leipzig_ab: { label: 'AG Stolpersteine Leipzig, Archiv Bürgerbewegung Leipzig e.V. (con permiso)', url: 'https://www.stolpersteine-leipzig.de/', lbName: 'Archiv Bürgerbewegung Leipzig e.V.' },
   kiel: { label: 'Landeshauptstadt Kiel, Stadtarchiv Kiel, Stolpersteine in Kiel (CC BY 4.0)', url: 'https://data.gov.de/suche/daten/stolpersteine-in-kiel', lbName: 'Stadtarchiv Kiel (kiel.de)' },
   wesel: { label: 'Stadt Wesel, Stolpersteine in Wesel (dl-de/zero-2-0)', url: 'https://geodatenkatalog-niederrhein.de/trefferanzeige?docuuid=7d96b38d-768a-4c15-a8d4-933c9f6113f3', lbName: 'Stadt Wesel, Stadtarchiv' },
-  hamburg: { label: 'Stolpersteine in Hamburg (con permiso)', url: 'https://stolpersteine-hamburg.de/', lbName: 'Stolpersteine in Hamburg' }
+  hamburg: { label: 'Stolpersteine in Hamburg (con permiso)', url: 'https://stolpersteine-hamburg.de/', lbName: 'Stolpersteine in Hamburg' },
+  penzberg: { label: 'Stadt Penzberg, Stolpersteine der Stadt Penzberg (CC BY 4.0) + posición geocodificada con Nominatim, © OpenStreetMap contributors (ODbL 1.0)', url: 'https://www.govdata.de/suche/daten/stolpersteine-der-stadt-penzberg' }
 };
 function isAddedStone(s){
   return !!(s._added || ADDED_SRCS.has(s.src) || ADDED_ID_RE.test(String(s.id||'')));
@@ -1244,7 +1245,8 @@ async function loadFull(){
     ['leipzig_ab', 'data/leipzigab-added-20261213.json'],
     ['kiel', 'data/kiel-added-20261216.json'],
     ['wesel', 'data/wesel-added-20261216.json'],
-    ['hamburg', 'data/hamburg-added-20261220.json']
+    ['hamburg', 'data/hamburg-added-20261220.json'],
+    ['penzberg', 'data/penzberg-added-20261221.json']
   ];
   const pre = (typeof window !== 'undefined' && window.__klPre) || {};
   const fetchJson = u => fetch(u).then(r => { if (!r.ok) throw new Error(u+' '+r.status); return r.json(); });

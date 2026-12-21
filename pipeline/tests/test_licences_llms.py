@@ -27,6 +27,7 @@ class LicencesInLlms(unittest.TestCase):
         fam_indexes = {f: {"count_people": 1} for f in cls.families if not f.startswith("partners/")}
         fam_indexes["dl-de-by"] = {"count_people": 0}
         fam_indexes["dl-de-by-odbl"] = {"count_people": 0}   # v47: Leipzig (sin fechas) en su propia familia dl-de-by + ODbL
+        fam_indexes["cc-by-4-odbl"] = {"count_people": 0}   # v60: Penzberg (sin fechas) en su propia familia CC BY 4.0 + ODbL
         cls.txt = agents.llms_txt(fam_indexes, cls.families, "2026-11-26", cls.sources)
 
     def test_every_added_file_under_its_source_family(self):

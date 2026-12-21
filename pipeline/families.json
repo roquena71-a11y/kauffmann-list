@@ -109,6 +109,16 @@
       ],
       "source_url": "https://opendata.leipzig.de/",
       "description": "Placas de Leipzig (Stadt Leipzig, dl-de/by-2-0) cuya posición se obtuvo geocodificando la dirección con Nominatim (OpenStreetMap, ODbL 1.0). Se aplican las dos licencias (atribución a la Stadt Leipzig y a OpenStreetMap; share-alike de ODbL). Familia separada de dl-de-by (Dresden) y de ODbL."
+    },
+    "cc-by-4-odbl": {
+      "license": "CC-BY-4.0 AND ODbL-1.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "attribution": [
+        "Stadt Penzberg, «Stolpersteine der Stadt Penzberg» (CC BY 4.0, https://www.govdata.de/suche/daten/stolpersteine-der-stadt-penzberg; Daten verändert: Position per Adresse geokodiert)",
+        "Geokodierung: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"
+      ],
+      "source_url": "https://www.govdata.de/suche/daten/stolpersteine-der-stadt-penzberg",
+      "description": "Placas de Penzberg (Stadt Penzberg, CC BY 4.0) cuya posición se obtuvo geocodificando la dirección con Nominatim (OpenStreetMap, ODbL 1.0). Se aplican las dos licencias (atribución a la Stadt Penzberg y a OpenStreetMap; share-alike de ODbL). Familia separada de cc-by-4 y de ODbL."
     }
   }
 }
