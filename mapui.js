@@ -664,9 +664,9 @@
     new MutationObserver(quietStatus).observe(st, {childList: true, characterData: true, subtree: true});
 
     function cityFC(){
-      const idx = window.KLLamps && KLLamps.index && KLLamps.index();
+      const list = (window.KLLamps && KLLamps.allCities && KLLamps.allCities()) || ((window.KLLamps && KLLamps.index && KLLamps.index() || {}).ciudades) || [];
       const feats = [];
-      for (const e of (idx && idx.ciudades) || []) if (e && isFinite(e.la) && isFinite(e.lo)) feats.push({type: 'Feature', properties: {k: e.k, n: e.n || 1}, geometry: {type: 'Point', coordinates: [e.lo, e.la]}});
+      for (const e of list) if (e && isFinite(e.la) && isFinite(e.lo)) feats.push({type: 'Feature', properties: {k: e.key || e.k, n: e.n || 1}, geometry: {type: 'Point', coordinates: [e.lo, e.la]}});
       return {type: 'FeatureCollection', features: feats};
     }
     // luces de ciudad (solo con «Solo lámparas» y por debajo de z 14,6): un punto dorado por ciudad con lámparas, sin números
@@ -723,7 +723,7 @@
     function wantCount(){
       if (nLamps != null) return;
       if (!(window.KLLamps && KLLamps.loadIndex)) return void setTimeout(wantCount, 500);
-      KLLamps.loadIndex().then(j => { if (j && isFinite(j.n)){ nLamps = j.n; paint(); if (mode !== 'all') apply(); } }).catch(() => {});
+      KLLamps.loadIndex().then(j => { const tot = (KLLamps.totalCount && KLLamps.totalCount()) || (j && isFinite(j.n) ? j.n : null); if (tot != null && isFinite(tot)){ nLamps = tot; paint(); if (mode !== 'all') apply(); } }).catch(() => {});
     }
     function hookMap(){
       if (!window.map || !map.on) return setTimeout(hookMap, 200);

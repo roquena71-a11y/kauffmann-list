@@ -87,12 +87,48 @@ async def main():
                 bad.append((label, 'pageerror', errs[:2]))
             await ctx.close()
 
+        # 2. CDEC lamp card & attribution on mobile (412x915)
+        ctx = await b.new_context(viewport={'width': 412, 'height': 915}, is_mobile=True, has_touch=True, service_workers='block', locale='es-ES')
+        await ctx.route(re.compile(r'.*workers\.dev.*'), block_counter)
+        await ctx.route(re.compile(r'.*kl-contador.*'), block_counter)
+        pg = await ctx.new_page()
+        errs = []
+        pg.on('pageerror', lambda e: errs.append(str(e)))
+        await pg.goto(f'{BASE}index.html?intro=0&lang=es', wait_until='load')
+        await pg.wait_for_function("() => window.KLLamps && typeof window.KLLamps.loadCity === 'function'", timeout=30000)
+        cdec_st = await pg.evaluate("""async () => {
+          await window.KLLamps.loadCity('roma');
+          const c = window.KLLamps.cities['roma'];
+          if (!c || !c.people || !c.people.length) return {ok: false, reason: 'no_roma'};
+          const person = c.people.find(x => x._src === 'cdec');
+          if (!person) return {ok: false, reason: 'no_cdec_in_roma'};
+          window.KLLamps.open(person._k);
+          await new Promise(r => setTimeout(r, 900));
+          const card = document.querySelector('#lampPlaque');
+          const links = [...(card ? card.querySelectorAll('a[href]') : [])].map(a => a.href);
+          return {
+            ok: !!(card && !card.hidden),
+            name: (card && card.querySelector('h2') || {}).textContent || '',
+            text: card ? card.textContent : '',
+            links,
+          };
+        }""")
+        if not cdec_st.get('ok') or 'Fondazione CDEC' not in cdec_st.get('text', '') or 'CC BY 4.0' not in cdec_st.get('text', ''):
+            bad.append(('cdec_card', cdec_st))
+        if not any('dati.cdec.it/lod/shoah/person/' in u for u in cdec_st.get('links', [])):
+            bad.append(('cdec_link_missing', cdec_st.get('links')))
+        if OUT:
+            os.makedirs(OUT, exist_ok=True)
+            await pg.screenshot(path=os.path.join(OUT, 'v58-cdec-card-mobile.png'))
+        if errs:
+            bad.append(('cdec_pageerror', errs[:2]))
+        await ctx.close()
         await b.close()
 
     if bad:
         print('FALLO person-deeplink-check:', bad)
         sys.exit(1)
-    print('OK person-deeplink-check: #p= carga fría (móvil/escritorio), hashchange, Atrás y Adelante OK')
+    print('OK person-deeplink-check: #p= carga fría (móvil/escritorio), hashchange, Atrás, Adelante y ficha CDEC CC BY 4.0 OK')
 
 
 if __name__ == '__main__':

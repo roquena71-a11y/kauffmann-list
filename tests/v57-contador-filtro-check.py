@@ -96,8 +96,11 @@ def run(b, name, vp, mobile):
     # 1) números desde los datos
     nums = pg.evaluate("""async () => {
       const j = await (await fetch('data/lamparas/index.json')).json();
+      const cj = await fetch('data/cdec/index.json').then(r => r.ok ? r.json() : null).catch(() => null);
       const np = (TILEMODE && window.KL_OV) ? KL_OV.ndata : DATA.length;
-      return {np, nl: j.n, sum: (j.ciudades || []).reduce((a, c) => a + (c.n || 0), 0)};
+      const nl = (j.n || 0) + ((cj && cj.n) || 0);
+      const sum = (j.ciudades || []).reduce((a, c) => a + (c.n || 0), 0) + (((cj && cj.ciudades) || []).reduce((a, c) => a + (c.n || 0), 0));
+      return {np, nl, sum};
     }""")
     s = pg.evaluate(STATE_JS)
     fmt = lambda n, sep: f"{n:,}".replace(",", sep)
