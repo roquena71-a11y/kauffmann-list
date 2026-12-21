@@ -43,6 +43,7 @@ INV = os.environ.get('KL_INVENTARIO', '/workspace/audits-kl/inventario/inventari
 ANCLAS = os.path.join(REPO, '_v52', 'anclas-osm.json')
 ANCLAS_V51 = os.path.join(REPO, '_v51', 'anclas-osm.json')
 NUEVOS = os.environ.get('KL_WD_NUEVOS', '/workspace/kl-seis-millones/wd-nuevos.sqlite')
+V59 = os.environ.get('KL_WD_V59', '/workspace/v59-wikidata-cc0/wd-v59.sqlite')
 YA = os.environ.get('KL_YA_EN_LISTA', '/workspace/audits-kl/inventario/ya-en-la-lista.csv')
 V50_ASIG = os.path.join(REPO, '_v51', 'v50-asignacion.json')
 V51_KEYS = os.path.join(REPO, '_v52', 'v51-claves.json')        # {Q-id de ciudad: clave} de las 1.868 ciudades de la v51 (URLs estables)   # {Q-id: ciudad} de las 12.529 lámparas de la v50 (estabilidad)
@@ -50,7 +51,7 @@ OUTD = os.path.join(REPO, 'data', 'lamparas')
 OVERPASS = os.environ.get('KL_OVERPASS', 'https://maps.mail.ru/osm/tools/overpass/api/interpreter')
 M_LAT = 111320.0
 SP, CLEAR, H, R_IN = 8.0, 60.0, 100.0, 40.0
-VERSION = 52
+VERSION = 59
 # tipos de Wikidata (P31) que cuentan como ciudad o municipio al consolidar barrios y distritos
 CITYT = {'Q515', 'Q1549591', 'Q200250', 'Q15978299', 'Q5153359', 'Q42744322', 'Q262166', 'Q1637706', 'Q22865', 'Q707813',
          'Q1187811', 'Q253030', 'Q57318', 'Q257391', 'Q925381', 'Q1180262', 'Q85635630', 'Q2202509', 'Q3957', 'Q1066984', 'Q2983893'}
@@ -355,13 +356,13 @@ def main():
     cityres = {}
     rep_glob = dict(wikidata_residencia=0, excl_campo=[], excl_incierto=[], excl_dup_placa=[], excl_dup_qid=[], excl_sin_coord=[], varias_ciudades=0,
                     wikidata_nacimiento=0, excl_nac_campo=[], excl_nac_sin_lugar=[], excl_nac_westerbork=[], excl_muerte_1946=[], excl_ya_en_lista=[],
-                    excl_sin_nombre=[], excl_no_humano=[], excl_dup_nombre_lampara=[], excl_dup_interno=[], excl_nac_fuera_europa=[], excl_res_fuera_europa=[], wikidata_nuevos=0)
+                    excl_sin_nombre=[], excl_no_humano=[], excl_dup_nombre_lampara=[], excl_dup_interno=[], excl_nac_fuera_europa=[], excl_res_fuera_europa=[], excl_dup_cdec=[], wikidata_nuevos=0, wikidata_v59=0)
     ya = set()
     if os.path.exists(YA):
         with open(YA, newline='') as fh:
             for row in csv.DictReader(fh):
                 ya |= set(re.findall(r'Q\d+', ' '.join(str(v) for v in row.values())))
-    ents = [(q, json.loads(d)['claims'], False) for q, d in con.execute('SELECT qid, data FROM ent') if q in pool]
+    ents = [(q, json.loads(d)['claims'], 0) for q, d in con.execute('SELECT qid, data FROM ent') if q in pool]
     if os.path.exists(NUEVOS):
         cn = sqlite3.connect(f'file:{NUEVOS}?mode=ro', uri=True)
         for q, d in cn.execute('SELECT qid, data FROM place'):
@@ -378,7 +379,24 @@ def main():
                 rep_glob['excl_no_humano'].append([q, label_of(e.get('labels') or {})])
                 continue
             pool[q] = {'qid': q, 'name': label_of(e.get('labels') or {}), 'birth_date': wd_date(cl, 'P569'), 'death_date': wd_date(cl, 'P570')}
-            ents.append((q, cl, True))
+            ents.append((q, cl, 1))
+    if os.path.exists(V59):
+        c59 = sqlite3.connect(f'file:{V59}?mode=ro', uri=True)
+        for q, d in c59.execute('SELECT qid, data FROM place'):
+            d = json.loads(d)
+            if q not in PL.P or (not (PL.P[q].get('label')) and d.get('label')):
+                PL.P[q] = d
+        for q, d in c59.execute('SELECT qid, data FROM ent ORDER BY qid'):
+            e = json.loads(d)
+            if q in pool:
+                continue
+            rep_glob['wikidata_v59'] += 1
+            cl = e.get('claims') or {}
+            if e.get('missing') or e.get('redirect') or 'Q5' not in [x.get('v') for x in cl.get('P31', []) if x.get('rank') != 'deprecated']:
+                rep_glob['excl_no_humano'].append([q, label_of(e.get('labels') or {})])
+                continue
+            pool[q] = {'qid': q, 'name': label_of(e.get('labels') or {}), 'birth_date': wd_date(cl, 'P569'), 'death_date': wd_date(cl, 'P570')}
+            ents.append((q, cl, 2))
     for q, claims, nuevo in ents:
         p = pool[q]
         person = {'id': q, 'n': (p.get('name') or '').strip(), 'b': p.get('birth_date') or '', 'd': p.get('death_date') or ''}
@@ -496,6 +514,15 @@ def main():
             anchors[cq] = (round(x['lat'], 7), round(x['lon'], 7), a, 'osm')
         else:
             anchors[cq] = (la, lo, {'wikidata_coord': cq, 'coord_fuente': f'Wikidata P625 de {cq} (CC0): no hay ayuntamiento en OSM a menos de {r} m'}, 'wikidata')
+    # 2b) cargar lámparas CDEC (CC BY 4.0) para evitar duplicados y colisiones espaciales (< 8 m) sin tocar data/cdec/
+    cdec_idx, cdec_pts = {}, []
+    for cf in sorted(glob.glob(os.path.join(REPO, 'data', 'cdec', 'c', '*.json'))):
+        for r in json.load(open(cf, encoding='utf-8')).get('lamps', []):
+            cdec_pts.append((float(r['la']), float(r['lo'])))
+            cyb = (r.get('b') or '')[:4]
+            cent = (cyb, r['la'], r['lo'], r['id'])
+            for v in V50.norm_variants(r.get('n') or ''):
+                cdec_idx.setdefault(v, []).append(cent)
     # 3) duplicados con placas (con la ciudad ya resuelta)
     pre = []
     rep = {}
@@ -529,7 +556,25 @@ def main():
             person['r'] = PL.lab(lug, *([loc] if loc else []), 'de', 'en', 'cs', 'pl')
         if tipo == 'n':
             person['t'] = 'n'
-        pre.append((q, cq, person, (1 if nuevo else 0) if tipo == 'v' else (3 if nuevo else 2)))
+        if nuevo == 2:
+            chit = None
+            for v in V50.norm_variants(person['n']):
+                for (cyb, cla, clo, cid) in cdec_idx.get(v, ()):
+                    if yb and cyb == yb:
+                        chit = (cid, 'nombre+año')
+                    elif not cyb and abs(cla - la0) < 0.27 and abs(clo - lo0) < 0.4:
+                        chit = (cid, 'nombre, misma ciudad, cdec sin año')
+                    elif not yb and not cyb and abs(cla - la0) < 0.27 and abs(clo - lo0) < 0.4:
+                        chit = (cid, 'nombre, misma ciudad, ninguno con año')
+                    if chit:
+                        break
+                if chit:
+                    break
+            if chit:
+                rep_glob['excl_dup_cdec'].append([q, person['n'], cq, chit[0], chit[1]])
+                continue
+        tier = (4 if nuevo == 2 else (1 if nuevo == 1 else 0)) if tipo == 'v' else (5 if nuevo == 2 else (3 if nuevo == 1 else 2))
+        pre.append((q, cq, person, tier))
     # 3b) la misma persona con otro Q-id: residencia v51 > residencia nueva > nacimiento (caché) > nacimiento (nuevos)
     nidx = {}
 
@@ -541,7 +586,7 @@ def main():
                     return oq
         return None
     cand = {}
-    for tier in (0, 1, 2, 3):
+    for tier in (0, 1, 2, 3, 4, 5):
         keep = []
         for q, cq, person, t in pre:
             if t != tier:
@@ -573,7 +618,9 @@ def main():
     grid = {}
     for la, lo in pos:
         grid.setdefault((math.floor(la / G), math.floor(lo / G)), []).append((la, lo))
-    placed_lamps = {}                                           # rejilla de lámparas ya colocadas (otras ciudades)
+    placed_lamps = {}                                           # rejilla de lámparas ya colocadas (otras ciudades + CDEC)
+    for la, lo in cdec_pts:
+        placed_lamps.setdefault((math.floor(la / G), math.floor(lo / G)), []).append((la, lo))
 
     def near_pts(src, la0, lo0, rad_m):
         dla = rad_m / M_LAT
@@ -591,6 +638,34 @@ def main():
     for cq in order:
         dispn.setdefault(city_names(PL, cq)[0], []).append(cq)
     homon = {cq for v in dispn.values() if len(v) > 1 for cq in v}
+    final_names = {}
+    used_disp = {}
+    for cq in order:
+        c_de, c_en = city_names(PL, cq)
+        if cq in homon:                                     # pueblos homónimos: «Brumovice (okres Opava)»
+            loc_ = LOCAL.get(PL.country(cq)) or ('de' if PL.country(cq) in ('Q183', 'Q40', 'Q39') else None)
+            langs = ([loc_] if loc_ else []) + ['cs', 'pl', 'de', 'en']
+            par = None
+            cur = cq
+            for _ in range(4):
+                ps = (PL.P.get(cur) or {}).get('P131', [])
+                if not ps:
+                    break
+                cur = ps[0]
+                cand_par = PL.lab(cur, *langs)
+                if cand_par and cand_par.lower() != c_de.lower():
+                    par = cand_par
+                    break
+            if not par:
+                par = PL.lab(PL.country(cq), *langs) if PL.country(cq) else cq
+            if not par or par.lower() == c_de.lower():
+                par = cq
+            cand_de, cand_en = f'{c_de} ({par})', f'{c_en} ({par})'
+            if cand_de in used_disp:
+                cand_de, cand_en = f'{c_de} ({par}, {cq})', f'{c_en} ({par}, {cq})'
+            c_de, c_en = cand_de, cand_en
+        used_disp[c_de] = cq
+        final_names[cq] = (c_de, c_en)
     for cq in order:
         nm = city_names(PL, cq)[0]
         if cq in v51k:                                     # la ciudad ya estaba en la v51: misma clave (mismo archivo y URL)
@@ -688,12 +763,7 @@ def main():
             md = min(math.hypot((q_['lo'] - LO0) * M_LAT * COS - x, (q_['la'] - LA0) * M_LAT - y) for q_ in out for x, y in nearP)
         rmax = max(math.hypot((q_['lo'] - LO0) * M_LAT * COS, (q_['la'] - LA0) * M_LAT) for q_ in out)
         nn = sum(1 for q_ in out if q_.get('t') == 'n')
-        ciudad, ciudad_en = city_names(PL, cq)
-        if cq in homon:                                     # pueblos homónimos: «Brumovice (okres Opava)»
-            loc_ = LOCAL.get(PL.country(cq)) or ('de' if PL.country(cq) in ('Q183', 'Q40', 'Q39') else None)   # v52: el distrito en el idioma del país
-            langs = ([loc_] if loc_ else []) + ['cs', 'pl', 'de', 'en']
-            par = next((PL.lab(x, *langs) for x in (PL.P.get(cq) or {}).get('P131', []) if PL.lab(x, *langs)), cq)
-            ciudad, ciudad_en = f'{ciudad} ({par})', f'{ciudad_en} ({par})'
+        ciudad, ciudad_en = final_names[cq]
         key = keys[cq]
         lic_anc = '© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)' if afuente == 'osm' else 'Wikidata P625 (CC0 1.0): sin ayuntamiento en OSM cerca'
         meta = {"ciudad": ciudad, "ciudad_en": ciudad_en, "ciudad_qid": cq, "lat": LA0, "lon": LO0, "ancla": ancla,
@@ -701,7 +771,7 @@ def main():
                 "licencia": {"personas": "CC0 1.0 (Wikidata)", "ancla": lic_anc},
                 "posicion": f"La lámpara marca la ciudad, no la casa: Wikidata no da la calle. {ring + 1} anillos cada {SP:g} m alrededor del ayuntamiento, de {R_IN:g} a {rmax:.0f} m, a {H:g} m de altura; por apellido; ningún hueco a menos de {CLEAR:g} m de una placa.",
                 "modo": "todos", "sp": SP, "h": H, "r_in": R_IN, "r_max": round(rmax, 1), "rings": ring + 1, "clear": CLEAR, "letras": letters,
-                "generado": "2026-12-17", "version": VERSION, "n": len(out), "nv": len(out) - nn, "nn": nn, "key": key}
+                "generado": "2026-12-21", "version": VERSION, "n": len(out), "nv": len(out) - nn, "nn": nn, "key": key}
         json.dump({"meta": meta, "lamps": out}, open(f'{OUTD}/c/{key}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
         index.append({'k': key, 'q': cq, 'c': ciudad, **({'en': ciudad_en} if ciudad_en and ciudad_en != ciudad else {}), 'la': LA0, 'lo': LO0, 'n': len(out), 'r': round(rmax, 1), 'a': afuente, **({'nn': nn} if nn else {})})
         R = rep[cq]
@@ -719,7 +789,7 @@ def main():
     for ch, rows in shards.items():
         json.dump({'v': VERSION, 'p': rows}, open(f'{OUTD}/buscar/{ch}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
     total = sum(e['n'] for e in index)
-    json.dump({'v': VERSION, 'generado': '2026-12-17', 'n': total, 'ciudades_n': len(index), 'buscar': sorted(shards),
+    json.dump({'v': VERSION, 'generado': '2026-12-21', 'n': total, 'ciudades_n': len(index), 'buscar': sorted(shards),
                'licencia': {'personas': 'CC0 1.0 (Wikidata)', 'anclas': '© OpenStreetMap contributors, ODbL 1.0; reserva: Wikidata P625 (CC0 1.0)'},
                'campos': {'k': 'clave (data/lamparas/c/<k>.json)', 'q': 'Q-id de la ciudad', 'c': 'nombre', 'en': 'nombre en inglés (si es distinto)', 'la': 'lat ancla',
                           'lo': 'lon ancla', 'n': 'lámparas', 'r': 'radio máximo (m)', 'a': 'ancla: osm o wikidata', 'nn': 'lámparas «Nació en» (ciudad de nacimiento; el resto: «Vivió en»)'},

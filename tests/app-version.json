@@ -1,5 +1,5 @@
 {
- "version": 58,
+ "version": 59,
  "note": "Fuente \u00fanica de la versi\u00f3n. Cambiar solo con tests/bump-version.py",
  "hashes": {
   "2d/app.js": "4f127b8c29418aab",

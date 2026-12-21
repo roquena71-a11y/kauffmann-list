@@ -14,7 +14,7 @@ rejilla métrica propia. Con los datos del repositorio (siempre):
   7. Praga es UNA ciudad (Q1085): ningún distrito de Praga (Praha I…XXII, Prag 1…, Vinohrady…) como ciudad aparte;
      ningún nombre de ciudad repetido
   8. el índice de búsqueda contiene a cada persona en la letra de cada palabra de su nombre, con su ciudad y fechas, y nada más
-  9. lámparas alrededor de su ancla (≤ r_max + 1 m, r_max ≤ 1.500 m); tamaños (índice ≤ 400 KB, búsqueda ≤ 1,5 MB por letra)
+  9. lámparas alrededor de su ancla (≤ r_max + 1 m, r_max ≤ 1.500 m); tamaños (índice ≤ 600 KB, búsqueda ≤ 1,5 MB por letra)
  10. textos de la placa digital («Vivió en» / «Wohnte in» / «Lived in», «la lámpara marca la ciudad, no la casa»; «Nació en» /
      «Geboren in» / «Born in», «la lámpara marca su ciudad de nacimiento, no su casa»); resultados al final
 Si están en la máquina (puerta de calidad local), además, con las fuentes CC0 originales:
@@ -37,6 +37,7 @@ ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 TODO = os.environ.get('KL_WD_TODO', '/workspace/sin-direccion-analisis/todo')
 INV = os.environ.get('KL_INVENTARIO', '/workspace/audits-kl/inventario/inventario-sin-placa.csv')
 NUEVOS = os.environ.get('KL_WD_NUEVOS', '/workspace/kl-seis-millones/wd-nuevos.sqlite')
+V59 = os.environ.get('KL_WD_V59', '/workspace/v59-wikidata-cc0/wd-v59.sqlite')
 FAIL = []
 FORBID = re.compile(r'holocaust\.cz|holocaustcz|joods|oorlogsbronnen|ushmm|arolsen|yad ?vashem', re.I)
 
@@ -95,8 +96,8 @@ def main():
     if not os.path.exists(ip):
         bad('falta data/lamparas/index.json')
         return 1
-    if os.path.getsize(ip) > 400_000:
-        bad(f'index.json pesa {os.path.getsize(ip)} bytes (> 400 KB)')
+    if os.path.getsize(ip) > 600_000:
+        bad(f'index.json pesa {os.path.getsize(ip)} bytes (> 600 KB)')
     IX = json.load(open(ip, encoding='utf-8'))
     C = IX['ciudades']
     if FORBID.search(open(ip, encoding='utf-8').read()):
@@ -247,7 +248,7 @@ def main():
         ex = set()
         for kk in ('excl_campo', 'excl_incierto', 'excl_dup_placa', 'excl_dup_qid', 'excl_sin_coord', 'excl_nac_campo', 'excl_nac_sin_lugar', 'excl_nac_westerbork',
                    'excl_muerte_1946', 'excl_ya_en_lista', 'excl_sin_nombre', 'excl_no_humano', 'excl_dup_nombre_lampara', 'excl_dup_interno',
-                   'excl_nac_fuera_europa', 'excl_res_fuera_europa'):
+                   'excl_nac_fuera_europa', 'excl_res_fuera_europa', 'excl_dup_cdec'):
             ex |= {x[0] for x in I['detalle'][kk]}
         leak = [q for q in seen if q in ex]
         if leak:
@@ -299,15 +300,16 @@ def main():
             pool.add(json.loads(line)['qid'])
         pool_old = set(pool)
         ENT = {}
-        if os.path.exists(NUEVOS):
-            cn = sqlite3.connect('file:%s?mode=ro' % NUEVOS, uri=True)
-            for q, d in cn.execute('SELECT qid, data FROM ent'):
-                if q in seen and q not in pool:
-                    ENT[q] = json.loads(d)['claims']
-            pool |= set(ENT)
-            NPL = {q: json.loads(d) for q, d in cn.execute('SELECT qid, data FROM place')}
-        else:
-            NPL = {}
+        NPL = {}
+        for dbp in (NUEVOS, V59):
+            if os.path.exists(dbp):
+                cn = sqlite3.connect('file:%s?mode=ro' % dbp, uri=True)
+                for q, d in cn.execute('SELECT qid, data FROM ent'):
+                    if q in seen and q not in pool:
+                        ENT[q] = json.loads(d)['claims']
+                pool |= set(ENT)
+                for q, d in cn.execute('SELECT qid, data FROM place'):
+                    NPL.setdefault(q, json.loads(d))
         notpool = [q for q in seen if q not in pool]
         if notpool:
             bad(f'{len(notpool)} personas fuera de la lista CC0 de Wikidata: {notpool[:5]}')
@@ -351,7 +353,7 @@ def main():
                     leak.append((q, labs[:60]))
         if leak:
             bad(f'{len(leak)} personas con residencia (o nacimiento) en campo/gueto/lager/asilo, o muertas en 1946 o después: {leak[:5]}')
-        extra.append(f'CC0 y campos comprobados con wd.sqlite y wd-nuevos.sqlite ({len(ENT)} personas; {sum(1 for v in tipo.values() if v == "n")} de nacimiento)')
+        extra.append(f'CC0 y campos comprobados con wd.sqlite, wd-nuevos.sqlite y wd-v59.sqlite ({len(ENT)} personas; {sum(1 for v in tipo.values() if v == "n")} de nacimiento)')
     if os.path.exists(INV):
         unsure = set()
         with open(INV, newline='', encoding='utf-8') as fh:
