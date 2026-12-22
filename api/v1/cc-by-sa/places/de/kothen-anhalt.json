@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":12,
+"country":"DE",
+"label":"Köthen (Anhalt)",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-b2b207c245","Adolf Abosch",1893,"memorial","Magdeburger Straße 15",51.75296,11.97201],
+["wp47-wp-bd0f68a0f0","Alfred Tokayer",1900,"memorial","Buttermarkt 9",51.75131,11.97585],
+["wp47-wp-b158c3d2b0","Anselm Heilbrunn",1895,"memorial","Schalaunische Straße 35",51.75104,11.97804],
+["wp47-wp-844a28bc82","Betty Reyersbach",1864,"memorial","Springstraße 18",51.75357,11.97366],
+["wp47-wp-48a42c5d9b","Doris Meyer",1895,"memorial","Baasdorfer Straße 43",51.74897,11.97784],
+["wp47-wp-0d3ec9de5a","Emma Wolff",1868,"memorial","Antoinettenstraße 13",51.75662,11.96555],
+["wp47-wp-d221b28514","Georg Gerson Eisenstaedt",1886,"memorial","Friedrichsplatz 8",51.75435,11.98358],
+["wp47-wp-a0d8355d53","Gerszon Rozensztejn",1913,"memorial","Hinter der Mauer 3",51.75001,11.9741],
+["wp47-wp-7df3056808","Isidor Schönfeld",1872,"memorial","Schalaunische Straße 28",51.75098,11.97882],
+["wp47-wp-d9a9dfe945","Karl Isidor Hoffmann",1866,"memorial","Schalaunische Straße 15",51.7512,11.97831],
+["wp47-wp-1f4df49485","Salomon Fleischmann",1883,"memorial","Burgstraße 15",51.75207,11.97785],
+["wp47-wp-8473c73f19","Salomon Spiegel",1869,"memorial","Holzmarkt 12",51.75132,11.97623]
+],
+"slug":"kothen-anhalt"}

@@ -1,0 +1,20 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":10,
+"country":"DE",
+"label":"Bernburg (Saale)",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-e62ccc3123","Anneliese Gross",1910,null,"Bernburg (Saale)","g"],
+["wpgeo47-wp-54228cbf6a","Berta Gross",1885,null,"Bernburg (Saale)","g"],
+["wpgeo47-wp-a23e7c4918","Dorothea Asch",1867,null,"Bernburg (Saale)","a"],
+["wpgeo47-wp-961f767958","Felix Senger",1882,null,"Bernburg (Saale)","se"],
+["wpgeo47-wp-20272f9a29","Frieda Salomonczyk",1885,null,"Bernburg (Saale)","sa"],
+["wpgeo47-wp-42b8345ec6","Hulda Gottheiner",1881,null,"Bernburg (Saale)","g"],
+["wpgeo47-wp-d55d956981","Isabella Oppenheim",1901,null,"Bernburg (Saale)","o"],
+["wpgeo47-wp-63ff0a0a30","Johanna Senger",1897,null,"Bernburg (Saale)","se"],
+["wpgeo47-wp-be3f951404","Leon Salomonczyk",1885,null,"Bernburg (Saale)","sa"],
+["wpgeo47-wp-2f296482ce","Wilhelm Gottheiner",1878,null,"Bernburg (Saale)","g"]
+],
+"slug":"bernburg-saale"}

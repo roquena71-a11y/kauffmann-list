@@ -1,0 +1,15 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":5,
+"country":"BE",
+"label":"Jette",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-0a036fb1ec","Aloïs Verstraeten",1897,"memorial","Rue de Moranville 4",50.86802,4.32979],
+["wpgeo47-wp-3cf936ba52","Frédéric Mohrfeld",1901,"memorial","Avenue Capart 1",50.8852,4.32069],
+["wpgeo47-wp-a609432001","Jozef Loossens",1899,"memorial","Rue Léon Theodor 31",50.87376,4.32636],
+["wpgeo47-wp-88fefc8164","Valère Broeckaert",1902,"memorial","Rue Léon Dopéré 78",50.87503,4.32172],
+["wpgeo47-wp-4e218dd890","Vincent Vandermaelen",1908,"memorial","Rue Léon Theodor 117",50.87643,4.32815]
+],
+"slug":"jette"}

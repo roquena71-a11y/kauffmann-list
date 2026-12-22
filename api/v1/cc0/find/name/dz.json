@@ -1,13 +1,24 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"dz",
 "rows":[
 ["dzcubas","wd-Q104446792","Leopold Dzcubas",1868,1943,"Konzentrationslager Theresienstadt","dz"],
+["dzialek","wd-Q9341850","Stanisław Działek",1908,1945,null,"dz"],
 ["dzialoszynski","wd-Q104449824","Hedwig Dzialoszynski",1876,1942,"Konzentrationslager Theresienstadt","dz"],
 ["dzialoszynski","wd-Q104448386","Jiří Dzialoszynski",1886,null,null,"dz"],
 ["dzialoszynski","wd-Q104449825","Klara Dzialoszynski",1889,null,null,"dz"],
 ["dzialowski","wd-Q104449823","Auguste Dzialowski",1856,1942,"Konzentrationslager Theresienstadt","dz"],
+["dziama","wd-Q9356916","Teofil Dziama",1895,1943,null,"dz"],
+["dzianachowski","wd-Q115737156","Zygmunt Dzianachowski",1915,1942,null,"dz"],
+["dziankowski","wd-Q115686274","Jerzy Dziankowski",1916,null,null,"dz"],
 ["dzido","wd-Q47088464","Jadwiga Dzido",1918,1985,"Warschau","dz"],
+["dzieduszycki","wd-Q18567209","Juliusz Dzieduszycki",1882,1942,null,"dz"],
+["dziedzic","wd-Q115746442","Władysław Dziedzic",1900,1945,null,"dz"],
 ["dziewichowitz","wd-Q104446825","Rahel Lina Dziewichowitz",1868,1942,"Konzentrationslager Theresienstadt","les"],
-["dziza","wd-Q104449826","Rosa Dziza",1874,1943,"Konzentrationslager Theresienstadt","dz"]
+["dzik","wd-Q96229436","Teodor Dzik",1906,1940,null,"dz"],
+["dzikanska","wd-Q104446745","Judas Dzikanska",1934,null,null,"dz"],
+["dziugat","wd-Q115686277","Sylwester Dziugat",1914,null,null,"dz"],
+["dziurzynski","wd-Q111967660","Jan Dziurzynski",1922,null,null,"dz"],
+["dziza","wd-Q104449826","Rosa Dziza",1874,1943,"Konzentrationslager Theresienstadt","dz"],
+["dzwonkowski","wd-Q115744161","Franciszek Dzwonkowski",1910,1942,null,"dz"]
 ]}

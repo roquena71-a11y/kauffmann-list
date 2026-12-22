@@ -1,0 +1,14 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":4,
+"country":"DE",
+"label":"Lampertheim",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-f0b985533a","Albert Hochstädter",1872,"memorial","Alte Viernheimer Straße 19",49.59138,8.47515],
+["wp47-wp-ede4054d47","Jakob Althausen",1884,"memorial","Kaiserstraße 19",49.5954,8.46952],
+["wp47-wp-faa5fc685f","Jettchen May",1850,"memorial","Kaiserstraße 34",49.59654,8.47071],
+["wp47-wp-b97c0a28f4","Moritz Hochstädter",1882,"memorial","Martin-Kärcher-Straße 47",49.59813,8.47317]
+],
+"slug":"lampertheim"}

@@ -1,0 +1,17 @@
+{"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"kof",
+"rows":[
+["wd-Q105522433","Jana Kofflerová",1914,null,null,null,"kof"],
+["wd-Q106871088","Anna Kofler",1897,null,null,null,"kof"],
+["wd-Q105465453","Fanny Kofler",1882,"Konzentrationslager Theresienstadt",50.51028,14.14972,"kof"],
+["wd-Q105465454","Jakob Kofler",1855,"Konzentrationslager Theresienstadt",50.51028,14.14972,"kof"],
+["wd-Q105355930","Josef Jakob Kofler",1868,"Konzentrationslager Theresienstadt",50.51028,14.14972,"kof"],
+["wd-Q105465455","Josef Kofler",1884,null,null,null,"kof"],
+["wd-Q105465456","Juda Kofler",1861,"Konzentrationslager Theresienstadt",50.51028,14.14972,"kof"],
+["wd-Q105512307","Liba Kofler",1869,"Ghetto Theresienstadt",50.51588,14.1482,"kof"],
+["wd-Q106470270","Eliasz Kofman",1923,null,null,null,"kof"],
+["wd-Q105654353","Mina Kofman",1932,"Amsterdam",52.36667,4.88333,"kof"],
+["wd-Q105654354","Szija Herzel Kofman",1901,"Jarocin",51.96667,17.5,"kof"],
+["wd-Q105654355","Gittel Kofman-Veit",1894,null,null,null,"kof"]
+]}

@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":6,
+"country":"NL",
+"label":"Terneuzen",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-c3a367dcd9","Abraham Walg",1905,"memorial","Martinus Eijkestraat 14, voorheen Van Steenbergenlaan 50",51.33612,3.8329],
+["wp47-wp-20a505070a","Ester Walg-Cracau",1908,"memorial","Martinus Eijkestraat 14, voorheen Van Steenbergenlaan 50",51.33612,3.8329],
+["wp47-wp-b02517ceaf","Isaac Engers",1886,"memorial","Nieuwediepstraat 101",51.33729,3.8256],
+["wp47-wp-5785133eae","Izaak Fonteijn",1880,"memorial","Van Steenbergenlaan 22",51.33458,3.83273],
+["wp47-wp-c1848230e0","Johanna Fonteijn-Koppel",1893,"memorial","Van Steenbergenlaan 22",51.33458,3.83273],
+["wp47-wp-69d8275df1","Mozes Hoepelman",1886,"memorial","Dijkstraat 75",51.33813,3.82281]
+],
+"slug":"terneuzen"}

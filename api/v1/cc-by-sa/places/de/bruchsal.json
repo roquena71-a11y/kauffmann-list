@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":6,
+"country":"DE",
+"label":"Bruchsal",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-1354c5f765","Anna Schendt",1895,"memorial","Durlacher Straße 12",49.12228,8.59836],
+["wp47-wp-ce0ad6dfda","Bertha Rindsberg",1878,"memorial","Amalienstraße 6",49.12508,8.59266],
+["wp47-wp-fcbc44256f","Emil Dreyfus",1879,"memorial","Amalienstraße 4",49.12501,8.59287],
+["wp47-wp-217cf5e59b","Gerhard Lang",1910,"memorial","Durlacher Straße 16",49.12221,8.59803],
+["wp47-wp-60074635c7","Isidor Weiß",1875,"memorial","Pfarrstraße 1, Verlegt am Kirchplatz auf dem Gehweg entlang der John-Bopp-Straße",49.12417,8.5966],
+["wp47-wp-2af4752e96","Jenny Stroh",1884,"memorial","Friedrichstraße 80",49.12373,8.59519]
+],
+"slug":"bruchsal"}

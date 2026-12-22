@@ -1,0 +1,20 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":10,
+"country":"DE",
+"label":"Lauterecken",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-35632e1c0e","Albert Löb",1893,null,"Lauterecken","lo"],
+["wp47-wp-890492f694","Elisabetha Klara Spiegel",1894,null,"Lauterecken","sp"],
+["wp47-wp-ce0707748d","Emil Löb",1892,null,"Lauterecken","lo"],
+["wp47-wp-70c75c9177","Emma Löb",1892,null,"Lauterecken","lo"],
+["wp47-wp-f88da8b2e6","Hilde Frank",1910,null,"Lauterecken","f"],
+["wp47-wp-99a10eb71b","Johan Lichowski",1913,null,"Lauterecken","li"],
+["wp47-wp-de8ef96c51","Johanna Frank",1882,null,"Lauterecken","f"],
+["wp47-wp-e887d85bca","Otto Frank",1906,null,"Lauterecken","f"],
+["wp47-wp-88002d8632","Pauline Ida Spiegel",1862,null,"Lauterecken","sp"],
+["wp47-wp-043b21b477","Theodor August Spiegel",1896,null,"Lauterecken","sp"]
+],
+"slug":"lauterecken"}

@@ -1,0 +1,23 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":13,
+"country":"DE",
+"label":"Olsberg",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-7d3629c393","Albert Stern",1886,null,"Olsberg","st"],
+["wp47-wp-e9bebbad86","Benjamin Löwenstein",1864,null,"Olsberg","lo"],
+["wp47-wp-0e6eed60e3","Berta Frankenberg",1900,null,"Olsberg","f"],
+["wp47-wp-57eebd0ae2","Erna Stern",1900,null,"Olsberg","st"],
+["wp47-wp-a5a2cacb56","Irma Stern",1908,null,"Olsberg","st"],
+["wp47-wp-d21420867a","Julius Stern",1891,null,"Olsberg","st"],
+["wp47-wp-1ce76fd730","Lilli Löwenstein",1901,null,"Olsberg","lo"],
+["wp47-wp-5d669348fd","Margarete Stern",1913,null,"Olsberg","st"],
+["wp47-wp-50533f33f1","Max Löwenstein",1891,null,"Olsberg","lo"],
+["wp47-wp-61d9b1075d","Minna Stern",1879,null,"Olsberg","st"],
+["wp47-wp-ce74a8660d","Moritz Stern",1874,null,"Olsberg","st"],
+["wp47-wp-4a7ab8be01","Sidonie Katz",1912,null,"Olsberg","ka"],
+["wp47-wp-bb222690da","Siegfried Frankenberg",1889,null,"Olsberg","f"]
+],
+"slug":"olsberg"}

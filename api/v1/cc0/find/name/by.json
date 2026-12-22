@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"by",
 "rows":[
 ["byck","wd-Q104421268","Albert Byck",1865,1942,"Konzentrationslager Theresienstadt","by"],
@@ -12,6 +12,11 @@
 ["byk","wd-Q104421272","Leo Byk",1863,null,null,"by"],
 ["byk","wd-Q104421269","Moritz Byk",1861,1942,"Konzentrationslager Theresienstadt","by"],
 ["bykiel","wd-Q104421273","Johanna Bykiel",1866,1944,"Konzentrationslager Theresienstadt","by"],
-["byrl","wd-Q95116988","Byrl Pertman",1890,1941,"KZ Majdanek","per"],
+["bylina","wd-Q115683401","Josef Bylina",1906,1943,null,"by"],
+["bylina","wd-Q115737846","Władysław Bylina",1922,1945,null,"by"],
+["byrl","wd-Q95116988","Byrl Pertman",1890,1941,"KZ Majdanek","pert"],
+["bysicky","wd-Q106819769","Rudolf Byšický",1881,1942,null,"by"],
+["bystricky","wd-Q115737198","Václav Bystřický",1894,1942,null,"by"],
+["bythiner","wd-Q136458048","Vera Bythiner",1904,1942,null,"by"],
 ["byttiner","wd-Q104421274","Herta Byttiner",1908,null,null,"by"]
 ]}

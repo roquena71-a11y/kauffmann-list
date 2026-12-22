@@ -1,8 +1,11 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"dl",
 "rows":[
 ["dlouha","wd-Q104447807","Emilie Dlouhá",1868,null,null,"dl"],
 ["dlouha","wd-Q104447808","Klementina Dlouhá",1881,null,null,"dl"],
-["dlugacz","wd-Q104446172","Markus Dlugacz",1905,1942,null,"dl"]
+["dlouhy","wd-Q115737179","Jan Dlouhý",1898,1942,null,"dl"],
+["dlugacz","wd-Q104446172","Markus Dlugacz",1905,1942,null,"dl"],
+["dlugoszewski","wd-Q55199816","Włodzimierz Długoszewski",1905,1945,null,"dl"],
+["dlugoszowski","wd-Q19690241","Tadeusz Wieniawa-Długoszowski",1890,1942,null,"wie"]
 ]}

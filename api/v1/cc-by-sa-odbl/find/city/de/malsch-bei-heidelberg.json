@@ -1,0 +1,21 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":11,
+"country":"DE",
+"label":"Malsch (bei Heidelberg)",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-e41e70efca","Benno Hess",1914,null,"Malsch (bei Heidelberg)","h"],
+["wpgeo47-wp-b80ff459ee","Betty Hess",1885,null,"Malsch (bei Heidelberg)","h"],
+["wpgeo47-wp-e66fa83b3f","Helmut Hess",1915,null,"Malsch (bei Heidelberg)","h"],
+["wpgeo47-wp-9119d0b6fc","Käthe Hess",1913,null,"Malsch (bei Heidelberg)","h"],
+["wpgeo47-wp-6b493c7bf8","Klara Hess",1882,null,"Malsch (bei Heidelberg)","h"],
+["wpgeo47-wp-526f8c8c05","Ludwig Hess",1877,null,"Malsch (bei Heidelberg)","h"],
+["wpgeo47-wp-e220050941","Manfred Hess",1913,null,"Malsch (bei Heidelberg)","h"],
+["wpgeo47-wp-4d896d7c39","Rosa Hess",1911,null,"Malsch (bei Heidelberg)","h"],
+["wpgeo47-wp-431ac4ef70","Simon Eugen Hess",1912,null,"Malsch (bei Heidelberg)","h"],
+["wpgeo47-wp-18b55689b2","Therese Hess",1848,null,"Malsch (bei Heidelberg)","h"],
+["wpgeo47-wp-e156bb3ee2","Wilhelm Hess",1877,null,"Malsch (bei Heidelberg)","h"]
+],
+"slug":"malsch-bei-heidelberg"}

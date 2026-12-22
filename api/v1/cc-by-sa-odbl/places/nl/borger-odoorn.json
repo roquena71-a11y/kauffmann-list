@@ -1,0 +1,20 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":10,
+"country":"NL",
+"label":"Borger-Odoorn",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-6bc6420b79","Benjamin Mozes Cohen",1874,"memorial","Hoofdstraat 21",52.92495,6.7913],
+["wpgeo47-wp-8d82c95ef7","Daniel Lezer",1900,"memorial","Zuiderdiep 506",52.89846,6.9981],
+["wpgeo47-wp-f525ac395b","David Stern",1862,"memorial","Hunebedstraat 14",52.92885,6.7937],
+["wpgeo47-wp-4de271361b","Emanuel Stern",1897,"memorial","Hunebedstraat 14",52.92885,6.7937],
+["wpgeo47-wp-85a64aec23","Filippus Dalsheim",1894,"memorial","Hunebedstraat 16",52.92902,6.79418],
+["wpgeo47-wp-741ecbfa8e","Frouwkje Stern",1902,"memorial","Hunebedstraat 14",52.92885,6.7937],
+["wpgeo47-wp-27d9753bc7","Hendelina Bloemendaal",1908,"memorial","Zuiderdiep 506",52.89846,6.9981],
+["wpgeo47-wp-be8b699859","Maurits Stern",1912,"memorial","Hunebedstraat 14",52.92885,6.7937],
+["wpgeo47-wp-d3960fa9e8","Naatje Korper",1886,"memorial","Hoofdstraat 21",52.92495,6.7913],
+["wpgeo47-wp-5d779fd0d9","Schoontje Dalsheim-Israëls",1900,"memorial","Kavelingen 60",52.92393,7.01646]
+],
+"slug":"borger-odoorn"}

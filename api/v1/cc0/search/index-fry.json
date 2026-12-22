@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"fry",
+"rows":[
+["wd-Q115752132","Henryk Fryauf",1904,null,null,null,"fry"],
+["wd-Q104656597","Olga Frybortová",1904,null,null,null,"fry"],
+["wd-Q55680912","Karol Stefan Frycz",1910,null,null,null,"fry"],
+["wd-Q95115934","Guta Fryde",1912,"Łódź",51.75,19.46667,"fry"],
+["wd-Q104653786","Aron Frydman",1938,"Białystok",53.13236,23.16867,"fry"],
+["wd-Q104653787","Elka Frydman",1931,"Białystok",53.13236,23.16867,"fry"],
+["wd-Q104653749","Estera Frydman",1931,"Białystok",53.13236,23.16867,"fry"],
+["wd-Q106467029","Mira Frydman",null,null,null,null,"fry"],
+["wd-Q104653754","Oska Frydman",1932,"Białystok",53.13236,23.16867,"fry"],
+["wd-Q104653788","Rywka Frydman",1931,"Białystok",53.13236,23.16867,"fry"],
+["wd-Q104653780","Salomon Frydman",1931,"Białystok",53.13236,23.16867,"fry"],
+["wd-Q104653789","Sara Frydman",1935,"Białystok",53.13236,23.16867,"fry"],
+["wd-Q104654703","Luise Frydmann",1868,null,null,null,"fry"],
+["wd-Q104656598","Kamila Frýdová",1884,null,null,null,"fry"],
+["wd-Q104656600","Valerie Frýdová",1909,null,null,null,"fry"],
+["wd-Q115752412","Roman Frydrych",1902,null,null,null,"fry"],
+["wd-Q104653756","Karus Fryszmann",1936,"Białystok",53.13236,23.16867,"fry"]
+]}

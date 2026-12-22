@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":6,
+"country":"NL",
+"label":"Vijfheerenlanden",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-79b0227e6e","Alberdina Van Zwanenburg",1888,null,"Vijfheerenlanden","z"],
+["wp47-wp-98129152f8","Anna Meijer-wolf",1869,null,"Vijfheerenlanden","me"],
+["wp47-wp-d4b4c75e17","Jacob Meijer",1859,null,"Vijfheerenlanden","me"],
+["wp47-wp-441d8b9423","Jansje Blok-",1881,null,"Vijfheerenlanden","bl"],
+["wp47-wp-118af3cc10","Mozes Salomon",1877,null,"Vijfheerenlanden","sa"],
+["wp47-wp-fd5bdb7010","Rebecca Blok",1876,null,"Vijfheerenlanden","bl"]
+],
+"slug":"vijfheerenlanden"}

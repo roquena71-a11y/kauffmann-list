@@ -1,0 +1,20 @@
+{"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"koo",
+"rows":[
+["wd-Q105654361","Godefroid Kooker",1904,null,null,null,"koo"],
+["wd-Q115738422","Hyman Kool",1909,null,null,null,"koo"],
+["wd-Q142271948","Sara Kool-Piller",1888,null,null,null,"koo"],
+["wd-Q142272089","Benedictus Koopman",1920,null,null,null,"koo"],
+["wd-Q105356063","Alice Koopmann",1858,"Konzentrationslager Theresienstadt",50.51028,14.14972,"koo"],
+["wd-Q105356064","Anna Koopmann",1868,null,null,null,"koo"],
+["wd-Q105462367","Emilie Wollberg",1880,"Konzentrationslager Theresienstadt",50.51028,14.14972,"koo"],
+["wd-Q105356065","Jenny Koopmann",1860,null,null,null,"koo"],
+["wd-Q105356066","Julius Koopmann",1870,"Konzentrationslager Theresienstadt",50.51028,14.14972,"koo"],
+["wd-Q105651820","Klaus Petr Koopmann",1931,null,null,null,"koo"],
+["wd-Q105356067","Leonhard Koopmann",1862,"Konzentrationslager Theresienstadt",50.51028,14.14972,"koo"],
+["wd-Q105356068","Sara Koopmann",1861,"Konzentrationslager Theresienstadt",50.51028,14.14972,"koo"],
+["wd-Q105356069","Sybilla Koopmann",1875,"Konzentrationslager Theresienstadt",50.51028,14.14972,"koo"],
+["wd-Q105651821","Gertruda Koopmannová",1907,null,null,null,"koo"],
+["wd-Q135509042","Hendricus Nicolaas Marinus Koot",1912,null,null,null,"koo"]
+]}

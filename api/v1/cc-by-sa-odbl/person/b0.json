@@ -1,0 +1,23 @@
+{"columns":["id","people_prefix"],
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"rows":[
+["wpgeo47-wp-06aa551db0","l"],
+["wpgeo47-wp-38c20cedb0","g"],
+["wpgeo47-wp-45d1d61eb0","o"],
+["wpgeo47-wp-6e482f7bb0","b"],
+["wpgeo47-wp-78bf8951b0","l"],
+["wpgeo47-wp-83251d9ab0","h"],
+["wpgeo47-wp-89a422aeb0","o"],
+["wpgeo47-wp-9e145447b0","e"],
+["wpgeo47-wp-a39140b5b0","t"],
+["wpgeo47-wp-a4993442b0","v"],
+["wpgeo47-wp-a7e33f1cb0","a"],
+["wpgeo47-wp-b9ee1b9ab0","w"],
+["wpgeo47-wp-db54abbfb0","k"],
+["wpgeo47-wp-e11bb610b0","m"],
+["wpgeo47-wp-e42e5ab5b0","b"],
+["wpgeo47-wp-e4a0e198b0","e"],
+["wpgeo47-wp-eb0ec6c3b0","c"],
+["wpgeo47-wp-fcee2546b0","l"]
+],
+"shard":"b0"}

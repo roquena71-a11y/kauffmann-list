@@ -2,12 +2,12 @@
 "count":46,
 "country":"UA",
 "label":"Ternopil",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
 ["wd-Q95119399","Andzia Fogel",1915,1942,"Ternopil","fo"],
-["wd-Q94976456","Berish Rapaport",1878,1941,"Ternopil","ra"],
+["wd-Q94976456","Berish Rapaport",1878,1941,"Ternopil","rap"],
 ["wd-Q94975888","David Falb",1903,1942,"Ternopil","fal"],
 ["wd-Q95108729","Dora Fogelman",1882,1943,"Ternopil","fo"],
 ["wd-Q94975702","Dora Grubin",1888,1942,"Ternopil","grub"],
@@ -22,7 +22,7 @@
 ["wd-Q94975086","Khanan Fogelman",1904,1943,"Ternopil","fo"],
 ["wd-Q95111372","Khona Potashnik",1914,1943,"Ternopil","pot"],
 ["wd-Q95120334","Lea Prober",null,1942,"Ternopil","pro"],
-["wd-Q95124034","Leib Pern",1915,1943,"Ternopil","per"],
+["wd-Q95124034","Leib Pern",1915,1943,"Ternopil","pern"],
 ["wd-Q95128157","Leibish Shekhter",1881,1942,"Ternopil","sh"],
 ["wd-Q95116380","Mendel Fridman",1887,1942,"Ternopil","frid"],
 ["wd-Q95109113","Meshulam Feler",1878,1942,"Ternopil","fel"],
@@ -36,7 +36,7 @@
 ["wd-Q95109080","Rivka Preis",1898,1942,"Ternopil","pre"],
 ["wd-Q95116033","Rivka Preser",1912,1942,"Ternopil","pre"],
 ["wd-Q95106123","Samuel Fogelbaum",1870,1941,"Ternopil","fo"],
-["wd-Q95110903","Samuel Perlberger",1902,1942,"Ternopil","per"],
+["wd-Q95110903","Samuel Perlberger",1902,1942,"Ternopil","perl"],
 ["wd-Q95107023","Samuel Prober",1917,1942,"Ternopil","pro"],
 ["wd-Q95118143","Sara Fogelman",1882,1943,"Ternopil","fo"],
 ["wd-Q95109857","Shlomo Prosnitzer",1861,1942,"Ternopil","pro"],
@@ -51,6 +51,6 @@
 ["wd-Q94975787","Yermiyahu Proper",1865,1939,"Ternopil","pro"],
 ["wd-Q94976939","Yitzkhak Fuks",1912,1942,"Ternopil","fuk"],
 ["wd-Q95119664","Yosef Prager",1904,1943,"Ternopil","pra"],
-["wd-Q95127818","Zhenia Pertzis",1915,1942,"Ternopil","per"]
+["wd-Q95127818","Zhenia Pertzis",1915,1942,"Ternopil","pert"]
 ],
 "slug":"ternopil"}

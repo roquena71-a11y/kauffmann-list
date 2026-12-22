@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":6,
+"country":"DE",
+"label":"Langenlonsheim",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-36d00c789b","Carl Ludwig",1873,null,"Langenlonsheim","lu"],
+["wp47-wp-be77d0f212","Emilie Mayer",1883,null,"Langenlonsheim","ma"],
+["wp47-wp-d57944c07d","Fritz Natt",1894,null,"Langenlonsheim","n"],
+["wp47-wp-f22be0f904","Johannes Hohl",1880,null,"Langenlonsheim","ho"],
+["wp47-wp-d39fbe4b35","Karl Muff",1898,null,"Langenlonsheim","mu"],
+["wp47-wp-53826e1abc","Siegmund Heymann",1878,null,"Langenlonsheim","he"]
+],
+"slug":"langenlonsheim"}

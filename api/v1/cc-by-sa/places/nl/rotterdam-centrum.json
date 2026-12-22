@@ -1,0 +1,14 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":4,
+"country":"NL",
+"label":"Rotterdam Centrum",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-0c5424cb5c","Frouktje Bobbe-van Hasselt",1915,"memorial","Josephlaan 51B",51.91966,4.46704],
+["wp47-wp-d4d063be14","Matje Bosboom-van Dam",1899,"memorial","Goudsesingel 513, (vroeger Boschje 19a)",51.92562,4.48333],
+["wp47-wp-06a170ccb8","Meijer Bobbe",1913,"memorial","Josephlaan 51B",51.91966,4.46704],
+["wp47-wp-ade019a346","Nathan Bosboom",1894,"memorial","Goudsesingel 513, (vroeger Boschje 19a)",51.92562,4.48333]
+],
+"slug":"rotterdam-centrum"}

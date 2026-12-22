@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"wl",
 "rows":[
 ["wd-Q105658090","Fritz Wlach",1890,"Brünn",49.19528,16.60833,"wl"],
@@ -9,17 +9,25 @@
 ["wd-Q105510645","Viktor Wlach",1866,"Rousínov",49.2013,16.88216,"wl"],
 ["wd-Q105639623","Adéla Wlachová",1865,"Konzentrationslager Theresienstadt",50.51028,14.14972,"wl"],
 ["wd-Q105639624","Malvína Wlachová",1895,null,null,null,"wl"],
+["wd-Q115744436","Józef Władyniak",1900,null,null,null,"wl"],
 ["wd-Q105639627","Petr Wlaschin",1912,null,null,null,"wl"],
 ["wd-Q105639628","Viktor Wlaschin",1877,null,null,null,"wl"],
 ["wd-Q105639626","Alžběta Wlaschinová",1889,"Žatec",50.32726,13.54586,"wl"],
 ["wd-Q105639629","Arnošt Wlczek",1901,null,null,null,"wl"],
 ["wd-Q105658093","Emanuel Wlczek",1900,"Hranice",49.54796,17.73472,"wl"],
 ["wd-Q105639633","Hugo Wlczek",1897,null,null,null,"wl"],
+["wd-Q105639635","Jindřich Wlczek",1932,"Hranice",49.54796,17.73472,"wl"],
+["wd-Q105639638","Milan Jindřich Wlczek",1931,null,null,null,"wl"],
+["wd-Q105639639","Otakar Wlczek",1928,null,null,null,"wl"],
 ["wd-Q105639640","Rudolf Wlczek",1901,"Hranice",49.54796,17.73472,"wl"],
+["wd-Q105639641","Zdeněk Wlczek",1931,null,null,null,"wl"],
 ["wd-Q105639631","Berta Wlczková",1879,null,null,null,"wl"],
 ["wd-Q105639632","Hanička Wlczková",1909,null,null,null,"wl"],
 ["wd-Q105639634","Irma Wlczková",1898,"Náchod",50.41674,16.16297,"wl"],
 ["wd-Q105639636","Klotilda Wlczková",1870,null,null,null,"wl"],
 ["wd-Q105639637","Mariana Wlczková",1907,null,null,null,"wl"],
-["wd-Q105510648","Sali Wlodinger",1874,null,null,null,"wl"]
+["wd-Q115737776","Michał Włodarczyk",1908,null,null,null,"wl"],
+["wd-Q115738162","Tadeusz Włodarczyk",1923,null,null,null,"wl"],
+["wd-Q105510648","Sali Wlodinger",1874,null,null,null,"wl"],
+["wd-Q115738287","Mieczysław Włodkowski",1897,null,null,null,"wl"]
 ]}

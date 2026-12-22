@@ -2,7 +2,7 @@
 "count":27,
 "country":"PL",
 "label":"Tarnów",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
@@ -14,7 +14,7 @@
 ["wd-Q95111344","Breina Tuber",1885,1943,"Tarnów","tu"],
 ["wd-Q43639754","Daniel Zeisler",1933,1942,"Tarnów","ze"],
 ["wd-Q94975518","Edit Hesses",1915,1942,"Tarnów","hes"],
-["wd-Q95107419","Elimelekh Bitersfeld",1890,1942,"Tarnów","bi"],
+["wd-Q95107419","Elimelekh Bitersfeld",1890,1942,"Tarnów","bit"],
 ["wd-Q95113621","Ester Faber",1907,1942,"Tarnów","fab"],
 ["wd-Q95106956","Ester Fris",1907,1945,"Tarnów","fris"],
 ["wd-Q94976838","Fani Preser",1894,1941,"Tarnów","pre"],
@@ -32,6 +32,6 @@
 ["wd-Q95125223","Tzila Polgar",null,1942,"Tarnów","polg"],
 ["wd-Q94975136","Viktor Faber",1884,1942,"Tarnów","fab"],
 ["wd-Q95113312","Yaakov Lipner",1914,1944,"Tarnów","lip"],
-["wd-Q95114082","Yosef Perlberg",1885,1942,"Tarnów","per"]
+["wd-Q95114082","Yosef Perlberg",1885,1942,"Tarnów","perl"]
 ],
 "slug":"tarnow"}

@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"rok",
 "rows":[
 ["rokach","wd-Q105580208","Isak Rokach",1889,null,null,"rok"],
@@ -11,7 +11,9 @@
 ["rokhman","wd-Q95106089","Alter Rokhman",1892,1942,"Vernichtungslager Treblinka","rok"],
 ["rokhman","wd-Q94976035","Rakhel Rokhman",null,1942,"Vernichtungslager Treblinka","rok"],
 ["rokitowitz","wd-Q105513035","Abraham Rokitowitz",1915,1945,null,"rok"],
+["rokkestikker","wd-Q142267627","Elkan Rokkestikker",1884,1943,null,"rok"],
 ["rokosova","wd-Q105580210","Hedvika Rokosová",1880,null,null,"rok"],
+["rokotnitz","wd-Q106471265","Moritz Rokotnitz",1868,null,null,"rok"],
 ["rokotnitz","wd-Q105580214","Samuel Rokotnitz",1865,1944,"Konzentrationslager Theresienstadt","rok"],
 ["rokotnitzova","wd-Q105580211","Jana Rokotnitzová",1897,1943,"Konzentrationslager Theresienstadt","rok"],
 ["rokotnitzova","wd-Q105580212","Josefa Rokotnitzová",1870,1944,"Konzentrationslager Theresienstadt","rok"]

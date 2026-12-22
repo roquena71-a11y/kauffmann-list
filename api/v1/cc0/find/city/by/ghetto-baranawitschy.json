@@ -2,7 +2,7 @@
 "count":17,
 "country":"BY",
 "label":"Ghetto Baranawitschy",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
@@ -10,7 +10,7 @@
 ["wd-Q95107231","Arie Plaskovski",1895,1943,"Ghetto Baranawitschy","pl"],
 ["wd-Q95112803","Avraham Priborker",1921,1941,"Ghetto Baranawitschy","pri"],
 ["wd-Q95108212","Bentzion Prager",1898,1942,"Ghetto Baranawitschy","pra"],
-["wd-Q94976447","Dina Perekhodnik",1895,1942,"Ghetto Baranawitschy","per"],
+["wd-Q94976447","Dina Perekhodnik",1895,1942,"Ghetto Baranawitschy","pere"],
 ["wd-Q95111890","Etel Iasinovski",1913,1942,"Ghetto Baranawitschy","i"],
 ["wd-Q95112284","Ida Osherovski",1912,1942,"Ghetto Baranawitschy","os"],
 ["wd-Q94976431","Khaia Goronovski",1895,1942,"Ghetto Baranawitschy","gor"],

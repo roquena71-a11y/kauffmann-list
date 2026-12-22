@@ -1,0 +1,23 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":13,
+"country":"DE",
+"label":"Ilvesheim",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-600f616bc5","Adolf Kuhn",1861,null,"Ilvesheim","k"],
+["wpgeo47-wp-be3de7e31c","Alma Kuhn",1891,null,"Ilvesheim","k"],
+["wpgeo47-wp-18eea9cd5a","Auguste Hammel",1894,null,"Ilvesheim","h"],
+["wpgeo47-wp-46c7f9ff5f","Ernst Moritz Hochstädter",1902,null,"Ilvesheim","h"],
+["wpgeo47-wp-a5c3251dc1","Fanny Löb",1890,null,"Ilvesheim","l"],
+["wpgeo47-wp-8e8c264cbb","Herbert Hammel",1882,null,"Ilvesheim","h"],
+["wpgeo47-wp-76a35ce489","Hilda Löb",1893,null,"Ilvesheim","l"],
+["wpgeo47-wp-cb1b8d59f8","Julius Kahn",1867,null,"Ilvesheim","k"],
+["wpgeo47-wp-912e820eea","Moritz Kaufmann",1884,null,"Ilvesheim","k"],
+["wpgeo47-wp-76e3843a5b","Otto Kuhn",1888,null,"Ilvesheim","k"],
+["wpgeo47-wp-cf058fcd3c","Regine Hochstädter",1894,null,"Ilvesheim","h"],
+["wpgeo47-wp-4b4123614c","Rosa Kaufmann",1891,null,"Ilvesheim","k"],
+["wpgeo47-wp-ade9ad1c66","Thekla Kahn",1877,null,"Ilvesheim","k"]
+],
+"slug":"ilvesheim"}

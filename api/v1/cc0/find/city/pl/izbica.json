@@ -2,12 +2,12 @@
 "count":3,
 "country":"PL",
 "label":"Izbica",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
-["wd-Q1799989","Ladislaus Löwenthal",1879,1942,"Izbica","lowen"],
-["wd-Q104706295","Max Heller",1878,null,"Izbica","hel"],
+["wd-Q1799989","Ladislaus Löwenthal",1879,1942,"Izbica","lowent"],
+["wd-Q104706295","Max Heller",1878,null,"Izbica","helle"],
 ["wd-Q94906451","Rudolf Löwit",1887,1942,"Izbica","lowi"]
 ],
 "slug":"izbica"}

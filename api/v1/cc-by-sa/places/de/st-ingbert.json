@@ -1,0 +1,23 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":13,
+"country":"DE",
+"label":"St. Ingbert",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-5583aeefc3","Adolf Lambertz",1879,"memorial","Sebastianstraße 12",49.26906,7.16376],
+["wp47-wp-7cf4617c8c","Änne Meier",1896,"memorial","Albert-Weisgerber-Allee 26",49.273,7.11511],
+["wp47-wp-beffcd770e","Artur Wolfermann",1896,"memorial","Kaiserstraße 53",49.27202,7.11123],
+["wp47-wp-e0bfac34e5","Bronia Singer",1911,"memorial","Ensheimer Straße 10",49.27565,7.11563],
+["wp47-wp-9d14ec3ea4","Bruno Löb",1899,"memorial","Wittemannstraße 5",49.27565,7.11563],
+["wp47-wp-0e8e9f2434","Clara Neuberger",1867,"memorial","Elstersteinstraße 49",49.28676,7.10957],
+["wp47-wp-d95212efc5","Erna Kahn",1886,"memorial","ehem. Kaiserstraße 108",49.28,7.11783],
+["wp47-wp-d04ea0d6a2","Eva Heimann",1914,"memorial","Ensheimer Straße 35",49.27202,7.11123],
+["wp47-wp-88330b82a2","Jakob Ammann",1901,"memorial","Spieser Landstraße 2",49.28618,7.12787],
+["wp47-wp-48f7f93039","Jakob Kennerknecht",1895,"memorial","Wiesenstraße 44",49.27153,7.11767],
+["wp47-wp-d6ee15170e","Johanna Henn",1897,"memorial","Richard-Wagner-Straße 39",49.28443,7.10405],
+["wp47-wp-121038799c","Johannes Hoffmann",1890,"memorial","Ensheimer Straße 33",49.27225,7.11141],
+["wp47-wp-9d2ca61bae","Klara Vicktor",1876,"memorial","Dammstraße 7",49.27694,7.12005]
+],
+"slug":"st-ingbert"}

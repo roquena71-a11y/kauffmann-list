@@ -1,0 +1,18 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":8,
+"country":"NL",
+"label":"Nunspeet",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-8e54ee0231","Annie Emilie Otten-Wolff",1907,"memorial","Dorpsstraat 6",52.37635,5.78634],
+["wpgeo47-wp-facbd33fc3","Clara Rozette de Vries",1911,"memorial","Bosweg 36",52.37854,5.79087],
+["wpgeo47-wp-6ff575b60d","Henriëtte Lion-Herz",1881,"memorial","Esdoornlaan 8",52.37804,5.79018],
+["wpgeo47-wp-279fb4a842","Jenny Canter-Löwenstein",1872,"memorial","F.A. Molijnlaan 75, (vor dem Eingang des Hauses in Groenelaantje)",52.37555,5.79416],
+["wpgeo47-wp-0805defca3","Joseph Lion",1875,"memorial","Esdoornlaan 8",52.37804,5.79018],
+["wpgeo47-wp-e083282d73","Matthijs Canter",1866,"memorial","F.A. Molijnlaan 75, (vor dem Eingang des Hauses in Groenelaantje)",52.37555,5.79416],
+["wpgeo47-wp-22714cac7d","Mozes Jacobs",1905,"memorial","Zandhuisweg 84",52.35759,5.73581],
+["wpgeo47-wp-e18616e6e3","Selly de Vries-Haas",1886,"memorial","Bosweg 36",52.37854,5.79087]
+],
+"slug":"nunspeet"}

@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"kh",
 "rows":[
 ["wd-Q95127401","Yaakov Khaba",1887,"Vernichtungslager Treblinka",52.63111,22.05306,"kh"],
@@ -12,8 +12,10 @@
 ["wd-Q94976382","Yohana Khaskalovitz",1884,"KZ Auschwitz",50.03583,19.17833,"kh"],
 ["wd-Q95115412","Khaia Khatzek",null,"Pułtusk",52.71667,21.1,"kh"],
 ["wd-Q94976012","Rafail Kheifetz",null,"Mohyliw-Podilskyj",48.45,27.78333,"kh"],
+["wd-Q108900120","Ernst Kheml",1895,null,null,null,"kh"],
 ["wd-Q95119584","Filip Khirer",1900,"Drohobytsch",49.35,23.5,"kh"],
 ["wd-Q94975747","Khlavno Khlebovski",null,"KZ Auschwitz",50.03583,19.17833,"kh"],
+["wd-Q115737523","Emanuela Khodlová",1897,null,null,null,"kh"],
 ["wd-Q95108063","Aba Khoina",1890,"Vernichtungslager Sobibor",51.44699,23.59414,"kh"],
 ["wd-Q95128177","Sara Khudi",1911,"Oświęcim",50.03806,19.22139,"kh"],
 ["wd-Q95124514","Khana Khudis",1927,"Dachau",48.26028,11.43417,"kh"],

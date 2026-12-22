@@ -1,0 +1,11 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"jaw",
+"rows":[
+["jawetz","wd-Q104811484","Hynek Jawetz",1910,null,null,"jaw"],
+["jawetzova","wd-Q104811486","Ida Jawetzová",1904,null,null,"jaw"],
+["jawor","wd-Q104808490","Jeanette Jawor",1872,null,null,"jaw"],
+["jaworek","wd-Q115744230","Edward Jaworek",1921,1942,null,"jaw"],
+["jaworski","wd-Q115738099","Józef Jaworski",1901,1945,null,"jaw"],
+["jaworski","wd-Q115737777","Władysław Jaworski",1913,1944,null,"jaw"]
+]}

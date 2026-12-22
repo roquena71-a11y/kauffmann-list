@@ -1,0 +1,20 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":10,
+"country":"DE",
+"label":"Konstanz",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-92412cc9fd","Adolf Katzenellenbogen",1901,null,"Konstanz","ka"],
+["wp47-wp-561a04bd3d","Anna Mayer",1909,null,"Konstanz","ma"],
+["wp47-wp-a32c406955","Anna Meissner",1875,null,"Konstanz","me"],
+["wp47-wp-67e1b81e63","Erwin Meissner",1900,null,"Konstanz","me"],
+["wp47-wp-3e6058a850","Hermann Mayer",1898,null,"Konstanz","ma"],
+["wp47-wp-30ecacf664","Johann Wieland",1864,null,"Konstanz","w"],
+["wp47-wp-2345df3eb3","Lothar Meissner",1910,null,"Konstanz","me"],
+["wp47-wp-46aac5e1c5","Siegfried Meissner",1874,null,"Konstanz","me"],
+["wp47-wp-27e80fcf5f","Theresia Miller",1870,null,"Konstanz","mi"],
+["wp47-wp-9f1db33d30","Valentin Wipplinger",1887,null,"Konstanz","w"]
+],
+"slug":"konstanz"}

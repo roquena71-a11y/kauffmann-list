@@ -1,0 +1,17 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":7,
+"country":"DE",
+"label":"Waibstadt",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-fef043585b","Aron Kahn",1868,"memorial","Lange Straße 36",49.2982,8.91661],
+["wpgeo47-wp-30da44c3e9","Berta Glück",1905,"memorial","Lange Straße 3",49.29821,8.9196],
+["wpgeo47-wp-1853053f3c","Else Kahn",1910,"memorial","Lange Straße 36",49.2982,8.91661],
+["wpgeo47-wp-9a3d754a9b","Hilda Kahn",1899,"memorial","Lange Straße 36",49.2982,8.91661],
+["wpgeo47-wp-e20327537c","Isaak Bodenheimer",1854,"memorial","Pfarrstraße 7",49.32531,8.97385],
+["wpgeo47-wp-bb369f9b84","Paula Glück",1874,"memorial","Lange Straße 3",49.29821,8.9196],
+["wpgeo47-wp-e69fdc914e","Sara Glück",1865,"memorial","Lange Straße 3",49.29821,8.9196]
+],
+"slug":"waibstadt"}

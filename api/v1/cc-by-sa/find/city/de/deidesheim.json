@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":6,
+"country":"DE",
+"label":"Deidesheim",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-a163b85a67","Fanny Reinach",1873,null,"Deidesheim","r"],
+["wp47-wp-6b5ec8b064","Frieda Morgenthau",1883,null,"Deidesheim","mo"],
+["wp47-wp-93ba5e0029","Karoline Marum",1856,null,"Deidesheim","ma"],
+["wp47-wp-2a8a6167a6","Max Reinach",1897,null,"Deidesheim","r"],
+["wp47-wp-2ebbe59357","Oswald Feis",1872,null,"Deidesheim","f"],
+["wp47-wp-0a93cf342e","Richard Feis",1877,null,"Deidesheim","f"]
+],
+"slug":"deidesheim"}

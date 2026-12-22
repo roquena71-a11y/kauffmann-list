@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":6,
+"country":"NL",
+"label":"Voorschoten",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-db3e17c466","Henriette Platz",1869,null,"Voorschoten","p"],
+["wpgeo47-wp-61f6a849e2","Lewise Judith Polak",1887,null,"Voorschoten","p"],
+["wpgeo47-wp-42ec02326e","Mardachia Naymann",1902,null,"Voorschoten","n"],
+["wpgeo47-wp-1227495e1c","Mauritz Heiman van Someren",1891,null,"Voorschoten","so"],
+["wpgeo47-wp-15430cf59a","Moritz Bottwin",1874,null,"Voorschoten","b"],
+["wpgeo47-wp-db877638e3","Rosalie Bottwin-Platz",1871,null,"Voorschoten","b"]
+],
+"slug":"voorschoten"}

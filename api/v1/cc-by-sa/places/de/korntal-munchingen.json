@@ -1,0 +1,18 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":8,
+"country":"DE",
+"label":"Korntal-Münchingen",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-db0723c402","Elisabeth Waidelich",1896,"memorial","Ludwigsburger Straße 20",48.83337,9.12591],
+["wp47-wp-3e3c5de035","Gerhard Jacobi",1912,"memorial","Ludwigsburger Straße 33",48.83368,9.1275],
+["wp47-wp-aa92f15ffa","Gottlieb Hille",1900,"memorial","Warthstraße 8",48.82825,9.12156],
+["wp47-wp-8fa0317952","Gottlob Traub",1875,"memorial","Saalstraße 5",48.83143,9.12472],
+["wp47-wp-440cce6832","Immanuel Röder",1916,"memorial","Johannes-Daur-Straße 6",48.83064,9.12158],
+["wp47-wp-c9caeaf529","Kurt Jacobi",1882,"memorial","Ludwigsburger Straße 33",48.83368,9.1275],
+["wp47-wp-6ad6db91be","Paula Köhler",1891,"memorial","Kullenstraße 1",48.83165,9.12245],
+["wp47-wp-d9aabfa8d2","Therese Alt",1889,"memorial","Saalstraße 13",48.83142,9.12574]
+],
+"slug":"korntal-munchingen"}

@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":6,
+"country":"DE",
+"label":"Erlenbach bei Dahn",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-92c599d52a","Amalia Samuel",1906,null,"Erlenbach bei Dahn","sa"],
+["wp47-wp-10fc4a16e8","Bernhard Pfeiffer",1867,null,"Erlenbach bei Dahn","p"],
+["wp47-wp-36fa413ada","Friederika Samuel",1868,null,"Erlenbach bei Dahn","sa"],
+["wp47-wp-65943cf04a","Jakob Samuel",1898,null,"Erlenbach bei Dahn","sa"],
+["wp47-wp-91750bae4c","Lina Pfeiffer",1881,null,"Erlenbach bei Dahn","p"],
+["wp47-wp-0708aa53bc","Siegfried Pfeiffer",1908,null,"Erlenbach bei Dahn","p"]
+],
+"slug":"erlenbach-bei-dahn"}

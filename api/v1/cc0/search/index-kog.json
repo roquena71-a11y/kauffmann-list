@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"kog",
+"rows":[
+["wd-Q105355931","Berta Kogan",1889,"Konzentrationslager Theresienstadt",50.51028,14.14972,"kog"],
+["wd-Q95125932","Dudu Kogan",1922,"Sarny",51.32694,26.63306,"kog"],
+["wd-Q105355933","Ilse Kogan",1924,null,null,null,"kog"],
+["wd-Q105465457","Klothilde Kogan",1903,"Wien",48.20833,16.3725,"kog"],
+["wd-Q200644","Moissey Kogan",1879,null,null,null,"kog"],
+["wd-Q94976168","Peisya Kogan",null,"Dserschinsk",56.23333,43.45,"kog"],
+["wd-Q105465458","Jetty Koganowsky",1878,null,null,null,"kog"],
+["wd-Q105522026","Adolf Kögler",1916,null,null,null,"kog"],
+["wd-Q106820850","Friedrich I. Kögler",1915,null,null,null,"kog"],
+["wd-Q105522027","Mořic Kögler",1890,null,null,null,"kog"],
+["wd-Q105522029","Regina Köglerová",1888,null,null,null,"kog"],
+["wd-Q105522436","Leiser Kogos",1885,null,null,null,"kog"],
+["wd-Q105522434","Berta Kogosová",1885,null,null,null,"kog"],
+["wd-Q105650944","Leopoldina Kogusová",1885,null,null,null,"kog"],
+["wd-Q95115658","Bronche Kogut",1910,"Vernichtungslager Treblinka",52.63111,22.05306,"kog"],
+["wd-Q105355934","David Kogut",1877,"Kaunas",54.9,23.93333,"kog"],
+["wd-Q105355937","Hedwig Kogut",1909,"Skalice u České Lípy",50.74518,14.53067,"kog"]
+]}

@@ -1,0 +1,15 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":5,
+"country":"DE",
+"label":"Wilhelmshaven",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-21c37510aa","Frieda Feybusch",1893,"memorial","Rheinstraße 13 (früher Roonstraße 13)",53.51627,8.13461],
+["wpgeo47-wp-cd57cc971d","Grete Gitel Korn",1885,"memorial","Marktstraße 58",53.51985,8.11322],
+["wpgeo47-wp-bbbee646cb","Josefa Egberts",1893,"memorial","Parkstraße 16",53.52091,8.11648],
+["wpgeo47-wp-ef95346e97","Leo Korn",1912,"memorial","Marktstraße 58",53.51985,8.11322],
+["wpgeo47-wp-68a411b40c","Max Feybusch",1877,"memorial","Rheinstraße 13 (früher Roonstraße 13)",53.51627,8.13461]
+],
+"slug":"wilhelmshaven"}

@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":6,
+"country":"DE",
+"label":"Ettlingen",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-fa6a6b1a86","August Legleiter",1878,null,"Ettlingen","l"],
+["wpgeo47-wp-f60d2a4ad0","Emil Köhler",1913,null,"Ettlingen","k"],
+["wpgeo47-wp-c65a42a559","Frieda Hornberger",1868,null,"Ettlingen","h"],
+["wpgeo47-wp-f0e2b33b14","Max Falk",1878,null,"Ettlingen","f"],
+["wpgeo47-wp-e0dae61cf3","Otto Rutschmann",1894,null,"Ettlingen","r"],
+["wpgeo47-wp-7d3a011981","Stefanie Slawik",1902,null,"Ettlingen","sl"]
+],
+"slug":"ettlingen"}

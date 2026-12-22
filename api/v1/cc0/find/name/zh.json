@@ -1,0 +1,19 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"zh",
+"rows":[
+["zhana","wd-Q95120329","Zhana Eliezer",1919,1943,"KZ Auschwitz","el"],
+["zhana","wd-Q95106705","Zhana Faradzhi",1925,1943,"Vernichtungslager Treblinka","far"],
+["zhana","wd-Q95115408","Zhana Kamkhi",1924,1943,"Vernichtungslager Treblinka","kam"],
+["zhana","wd-Q95120278","Zhana Vagner",1895,1942,"Złoczew","va"],
+["zhegzhe","wd-Q95114213","Abram Zhegzhe",1922,1942,"Warschauer Ghetto","zh"],
+["zheni","wd-Q95127158","Zheni Perkush",1902,1944,"KZ Auschwitz","perk"],
+["zheni","wd-Q95121445","Zheni Prager",null,1944,"KZ Auschwitz","pra"],
+["zhenia","wd-Q95127818","Zhenia Pertzis",1915,1942,"Ternopil","pert"],
+["zhenya","wd-Q94976315","Zhenya Vaksenberg",1922,1941,"Transnistrien","va"],
+["zhepek","wd-Q94976094","Faivel Zhepek",1885,1942,"Kowel","zh"],
+["zhepkovich","wd-Q95106002","Rivka Zhepkovich",1891,1943,"KZ Auschwitz","zh"],
+["zhezhak","wd-Q95125847","Liba Zhezhak",1902,1942,"Łuków","zh"],
+["zhornitzki","wd-Q95125014","Yosef Zhornitzki",1896,1942,"Transnistrien","zh"],
+["zhuzha","wd-Q95111576","Zhuzha Farb",1923,1941,"Kamjanez-Podilskyj","far"]
+]}

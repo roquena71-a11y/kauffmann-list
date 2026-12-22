@@ -1,0 +1,17 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":7,
+"country":"DE",
+"label":"Bottrop",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-38dfbadaee","Adolf Krauthammer",1883,"memorial","Bergstraße 1",51.51877,6.92588],
+["wp47-wp-8748b373a5","August Steinsiek",1889,"memorial","Overbeckstraße 35",51.53401,6.92628],
+["wp47-wp-a559b68cc9","Isaak Scheiner",1898,"memorial","Essener Straße 24",51.51854,6.92761],
+["wp47-wp-f0c3ffe487","Paul Borek",1909,"memorial","Holtfortstraße 35",51.53737,6.93464],
+["wp47-wp-de6a4fc314","Pepi Scheiner",1904,"memorial","Essener Straße 24",51.51854,6.92761],
+["wp47-wp-dee644ec4a","Samuel Karp",1898,"memorial","Kirchhellener Straße 40",51.52533,6.92345],
+["wp47-wp-8205d26e6d","Scheindla Karp",1904,"memorial","Kirchhellener Straße 40",51.52533,6.92345]
+],
+"slug":"bottrop"}

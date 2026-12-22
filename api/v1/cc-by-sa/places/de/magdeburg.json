@@ -1,0 +1,18 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":8,
+"country":"DE",
+"label":"Magdeburg",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-b25e4b8b5d","Bernhard Blau",1875,"memorial","Bei der Hauptwache, östlich Otto-von-Guericke-Denkmal",52.13196,11.64011],
+["wp47-wp-a64383448f","Elsbeth Kubel",1886,"memorial","Goldschmiedebrücke 7",52.12929,11.638],
+["wp47-wp-2c97e73e27","Erich Bick",1902,"memorial","Julius-Bremer-Straße, bei Durchfahrt zum Parkhaus Marietta-Gebäude",52.13681,11.63932],
+["wp47-wp-908f64a93e","Helene Bick",1907,"memorial","Julius-Bremer-Straße, bei Durchfahrt zum Parkhaus Marietta-Gebäude",52.1368,11.63932],
+["wp47-wp-f3ca714f2a","Jenny Korn",1877,"memorial","Julius-Bremer-Straße, bei Durchfahrt zum Parkhaus Marietta-Gebäude",52.13267,11.64205],
+["wp47-wp-08924633be","Johanna Lerner",1907,"memorial","gegenüber Hasselbachstraße 8; derzeit geborgen aufgrund Baustelle",52.12891,11.62862],
+["wp47-wp-6f6215a93a","Littman Leo Lerner",1900,"memorial","gegenüber Hasselbachstraße 8; derzeit geborgen aufgrund Baustelle",52.12891,11.62862],
+["wp47-wp-44e26e6ceb","Margarete Blau",1892,"memorial","Bei der Hauptwache, östlich Otto-von-Guericke Denkmal",52.13196,11.64011]
+],
+"slug":"magdeburg"}

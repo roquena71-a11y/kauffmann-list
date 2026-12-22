@@ -1,0 +1,18 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":9,
+"kind":"birth",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-f48a274f82","Adolf Goldschmidt",1851,null,"Dordrecht","g"],
+["wp47-wp-6c852a359a","Anna Mahlerová",1851,null,"Říčany","ma"],
+["wp47-wp-2c0c796b02","Cäcilie Callmann",1851,null,"Darmstadt","c"],
+["wp47-wp-e9e4ecd1eb","Emilie Esther Frank",1851,null,"Detmold","f"],
+["wp47-wp-688fdd8618","Eva Sanders",1851,null,"Nettetal","sa"],
+["wp47-wp-ea43cdeef8","Ignác Schwartz",1851,null,null,"sc"],
+["wp47-wp-0e04df41be","Karoline Piterson",1851,null,"Göttingen","p"],
+["wp47-wp-f843b1fc60","Salomon Gazan",1851,null,"Goeree-Overflakkee","g"],
+["wp47-wp-bd8ee5290f","Vilemína Pacovská",1851,null,null,"p"]
+],
+"year":1851}

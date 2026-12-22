@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"sh",
 "rows":[
 ["wd-Q94976445","Herman Shabel",1897,"Krakau",50.06139,19.93722,"sh"],
@@ -11,6 +11,7 @@
 ["wd-Q95126683","Moshe Shapira",1910,"Pinsk",52.11528,26.10306,"sh"],
 ["wd-Q94975788","Yefet Shapira",null,"Vernichtungslager Treblinka",52.63111,22.05306,"sh"],
 ["wd-Q95107375","David Shapiro",null,"KZ Auschwitz",50.03583,19.17833,"sh"],
+["wd-Q113629757","Nelly Sharff",1887,null,null,null,"sh"],
 ["wd-Q95108058","Batia Shatz",1924,"Chmelnyzkyj",49.42,27.0,"sh"],
 ["wd-Q94977090","Charna Shchigelski",1873,"Brodnica",53.25803,19.40542,"sh"],
 ["wd-Q95106134","Mordekhai Shefler",1882,"Vernichtungslager Belzec",50.37167,23.4575,"sh"],

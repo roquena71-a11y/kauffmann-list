@@ -1,0 +1,14 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"weim",
+"rows":[
+["weimann","wd-Q105618627","Bedřich Weimann",1907,null,null,"weim"],
+["weimann","wd-Q105642026","Gustav Weimann",1868,null,null,"weim"],
+["weimannova","wd-Q105618628","Berta Weimannová",1877,null,null,"weim"],
+["weimannova","wd-Q105651489","Fritzi Weimannová",1910,null,null,"weim"],
+["weimannova","wd-Q105651490","Josefina Weimannová",1913,null,null,"weim"],
+["weimersheimer","wd-Q105461025","Jakob Weimersheimer",1876,1943,"Konzentrationslager Theresienstadt","weim"],
+["weimersheimer","wd-Q105461026","Louis Weimersheimer",1881,1943,"Konzentrationslager Theresienstadt","weim"],
+["weimersheimer","wd-Q105461027","Sofie Weimersheimer",1878,1942,"Konzentrationslager Theresienstadt","weim"],
+["weimersheimer","wd-Q105461028","Sofie Weimersheimer",1898,1942,"Konzentrationslager Theresienstadt","weim"]
+]}

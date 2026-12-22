@@ -1,0 +1,14 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":4,
+"country":"DE",
+"label":"Kempen",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-02dfc36577","Czeslaw Macijewski",1915,"memorial","Escheln 1",51.39401,6.43961],
+["wp47-wp-d0ef3982fd","Fritz Wingen",1889,"memorial","Siegfriedstraße 6",51.36918,6.42257],
+["wp47-wp-d6b8398c89","Leopold Servos",1872,"memorial","Hülser Straße 15",51.3646,6.42584],
+["wp47-wp-17f366a4d2","Theodor Schlagermann",1899,"memorial","Oedter Straße 82",51.34787,6.4139]
+],
+"slug":"kempen"}

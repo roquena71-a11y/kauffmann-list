@@ -1,0 +1,18 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":8,
+"country":"SI",
+"label":"Maribor",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-15e69394e0","Arnošt Kohnstein",1888,"memorial","Ulica kneza Koclja 2",46.55752,15.64762],
+["wp47-wp-03d04c9850","Drago Singer",1897,"memorial","Nasipna ulica 68",46.54739,15.65597],
+["wp47-wp-a31debaea9","Erna Singer",1904,"memorial","Nasipna ulica 68",46.54739,15.65597],
+["wp47-wp-7e4a74d7f7","Jeannet Kohnstein",1866,"memorial","Ulica Borcev za severno mejo 2, (vor der Einfahrt zu Ulica Borcev za severno mejo 4)",46.5473,15.65612],
+["wp47-wp-b06de18df9","Marija Singer",1860,"memorial","Ulica kneza Koclja 2",46.55752,15.64762],
+["wp47-wp-27d9b2ff91","Olga Kohnstein",1895,"memorial","Ulica kneza Koclja 2",46.55752,15.64762],
+["wp47-wp-33e2c0f969","Pavla Kohnstein",1889,"memorial","Ulica Borcev za severno mejo 2, (vor der Einfahrt zu Ulica Borcev za severno mejo 4)",46.5473,15.65612],
+["wp47-wp-602756ea48","Viljem Kohnstein",1891,"memorial","Ulica Borcev za severno mejo 2, (vor der Einfahrt zu Ulica Borcev za severno mejo 4)",46.5473,15.65612]
+],
+"slug":"maribor"}

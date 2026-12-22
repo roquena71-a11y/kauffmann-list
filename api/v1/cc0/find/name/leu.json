@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"leu",
 "rows":[
 ["leubuscher","wd-Q105353966","Betty Leubuscher",1874,1943,"Konzentrationslager Theresienstadt","leu"],
@@ -10,6 +10,7 @@
 ["leubuscher","wd-Q105362087","Selma Leubuscher",1871,null,null,"leu"],
 ["leubuscher","wd-Q105362088","Valeska Leubuscher",1859,1942,"Konzentrationslager Theresienstadt","leu"],
 ["leuchtag","wd-Q105362089","Salomon Leuchtag",1887,null,null,"leu"],
+["leuchter","wd-Q123283670","Johanna Leuchter",1890,null,null,"leu"],
 ["leuchter","wd-Q105362091","Martha Leuchter",1863,1942,"Konzentrationslager Theresienstadt","leu"],
 ["leuchter","wd-Q105466617","Matel Leuchter",1873,1943,null,"leu"],
 ["leudesdorff","wd-Q104421281","Jenny Cahen-Leudesdorff",1865,1943,"Ghetto Theresienstadt","ca"],
@@ -18,6 +19,8 @@
 ["leuner","wd-Q105556583","Kurt Leuner",1909,null,null,"leu"],
 ["leunerova","wd-Q105556584","Marie Leunerová",1916,null,null,"leu"],
 ["leurer","wd-Q105561380","Leopold Leurer",1894,1942,null,"leu"],
+["leurer","wd-Q105556586","Milán Leurer",1935,null,null,"leu"],
+["leurer","wd-Q105556588","Petr Leurer",1933,null,null,"leu"],
 ["leurerova","wd-Q105556585","Berta Leurerová",1859,1942,"Konzentrationslager Theresienstadt","leu"],
 ["leurerova","wd-Q105561379","Gertruda Leurerová",1903,null,null,"leu"],
 ["leurerova","wd-Q105556587","Olga Leurerová",1896,null,null,"leu"],

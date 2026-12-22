@@ -1,0 +1,17 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":7,
+"country":"NL",
+"label":"De Ronde Venen",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-406b57c41c","Ephraïm Goldsmit",1879,null,"De Ronde Venen","g"],
+["wpgeo47-wp-11f4be151a","Ernst Katz",1900,null,"De Ronde Venen","k"],
+["wpgeo47-wp-bee7e0fd4c","Julie Gumpert-Metzger",1876,null,"De Ronde Venen","g"],
+["wpgeo47-wp-66ec709413","Naatje Goldsmit",1886,null,"De Ronde Venen","g"],
+["wpgeo47-wp-1aa4e47b1b","Rebecca Goldsmit",1883,null,"De Ronde Venen","g"],
+["wpgeo47-wp-c314c56d6a","Rebecca Goldsmit-Kleerkoper",1883,null,"De Ronde Venen","g"],
+["wpgeo47-wp-91172de4ff","Regina Katz-Gumpert",1909,null,"De Ronde Venen","k"]
+],
+"slug":"de-ronde-venen"}

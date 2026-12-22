@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":12,
+"country":"DE",
+"label":"Hamm",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-6e13bce8cc","Anna Mündheim",1886,"memorial","Bahnhofstraße 30a",51.67745,7.81002],
+["wp47-wp-acf438ebff","Arthur Lebenstein",1901,"memorial","Weststraße 11",51.68114,7.81777],
+["wp47-wp-81d51c9243","Edith Lebenstein",1910,"memorial","Weststraße 11",51.68114,7.81777],
+["wp47-wp-4635dfe7b3","Elisabeth Mündheim",1908,"memorial","Bahnhofstraße 30a",51.67745,7.81002],
+["wp47-wp-d2b419d345","Ella Olga Lebenstein",1904,"memorial","Weststraße 11",51.68114,7.81777],
+["wp47-wp-1df481a473","Emilie Liesegang",1876,"memorial","Wiescherhöfener Straße 104",51.63853,7.78913],
+["wp47-wp-d94bd3e108","Emma Lebenstein",1865,"memorial","Weststraße 11",51.68114,7.81777],
+["wp47-wp-e25e83cae8","Hedwig Liesegang",1911,"memorial","Wiescherhöfener Straße 104",51.63853,7.78913],
+["wp47-wp-7310cb3569","Karl Lebenstein",1906,"memorial","Weststraße 11",51.68114,7.81777],
+["wp47-wp-165f8fd4aa","Max Mündheim",1869,"memorial","Bahnhofstraße 30a",51.67745,7.81002],
+["wp47-wp-c89be5e1a5","Silberstein Anna",1868,"memorial","Ostenallee 31",51.6809,7.81689],
+["wp47-wp-f24fa86c17","Wilhelm Lübke",1915,"memorial","Königstraße 41",51.68077,7.82134]
+],
+"slug":"hamm"}

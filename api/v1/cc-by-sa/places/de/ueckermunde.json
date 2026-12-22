@@ -1,0 +1,23 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":13,
+"country":"DE",
+"label":"Ueckermünde",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-18eb41372b","Adolf Ruschin",1893,"memorial","Ueckerstraße 65",53.73731,14.04486],
+["wp47-wp-dec97f2441","August Senger",1865,"memorial","Töpferstraße 28",53.73751,14.04704],
+["wp47-wp-15c5bfeb87","Bruno Scheide",1894,"memorial","Liepgartener Straße 10",53.73261,14.03571],
+["wp47-wp-4dd4d05bc1","Dr. Hans Glaser",1889,"memorial","Haffstraße 1b",53.74429,14.07341],
+["wp47-wp-9c03216a6c","Elisabeth 'lilly",1888,"memorial","Haffstraße 1b",53.74429,14.07341],
+["wp47-wp-5c4267255b","Emmy Ritterband",1906,"memorial","Wallstraße 17",53.73665,14.04512],
+["wp47-wp-69e5f04880","Julius Ritterband",1908,"memorial","Wallstraße 17",53.73665,14.04512],
+["wp47-wp-ee1b3b122e","Julius Simon",1886,"memorial","Ueckerstraße 65",53.73731,14.04486],
+["wp47-wp-8badff7ca6","Margarete Simon",1892,"memorial","Ueckerstraße 65",53.73731,14.04486],
+["wp47-wp-78251619d5","Margot Ritterband",1913,"memorial","Wallstraße 17",53.73665,14.04512],
+["wp47-wp-f3da5d5426","Martha Gehrke",1889,"memorial","Bornbruchweg 3",53.72443,14.03017],
+["wp47-wp-c639988eb3","Norbert Ritterband",1904,"memorial","Wallstraße 17",53.73665,14.04512],
+["wp47-wp-c27d50e50b","Philipp Daus",1870,"memorial","Ueckerstraße 76",53.73722,14.04518]
+],
+"slug":"ueckermunde"}

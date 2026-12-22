@@ -1,0 +1,17 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":7,
+"country":"DE",
+"label":"Herdorf",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-f09a099930","August Klemens",1880,"memorial","Buchenhang 11",50.77958,7.95805],
+["wp47-wp-9cba771b54","Ernst Dendel",1912,"memorial","Hellerstraße 17",50.77916,7.94569],
+["wp47-wp-86fb79929b","Ferdinand Dendel",1914,"memorial","Hellerstraße 17",50.77916,7.94569],
+["wp47-wp-584683762d","Johanna Eickhoff",1899,"memorial","Spielplatz „Alte Hütte“",50.78135,7.95516],
+["wp47-wp-34a3a4b79a","Marie Daub",1896,"memorial","Schneiderstraße 8",50.78051,7.9554],
+["wp47-wp-56de86886b","Martha Dendel",1908,"memorial","Hellerstraße 17",50.77916,7.94569],
+["wp47-wp-b6520bbbb8","Paula Dendel",1909,"memorial","Hellerstraße 17",50.77916,7.94569]
+],
+"slug":"herdorf"}

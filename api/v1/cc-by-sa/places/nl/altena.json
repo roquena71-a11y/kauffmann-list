@@ -1,0 +1,18 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":8,
+"country":"NL",
+"label":"Altena",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-d6e0c24a3e","Abraham Benjamins",1866,"memorial","Kerkstraat 18",51.81776,5.00365],
+["wp47-wp-d52aaf651b","Berendina Benjamins-Blok",1878,"memorial","Kerkstraat 18",51.81776,5.00365],
+["wp47-wp-c3ac26274f","Elizabeth Johanna de Vries",1870,"memorial","Hoogstraat 31",51.81386,4.89638],
+["wp47-wp-aa5f3ebd41","Frits Albert Citroen",1905,"memorial","Cornelis Branderhorststraat 5",51.72991,5.05155],
+["wp47-wp-07308cb5bc","Hartog Benjamins",1878,"memorial","Kerkstraat 74",51.81619,5.00278],
+["wp47-wp-92a96efcc8","Johanna Benjamins-van Straaten",1879,"memorial","Kerkstraat 74",51.81619,5.00278],
+["wp47-wp-5d0f0c0f4a","Joseph de Vries",1868,"memorial","Hoogstraat 31",51.81386,4.89638],
+["wp47-wp-b7e9f0fbf3","Rosina Herzberger",1906,"memorial","Kerkstraat 18",51.81776,5.00365]
+],
+"slug":"altena"}

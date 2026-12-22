@@ -1,0 +1,21 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":11,
+"country":"DE",
+"label":"Vettweiß",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-8f379e6db4","Berta Schwarz",1869,"memorial","Nikolausstraße 23, Lüxheim",50.77244,6.62982],
+["wp47-wp-56d1a50f3a","Gundula Berlin",1868,"memorial","Gereonstraße 13",50.74181,6.60134],
+["wp47-wp-de0aaed164","Gustav Schwarz",1882,"memorial","Nikolausstraße 23, Lüxheim",50.77244,6.62982],
+["wp47-wp-9c85a0e537","Jeanette Berlin",1875,"memorial","Gereonstraße 13",50.74181,6.60134],
+["wp47-wp-ad017b6dfa","Jetta Schwarz",1867,"memorial","Nikolausstraße 23, Lüxheim",50.77244,6.62982],
+["wp47-wp-d58c814a3a","Josef Berlin",1863,"memorial","Gereonstraße 13",50.74181,6.60134],
+["wp47-wp-4b741b0218","Joseph Schwarz",1876,"memorial","Nikolausstraße 23, Lüxheim",50.77244,6.62982],
+["wp47-wp-c6dd0d63b6","Karl Schwarz",1871,"memorial","Nikolausstraße 23, Lüxheim",50.77244,6.62982],
+["wp47-wp-8bbe3753d5","Leopold Schwarz",1874,"memorial","Nikolausstraße 23, Lüxheim",50.77244,6.62982],
+["wp47-wp-98b4b6d90e","Rosalie Berlin",1872,"memorial","Gereonstraße 13",50.74181,6.60134],
+["wp47-wp-2f134fe238","Sara Schwarz",1873,"memorial","Nikolausstraße 23, Lüxheim",50.77244,6.62982]
+],
+"slug":"vettwei"}

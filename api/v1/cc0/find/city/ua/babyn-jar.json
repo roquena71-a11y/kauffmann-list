@@ -2,7 +2,7 @@
 "count":20,
 "country":"UA",
 "label":"Babyn Jar",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
@@ -25,6 +25,6 @@
 ["wd-Q95109642","Yefim Shtekelman",null,1941,"Babyn Jar","sh"],
 ["wd-Q95127472","Yisrael Teplitzki",null,1941,"Babyn Jar","te"],
 ["wd-Q95113608","Yisrael Vinikov",1910,1941,"Babyn Jar","vi"],
-["wd-Q95127775","Yitzkhak Kordysh",null,1941,"Babyn Jar","kor"]
+["wd-Q95127775","Yitzkhak Kordysh",null,1941,"Babyn Jar","kord"]
 ],
 "slug":"babyn-jar"}

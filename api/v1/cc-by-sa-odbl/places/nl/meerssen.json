@@ -1,0 +1,19 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":9,
+"country":"NL",
+"label":"Meerssen",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-fe5d9a5b43","Adolf Zeligman",1914,"memorial","Markt 28",50.88444,5.7545],
+["wpgeo47-wp-e8f721e4ad","Albert Zeligman",1890,"memorial","Sint Josephstraat 5",50.88655,5.74502],
+["wpgeo47-wp-2bee7acce5","Bertha Zeligman",1875,"memorial","Humcoverstraat 74",50.8893,5.75758],
+["wpgeo47-wp-9ceddc9646","Eva Zeligman-Wolff",1884,"memorial","Sint Josephstraat 5",50.88655,5.74502],
+["wpgeo47-wp-61cf62f88a","Guido Droitcour",1915,"memorial","Heirweg 2",50.92508,5.76096],
+["wpgeo47-wp-d51c8cdb3a","Henri Schepers",1914,"memorial","Beekstraat 22a",50.88493,5.75553],
+["wpgeo47-wp-05ab4e5077","Mathilde Zeligman",1885,"memorial","Markt 28",50.88444,5.7545],
+["wpgeo47-wp-6815a5e5aa","Salomon Zeligman",1866,"memorial","Sint Josephstraat 5",50.88655,5.74502],
+["wpgeo47-wp-cc533e98a6","Salomon Zeligman",1881,"memorial","Markt 28",50.88444,5.7545]
+],
+"slug":"meerssen"}

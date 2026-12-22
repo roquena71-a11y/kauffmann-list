@@ -1,0 +1,14 @@
+{"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
+"meta":{"attribution":["Gemeente Den Haag (CC BY 4.0, https://data.overheid.nl/dataset/stolpersteine)","Geodaten Stadt Memmingen","Comune di Firenze / Regione Toscana (CC BY 4.0, https://dati.toscana.it/dataset/pietre-d-inciampo)","Ayuntamiento de Madrid, Placas Stolpersteine (CC BY 4.0, https://datos.madrid.es/dataset/300453-0-placas-stolpersteine)","Landeshauptstadt Kiel / Stadtarchiv Kiel, Stolpersteine in Kiel (CC BY 4.0, https://data.gov.de/suche/daten/stolpersteine-in-kiel)","Fondazione Centro di Documentazione Ebraica Contemporanea (CDEC) — I nomi della Shoah Italiana (CC BY 4.0, https://digital-library.cdec.it/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-4/index.json","family":"cc-by-4","generated":"2026-12-22","license":"CC-BY-4.0","license_url":"https://creativecommons.org/licenses/by/4.0/","source_url":"https://creativecommons.org/licenses/by/4.0/"},
+"prefix":"y",
+"rows":[
+["cdec-8286","Gioia Yaffe",1870,null,null,null,"y"],
+["cdec-8287","Mosè Yaffe",1870,null,null,null,"y"],
+["cdec-8288","Isak Yeni",1869,null,null,null,"y"],
+["cdec-8289","Aronne Yerusalmi",1937,null,null,null,"y"],
+["cdec-8290","Matilde Yeshurun",1885,null,null,null,"y"],
+["cdec-8291","Alessandro Yesua",1931,null,null,null,"y"],
+["cdec-8292","Carlotta Yesua",1927,null,null,null,"y"],
+["cdec-8293","Davide Yesua",1897,null,null,null,"y"],
+["cdec-8294","Rebecca Yohai",1882,null,null,null,"y"]
+]}

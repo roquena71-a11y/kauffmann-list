@@ -1,9 +1,13 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"karb",
 "rows":[
 ["karbach","wd-Q105464804","Anna Karbach-Kohn",1872,1943,"Konzentrationslager Theresienstadt","kar"],
 ["karbach","wd-Q105464805","Friedrich Karbach",1869,1942,"Konzentrationslager Theresienstadt","kar"],
+["karban","wd-Q115737566","František Karban",1886,1942,null,"kar"],
+["karban","wd-Q111984668","Josef Karban",1915,1942,null,"kar"],
 ["karbanova","wd-Q105518282","Edita Karbanová",1912,null,null,"kar"],
-["karbe","wd-Q105354728","Sitta Karbe",1876,null,null,"kar"]
+["karbanova","wd-Q115737524","Marie Karbanová",1895,1942,null,"kar"],
+["karbe","wd-Q105354728","Sitta Karbe",1876,null,null,"kar"],
+["karbowniczek","wd-Q116698784","Aleksander Karbowniczek",1921,1942,null,"kar"]
 ]}

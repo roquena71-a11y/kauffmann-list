@@ -1,0 +1,15 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":5,
+"country":"DE",
+"label":"Kamp-Lintfort",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-d32c7a6b87","Anton Andreijczak",1898,"memorial","Kattenstraße 65",51.4983,6.56193],
+["wp47-wp-3a1014d3c9","Dietrich Tembergen",1887,"memorial","Brandshofstraße 18",51.49786,6.56417],
+["wp47-wp-520de88712","Ernst Altheide",1902,"memorial","Kirchplatz 17",51.50301,6.5511],
+["wp47-wp-b8e35092a1","Franz Tepass",1898,"memorial","Auguststraße 107a",51.49019,6.5633],
+["wp47-wp-8863032a85","Hans Galvelat",1908,"memorial","Marienstraße 29",51.49112,6.55768]
+],
+"slug":"kamp-lintfort"}

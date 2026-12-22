@@ -1,0 +1,15 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":5,
+"country":"DE",
+"label":"Neuss",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-848107de82","Elsa Cohn",1886,"memorial","Sternstraße 98",51.1953,6.68567],
+["wp47-wp-fc06f85f68","Heinz Roosen",1906,"memorial","Friedrichstraße 27",51.19406,6.69255],
+["wp47-wp-450909f9c3","Leonhard Cohn",1855,"memorial","Sternstraße 98",51.1953,6.68567],
+["wp47-wp-bbba484dd2","Martha Piel",1892,"memorial","Münsterplatz 19–21",51.19889,6.69279],
+["wp47-wp-fe4b50d115","Paula Cohn",1883,"memorial","Sternstraße 98",51.1953,6.68567]
+],
+"slug":"neuss"}

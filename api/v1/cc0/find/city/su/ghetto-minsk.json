@@ -2,11 +2,11 @@
 "count":16,
 "country":"SU",
 "label":"Ghetto Minsk",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
-["wd-Q98766574","Agathe Baumgarten",1893,1942,"Ghetto Minsk","bau"],
+["wd-Q98766574","Agathe Baumgarten",1893,1942,"Ghetto Minsk","baum"],
 ["wd-Q111510006","Agnes Lenbach",1889,1941,"Ghetto Minsk","lei"],
 ["wd-Q139375626","Alice Glaser",1893,1942,"Ghetto Minsk","gla"],
 ["wd-Q137718666","Artur Damidt",1906,1941,"Ghetto Minsk","da"],
@@ -21,6 +21,6 @@
 ["wd-Q105821254","Margharita Kaftal",1902,1942,"Ghetto Minsk","kaf"],
 ["wd-Q138510493","Marianne Cappel",1920,1941,"Ghetto Minsk","ca"],
 ["wd-Q137837602","Rosa Ernestina Michels",1896,1941,"Ghetto Minsk","mi"],
-["wd-Q136202495","Sophie Katz geb Schwabe (born 1892)",1892,1942,"Ghetto Minsk","katz"]
+["wd-Q136202495","Sophie Katz geb Schwabe (born 1892)",1892,1942,"Ghetto Minsk","katz_"]
 ],
 "slug":"ghetto-minsk"}

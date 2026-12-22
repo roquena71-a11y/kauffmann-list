@@ -1,0 +1,18 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":8,
+"country":"NL",
+"label":"Dinkelland",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-32728bb239","Beatrice Justien Dusseldorp-De Jong",1909,null,"Dinkelland","j"],
+["wpgeo47-wp-60d57c6696","Bertha Roozendaal-Eichenwald",1880,null,"Dinkelland","r"],
+["wpgeo47-wp-5d6075e530","Ernst Roozendaal",1907,null,"Dinkelland","r"],
+["wpgeo47-wp-07fdc31eec","Frederike ten Brink",1907,null,"Dinkelland","b"],
+["wpgeo47-wp-082448880d","Jan Vos",1902,null,"Dinkelland","v"],
+["wpgeo47-wp-255c60d7c3","Jeanette Heertje-Sanders",1874,null,"Dinkelland","h"],
+["wpgeo47-wp-654e77bbb3","Jenny Roozendaal",1909,null,"Dinkelland","r"],
+["wpgeo47-wp-68a7b22a0a","Natan Dusseldorp",1905,null,"Dinkelland","d"]
+],
+"slug":"dinkelland"}

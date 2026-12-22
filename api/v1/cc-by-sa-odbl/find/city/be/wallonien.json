@@ -1,0 +1,23 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":13,
+"country":"BE",
+"label":"Wallonien",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-8f056ffb61","Boruch Zlotnik",1890,null,"Wallonien","z"],
+["wpgeo47-wp-fa27dc2e14","Camille Cahen",1882,null,"Wallonien","c"],
+["wpgeo47-wp-c4e8f869f6","Delicia Benrubi Pessah",1889,null,"Wallonien","p"],
+["wpgeo47-wp-e3eb368846","Eglantine Petit-Pierre",1907,null,"Wallonien","p"],
+["wpgeo47-wp-1f62e0d1d3","Emile Palate",1900,null,"Wallonien","p"],
+["wpgeo47-wp-76c80e74fb","Friedrich Hennes",1895,null,"Wallonien","h"],
+["wpgeo47-wp-eb0cd2ce72","Gizela Schabes-Teichner",1904,null,"Wallonien","sc"],
+["wpgeo47-wp-1190b3580e","Irma Cahen",1878,null,"Wallonien","c"],
+["wpgeo47-wp-9fe4ed020c","Jacques Ganzo",1893,null,"Wallonien","g"],
+["wpgeo47-wp-3979d5d9fb","Julie Behr-Hoenel",1871,null,"Wallonien","b"],
+["wpgeo47-wp-c2e766c9e6","Lucien Behr",1869,null,"Wallonien","b"],
+["wpgeo47-wp-563e7fbd89","Oscar Petit",1905,null,"Wallonien","p"],
+["wpgeo47-wp-c7693339c1","Rachel Ganzo Benrubi",1900,null,"Wallonien","b"]
+],
+"slug":"wallonien"}

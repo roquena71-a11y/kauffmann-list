@@ -1,0 +1,23 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":13,
+"country":"NL",
+"label":"Zandvoort",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-5b809709b9","Betje Cosman-Nord",1879,null,"Zandvoort","c"],
+["wpgeo47-wp-2bfcab19e8","Carolina Markus",1881,null,"Zandvoort","m"],
+["wpgeo47-wp-709e171058","Dina Flora Cosman",1916,null,"Zandvoort","c"],
+["wpgeo47-wp-72f3c60ac6","Hanna Mol-Vedder",1861,null,"Zandvoort","m"],
+["wpgeo47-wp-563122032b","Hartog Simons",1873,null,"Zandvoort","si"],
+["wpgeo47-wp-2fcc46d237","Henri Cosman",1910,null,"Zandvoort","c"],
+["wpgeo47-wp-ec0bf6804f","Luna Cymbalist-Peres",1897,null,"Zandvoort","c"],
+["wpgeo47-wp-4300589995","Mathilde Betsy Leefsma-Coltof",1909,null,"Zandvoort","l"],
+["wpgeo47-wp-4e266492de","Menni Leefsma",1894,null,"Zandvoort","l"],
+["wpgeo47-wp-b8a6f9dfda","Reina Simons-Morpurgo",1873,null,"Zandvoort","si"],
+["wpgeo47-wp-ebce908fb7","Simon Cosman",1877,null,"Zandvoort","c"],
+["wpgeo47-wp-889a921d27","Szymon Cymbalist",1894,null,"Zandvoort","c"],
+["wpgeo47-wp-36c64396eb","Zippora Meijer",1897,null,"Zandvoort","m"]
+],
+"slug":"zandvoort"}

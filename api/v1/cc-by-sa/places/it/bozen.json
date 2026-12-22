@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":12,
+"country":"IT",
+"label":"Bozen",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-0cb234093a","Ada Tedesco",1881,"memorial","Am Alten Rathaus, Passage",46.50003,11.35477],
+["wp47-wp-b7d55835cd","Adalgisa Ascoli",1887,"memorial","Erbsengasse 8",46.49936,11.35195],
+["wp47-wp-08984e6ca7","Adolf Schwarz",1871,"memorial","Leonardo-da-Vinci-Straße 1 / Johann-Wolfgang-von-Goethe-Straße",46.49889,11.35229],
+["wp47-wp-f3ad7397b6","Aldo Castelletti",1891,"memorial","Antonio-Rosmini-Straße 44",46.49954,11.34794],
+["wp47-wp-f7490cf8e9","Auguste Freund",1882,"memorial","Obstmarkt 9",46.49997,11.35285],
+["wp47-wp-e0643a6069","Bernhard Czopp",1879,"memorial","Andreas-Hofer-Straße 20, vor Garagenauseinfahrt",46.50118,11.35791],
+["wp47-wp-97fb385440","Charlotte Landau-Neuwohner",1885,"memorial","Leonardo-da-Vinci-Straße 6, vor Eingang Europa-Passage",46.499,11.35096],
+["wp47-wp-b05b3226ea","Felicitas Landau",1913,"memorial","Leonardo-da-Vinci-Straße 6, vor Eingang Europa-Passage",46.499,11.35096],
+["wp47-wp-60a4e15519","Josef Weinstein",1876,"memorial","Mustergasse 17",46.49852,11.35258],
+["wp47-wp-4e7fe943e1","Lucia Carpi-Rimini",1900,"memorial","Sparkassenstraße 16",46.49948,11.34921],
+["wp47-wp-b8f57007bb","Renzo Carpi",1887,"memorial","Sparkassenstraße 16",46.49948,11.34921],
+["wp47-wp-624d737e36","Wilhelm Alexander Loew-Cadonna",1873,"memorial","Obstmarkt 7",46.50007,11.35302]
+],
+"slug":"bozen"}

@@ -45,6 +45,10 @@
         "lat": "la",
         "lon": "lo"
       }
-    ]
-  }
+    ],
+    "fate": {
+      "const": "murdered"
+    }
+  },
+  "fate_note": "Confirmado en Stolpersteine_Penzberg.csv (columna Todesursache: 'von Soldaten der Wehrmacht erschossen' para Michael Schwertl)."
 }

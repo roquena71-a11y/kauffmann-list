@@ -1,0 +1,21 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":11,
+"country":"NL",
+"label":"Vlissingen",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-3444c90899","Amalia Frank-Soesman",1878,null,"Vlissingen","f"],
+["wpgeo47-wp-37678dc8c1","David Hiegenlich",1910,null,"Vlissingen","h"],
+["wpgeo47-wp-2f38cbe576","Engeltje Cracau-Frank",1880,null,"Vlissingen","c"],
+["wpgeo47-wp-f41d1dac23","Hendrika Glazer-van der Sluis",1869,null,"Vlissingen","sl"],
+["wpgeo47-wp-53f64ac179","Jacob Willem Lourier",1887,null,"Vlissingen","l"],
+["wpgeo47-wp-e046393685","Jetta Hiegenlich-de Metz",1911,null,"Vlissingen","m"],
+["wpgeo47-wp-a5f409d6c8","Lodewijk Frank",1881,null,"Vlissingen","f"],
+["wpgeo47-wp-91c226fe82","Mina Helena Glazer",1909,null,"Vlissingen","g"],
+["wpgeo47-wp-cc1ff1e94f","Ruben Hiegenlich",1882,null,"Vlissingen","h"],
+["wpgeo47-wp-ccd6538549","Serlina Hiegenlich-Roozendaal",1883,null,"Vlissingen","h"],
+["wpgeo47-wp-529d6af318","Simon Hiegenlich",1914,null,"Vlissingen","h"]
+],
+"slug":"vlissingen"}

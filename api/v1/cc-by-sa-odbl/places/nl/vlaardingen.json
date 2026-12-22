@@ -1,0 +1,18 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":8,
+"country":"NL",
+"label":"Vlaardingen",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-cc62f77d8d","Abraham Maat",1906,"memorial","Bleekstraat 98",51.90857,4.34777],
+["wpgeo47-wp-eb2c147309","Abraham Salomon Bleekrode",1874,"memorial","Westhavenplaats 13",51.90984,4.34369],
+["wpgeo47-wp-4f68c7079d","Abraham Samuel Fernandes",1906,"memorial","Sportlaan 68",51.92061,4.35244],
+["wpgeo47-wp-999827c22d","Henriëtte van der Tas-Spetter",1876,"memorial","Bleekstraat 98",51.90857,4.34777],
+["wpgeo47-wp-d347179c91","Ida de Groot",1893,"memorial","Vaartweg 30",51.91316,4.34291],
+["wpgeo47-wp-bd1bca4c91","Jozef Katan",1883,"memorial","Hoflaan 37",51.91063,4.34526],
+["wpgeo47-wp-617543bb67","Willem Anthonie Elen",1902,"memorial","Kortedijk 84",51.91425,4.34487],
+["wpgeo47-wp-e398fd7eb9","Willem Assenberg",1915,"memorial","Oosterdwarsstraat 31",51.90745,4.35154]
+],
+"slug":"vlaardingen"}

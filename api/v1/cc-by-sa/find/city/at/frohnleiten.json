@@ -1,0 +1,17 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":7,
+"country":"AT",
+"label":"Frohnleiten",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-f1605bdfe3","Anna Malvine Kallmus",1878,null,"Frohnleiten","ka"],
+["wp47-wp-e54c51c472","Dora Philippine Kallmus",1881,null,"Frohnleiten","ka"],
+["wp47-wp-543444e4f6","Ignac Weinberger",1903,null,"Frohnleiten","w"],
+["wp47-wp-4f86916245","Ladislaus Weinberger",1899,null,"Frohnleiten","w"],
+["wp47-wp-23c9b834cf","Laura Salz",1910,null,"Frohnleiten","sa"],
+["wp47-wp-bbbea7ea41","Markus Salz",1905,null,"Frohnleiten","sa"],
+["wp47-wp-fb244ca742","Moritz Weinberger",1872,null,"Frohnleiten","w"]
+],
+"slug":"frohnleiten"}

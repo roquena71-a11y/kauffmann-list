@@ -65,10 +65,11 @@
         "Geodaten Stadt Memmingen",
         "Comune di Firenze / Regione Toscana (CC BY 4.0, https://dati.toscana.it/dataset/pietre-d-inciampo)",
         "Ayuntamiento de Madrid, Placas Stolpersteine (CC BY 4.0, https://datos.madrid.es/dataset/300453-0-placas-stolpersteine)",
-        "Landeshauptstadt Kiel / Stadtarchiv Kiel, Stolpersteine in Kiel (CC BY 4.0, https://data.gov.de/suche/daten/stolpersteine-in-kiel)"
+        "Landeshauptstadt Kiel / Stadtarchiv Kiel, Stolpersteine in Kiel (CC BY 4.0, https://data.gov.de/suche/daten/stolpersteine-in-kiel)",
+        "Fondazione Centro di Documentazione Ebraica Contemporanea (CDEC) — I nomi della Shoah Italiana (CC BY 4.0, https://digital-library.cdec.it/)"
       ],
       "source_url": "https://creativecommons.org/licenses/by/4.0/",
-      "description": "Placas añadidas bajo Creative Commons Attribution 4.0 International (Den Haag, Memmingen, Firenze, Madrid, Kiel). Familia separada de cc-by (Berlín, versión no especificada en origen), ODbL y CC0."
+      "description": "Placas municipales y víctimas de la Shoah bajo Creative Commons Attribution 4.0 International (Den Haag, Memmingen, Firenze, Madrid, Kiel y Fondazione CDEC Italia). Familia separada de cc-by (Berlín, versión no especificada en origen), ODbL y CC0."
     },
     "cc0-opendata": {
       "license": "CC0-1.0",

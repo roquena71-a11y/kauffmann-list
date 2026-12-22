@@ -1,0 +1,17 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":7,
+"country":"DE",
+"label":"Ellwangen (Jagst)",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-0c7f331151","Babette Levi",1856,"memorial","Schmiedstraße 5",48.96186,10.13038],
+["wpgeo47-wp-9cab39e3e5","Hilda Müller",1911,"memorial","Amtsgasse 6",48.96042,10.13264],
+["wpgeo47-wp-f5212f4a6c","Julius Levi",1889,"memorial","Schmiedstraße 5",48.96186,10.13038],
+["wpgeo47-wp-c59ba5ee80","Lea Levi",1893,"memorial","Apothekergasse 3",48.96135,10.13316],
+["wpgeo47-wp-a50d076e5f","Melanie Levi",1895,"memorial","Schmiedstraße 5",48.96186,10.13038],
+["wpgeo47-wp-971c9503e5","Rosa Heinrich",1869,"memorial","Sebastiansgraben 27",48.9628,10.13353],
+["wpgeo47-wp-186aac2ab1","Sigmund Levi",1884,"memorial","Apothekergasse 3",48.96135,10.13316]
+],
+"slug":"ellwangen-jagst"}

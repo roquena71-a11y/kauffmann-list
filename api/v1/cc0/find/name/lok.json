@@ -1,11 +1,17 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"lok",
 "rows":[
+["lok","wd-Q142434368","Loek Verstrijden",1918,1942,null,"ve"],
+["lok","wd-Q60313707","Loek Zwartser",1908,1944,null,"zw"],
 ["lokesch","wd-Q105559493","Bedřich Lokesch",1908,null,null,"lok"],
+["lokesch","wd-Q106821171","Eduard Lokesch",1899,1942,null,"lok"],
 ["lokesch","wd-Q105469072","Hans Lokesch",1900,null,null,"lok"],
+["lokesch","wd-Q106821172","Paul Lokesch",1905,1942,null,"lok"],
 ["lokeschova","wd-Q105559494","Frieda Lokeschová",1880,null,null,"lok"],
 ["lokeschova","wd-Q105559495","Hedvika Lokeschová",1874,1942,"Konzentrationslager Theresienstadt","lok"],
 ["lokeschova","wd-Q105559496","Irena Lokeschová",1887,null,null,"lok"],
-["lokodosch","wd-Q105512780","Mikajl Lokodosch",1923,1945,null,"lok"]
+["lokiec","wd-Q11786073","Motel Łokieć",1897,1942,null,"lok"],
+["lokodosch","wd-Q105512780","Mikajl Lokodosch",1923,1945,null,"lok"],
+["loksch","wd-Q105365849","Marcel Loksch",1923,null,null,"lok"]
 ]}

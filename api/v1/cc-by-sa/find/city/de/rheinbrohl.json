@@ -1,0 +1,17 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":7,
+"country":"DE",
+"label":"Rheinbrohl",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-e37088a75b","Berta Jonas",1886,null,"Rheinbrohl","j"],
+["wp47-wp-6ae27e5737","Hermann Wolff",1890,null,"Rheinbrohl","w"],
+["wp47-wp-1df060096a","Herta Wolff",1907,null,"Rheinbrohl","w"],
+["wp47-wp-53c335c111","Josef Jonas",1876,null,"Rheinbrohl","j"],
+["wp47-wp-a7b4afcaee","Leo Wolff",1889,null,"Rheinbrohl","w"],
+["wp47-wp-19c3dcc101","Mathilde Wolff",1896,null,"Rheinbrohl","w"],
+["wp47-wp-0ab44bc5a5","Paula Wolff",1891,null,"Rheinbrohl","w"]
+],
+"slug":"rheinbrohl"}

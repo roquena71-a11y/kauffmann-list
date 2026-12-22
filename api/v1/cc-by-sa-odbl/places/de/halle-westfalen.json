@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":6,
+"country":"DE",
+"label":"Halle (Westfalen)",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-c4b226182f","Hans Isenberg",1914,"memorial","Lange Straße 61",52.06,8.36422],
+["wpgeo47-wp-9ca607e862","Ida Herzberg",1885,"memorial","Lange Straße 61",52.06,8.36422],
+["wpgeo47-wp-5a3ce332d1","Klara Isenberg",1911,"memorial","Lange Straße 61",52.06,8.36422],
+["wpgeo47-wp-608edf8ac1","Leopold Weinberg",1900,"memorial","Lange Straße 61",52.06,8.36422],
+["wpgeo47-wp-e0dc4997de","Moritz Isenberg",1883,"memorial","Lange Straße 61",52.06,8.36422],
+["wpgeo47-wp-13b8497a08","Thekla Isenberg",1889,"memorial","Lange Straße 61",52.06,8.36422]
+],
+"slug":"halle-westfalen"}

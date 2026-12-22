@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"kary",
 "rows":[
 ["kary","wd-Q105464862","Alfred Kary",1896,null,null,"kar"],
@@ -8,6 +8,8 @@
 ["kary","wd-Q105354815","Fritzi Kary",1859,1942,"Konzentrationslager Theresienstadt","kar"],
 ["kary","wd-Q105464865","Heinrich Kary",1868,1942,"Konzentrationslager Theresienstadt","kar"],
 ["kary","wd-Q105464866","Hilde Kary",1903,null,null,"kar"],
+["kary","wd-Q105464867","Ilse Kary",1930,null,null,"kar"],
+["kary","wd-Q104545718","Kary Fabian",1921,null,null,"fab"],
 ["kary","wd-Q105354817","Moritz Kary",1892,null,null,"kar"],
 ["kary","wd-Q105354816","Susette Kary",1858,1942,"Konzentrationslager Theresienstadt","kar"],
 ["karyova","wd-Q105518493","Alice Karyová",1910,null,null,"kar"],

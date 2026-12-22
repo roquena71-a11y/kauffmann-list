@@ -1,0 +1,22 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"zr",
+"rows":[
+["zrcek","wd-Q115737908","Josef Zrcek",1909,1945,null,"zr"],
+["zrunkova","wd-Q105641270","Žofie Zrunková",1882,null,null,"zr"],
+["zrzava","wd-Q105641271","Adéla Zrzavá",1872,1944,"Konzentrationslager Theresienstadt","zr"],
+["zrzava","wd-Q105641276","Chaje J. Zrzavá",1894,null,null,"zr"],
+["zrzava","wd-Q105641272","Eleonora Zrzavá",1895,null,null,"zr"],
+["zrzava","wd-Q105641273","Eva Marie Zrzavá",1923,null,null,"zr"],
+["zrzava","wd-Q105641274","Františka Zrzavá",1899,null,null,"zr"],
+["zrzava","wd-Q105641275","Hedvika Zrzavá",1917,null,null,"zr"],
+["zrzava","wd-Q105641277","Irena Zrzavá",1924,null,null,"zr"],
+["zrzava","wd-Q105641280","Mariana Zrzavá",1921,null,null,"zr"],
+["zrzava","wd-Q105641283","Valerie Zrzavá",1897,null,null,"zr"],
+["zrzavy","wd-Q106822374","Irene Zrzavy",1924,1943,null,"zr"],
+["zrzavy","wd-Q111985580","Jindřich Zrzavý",1891,1942,null,"zr"],
+["zrzavy","wd-Q105641278","Jiří Zrzavý",1929,null,null,"zr"],
+["zrzavy","wd-Q105641279","Kamil Zrzavý",1892,null,null,"zr"],
+["zrzavy","wd-Q105641281","Rudolf Zrzavý",1898,null,null,"zr"],
+["zrzavy","wd-Q95181376","Vilém Zrzavý",1895,1942,"Zamość","zr"]
+]}

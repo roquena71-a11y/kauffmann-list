@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":12,
+"country":"NL",
+"label":"Hoeksche Waard",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-17d9403c15","Antje Zwarenstein",1872,"memorial","Voorstraat 28",51.7276,4.43802],
+["wp47-wp-0d3f5ee83b","Bertha Zwarenstein",1911,"memorial","Kerkstraat 35",51.74428,4.55237],
+["wp47-wp-d16508185d","Cornelia Zwarenstein",1915,"memorial","Kerkstraat 35",51.74428,4.55237],
+["wp47-wp-58f1b6f5f4","Eva Zwarenstein",1876,"memorial","Kerkstraat 37",51.74432,4.55229],
+["wp47-wp-75aa13ce7f","Jacob Zwarenstein",1877,"memorial","Voorstraat 28",51.7276,4.43802],
+["wp47-wp-271ebe2ff5","Kaatje Zwarenstein",1873,"memorial","Kerkstraat 37",51.74432,4.55229],
+["wp47-wp-8b11962efc","Mijntje Zwarenstein",1873,"memorial","Kerkstraat 10",51.7436,4.55328],
+["wp47-wp-af7d5b73ff","Pinas Zwarenstein",1870,"memorial","Kerkstraat 35",51.74428,4.55237],
+["wp47-wp-d2b05eda32","Rebekka van Coevorden",1890,"memorial","Kerkstraat 62",51.74475,4.55036],
+["wp47-wp-d7a37977fe","Ruben Salomon van Coevorden",1883,"memorial","Kerkstraat 62",51.74475,4.55036],
+["wp47-wp-0a4076169c","Sientje Zwarenstein",1875,"memorial","Kerkstraat 10",51.7436,4.55328],
+["wp47-wp-f923f6e74f","Sophia van Coevorden-de Jong",1889,"memorial","Kerkstraat 62",51.74475,4.55036]
+],
+"slug":"hoeksche-waard"}

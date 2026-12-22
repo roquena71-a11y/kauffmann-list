@@ -1,0 +1,9 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"frig",
+"rows":[
+["friger","wd-Q95109433","Leib Friger",1912,1942,"Vernichtungslager Belzec","frig"],
+["friger","wd-Q95125246","Volf Friger",1923,1943,"Sankt Petersburg","frig"],
+["friger","wd-Q94976626","Yitzkhak Friger",1903,1942,"Vernichtungslager Belzec","frig"],
+["frigyes","wd-Q95109891","Frigyes Prager",1894,1944,"KZ Auschwitz","pra"]
+]}

@@ -2,11 +2,11 @@
 "count":2,
 "country":"PL",
 "label":"KZ Fürstengrube",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
 ["wd-Q653614","Gideon Klein",1919,1945,"KZ Fürstengrube","klein_"],
-["wd-Q18564442","Gustav Schorsch",1918,1945,"KZ Fürstengrube","scho"]
+["wd-Q18564442","Gustav Schorsch",1918,1945,"KZ Fürstengrube","schor"]
 ],
 "slug":"kz-furstengrube"}

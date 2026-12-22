@@ -1,0 +1,6 @@
+{"count":1,
+"meta":{"attribution":["© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)","Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/odbl/index.json","family":"odbl","generated":"2026-12-22","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","source_url":"https://www.openstreetmap.org/copyright"},
+"people":[
+{"birth_date":"1889","death_date":"1942","fate":"unknown","field_sources":{"birth_date":["osm47_opendata"],"death_date":["osm47_opendata"],"fate":["osm47_opendata"],"name":["osm47_opendata"]},"id":"osm47-n13719043795","identifiers":{},"memorials":[{"country":"CZ","lat":49.4708179,"lon":17.9664252,"memorial_id":"n13719043795","source_id":"osm47_opendata","type":"stolperstein"}],"name":"Josefina Wolfová","sources":[{"attribution":"© OpenStreetMap contributors (ODbL 1.0, https://www.openstreetmap.org/copyright)","license":"ODbL-1.0","license_url":"https://opendatacommons.org/licenses/odbl/1-0/","record_id":"n13719043795","retrieved":"2026-12-06","source_id":"osm47_opendata"}]}
+],
+"prefix":"wolfo"}

@@ -1,0 +1,15 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":5,
+"country":"DE",
+"label":"Bacharach",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-9ae19836d6","Antonie Herzberg",1862,"memorial","Bauerstraße 5/Ecke Langstraße",50.0593,7.76881],
+["wp47-wp-c11efa956d","Emma Keller",1893,"memorial","Langstraße 43",50.05963,7.76875],
+["wp47-wp-0dc9bcbff9","Heinrich Paff",1895,"memorial","Langstraße 25",50.05858,7.76879],
+["wp47-wp-b0395fe721","Marie C. Louise Jeiter",1891,"memorial","Oberstraße 5",50.0577,7.7684],
+["wp47-wp-c0edfa3e4d","Willi Keller",1894,"memorial","Langstraße 43",50.05963,7.76875]
+],
+"slug":"bacharach"}

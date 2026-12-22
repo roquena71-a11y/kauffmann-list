@@ -1,0 +1,15 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":5,
+"country":"DE",
+"label":"Germersheim",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-25864cb1e4","Antonie „toni“ Mohr",1889,"memorial","Hauptstraße 23",49.21961,8.37361],
+["wp47-wp-340ea66090","Auguste Dreyfuss",1859,"memorial","Oberamtsstraße 14",49.21878,8.37247],
+["wp47-wp-134a6b6030","Augustine “gustel” Töpfer",1895,"memorial","17er-Straße 13",49.21635,8.3728],
+["wp47-wp-7ddb9cd4af","Ferdinand Kahn",1895,"memorial","Hauptstraße 10",49.21885,8.37384],
+["wp47-wp-2df78eaac0","Noё Rosenbaum",1864,"memorial","Hauptstraße 9",49.21867,8.37402]
+],
+"slug":"germersheim"}

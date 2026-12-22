@@ -1,0 +1,13 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"fraj",
+"rows":[
+["frajde","wd-Q104409776","Frajde Lorja Borodowitsch",1862,1943,"Konzentrationslager Theresienstadt","bor"],
+["frajdla","wd-Q104546608","Frajdla Feiwelesová",1896,null,null,"fei"],
+["frajdla","wd-Q105610913","Frajdla Strotzbergová",1894,null,null,"stro"],
+["frajmark","wd-Q104544411","Noach Frajmark",1933,null,null,"fraj"],
+["frajova","wd-Q106820054","Johana Frajová",1899,1942,null,"fraj"],
+["frajt","wd-Q104548605","Otakar Frajt",1908,1945,"Litoměřice","fraj"],
+["frajtova","wd-Q104548603","Adéla Frajtová",1912,null,null,"fraj"],
+["frajudla","wd-Q105454494","Frajudla Neumann",1873,1943,"Konzentrationslager Theresienstadt","neuman"]
+]}

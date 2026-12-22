@@ -1,0 +1,17 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":7,
+"country":"NL",
+"label":"Hoogeveen",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-b1ffff8661","Benjamin David Polak",1909,null,"Hoogeveen","p"],
+["wpgeo47-wp-4b5b3ebcf2","Geert Stukje",1896,null,"Hoogeveen","st"],
+["wpgeo47-wp-231a3e09ed","Hermannus Polak",1871,null,"Hoogeveen","p"],
+["wpgeo47-wp-6cee604e5b","Jan van der Helm",1911,null,"Hoogeveen","h"],
+["wpgeo47-wp-c5b0bfff4d","Otto Zomer",1898,null,"Hoogeveen","z"],
+["wpgeo47-wp-b579d1eb9c","Rosette Polak-Gersons",1878,null,"Hoogeveen","p"],
+["wpgeo47-wp-ab1722c0de","Theodorus Jacobus Carper",1897,null,"Hoogeveen","c"]
+],
+"slug":"hoogeveen"}

@@ -1,8 +1,9 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ps",
 "rows":[
 ["psakhia","wd-Q95118760","Psakhia Fogelfanger",1902,1942,"Vernichtungslager Belzec","fo"],
+["pscheidl","wd-Q111978537","Josef Pscheidl",1921,null,null,"ps"],
 ["psenna","wd-Q95126466","Rashka Psenna",1893,1941,"KZ Majdanek","ps"],
 ["psenna","wd-Q94975682","Yosef Psenna",1891,1941,"KZ Majdanek","ps"],
 ["psheborski","wd-Q95110571","Olek Psheborski",1917,1942,"Vilnius","ps"],
@@ -124,6 +125,8 @@
 ["pshititzki","wd-Q95113359","Yokheved Pshititzki",1916,1940,"Warschau","ps"],
 ["pshizorski","wd-Q95126058","Feiga Pshizorski",1901,1942,"Warschauer Ghetto","ps"],
 ["pshizorski","wd-Q94976726","Yosef Pshizorski",1913,1942,"Warschauer Ghetto","ps"],
+["psota","wd-Q115737132","František Psota",1907,1942,null,"ps"],
+["psota","wd-Q115736832","Vladimír Psota",1906,1941,null,"ps"],
 ["pszenica","wd-Q95106557","Ester Pszenica",1902,1939,"Serock","ps"],
 ["pszenica","wd-Q95127398","Pesakh Pszenica",1917,1939,"Serock","ps"]
 ]}

@@ -1,11 +1,12 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":30878,
+"count":30882,
 "country":"CZ",
 "label":"Konzentrationslager Theresienstadt",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":4,
 "pages":8,
 "rows":[
+["wd-Q105373528","Henriette Michaelis",1875,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105373739","Henriette Mielziner",1856,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105374160","Henriette Moser",1866,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105374270","Henriette Moses",1872,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
@@ -4004,7 +4005,6 @@
 ["wd-Q104707585","Josef Hirsch",1865,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104707586","Josef Hirsch",1866,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104704513","Josef Hirschler",1896,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q61750987","Josef Hoff",1870,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q104808238","Josef Hoffmann",1861,"death","Konzentrationslager Theresienstadt",50.51028,14.14972]
+["wd-Q61750987","Josef Hoff",1870,"death","Konzentrationslager Theresienstadt",50.51028,14.14972]
 ],
 "slug":"konzentrationslager-theresienstadt"}

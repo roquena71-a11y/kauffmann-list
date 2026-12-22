@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":12,
+"country":"NL",
+"label":"Waterland",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-ddc17fc198","Andries Witmond",1893,"memorial","Kerkstraat 66",52.45917,5.03566],
+["wpgeo47-wp-7997a7a87e","Berendje Witmond-Wolf",1897,"memorial","Kerkstraat 66",52.45917,5.03566],
+["wpgeo47-wp-d11afab064","Betje Abrahams-Wolf",1893,"memorial","Noordeinde 108",52.46248,5.0353],
+["wpgeo47-wp-1486d1006c","Eliëzer Abrahams",1886,"memorial","Niesenoortsburgwal 1",52.45815,5.03692],
+["wpgeo47-wp-e4f184bd3f","Gerrit Abrahams",1887,"memorial","Noordeinde 108",52.46248,5.0353],
+["wpgeo47-wp-556d2def90","Johanna Cohen-Cohen",1913,"memorial","Tuinstraat 11",52.45981,5.03272],
+["wpgeo47-wp-932df27889","Kaatje Cohen-Pront",1886,"memorial","Fluwelen Burgwal 16",52.45835,5.03563],
+["wpgeo47-wp-2dbe79cea9","Leentje Leuw",1868,"memorial","Oude Zijds Burgwal 44",52.46236,5.0343],
+["wpgeo47-wp-f5497680cb","Louis Cohen",1910,"memorial","Tuinstraat 11",52.45981,5.03272],
+["wpgeo47-wp-13735e0f74","Mozes Cohen",1888,"memorial","Fluwelen Burgwal 16",52.45835,5.03563],
+["wpgeo47-wp-baf51ba75d","Saartje Abrahams-Truder",1889,"memorial","Niesenoortsburgwal 1",52.45815,5.03692],
+["wpgeo47-wp-efae248829","Saartje Leuw",1872,"memorial","Oude Zijds Burgwal 44",52.46236,5.0343]
+],
+"slug":"waterland"}

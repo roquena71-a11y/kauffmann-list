@@ -1,0 +1,14 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":4,
+"country":"NL",
+"label":"Twenterand",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-74948a0771","Betje de Haas-Cohen",1893,"memorial","Westeinde 73",52.41146,6.62371],
+["wpgeo47-wp-51ac5c4f5f","Juliëtte Anna Schaap-Salomonson",1892,"memorial","Westeinde 264",52.40957,6.61726],
+["wpgeo47-wp-a8b18cc3d4","Julius Gesinus de Haas",1883,"memorial","Westeinde 73",52.41146,6.62371],
+["wpgeo47-wp-3045847fdc","Koopman Schaap",1882,"memorial","Westeinde 264",52.40957,6.61726]
+],
+"slug":"twenterand"}

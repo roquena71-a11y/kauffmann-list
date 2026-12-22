@@ -1,0 +1,19 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":9,
+"country":"IT",
+"label":"Meran",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-91a4c0df90","Caterina Rapaport Zadra",1897,null,"Meran","z"],
+["wpgeo47-wp-4595254079","David Apfel",1871,null,"Meran","a"],
+["wpgeo47-wp-aeb561a13f","Emilio Loewy",1878,null,"Meran","l"],
+["wpgeo47-wp-1c10902746","Francesca Stern De Salvo",1904,null,"Meran","sa"],
+["wpgeo47-wp-2fa58ebda5","Geltrude Benjamin",1887,null,"Meran","b"],
+["wpgeo47-wp-e44f0aec75","Giuseppe Israel Honig",1860,null,"Meran","h"],
+["wpgeo47-wp-a360809000","Lorenzo Inama",1897,null,"Meran","i"],
+["wpgeo47-wp-f48e047b7d","Ludovico Balog",1893,null,"Meran","b"],
+["wpgeo47-wp-74117dcc0a","Siegfrido Loewy",1906,null,"Meran","l"]
+],
+"slug":"meran"}

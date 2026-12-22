@@ -1,0 +1,13 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"pai",
+"rows":[
+["paia","wd-Q94975821","Paia Peretz",1883,1942,"Żelechów","pere"],
+["paika","wd-Q105464962","Paika Pauline Kaufmann",1865,null,null,"kau"],
+["pais","wd-Q105655030","Benjamin Pais",1915,1945,"KZ Bergen-Belsen","pai"],
+["pais","wd-Q142267586","Hijman Pais",1920,1943,null,"pai"],
+["pais","wd-Q105655031","Meijer Pais",1912,1945,"KZ Bergen-Belsen","pai"],
+["pais","wd-Q105655032","Mina Pais-Marcus",1912,null,null,"pai"],
+["pais","wd-Q95123560","Yitzkhak Pais",1888,1944,"Kaunas","pai"],
+["paisach","wd-Q105455277","Reisel Paisach",1872,null,null,"pai"]
+]}

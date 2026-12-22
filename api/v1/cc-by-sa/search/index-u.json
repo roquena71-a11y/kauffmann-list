@@ -1,0 +1,23 @@
+{"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"prefix":"u",
+"rows":[
+["wp47-wp-87dc56d286","Jan Uher",1891,null,49.47368,17.11869,"u"],
+["wp47-wp-825ab7c9e3","Friedrich Uhl",1884,"Rot am See",49.27829,10.08958,"u"],
+["wp47-wp-124f76de9c","Emma Ullendorf",1874,"Gelsenkirchen",51.50688,7.09797,"u"],
+["wp47-wp-5399a08cc7","Ernst Ullendorf",1879,"Gelsenkirchen",51.50688,7.09797,"u"],
+["wp47-wp-8866424827","Hans-Heinrich Ullendorf",1910,"Gelsenkirchen",51.50688,7.09797,"u"],
+["wp47-wp-01dc70bd1f","Adolf Ullmann",1877,"Worms",49.63346,8.35894,"u"],
+["wp47-wp-402aadec65","Jindřich Ullmann",1893,null,48.97754,14.48085,"u"],
+["wp47-wp-0e0866252d","Anna Ullmannová",1896,null,48.97754,14.48085,"u"],
+["wp47-wp-c2048a92d0","Pauline Ullstein",1854,"Meiningen",50.56517,10.41682,"u"],
+["wp47-wp-f80ed98a79","Giel Ummels",1908,"Maastricht",50.84884,5.69258,"u"],
+["wp47-wp-d7bbf98d47","Mathieu Ummels",1907,"Maastricht",50.85031,5.6914,"u"],
+["wp47-wp-c9559f0d92","Richard Ungermann",1908,"Velten",52.6935,13.17167,"u"],
+["wp47-wp-dcaa34c616","Anna Untersalmberger",1888,null,47.6911,13.08223,"u"],
+["wp47-wp-16300ba205","Melitta Urbancic",1902,"Graz",47.05672,15.46744,"u"],
+["wp47-wp-bb7625dff5","Victor Urbancic",1903,"Graz",47.05672,15.46744,"u"],
+["wp47-wp-c35e4a81fd","Nochim Uscherenko",1888,"Neustrelitz",53.36215,13.06371,"u"],
+["wp47-wp-064577b74b","Edoardo Usigli",1876,null,45.44295,12.32193,"u"],
+["wp47-wp-39901fca2c","Guido Usigli",1873,null,45.40611,11.87511,"u"]
+]}

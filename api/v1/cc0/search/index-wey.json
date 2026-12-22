@@ -1,0 +1,21 @@
+{"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"wey",
+"rows":[
+["wd-Q108811585","Vincent Weyand",1921,null,null,null,"wey"],
+["wd-Q105460902","Abraham Weyl",1869,null,null,null,"wey"],
+["wd-Q105460907","Anna Weyl",1880,null,null,null,"wey"],
+["wd-Q105461518","Anna Weyl",1867,"Berlin",52.51667,13.38333,"wey"],
+["wd-Q105461519","Aurelie Weyl",1875,"Konzentrationslager Theresienstadt",50.51028,14.14972,"wey"],
+["wd-Q105460963","Clara Weyl",1882,null,null,null,"wey"],
+["wd-Q105461520","David Weyl",1870,null,null,null,"wey"],
+["wd-Q105460920","Ella Weyl",1889,"Berlin",52.51667,13.38333,"wey"],
+["wd-Q105460925","Ernst Weyl",1873,null,null,null,"wey"],
+["wd-Q105461522","Franziska Weyl",1861,"Konzentrationslager Theresienstadt",50.51028,14.14972,"wey"],
+["wd-Q12407463","Heinrich Weyl",1866,null,null,null,"wey"],
+["wd-Q112543518","Julius Weyl",1874,null,null,null,"wey"],
+["wd-Q105461523","Lucie Weyl",1884,"Berlin",52.51667,13.38333,"wey"],
+["wd-Q94917163","Max Weyl",1873,"Berlin",52.51667,13.38333,"wey"],
+["wd-Q105656156","Philip Weyl",1897,null,null,null,"wey"],
+["wd-Q105461525","Siegfried Weyl",1881,"Konzentrationslager Theresienstadt",50.51028,14.14972,"wey"]
+]}

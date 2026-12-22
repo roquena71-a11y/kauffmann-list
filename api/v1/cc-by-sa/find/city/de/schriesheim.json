@@ -1,0 +1,19 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":9,
+"country":"DE",
+"label":"Schriesheim",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-c07ff3953d","Andreas Maier",1896,null,"Schriesheim","ma"],
+["wp47-wp-54e97ff21c","Babette Marx",1873,null,"Schriesheim","ma"],
+["wp47-wp-695541ce69","Bella Weinberg",1893,null,"Schriesheim","w"],
+["wp47-wp-204e4096f7","Bertha Oppenheimer",1869,null,"Schriesheim","o"],
+["wp47-wp-ca1484fc39","Dina Marx",1913,null,"Schriesheim","ma"],
+["wp47-wp-bce9d6b912","Ferdinand Marx",1870,null,"Schriesheim","ma"],
+["wp47-wp-b0e086c44a","Frieda Maier",1900,null,"Schriesheim","ma"],
+["wp47-wp-177fb6fd27","Hermann Weinberg",1893,null,"Schriesheim","w"],
+["wp47-wp-bb752371b4","Margarethe Hauser",1899,null,"Schriesheim","ha"]
+],
+"slug":"schriesheim"}

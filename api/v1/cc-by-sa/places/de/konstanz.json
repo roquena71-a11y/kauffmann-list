@@ -1,0 +1,20 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":10,
+"country":"DE",
+"label":"Konstanz",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-92412cc9fd","Adolf Katzenellenbogen",1901,"memorial","Ruppanerstraße 13",47.68453,9.20459],
+["wp47-wp-561a04bd3d","Anna Mayer",1909,"memorial","Friedrichstr. 11",47.67463,9.18379],
+["wp47-wp-a32c406955","Anna Meissner",1875,"memorial","Leinerstr. 3",47.66101,9.16858],
+["wp47-wp-67e1b81e63","Erwin Meissner",1900,"memorial","Leinerstr. 3",47.66101,9.16858],
+["wp47-wp-3e6058a850","Hermann Mayer",1898,"memorial","Mainaustr. 209",47.69362,9.19206],
+["wp47-wp-30ecacf664","Johann Wieland",1864,"memorial","Kreuzlingerstr. 20",47.6577,9.17069],
+["wp47-wp-2345df3eb3","Lothar Meissner",1910,"memorial","Leinerstr. 3",47.66101,9.16858],
+["wp47-wp-46aac5e1c5","Siegfried Meissner",1874,"memorial","Leinerstr. 3",47.66101,9.16858],
+["wp47-wp-27e80fcf5f","Theresia Miller",1870,"memorial","Litzelstetterstraße 41",47.69253,9.14921],
+["wp47-wp-9f1db33d30","Valentin Wipplinger",1887,"memorial","Obere Laube 61",47.66048,9.17172]
+],
+"slug":"konstanz"}

@@ -1,0 +1,20 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":10,
+"country":"DE",
+"label":"Lichtenau (Westfalen)",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-c582d07428","Berta Blumenfeld",1886,null,"Lichtenau (Westfalen)","bl"],
+["wp47-wp-060a60536f","Ella Daniela Reinhold",1890,null,"Lichtenau (Westfalen)","r"],
+["wp47-wp-768f3e5c7f","Frieda Buchdahl",1882,null,"Lichtenau (Westfalen)","bu"],
+["wp47-wp-1ad0365424","Hilda Archenhold",1886,null,"Lichtenau (Westfalen)","a"],
+["wp47-wp-cec9a7a52c","Jacob Back",1875,null,"Lichtenau (Westfalen)","ba"],
+["wp47-wp-0d7bc9ba5f","Johanna Buchdahl",1888,null,"Lichtenau (Westfalen)","bu"],
+["wp47-wp-1d422a5c31","Selma Bernhard",1914,null,"Lichtenau (Westfalen)","be"],
+["wp47-wp-0811e7e7f2","Selma Buchdahl",1893,null,"Lichtenau (Westfalen)","bu"],
+["wp47-wp-bfb42bb382","Siegmund Reinhold",1895,null,"Lichtenau (Westfalen)","r"],
+["wp47-wp-348a3c2678","Wilhelmine Schnellenberg",1886,null,"Lichtenau (Westfalen)","sc"]
+],
+"slug":"lichtenau-westfalen"}

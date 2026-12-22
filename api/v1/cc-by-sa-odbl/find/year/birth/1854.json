@@ -1,0 +1,17 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":8,
+"kind":"birth",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-3ba3121499","Elisabeth de Leeuw-Mesritz",1854,null,"Winterswijk","l"],
+["wpgeo47-wp-5eaa334bbc","Fanny Heinemann-Kunstmann",1854,null,"Gouda","h"],
+["wpgeo47-wp-e20327537c","Isaak Bodenheimer",1854,null,"Waibstadt","b"],
+["wpgeo47-wp-d60b488973","Mietje Urbach-Roozendaal",1854,null,"Deventer","u"],
+["wpgeo47-wp-70e826d84a","Nanny Steindler",1854,null,"Themar","st"],
+["wpgeo47-wp-6dbe63176c","Rebecca Denneboom-Danneboom",1854,null,null,"d"],
+["wpgeo47-wp-f90557f3b7","Rika Mildenberg",1854,null,"Lengerich","m"],
+["wpgeo47-wp-2265a6b5e5","Salomon Kirchheimer",1854,null,"Künzelsau","k"]
+],
+"year":1854}

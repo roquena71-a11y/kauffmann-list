@@ -1,0 +1,21 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":11,
+"country":"NL",
+"label":"Coevorden",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-deab9f3606","David Bierman",1892,null,"Coevorden","b"],
+["wpgeo47-wp-21f450d015","David Jonas Bierman",1897,null,"Coevorden","b"],
+["wpgeo47-wp-052688e954","Eva Bierman-Nijveen",1870,null,"Coevorden","b"],
+["wpgeo47-wp-da6e549e0a","Frouwke Bierman-Bollegraaf",1897,null,"Coevorden","b"],
+["wpgeo47-wp-cf0e678c09","Hartog Zilverberg",1885,null,"Coevorden","z"],
+["wpgeo47-wp-296ff5b71d","Izäak Bierman",1861,null,"Coevorden","b"],
+["wpgeo47-wp-10b08e2bff","Izäak Jonas Bierman",1904,null,"Coevorden","b"],
+["wpgeo47-wp-700ff72a98","Jetta Bierman-Cohen",1896,null,"Coevorden","b"],
+["wpgeo47-wp-e24d47b370","Petronella de Levie",1888,null,"Coevorden","l"],
+["wpgeo47-wp-ac966d6a29","Simon Bierman",1901,null,"Coevorden","b"],
+["wpgeo47-wp-994db539f7","Susanna Zilverberg-ten Brink",1889,null,"Coevorden","b"]
+],
+"slug":"coevorden"}

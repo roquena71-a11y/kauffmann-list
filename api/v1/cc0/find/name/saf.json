@@ -1,10 +1,13 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"saf",
 "rows":[
+["safar","wd-Q95175995","Bohumil Šafář",1890,1945,null,"saf"],
 ["safar","wd-Q105652821","David Šafář",1911,1942,null,"saf"],
 ["safar","wd-Q105652822","Rudolf Šafář",1909,null,null,"saf"],
 ["safarik","wd-Q106471349","Emma Safarik",1893,null,null,"saf"],
+["safarik","wd-Q115736993","Jindřich Šafařík",1906,1942,null,"saf"],
+["safarik","wd-Q115737225","Václav Šafařík",1915,1942,null,"saf"],
 ["safier","wd-Q105651228","Eduard Safier",1904,null,null,"saf"],
 ["safier","wd-Q105595702","Oskar Safier",1879,null,null,"saf"],
 ["safir","wd-Q105650853","František Safir",1920,1943,null,"saf"],
@@ -22,5 +25,6 @@
 ["safran","wd-Q105473380","Chajem Samie Safran",1869,1942,"Konzentrationslager Theresienstadt","_"],
 ["safran","wd-Q105473382","Jentel Safran",1868,null,"Konzentrationslager Theresienstadt","_"],
 ["safranova","wd-Q105595703","Bronislava Safranová",1883,null,null,"saf"],
-["safrany","wd-Q105657594","Adolf Safrany",1909,1942,"KZ Mauthausen","saf"]
+["safrany","wd-Q105657594","Adolf Safrany",1909,1942,"KZ Mauthausen","saf"],
+["safrys","wd-Q116485753","Severin Safrys",1903,1942,null,"saf"]
 ]}

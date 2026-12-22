@@ -1,0 +1,17 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":7,
+"country":"NL",
+"label":"Bergen op Zoom",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-e367c3f320","Elisabeth Stibbe-van Loon",1890,null,"Bergen op Zoom","l"],
+["wpgeo47-wp-4b10875fe4","Hester van Loon-van Dam",1881,null,"Bergen op Zoom","d"],
+["wpgeo47-wp-441880f7c4","Isaac van Loon",1878,null,"Bergen op Zoom","l"],
+["wpgeo47-wp-7f9ef9cf91","Jacob van Loon",1883,null,"Bergen op Zoom","l"],
+["wpgeo47-wp-fefed41aab","Joost Joseph de Bruin",1906,null,"Bergen op Zoom","b"],
+["wpgeo47-wp-1a66138c20","Joseph Stibbe",1894,null,"Bergen op Zoom","st"],
+["wpgeo47-wp-bd42e71e1f","Julie Fränkel-Lippmann",1884,null,"Bergen op Zoom","f"]
+],
+"slug":"bergen-op-zoom"}

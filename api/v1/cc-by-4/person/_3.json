@@ -1,17 +1,18 @@
 {"columns":["id","people_prefix"],
-"meta":{"attribution":["Gemeente Den Haag (CC BY 4.0, https://data.overheid.nl/dataset/stolpersteine)","Geodaten Stadt Memmingen","Comune di Firenze / Regione Toscana (CC BY 4.0, https://dati.toscana.it/dataset/pietre-d-inciampo)","Ayuntamiento de Madrid, Placas Stolpersteine (CC BY 4.0, https://datos.madrid.es/dataset/300453-0-placas-stolpersteine)","Landeshauptstadt Kiel / Stadtarchiv Kiel, Stolpersteine in Kiel (CC BY 4.0, https://data.gov.de/suche/daten/stolpersteine-in-kiel)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-4/index.json","family":"cc-by-4","generated":"2026-12-21","license":"CC-BY-4.0","license_url":"https://creativecommons.org/licenses/by/4.0/","source_url":"https://creativecommons.org/licenses/by/4.0/"},
+"meta":{"attribution":["Gemeente Den Haag (CC BY 4.0, https://data.overheid.nl/dataset/stolpersteine)","Geodaten Stadt Memmingen","Comune di Firenze / Regione Toscana (CC BY 4.0, https://dati.toscana.it/dataset/pietre-d-inciampo)","Ayuntamiento de Madrid, Placas Stolpersteine (CC BY 4.0, https://datos.madrid.es/dataset/300453-0-placas-stolpersteine)","Landeshauptstadt Kiel / Stadtarchiv Kiel, Stolpersteine in Kiel (CC BY 4.0, https://data.gov.de/suche/daten/stolpersteine-in-kiel)","Fondazione Centro di Documentazione Ebraica Contemporanea (CDEC) — I nomi della Shoah Italiana (CC BY 4.0, https://digital-library.cdec.it/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-4/index.json","family":"cc-by-4","generated":"2026-12-22","license":"CC-BY-4.0","license_url":"https://creativecommons.org/licenses/by/4.0/","source_url":"https://creativecommons.org/licenses/by/4.0/"},
 "rows":[
+["cdec-3","a"],
 ["fi-313681_3","g"],
 ["fi-324265_3","t"],
-["fi-324267_3","s"],
+["fi-324267_3","se"],
 ["fi-327872_3","v"],
-["fi-327875_3","c"],
+["fi-327875_3","ca"],
 ["fi-327877_3","p"],
-["fi-327885_3","c"],
-["fi-328709_3","c"],
+["fi-327885_3","co"],
+["fi-328709_3","ca"],
 ["fi-328712_3","p"],
 ["fi-328713_3","z"],
 ["fi-330783_3","l"],
-["fi-330785_3","s"]
+["fi-330785_3","sp"]
 ],
 "shard":"_3"}

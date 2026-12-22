@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":12,
+"country":"NL",
+"label":"Meierijstad",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-607332725a","Alida Schuijer-van Emmen",1884,"memorial","Hoofdstraat 21",51.61599,5.54372],
+["wp47-wp-cda4cf9186","Arnold van der Sluis",1893,"memorial","Hoofdstraat 65",51.61607,5.54679],
+["wp47-wp-086543ed42","Bertha van der Sluis-de Lange",1901,"memorial","Hoofdstraat 65",51.61607,5.54679],
+["wp47-wp-d0a85f0bfe","Emma de Winter-Cohen",1867,"memorial","Hoofdstraat 21",51.61599,5.54372],
+["wp47-wp-94f2b5fe5b","Erna Sara Neustadt",1893,"memorial","Hoofdstraat 21",51.61599,5.54372],
+["wp47-wp-f7c08f8903","Herman Verheijen",1884,"memorial","Brugstraat 22",51.59649,5.61272],
+["wp47-wp-4633017785","Hertog de Winter",1867,"memorial","Heuvelstraat 16",51.61509,5.54968],
+["wp47-wp-0567ae0754","Isaac Daniel de Winter",1908,"memorial","Heuvelstraat 16",51.61509,5.54968],
+["wp47-wp-5ca2a58493","Joseph de Groot",1860,"memorial","N.C.B.-laan 6",51.61605,5.53471],
+["wp47-wp-24af66b929","Kaatje de Winter",1870,"memorial","Heuvelstraat 15",51.6153,5.54904],
+["wp47-wp-23db3b21a4","Leentje de Winter",1875,"memorial","Heuvelstraat 15",51.6153,5.54904],
+["wp47-wp-083076b5df","Rosa Meijer-de Groot",1868,"memorial","N.C.B.-laan 6",51.61605,5.53471]
+],
+"slug":"meierijstad"}

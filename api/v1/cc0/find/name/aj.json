@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"aj",
 "rows":[
 ["ajakobi","wd-Q104208711","Emma Ajakobi",1870,null,null,"aj"],
@@ -8,5 +8,15 @@
 ["ajakobi","wd-Q104208721","Magdalene Ajakobi",1862,1942,"Konzentrationslager Theresienstadt","aj"],
 ["ajakoby","wd-Q104208725","Johanna Ajakoby",1872,null,null,"aj"],
 ["ajbuszyc","wd-Q94976718","Mendel Ajbuszyc",null,1942,"Polen","aj"],
-["ajnhorn","wd-Q141913138","Frymeta Ajnhorn",1928,1945,null,"aj"]
+["ajnhorn","wd-Q141913138","Frymeta Ajnhorn",1928,1945,null,"aj"],
+["ajzenberg","wd-Q104208728","Iwa Ajzenberg",1934,null,null,"aj"],
+["ajzenberg","wd-Q104208729","Jagodka Ajzenberg",1935,null,null,"aj"],
+["ajzenman","wd-Q104208732","Lejb Ajzenman",1933,null,null,"aj"],
+["ajzenman","wd-Q104208735","Lejzer Ajzenman",1932,null,null,"aj"],
+["ajzik","wd-Q105657414","Ajzik Kruk",1937,null,null,"kru"],
+["ajzyk","wd-Q104420310","Ajzyk Calewicz",1931,null,null,"ca"],
+["ajzyk","wd-Q104674411","Ajzyk Goldsztejn",1935,null,null,"goldsz"],
+["ajzyk","wd-Q105656650","Ajzyk Rubinlicht",1933,null,null,"ru"],
+["ajzyk","wd-Q105657457","Ajzyk Wiszniacki",1932,null,null,"wis"],
+["ajzyk","wd-Q104208738","Mejer Ajzyk",1932,null,null,"aj"]
 ]}

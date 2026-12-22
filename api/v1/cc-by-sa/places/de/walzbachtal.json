@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":6,
+"country":"DE",
+"label":"Walzbachtal",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-90d3af9706","Bertold Friedrich Herbst",1888,"memorial","Bahnhofstraße 2",49.02786,8.57712],
+["wp47-wp-a7ce14eaa7","Gertrud Herbst",1902,"memorial","Jöhlinger Straße 90",49.03176,8.57548],
+["wp47-wp-0abb294ad3","Johanette Metzger",1856,"memorial","Bahnhofstraße 2",49.02786,8.57712],
+["wp47-wp-cbbdcfc22c","Johanna Fried",1874,"memorial","Jöhlinger Straße 83",49.03149,8.57537],
+["wp47-wp-78451c87cd","Lazarus Ludwig Metzger",1855,"memorial","Bahnhofstraße 2",49.02786,8.57712],
+["wp47-wp-468e58c100","Max Klein",1899,"memorial","Jöhlinger Straße 65",49.03068,8.57629]
+],
+"slug":"walzbachtal"}

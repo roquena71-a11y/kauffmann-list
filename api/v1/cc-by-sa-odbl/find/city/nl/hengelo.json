@@ -1,0 +1,21 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":11,
+"country":"NL",
+"label":"Hengelo",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-b530e157c7","Alfred Neumann",1895,null,"Hengelo","n"],
+["wpgeo47-wp-f70aa57f07","Antje van Gelder-de Leeuw",1869,null,"Hengelo","l"],
+["wpgeo47-wp-c0f7300e93","Benjamin van Gelder",1872,null,"Hengelo","g"],
+["wpgeo47-wp-8167846011","Bertha Goedhart-Goldschmidt",1867,null,"Hengelo","g"],
+["wpgeo47-wp-348122294b","Gerrit Visser",1894,null,"Hengelo","v"],
+["wpgeo47-wp-fb23f19ff9","Grietje Mendels-Wolf",1885,null,"Hengelo","m"],
+["wpgeo47-wp-766c40b9a1","Heinrich Cahn",1878,null,"Hengelo","c"],
+["wpgeo47-wp-50ee0a93e1","Henriëtte Steinmann-van Gelder",1901,null,"Hengelo","g"],
+["wpgeo47-wp-cd9b706d43","Julius Steinmann",1888,null,"Hengelo","st"],
+["wpgeo47-wp-80b7d3b66f","Kaatje Goedhart",1858,null,"Hengelo","g"],
+["wpgeo47-wp-8b093beac4","Moritz Schaap",1895,null,"Hengelo","sc"]
+],
+"slug":"hengelo"}

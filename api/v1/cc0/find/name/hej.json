@@ -1,7 +1,13 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"hej",
 "rows":[
 ["hejcmanova","wd-Q104705589","Hedvika Hejcmanová",1900,null,null,"hej"],
-["hejmann","wd-Q104701465","Berta Hejmann",1873,null,"Konzentrationslager Theresienstadt","hej"]
+["hejhal","wd-Q111984549","Karel Hejhal",1906,1943,null,"hej"],
+["hejl","wd-Q111984551","František Hejl",1900,1943,null,"hej"],
+["hejl","wd-Q111977877","Miroslav Hejl",1918,null,null,"hej"],
+["hejlova","wd-Q115737518","Milada Hejlová",1906,1942,null,"hej"],
+["hejma","wd-Q112845599","Bohumil Hejma",1886,null,null,"hej"],
+["hejmann","wd-Q104701465","Berta Hejmann",1873,null,"Konzentrationslager Theresienstadt","hej"],
+["hejna","wd-Q115738242","Stanisław Hejna",1920,1945,null,"hej"]
 ]}

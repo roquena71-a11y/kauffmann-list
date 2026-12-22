@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":12,
+"country":"NL",
+"label":"Montferland",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-013486637e","Abraham Kamp",1877,null,"Montferland","k"],
+["wpgeo47-wp-440a620303","David Bloemendaal",1871,null,"Montferland","b"],
+["wpgeo47-wp-ac483b0e82","Dominicus Hylarius Ettema",1897,null,"Montferland","e"],
+["wpgeo47-wp-f46e908090","Hermina Jacobs-Rosenberg",1908,null,"Montferland","j"],
+["wpgeo47-wp-baf507bd38","Herta Kamp",1912,null,"Montferland","k"],
+["wpgeo47-wp-4340a46e51","Jan Ysbrands Galama",1885,null,"Montferland","g"],
+["wpgeo47-wp-4e7b1ad360","Johanna Bloemendaal-Ruhr",1877,null,"Montferland","b"],
+["wpgeo47-wp-db1d544826","Joseph Jacobs",1905,null,"Montferland","j"],
+["wpgeo47-wp-48064fbcb9","Marinus Adrianus van Rooijen",1897,null,"Montferland","r"],
+["wpgeo47-wp-98bc762a9d","Regnerus H.F. Hegge",1912,null,"Montferland","h"],
+["wpgeo47-wp-902c5f071a","Roosjen Cohen-de Leeuw",1900,null,"Montferland","l"],
+["wpgeo47-wp-58e880ec30","Simon Cohen",1891,null,"Montferland","c"]
+],
+"slug":"montferland"}

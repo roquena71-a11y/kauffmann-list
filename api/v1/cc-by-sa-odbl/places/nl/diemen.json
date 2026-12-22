@@ -1,0 +1,18 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":8,
+"country":"NL",
+"label":"Diemen",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-6d57c5acc4","Arnold van Praag",1907,"memorial","Jan Bertsstraat 31",52.34063,4.95686],
+["wpgeo47-wp-da5780cc63","Chaja Ester Rotenberg-Schlomovicz",1907,"memorial","Jan Bertsstraat 14",52.34003,4.95697],
+["wpgeo47-wp-c5263c603f","Erika van Praag-Ruben",1908,"memorial","Jan Bertsstraat 31",52.34063,4.95686],
+["wpgeo47-wp-b33e7a143e","Jakob Ruben",1878,"memorial","Jan Bertsstraat 31",52.34063,4.95686],
+["wpgeo47-wp-65c07c672a","Marcus Israëls",1882,"memorial","Schoolstraat 43",52.34038,4.95869],
+["wpgeo47-wp-625ab6bba3","Maria Israëls-De Beer",1897,"memorial","Schoolstraat 43",52.34038,4.95869],
+["wpgeo47-wp-a67d28eb30","Samuel Rotenberg",1906,"memorial","Jan Bertsstraat 14",52.34003,4.95697],
+["wpgeo47-wp-a17a7183b9","Sara Ruben-Weinberg",1872,"memorial","Jan Bertsstraat 31",52.34063,4.95686]
+],
+"slug":"diemen"}

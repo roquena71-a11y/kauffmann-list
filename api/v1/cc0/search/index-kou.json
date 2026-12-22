@@ -1,0 +1,23 @@
+{"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"kou",
+"rows":[
+["wd-Q106820941","Blanka Kouba",1913,null,null,null,"kou"],
+["wd-Q111984728","Jaroslav Kouba",1905,null,null,null,"kou"],
+["wd-Q111978163","Rudolf Koubec",1887,null,null,null,"kou"],
+["wd-Q105657777","Bozena Koubek",1906,"KZ Auschwitz",50.03583,19.17833,"kou"],
+["wd-Q105526681","Josefina Koubová",1897,null,null,null,"kou"],
+["wd-Q105657776","Katerina Koudeka",1896,"KZ Auschwitz",50.03583,19.17833,"kou"],
+["wd-Q115690424","Ladislav Koudela",1906,null,null,null,"kou"],
+["wd-Q111984731","Adolf Koudelka",1895,null,null,null,"kou"],
+["wd-Q12022704","Jan Koudelka",1889,null,null,null,"kou"],
+["wd-Q131538009","Vladimír Koudelka",1920,null,null,null,"kou"],
+["wd-Q105526682","Arnoštka Koudelková",1880,null,null,null,"kou"],
+["wd-Q115737540","Josefa Koudelová",1900,null,null,null,"kou"],
+["wd-Q111984732","Věra Koudelová",1920,null,null,null,"kou"],
+["wd-Q123258399","Rosa Koukal",1876,null,null,null,"kou"],
+["wd-Q111978167","Milan Koukol",1922,null,null,null,"kou"],
+["wd-Q105650978","Josefa Kounová",1904,null,null,null,"kou"],
+["wd-Q105526684","Marie Valerie Kouřilová",1895,null,null,null,"kou"],
+["wd-Q115744290","František Kousal",1909,null,null,null,"kou"]
+]}

@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":6,
+"country":"NL",
+"label":"Hillegersberg-Schiebroek",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-10d477a40c","Bernhard Wolfgang Hellmann",1903,"memorial","Merellaan 21",51.96268,4.49934],
+["wpgeo47-wp-e478fb0c81","Irene Hellmann-Redlich",1882,"memorial","Merellaan 21",51.96268,4.49934],
+["wpgeo47-wp-993791467d","Izaak van Gelder",1864,"memorial","Juliana van Stolberglaan 71",51.94461,4.47716],
+["wpgeo47-wp-f7330cf0a5","Marianne van Gelder-van Dantzig",1874,"memorial","Juliana van Stolberglaan 71",51.94461,4.47716],
+["wpgeo47-wp-aafa736a53","Philip Reens",1900,"memorial","Straatweg 68a",51.94507,4.48315],
+["wpgeo47-wp-96d01ac490","Sara Reens-Teeboom",1901,"memorial","Straatweg 68a",51.94507,4.48315]
+],
+"slug":"hillegersberg-schiebroek"}

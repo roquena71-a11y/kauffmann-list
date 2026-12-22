@@ -1,0 +1,21 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":11,
+"country":"DK",
+"label":"Syddanmark",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-1c153452c2","Aksel Ejler Andersen",1896,null,"Syddanmark","a"],
+["wpgeo47-wp-54608bf59c","Alfred Philip Møller",1904,null,"Syddanmark","m"],
+["wpgeo47-wp-b384b052c8","Charles Børge Johansen",1915,null,"Syddanmark","j"],
+["wpgeo47-wp-a09d20de5c","Ernst Peter Madsen",1911,null,"Syddanmark","m"],
+["wpgeo47-wp-65f037dbf4","Gunnar Carlo Nielsen",1900,null,"Syddanmark","n"],
+["wpgeo47-wp-7cfff2a890","Gustav Christgau",1900,null,"Syddanmark","c"],
+["wpgeo47-wp-128c46ade8","Jørgen Kelstrup",1913,null,"Syddanmark","k"],
+["wpgeo47-wp-917a51f100","Kai Ibsen",1911,null,"Syddanmark","i"],
+["wpgeo47-wp-a81123d5c0","Karinus Johannes Felsted",1891,null,"Syddanmark","f"],
+["wpgeo47-wp-6af66fc446","Poul Seidenfaden",1915,null,"Syddanmark","se"],
+["wpgeo47-wp-8683ed2eec","Ulrik Dircks",1900,null,"Syddanmark","d"]
+],
+"slug":"syddanmark"}

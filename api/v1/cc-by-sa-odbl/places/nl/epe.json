@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":6,
+"country":"NL",
+"label":"Epe",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-b7e8c23964","André Meijers",1891,"memorial","Polweg 4",52.34893,5.98024],
+["wpgeo47-wp-1f921fc447","Magda Frank-Zilverberg",1885,"memorial","Brinklaan 30",52.34681,5.98678],
+["wpgeo47-wp-7e6972020d","Otto Paul Ehrlich",1898,"memorial","Beekstraat 1",52.34786,5.98297],
+["wpgeo47-wp-3cf42d3d23","Rosette Meijers-Meijers",1891,"memorial","Polweg 4",52.34893,5.98024],
+["wpgeo47-wp-9c2bd1fe84","Sander van Delft",1883,"memorial","Brinklaan 35",52.34655,5.98828],
+["wpgeo47-wp-8cbff465cd","Schoontje Dina van Delft-Kohen",1883,"memorial","Brinklaan 35",52.34655,5.98828]
+],
+"slug":"epe"}

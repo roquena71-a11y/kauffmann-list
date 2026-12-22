@@ -1,0 +1,9 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"prefix":"y",
+"rows":[
+["yohai","wpgeo47-wp-be7b85b8fc","Rebecca Yohai Varon",1882,null,"Mailand","v"],
+["ysbrands","wpgeo47-wp-4340a46e51","Jan Ysbrands Galama",1885,null,"Montferland","g"],
+["yvonne","wpgeo47-wp-8e3d3079fe","Yvonne Salm-Sasserath",1901,null,"Wassenaar","sa"],
+["yzerkoper","wpgeo47-wp-755ed7b044","Samuel Yzerkoper",1881,null,"Zaanstad","y"]
+]}

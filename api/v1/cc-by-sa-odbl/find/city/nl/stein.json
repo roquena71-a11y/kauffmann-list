@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":6,
+"country":"NL",
+"label":"Stein",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-75f993cc37","Bertha Claessen",1896,null,"Stein","c"],
+["wpgeo47-wp-c998f3fd18","Hubertus Wijnands",1900,null,"Stein","w"],
+["wpgeo47-wp-6b10399138","Jan Willem Berix",1907,null,"Stein","b"],
+["wpgeo47-wp-707af5c6a8","Johannes Hubertus Smeets",1889,null,"Stein","sm"],
+["wpgeo47-wp-97060a8981","Johannes Mathijs Tholen",1916,null,"Stein","t"],
+["wpgeo47-wp-96e7a80f30","Nathan Claessen",1863,null,"Stein","c"]
+],
+"slug":"stein"}

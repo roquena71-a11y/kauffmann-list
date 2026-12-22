@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":13,
+"kind":"birth",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-55302f8290","Anna Fröhlich",1853,null,"Bad Mergentheim","f"],
+["wp47-wp-4afa23d35c","Eugenio Elia Chimichi",1853,null,"Roma","c"],
+["wp47-wp-3b4343ff19","Eva Pander",1853,null,"Recklinghausen","p"],
+["wp47-wp-886a407bfb","Jeanette Silberberg",1853,null,"Oelde","si"],
+["wp47-wp-7303398eae","Josef Fleischer",1853,null,null,"f"],
+["wp47-wp-1a53819770","Malwine Hildesheimer",1853,null,"Speyer","hi"],
+["wp47-wp-9673ce4fef","Mathilde Räsener",1853,null,"Stralsund","r"],
+["wp47-wp-574f2fc03b","Mietje Beugeltas-Zegel",1853,null,"Amsterdam","be"],
+["wp47-wp-1d76edd8af","Recha Saalfeldt",1853,null,"Bad Segeberg","sa"],
+["wp47-wp-2b88250442","Siegesmund Gumpertz",1853,null,"Oberhausen","g"],
+["wp47-wp-0cf817170a","Simon Möllrich",1853,null,"Wiesbaden","mo"],
+["wp47-wp-59d46be095","Susanne Ziegelstein",1853,null,"Staufenberg (Hessen)","z"],
+["wp47-wp-02639cd5de","Wilhelmine Marchand",1853,null,"Hamminkeln","ma"]
+],
+"year":1853}

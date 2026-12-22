@@ -1,0 +1,21 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":11,
+"country":"DE",
+"label":"Duisburg",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-18b43866a7","Anna Manheim",1907,null,"Duisburg","ma"],
+["wp47-wp-e8f6ca3f85","August Zgorzelski",1904,null,"Duisburg","z"],
+["wp47-wp-d26156c74b","Ernestine Windmann",1876,null,"Duisburg","w"],
+["wp47-wp-7969144712","Ida Meisels",1896,null,"Duisburg","me"],
+["wp47-wp-c809a58ded","Jacob Hillmann",1890,null,"Duisburg","hi"],
+["wp47-wp-fc4030aacc","Jakob Meisels",1892,null,"Duisburg","me"],
+["wp47-wp-777f008f75","Mendel Manheim",1898,null,"Duisburg","ma"],
+["wp47-wp-e01c306d71","Paul Friederich",1909,null,"Duisburg","f"],
+["wp47-wp-bcccfb2e9d","Reinold Meisels",1916,null,"Duisburg","me"],
+["wp47-wp-a204a4134c","Robert Katzenstein",1886,null,"Duisburg","ka"],
+["wp47-wp-be3d17eedd","Walter Braumann",1897,null,"Duisburg","br"]
+],
+"slug":"duisburg"}

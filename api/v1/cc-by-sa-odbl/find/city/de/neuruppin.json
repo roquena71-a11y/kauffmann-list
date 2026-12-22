@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":6,
+"country":"DE",
+"label":"Neuruppin",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-21a799f5c6","Dr. Arthur Jacoby",1897,null,"Neuruppin","j"],
+["wpgeo47-wp-8bf13c4aba","Edith Frank",1914,null,"Neuruppin","f"],
+["wpgeo47-wp-ce7c0d6dd2","Emilie Drucker",1850,null,"Neuruppin","d"],
+["wpgeo47-wp-b46f0579d7","Emma Anker",1878,null,"Neuruppin","a"],
+["wpgeo47-wp-323c9173bd","Herbert Sch",1911,null,"Neuruppin","sc"],
+["wpgeo47-wp-b194c0201e","Regina Meyerhardt",1876,null,"Neuruppin","m"]
+],
+"slug":"neuruppin"}

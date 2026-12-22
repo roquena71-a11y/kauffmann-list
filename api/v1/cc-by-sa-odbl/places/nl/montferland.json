@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":12,
+"country":"NL",
+"label":"Montferland",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-013486637e","Abraham Kamp",1877,"memorial","Kellenstraat 27",51.87426,6.24449],
+["wpgeo47-wp-440a620303","David Bloemendaal",1871,"memorial","Klinkerstraat 46",51.8757,6.24629],
+["wpgeo47-wp-ac483b0e82","Dominicus Hylarius Ettema",1897,"memorial","Vinkwijkseweg 32",51.89989,6.26511],
+["wpgeo47-wp-f46e908090","Hermina Jacobs-Rosenberg",1908,"memorial","Kellenstraat 2",51.87513,6.24393],
+["wpgeo47-wp-baf507bd38","Herta Kamp",1912,"memorial","Kellenstraat 27",51.87426,6.24449],
+["wpgeo47-wp-4340a46e51","Jan Ysbrands Galama",1885,"memorial","Hofstraat 6",51.87478,6.24231],
+["wpgeo47-wp-4e7b1ad360","Johanna Bloemendaal-Ruhr",1877,"memorial","Klinkerstraat 46",51.8757,6.24629],
+["wpgeo47-wp-db1d544826","Joseph Jacobs",1905,"memorial","Kellenstraat 2",51.87513,6.24393],
+["wpgeo47-wp-48064fbcb9","Marinus Adrianus van Rooijen",1897,"memorial","Hofstraat 6",51.87478,6.24231],
+["wpgeo47-wp-98bc762a9d","Regnerus H.F. Hegge",1912,"memorial","Hofstraat 6",51.87478,6.24231],
+["wpgeo47-wp-902c5f071a","Roosjen Cohen-de Leeuw",1900,"memorial","Marktstraat 31",51.87379,6.24408],
+["wpgeo47-wp-58e880ec30","Simon Cohen",1891,"memorial","Marktstraat 31",51.87379,6.24408]
+],
+"slug":"montferland"}

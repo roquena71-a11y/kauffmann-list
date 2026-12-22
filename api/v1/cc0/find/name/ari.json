@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ari",
 "rows":[
 ["arie","wd-Q95108763","Arie Aizikovics",1915,1943,"KZ Auschwitz","ai"],
@@ -15,10 +15,11 @@
 ["arie","wd-Q95108720","Arie Iakobson",1880,1941,"Daugavpils","i"],
 ["arie","wd-Q95126620","Arie Lantzman",1912,1941,"Ponary","lant"],
 ["arie","wd-Q94976139","Arie Mor",1900,1942,"Mińsk Mazowiecki","mor"],
+["arie","wd-Q105657536","Arie Mroczkowski",1933,null,null,"mr"],
 ["arie","wd-Q95108501","Arie Noimark",1900,1942,"Warschau","no"],
 ["arie","wd-Q95110862","Arie Peltzman",null,1942,"Vernichtungslager Kulmhof","pel"],
-["arie","wd-Q95106047","Arie Perevozkin",1910,1942,"Nemenčinė","per"],
-["arie","wd-Q94976684","Arie Perl",1893,1944,"KZ Auschwitz","per"],
+["arie","wd-Q95106047","Arie Perevozkin",1910,1942,"Nemenčinė","pere"],
+["arie","wd-Q94976684","Arie Perl",1893,1944,"KZ Auschwitz","perl"],
 ["arie","wd-Q95107231","Arie Plaskovski",1895,1943,"Ghetto Baranawitschy","pl"],
 ["arie","wd-Q94976242","Arie Popovski",1891,1942,"Vernichtungslager Treblinka","pop"],
 ["arie","wd-Q95120196","Arie Prager",1918,1942,"Warschauer Ghetto","pra"],
@@ -32,6 +33,7 @@
 ["arie","wd-Q95121494","Arie Roiter",1880,1943,"Kowel","roi"],
 ["arie","wd-Q95126132","Arie Vitelzon",1901,1943,"Warschau","vi"],
 ["arie","wd-Q95108392","Arie Zlotnik",1907,1943,"Beresne","zl"],
+["arie","wd-Q105617652","Meyer Arie Waldmann",1936,null,null,"wal"],
 ["arie","wd-Q104209989","Michael Arie",1872,1944,"Terezín","ar"],
 ["ariel","wd-Q104209990","Paula Ariel",1873,1943,"Terezín","ar"],
 ["arioni","wd-Q104209991","Heinz Arioni",1894,null,null,"ar"],
@@ -42,5 +44,6 @@
 ["aris","wd-Q104209996","Leo Aris",1890,null,null,"ar"],
 ["aris","wd-Q104209997","Leopold Aris",1864,null,null,"ar"],
 ["aris","wd-Q104209999","Lilly Aris",1901,null,null,"ar"],
-["aris","wd-Q104210000","Max Aris",1865,1943,"Terezín","ar"]
+["aris","wd-Q104210000","Max Aris",1865,1943,"Terezín","ar"],
+["aristides","wd-Q104705290","Aristides Hayek",1930,null,null,"hay"]
 ]}

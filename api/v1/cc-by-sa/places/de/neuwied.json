@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":12,
+"country":"DE",
+"label":"Neuwied",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-1bf880ceb8","Berta Meyer",1885,"memorial","Schloßstraße 15",50.42921,7.45697],
+["wp47-wp-e9bf43347b","Frieda Mayer",1896,"memorial","Schloßstraße 28–30",50.42961,7.4581],
+["wp47-wp-2d308954bf","Georgine Mayer",1869,"memorial","Schloßstraße 28–30",50.42961,7.4581],
+["wp47-wp-66451c0e56","Hermann Meyer",1903,"memorial","Schloßstraße 15",50.42921,7.45697],
+["wp47-wp-49c52dfd7d","Isidor Jonas",1870,"memorial","Schloßstraße 32",50.42972,7.45869],
+["wp47-wp-26e5806bf2","Jakob Meyer",1904,"memorial","Schloßstraße 15",50.42921,7.45697],
+["wp47-wp-a7e51413a9","Josefine Jonas",1876,"memorial","Schloßstraße 32",50.42972,7.45869],
+["wp47-wp-b95853fac7","Leonore Jonas",1912,"memorial","Schloßstraße 32",50.42972,7.45869],
+["wp47-wp-5dcb10dd2e","Lili Hecht",1906,"memorial","Mittelstraße 97",50.42997,7.46156],
+["wp47-wp-1f75a51983","Martha Babette Strauss",1906,"memorial","Schloßstraße 23",50.42961,7.4581],
+["wp47-wp-3f6232c977","Nathan Meyer",1874,"memorial","Schloßstraße 15",50.42921,7.45697],
+["wp47-wp-66ce9c17e8","Walter Mayer",1894,"memorial","Schloßstraße 28–30",50.42961,7.4581]
+],
+"slug":"neuwied"}

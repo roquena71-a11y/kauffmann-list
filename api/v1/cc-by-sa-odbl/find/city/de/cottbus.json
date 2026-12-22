@@ -1,0 +1,19 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":9,
+"country":"DE",
+"label":"Cottbus",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-c5030a15d7","Berta Teichler",1904,null,"Cottbus","t"],
+["wpgeo47-wp-4fe562d97b","Chaim Jossek Fuks",1908,null,"Cottbus","f"],
+["wpgeo47-wp-654a057356","Chune Fuks",1879,null,"Cottbus","f"],
+["wpgeo47-wp-4df309d003","Emma Rothschild",1870,null,"Cottbus","r"],
+["wpgeo47-wp-9925b21ffe","Flora Tischler",1879,null,"Cottbus","t"],
+["wpgeo47-wp-0f50928c11","Lina Barterer",1906,null,"Cottbus","b"],
+["wpgeo47-wp-3b7596c643","Marta Teichler",1905,null,"Cottbus","t"],
+["wpgeo47-wp-9fae3e6093","Max Fuks",1912,null,"Cottbus","f"],
+["wpgeo47-wp-d4feb8b3f7","Rywka Fuks",1881,null,"Cottbus","f"]
+],
+"slug":"cottbus"}

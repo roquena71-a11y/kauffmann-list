@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":6,
+"country":"DE",
+"label":"Boppard",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-b77afac123","Helene Frank",1858,"memorial","Wasemstraße 8",50.23016,7.58791],
+["wp47-wp-de7e019347","Hubert Kollmar",1900,"memorial","Simmerner Straße 26",50.23003,7.59154],
+["wp47-wp-53bf5cbe32","Leo Forst",1884,"memorial","Wasemstraße 9",50.2298,7.58762],
+["wp47-wp-372a20d3cd","Ludwig Menkel",1877,"memorial","Rheinallee 44",50.23277,7.58947],
+["wp47-wp-5120b89937","Sally Siegler",1866,"memorial","Oberstraße 153",50.23166,7.59049],
+["wp47-wp-b411e482c3","Siegfried Benedick",1881,"memorial","Pützgasse 7",50.23132,7.59465]
+],
+"slug":"boppard"}

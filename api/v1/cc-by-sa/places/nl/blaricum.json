@@ -1,0 +1,18 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":8,
+"country":"NL",
+"label":"Blaricum",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-bdea098f8b","Abraham Kopman",1901,"memorial","Zwaluwenweg 1",52.27082,5.24221],
+["wp47-wp-f9f1de7675","Benoit Felix Catz",1866,"memorial","Torenlaan 15",52.27153,5.23997],
+["wp47-wp-214d5a9738","Emanuel Querido",1871,"memorial","Zwaluwenweg 1",52.27082,5.24221],
+["wp47-wp-ebbd5cc81b","Jane Querido-Kozijn",1866,"memorial","Zwaluwenweg 1",52.27082,5.24221],
+["wp47-wp-d23c626a45","Jozef Thaler",1897,"memorial","Zwaluwenweg 1",52.27082,5.24221],
+["wp47-wp-e93491534b","Laija Kopman-Thaler",1900,"memorial","Zwaluwenweg 1",52.27082,5.24221],
+["wp47-wp-cf8c23d226","Marianna Schavrien Blom",1912,"memorial","Zwaluwenweg 1",52.27082,5.24221],
+["wp47-wp-9512a505d2","Rebekka Abramma Catz-Cohen",1869,"memorial","Torenlaan 15",52.27153,5.23997]
+],
+"slug":"blaricum"}

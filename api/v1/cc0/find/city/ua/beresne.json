@@ -2,7 +2,7 @@
 "count":19,
 "country":"UA",
 "label":"Beresne",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
@@ -20,7 +20,7 @@
 ["wd-Q95120039","Rakhel Iuz",null,1942,"Beresne","i"],
 ["wd-Q95115522","Sara Iuz",null,1942,"Beresne","i"],
 ["wd-Q94976709","Sheindl Epshtein",1915,1942,"Beresne","ep"],
-["wd-Q95116097","Sonia Burd",1936,1942,"Beresne","bu"],
+["wd-Q95116097","Sonia Burd",1936,1942,"Beresne","bur"],
 ["wd-Q95108436","Sonia Iuz",1915,1942,"Beresne","i"],
 ["wd-Q95124389","Tzipora Taubman",1912,1942,"Beresne","taub"],
 ["wd-Q95107741","Yehoshua Plishon",1880,1942,"Beresne","pl"],

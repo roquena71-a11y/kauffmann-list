@@ -1,0 +1,17 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":7,
+"country":"BE",
+"label":"Anderlecht",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-bafd78030f","Camille de Koninck",1905,"memorial","Plaine des Loisirs 16",50.82205,4.29896],
+["wpgeo47-wp-4dbb5fa01c","Edmond Eycken",1897,"memorial","Rue Jakob Smits 85",50.84249,4.30652],
+["wpgeo47-wp-bd303582ce","Jean Pruin",1909,"memorial","Place Bizet 47",50.8251,4.29909],
+["wpgeo47-wp-eb275adaee","Marcel Daneels",1905,"memorial","Chaussee de Mons 1115",50.82281,4.29473],
+["wpgeo47-wp-6e2998fb5e","Minna Friedmann-Steinitz",1905,"memorial","Rue Brogniez 172",50.83741,4.33147],
+["wpgeo47-wp-b240b9ba64","Rachel Ehrenraich-Goldberg",1903,"memorial","Rue Sergent De Bruyne 55",50.83975,4.33342],
+["wpgeo47-wp-fd4427a523","Toba Wajsbort-Lewenkron",1905,"memorial","Rue Auguste Gevaert 32",50.83784,4.32993]
+],
+"slug":"anderlecht"}

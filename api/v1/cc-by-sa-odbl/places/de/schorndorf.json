@@ -1,0 +1,17 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":7,
+"country":"DE",
+"label":"Schorndorf",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-cbb2fa1616","Albert-Gotthilf Krauter",1891,"memorial","Aichenbachstraße 45",48.80073,9.53319],
+["wpgeo47-wp-2293f5bef1","Karl Dannenhauer",1880,"memorial","Kirchhofstraße 6 (Haubersbronn)",48.82965,9.55107],
+["wpgeo47-wp-177ab5849a","Klara Rapp",1900,"memorial","Uhlandstraße 59",48.8023,9.53314],
+["wpgeo47-wp-9eaa915c10","Lydia Dressler",1900,"memorial","Gottlieb-Daimler-Str. 33",48.8051,9.52443],
+["wpgeo47-wp-bfa1a2b17e","Marie Eisenbraun",1896,"memorial","Vorstadtstraße 23",48.80838,9.52695],
+["wpgeo47-wp-c6dd052f93","Paul Diebel",1912,"memorial","Schillerstraße 74",48.80278,9.53478],
+["wpgeo47-wp-9ccc8c5c79","Robert Harsch",1880,"memorial","Berkener Straße 76 (Unterberken)",48.76675,9.5715]
+],
+"slug":"schorndorf"}

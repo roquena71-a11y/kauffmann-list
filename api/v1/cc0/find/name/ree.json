@@ -1,0 +1,9 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"ree",
+"rows":[
+["reeder","wd-Q142272221","Elisabeth Batavier-de Reeder",1889,1943,null,"ree"],
+["reens","wd-Q142271986","Anna Reens",1910,1943,null,"ree"],
+["reens","wd-Q142272212","Dina Reens-de Jonge Urbach",1882,1943,null,"u"],
+["rees","wd-Q142267919","Jacob Albert Maurits van Rees",1895,1943,null,"ree"]
+]}

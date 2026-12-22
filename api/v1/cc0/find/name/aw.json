@@ -1,9 +1,15 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"aw",
 "rows":[
+["awi","wd-Q105521344","Awi Kleinberger",1936,null,null,"kleinb"],
 ["awigdor","wd-Q95110842","Awigdor Scherer",1898,1941,"Buchara","sche"],
+["awigdor","wd-Q123254891","Georg Josef Awigdor Klompus",1896,null,null,"klo"],
 ["awner","wd-Q104211061","Ida Awner",1875,null,null,"aw"],
+["awrem","wd-Q105657460","Awrem Zylberblat",1934,null,null,"zy"],
+["awreml","wd-Q104674405","Awreml Grodzienski",1933,null,null,"grod"],
+["awreml","wd-Q105656742","Awreml Perlowicz",1935,null,null,"perl"],
+["awron","wd-Q105656766","Awron Rubinaztejn",1933,null,null,"ru"],
 ["awrum","wd-Q104549235","Awrum Fajarowicz",1872,1943,"Konzentrationslager Theresienstadt","faj"],
 ["awrum","wd-Q104654374","Awrum Fuks",1870,null,null,"fuk"],
 ["awschey","wd-Q138606818","Awschey Iskin",1877,1942,null,"i"]

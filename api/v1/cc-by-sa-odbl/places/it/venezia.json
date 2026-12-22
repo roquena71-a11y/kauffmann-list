@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":12,
+"country":"IT",
+"label":"Venezia",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-59e1de05fb","Abramo Melli",1902,"memorial","Cannaregio 996",45.44521,12.32231],
+["wpgeo47-wp-551925c82a","Ada Melli",1899,"memorial","Cannaregio 996",45.44521,12.32231],
+["wpgeo47-wp-bb3ea9cc4b","Amalia Melli",1894,"memorial","Cannaregio 996",45.44521,12.32231],
+["wpgeo47-wp-9e4618b547","Anna Forti",1865,"memorial","Cannaregio 2874",45.4456,12.32678],
+["wpgeo47-wp-1ad9a85c9b","Anselmo Giuseppe Forti",1863,"memorial","Cannaregio 2874",45.4456,12.32678],
+["wpgeo47-wp-afdc04ebfa","Clementina Polacco",1875,"memorial","Castello 6005",45.43827,12.33823],
+["wpgeo47-wp-41705837a0","Costanza Misano",1906,"memorial","Cannaregio 1215",45.4451,12.32622],
+["wpgeo47-wp-622f5ada3f","Elena Nacamulli",1916,"memorial","Cannaregio 1150",45.44474,12.32559],
+["wpgeo47-wp-9b70e40e1d","Enrichetta Melli",1890,"memorial","Cannaregio 996",45.44521,12.32231],
+["wpgeo47-wp-76c86a8ec6","Giuditta Forti",1870,"memorial","Cannaregio 2874",45.4456,12.32678],
+["wpgeo47-wp-2b5b056be4","Marco Jarach",1877,"memorial","Cannaregio 1950",45.44442,12.32983],
+["wpgeo47-wp-89dad5ddaf","Vittorio Nacamulli",1908,"memorial","Cannaregio 1215",45.4451,12.32622]
+],
+"slug":"venezia"}

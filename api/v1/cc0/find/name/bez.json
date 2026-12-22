@@ -1,7 +1,15 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"bez",
 "rows":[
+["bez","wd-Q104251710","Jozef Bez",1935,null,null,"bez"],
+["bez","wd-Q104251711","Szejndel Bez",1932,null,null,"bez"],
 ["bezdekova","wd-Q104251713","Hedvika Bezděková",1885,null,null,"bez"],
-["bezonski","wd-Q95117868","Meir Bezonski",1917,1944,"Łódź","bez"]
+["bezkocka","wd-Q112801101","Václav Bezkočka",1896,null,null,"bez"],
+["beznos","wd-Q20670037","Fanny Beznos",1907,1942,null,"bez"],
+["beznosik","wd-Q115744158","Wincenty Beznosik",1897,1942,null,"bez"],
+["bezonski","wd-Q95117868","Meir Bezonski",1917,1944,"Łódź","bez"],
+["bezpalec","wd-Q115744192","Vojtěch Bezpalec",1918,1942,null,"bez"],
+["bezuner","wd-Q104251715","Josel Bezuner",1936,null,null,"bez"],
+["bezuner","wd-Q104251717","Lejbl Bezuner",1933,null,null,"bez"]
 ]}

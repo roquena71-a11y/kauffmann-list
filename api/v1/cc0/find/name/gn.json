@@ -1,10 +1,15 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"gn",
 "rows":[
 ["gnadenfeld","wd-Q104653164","Elly Gnadenfeld",1910,null,null,"gn"],
 ["gnadenfeld","wd-Q104653165","Rosa Gnadenfeld",1880,1944,"Konzentrationslager Theresienstadt","gn"],
 ["gnana","wd-Q95127289","Gnana Liblikh",1898,1942,"Krakau","lib"],
+["gniazdo","wd-Q104653735","Chaja Gniazdo",1933,null,null,"gn"],
+["gniazdo","wd-Q104653737","Minia Gniazdo",1938,null,null,"gn"],
+["gniazdo","wd-Q104653736","Tajba Gniazdo",1936,null,null,"gn"],
 ["gnick","wd-Q104654671","Karoline Gnick",1870,1942,"Konzentrationslager Theresienstadt","gn"],
+["gniecucka","wd-Q104653785","Jakob Gniecucka",1935,null,null,"gn"],
+["gniecucka","wd-Q104653783","Masza Gniecucka",1932,null,null,"gn"],
 ["gnoss","wd-Q105724379","Friedrich Wilhelm Gnoss",1889,1944,"Konzentrationslager Neuengamme","gn"]
 ]}

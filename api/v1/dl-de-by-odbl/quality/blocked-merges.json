@@ -1,0 +1,3 @@
+{"items":[],
+"meta":{"attribution":["Datenquelle: Stadt Leipzig, Stolpersteine, dl-de/by-2-0, opendata.leipzig.de (Daten verändert: eine Person je Zeile, Position per Adresse geokodiert)","Geokodierung: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/dl-de-by-odbl/index.json","family":"dl-de-by-odbl","generated":"2026-12-22","license":"dl-de/by-2-0 AND ODbL-1.0","license_url":"https://www.govdata.de/dl-de/by-2-0","source_url":"https://opendata.leipzig.de/"},
+"rule":"Registros que comparten un identificador pero tienen Qid distinto o año de nacimiento incompatible. NO se han fusionado."}

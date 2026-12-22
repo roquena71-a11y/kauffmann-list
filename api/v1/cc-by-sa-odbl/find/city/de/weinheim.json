@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":12,
+"country":"DE",
+"label":"Weinheim",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-3bbba56f29","Adelheid Emilie Benjamin",1870,null,"Weinheim","b"],
+["wpgeo47-wp-faad2681de","Bella Lichtenstein",1901,null,"Weinheim","l"],
+["wpgeo47-wp-4e2e208a22","Beni Benjamin",1862,null,"Weinheim","b"],
+["wpgeo47-wp-b56f089f24","Berta Rosenfeld",1876,null,"Weinheim","r"],
+["wpgeo47-wp-740d5c9487","Cilly Vollweiler",1888,null,"Weinheim","v"],
+["wpgeo47-wp-e7662dd4c2","David Benjamin",1871,null,"Weinheim","b"],
+["wpgeo47-wp-7e7370c93a","Ferdinand Stiefel",1878,null,"Weinheim","st"],
+["wpgeo47-wp-a1ecf5f309","Heinrich Liebmann",1875,null,"Weinheim","l"],
+["wpgeo47-wp-f2b575f7a8","Luise Lichtenstein",1875,null,"Weinheim","l"],
+["wpgeo47-wp-7e927224ad","Max Benjamin",1858,null,"Weinheim","b"],
+["wpgeo47-wp-41b1ef8a94","Sara Oppenheimer",1883,null,"Weinheim","o"],
+["wpgeo47-wp-d8c723510c","Sigmund Brückmann",1875,null,"Weinheim","b"]
+],
+"slug":"weinheim"}

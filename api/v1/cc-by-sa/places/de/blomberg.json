@@ -1,0 +1,17 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":7,
+"country":"DE",
+"label":"Blomberg",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-8369320f23","Alfred Herzberg",1887,"memorial","Marpestraße 33, Kleinenmarpe",51.9688,8.99596],
+["wp47-wp-8292418871","Elsa Königheim",1892,"memorial","Kurzer Steinweg 10",51.94343,9.09229],
+["wp47-wp-d1d1439ad8","Emma Lipper",1869,"memorial","Neue Torstraße 47",51.9461,9.09168],
+["wp47-wp-f454dedaaf","Erna Herzberg",1887,"memorial","Marpestraße 33, Kleinenmarpe",51.9688,8.99596],
+["wp47-wp-e5a6da11e6","Gustav Königheim",1885,"memorial","Kurzer Steinweg 10",51.94343,9.09229],
+["wp47-wp-7f07d62abe","Wera Tatarenko",1900,"memorial","Schiederstraße",51.93736,9.09843],
+["wp47-wp-0c8f7f41ca","Wilhelm Friedrichs",1884,"memorial","Hagenstraße 4",51.94378,9.09533]
+],
+"slug":"blomberg"}

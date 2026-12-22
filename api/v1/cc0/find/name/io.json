@@ -1,10 +1,10 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"io",
 "rows":[
 ["ioakhim","wd-Q95107484","Yitzkhak Ioakhim",1913,1945,"KZ Stutthof","i"],
 ["iokhel","wd-Q94975098","Iokhel Fogelman",1925,1942,"Ghetto Litzmannstadt","fo"],
-["iokhel","wd-Q95109491","Iokhel Pariski",null,1942,"Vilnius","pa"],
+["iokhel","wd-Q95109491","Iokhel Pariski",null,1942,"Vilnius","par"],
 ["iokhimovitz","wd-Q95112361","Moshe Iokhimovitz",null,1944,"Ghetto Litzmannstadt","i"],
 ["ionas","wd-Q95109325","Ionas Renert",1891,1942,"Transnistrien","ren"],
 ["ionash","wd-Q95126770","Ionash Leitner",1874,1944,"KZ Auschwitz","lei"],

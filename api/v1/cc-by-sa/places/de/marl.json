@@ -1,0 +1,15 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":5,
+"country":"DE",
+"label":"Marl",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-e41babb94e","August Wysa",1899,"memorial","Mittelstr. 3a",51.66405,7.09396],
+["wp47-wp-6dce3a001b","Auguste Mielke",1890,"memorial","Im Beisen 57d",51.66318,7.0958],
+["wp47-wp-3499b9fb96","Bertha Rosenbach",1873,"memorial","Brassertstraße 101",51.65931,7.08224],
+["wp47-wp-7391566c01","Bertha Sternheim",1880,"memorial","Brassertstraße 66",51.65612,7.08637],
+["wp47-wp-78ecf45252","Hermann Sternheim",1866,"memorial","Brassertstraße 66",51.65612,7.08637]
+],
+"slug":"marl"}

@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":12,
+"country":"NL",
+"label":"Ommen",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-a886db8956","David Cohen",1891,null,"Ommen","c"],
+["wpgeo47-wp-6fd39bec52","Eva de Levie-Leman",1870,null,"Ommen","l"],
+["wpgeo47-wp-9e915230b1","Gompel de Levie",1875,null,"Ommen","l"],
+["wpgeo47-wp-92624b0a9b","Hartog de Lange",1902,null,"Ommen","l"],
+["wpgeo47-wp-3eac17a097","Hartog de Levie",1901,null,"Ommen","l"],
+["wpgeo47-wp-7cb772d97a","Jacob de Levie",1906,null,"Ommen","l"],
+["wpgeo47-wp-ff55b8313c","Josephine Bierman-Zilverberg",1915,null,"Ommen","b"],
+["wpgeo47-wp-5e94e0f287","Levie Louis Vomberg",1884,null,"Ommen","v"],
+["wpgeo47-wp-ed37bfb899","Maurits Isedoor Bierman",1912,null,"Ommen","b"],
+["wpgeo47-wp-a990713508","Perlina Cohen-Hoogstraal",1889,null,"Ommen","c"],
+["wpgeo47-wp-4f8df6b58e","Racheltje Vomberg-Vos",1889,null,"Ommen","v"],
+["wpgeo47-wp-012b570143","Sara Zette de Lange-van der Hoek",1904,null,"Ommen","h"]
+],
+"slug":"ommen"}

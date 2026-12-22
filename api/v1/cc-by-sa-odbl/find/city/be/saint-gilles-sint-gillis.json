@@ -1,0 +1,23 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":13,
+"country":"BE",
+"label":"Saint-Gilles/Sint-Gillis",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-15f67368ce","Anna Kutnowski-Kupferminc",1914,null,"Saint-Gilles/Sint-Gillis","k"],
+["wpgeo47-wp-b5eb8ad239","Bina Liberman-Kirszenbaum",1913,null,"Saint-Gilles/Sint-Gillis","l"],
+["wpgeo47-wp-148d384744","David Nissim Sephiha",1890,null,"Saint-Gilles/Sint-Gillis","se"],
+["wpgeo47-wp-80398a5eb2","Ester Ekerman",1897,null,"Saint-Gilles/Sint-Gillis","e"],
+["wpgeo47-wp-8fa1ec40e9","Hercka Liberman",1907,null,"Saint-Gilles/Sint-Gillis","l"],
+["wpgeo47-wp-e69656bffa","Hersz Jehuda Zalc",1909,null,"Saint-Gilles/Sint-Gillis","z"],
+["wpgeo47-wp-b4591b8119","Ides Iczkovic-Ova",1911,null,"Saint-Gilles/Sint-Gillis","i"],
+["wpgeo47-wp-2feebf5d51","Jankiel Kutnowski",1915,null,"Saint-Gilles/Sint-Gillis","k"],
+["wpgeo47-wp-145dbbee5e","Jean-François Tihon",1898,null,"Saint-Gilles/Sint-Gillis","t"],
+["wpgeo47-wp-5ab78b14a1","Laja Lea Wejntraub",1901,null,"Saint-Gilles/Sint-Gillis","w"],
+["wpgeo47-wp-0887c61d97","Mathilde Benardout",1893,null,"Saint-Gilles/Sint-Gillis","b"],
+["wpgeo47-wp-f67e98bf21","Raymond Bosmans",1902,null,"Saint-Gilles/Sint-Gillis","b"],
+["wpgeo47-wp-535963c73c","Szama Wajnbaum",1894,null,"Saint-Gilles/Sint-Gillis","w"]
+],
+"slug":"saint-gilles-sint-gillis"}

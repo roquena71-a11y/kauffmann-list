@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":12,
+"country":"DE",
+"label":"Neuwied",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-1bf880ceb8","Berta Meyer",1885,null,"Neuwied","me"],
+["wp47-wp-e9bf43347b","Frieda Mayer",1896,null,"Neuwied","ma"],
+["wp47-wp-2d308954bf","Georgine Mayer",1869,null,"Neuwied","ma"],
+["wp47-wp-66451c0e56","Hermann Meyer",1903,null,"Neuwied","me"],
+["wp47-wp-49c52dfd7d","Isidor Jonas",1870,null,"Neuwied","j"],
+["wp47-wp-26e5806bf2","Jakob Meyer",1904,null,"Neuwied","me"],
+["wp47-wp-a7e51413a9","Josefine Jonas",1876,null,"Neuwied","j"],
+["wp47-wp-b95853fac7","Leonore Jonas",1912,null,"Neuwied","j"],
+["wp47-wp-5dcb10dd2e","Lili Hecht",1906,null,"Neuwied","he"],
+["wp47-wp-1f75a51983","Martha Babette Strauss",1906,null,"Neuwied","st"],
+["wp47-wp-3f6232c977","Nathan Meyer",1874,null,"Neuwied","me"],
+["wp47-wp-66ce9c17e8","Walter Mayer",1894,null,"Neuwied","ma"]
+],
+"slug":"neuwied"}

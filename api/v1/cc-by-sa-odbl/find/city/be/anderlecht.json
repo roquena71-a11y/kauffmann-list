@@ -1,0 +1,17 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":7,
+"country":"BE",
+"label":"Anderlecht",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-bafd78030f","Camille de Koninck",1905,null,"Anderlecht","k"],
+["wpgeo47-wp-4dbb5fa01c","Edmond Eycken",1897,null,"Anderlecht","e"],
+["wpgeo47-wp-bd303582ce","Jean Pruin",1909,null,"Anderlecht","p"],
+["wpgeo47-wp-eb275adaee","Marcel Daneels",1905,null,"Anderlecht","d"],
+["wpgeo47-wp-6e2998fb5e","Minna Friedmann-Steinitz",1905,null,"Anderlecht","f"],
+["wpgeo47-wp-b240b9ba64","Rachel Ehrenraich-Goldberg",1903,null,"Anderlecht","e"],
+["wpgeo47-wp-fd4427a523","Toba Wajsbort-Lewenkron",1905,null,"Anderlecht","w"]
+],
+"slug":"anderlecht"}

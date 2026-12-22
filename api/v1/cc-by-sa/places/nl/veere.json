@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":6,
+"country":"NL",
+"label":"Veere",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-8e460f054a","Blanche Taytelbaum-Levy",1896,"memorial","Kade 47",51.5491,3.66692],
+["wp47-wp-2b8cb86b04","Emil Thalmann",1892,"memorial","Kade 49",51.5491,3.66692],
+["wp47-wp-da3100abb9","Hedwich Sophie Ruppel-Seckendorff",1884,"memorial","Westerstraat/Westweg",51.56207,3.49424],
+["wp47-wp-707fbe3b99","Jacob Machiel Taytelbaum",1896,"memorial","Kade 47",51.5491,3.66692],
+["wp47-wp-3b361f3d88","Ludwig Ruppel",1876,"memorial","Westerstraat/Westweg",51.56207,3.49424],
+["wp47-wp-af0fcab7f9","Martha Thalmann-Wolfsheimer",1896,"memorial","Kade 49",51.5491,3.66692]
+],
+"slug":"veere"}

@@ -1,0 +1,21 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":11,
+"country":"NO",
+"label":"Gamle Oslo",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-0306ef9bde","Anna Bodd",1908,null,"Gamle Oslo","b"],
+["wpgeo47-wp-3f17e4e07d","Ben Abraham Moritz",1911,null,"Gamle Oslo","m"],
+["wpgeo47-wp-a85958a361","Ester Dora Moritz",1909,null,"Gamle Oslo","m"],
+["wpgeo47-wp-24949cd878","Janta Bodd",1902,null,"Gamle Oslo","b"],
+["wpgeo47-wp-a322947dfc","Leiser Wolf Bodd",1872,null,"Gamle Oslo","b"],
+["wpgeo47-wp-3b16d7842f","Moritz Meyer Heiman Bodd",1903,null,"Gamle Oslo","b"],
+["wpgeo47-wp-d5f46e02d7","Oskar Bernhard Bodd",1912,null,"Gamle Oslo","b"],
+["wpgeo47-wp-a5a8ad2dbf","Ottar Lie",1896,null,"Gamle Oslo","l"],
+["wpgeo47-wp-83d98f544a","Rakel Moritz",1878,null,"Gamle Oslo","m"],
+["wpgeo47-wp-062462940e","Sara Tora Moritz",1904,null,"Gamle Oslo","m"],
+["wpgeo47-wp-3f04262ee6","Sofie Hanna Bodd",1913,null,"Gamle Oslo","b"]
+],
+"slug":"gamle-oslo"}

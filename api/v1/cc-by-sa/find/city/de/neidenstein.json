@@ -1,0 +1,20 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":10,
+"country":"DE",
+"label":"Neidenstein",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-7dae8bc63e","Alex Mayer",1885,null,"Neidenstein","ma"],
+["wp47-wp-b49cd4e396","Alfred Dührenheimer",1872,null,"Neidenstein","d"],
+["wp47-wp-b4dcfdd3ca","Betty Jakob",1892,null,"Neidenstein","j"],
+["wp47-wp-2a67129ba9","Hermann Jakob",1879,null,"Neidenstein","j"],
+["wp47-wp-7ce8cb4ca4","Irma Herrmann",1905,null,"Neidenstein","he"],
+["wp47-wp-53f9b6ee1d","Jenny Mayer",1892,null,"Neidenstein","ma"],
+["wp47-wp-7ab17134cd","Lehmann Mayer",1855,null,"Neidenstein","ma"],
+["wp47-wp-c20aa57f8c","Mathilde Dührenheimer",1879,null,"Neidenstein","d"],
+["wp47-wp-66d354a9c3","Siegfried Herrmann",1903,null,"Neidenstein","he"],
+["wp47-wp-8984891c55","Wolf Jakob",1876,null,"Neidenstein","j"]
+],
+"slug":"neidenstein"}

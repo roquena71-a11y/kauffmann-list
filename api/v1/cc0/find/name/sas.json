@@ -1,13 +1,20 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"sas",
 "rows":[
+["sas","wd-Q104865527","Imre Sas",1902,1944,null,"sas"],
 ["sasa","wd-Q104405564","Saša Bloch",1926,1943,"Konzentrationslager Theresienstadt","blo"],
 ["sasa","wd-Q104547997","Saša Fišerová",1925,1942,null,"fise"],
+["sasa","wd-Q105518281","Saša Karatschun",1933,null,null,"kar"],
+["sasa","wd-Q105525135","Saša Kohn",1938,null,null,"kohn_"],
+["sasa","wd-Q105556863","Saša Liebermann",1926,null,null,"lie"],
 ["sasa","wd-Q105604915","Saša Spitzová",1893,null,null,"spit"],
+["sasala","wd-Q9356838","Teodor Sąsała",1888,1940,null,"sas"],
 ["sascha","wd-Q104652694","Sascha Galewski",1869,null,null,"ga"],
 ["sascha","wd-Q105391606","Sascha Schwabacher",1875,1943,"Konzentrationslager Theresienstadt","schwab"],
 ["sascha","wd-Q104674496","Schura Sascha Grimmann",1903,null,null,"gri"],
+["sasek","wd-Q115736712","Jaroslav Šašek",1916,1941,null,"sas"],
+["sasin","wd-Q115744724","Feliks Sasin",1901,1942,null,"sas"],
 ["saslawski","wd-Q105389868","Pessia Saslawski",1872,null,null,"sas"],
 ["sass","wd-Q105473513","Adolf Sass",1891,null,null,"sas"],
 ["sass","wd-Q105389870","Artur Sass",1878,1944,"Konzentrationslager Theresienstadt","sas"],
@@ -27,5 +34,6 @@
 ["sassen","wd-Q105389882","Johanna Sassen",1876,null,null,"sas"],
 ["sassen","wd-Q105389885","Martha Sassen",1884,null,null,"sas"],
 ["sassen","wd-Q105389886","Salomon Sassen",1872,null,null,"sas"],
-["sassen","wd-Q105463388","Sofie Sassen",1874,1943,"Konzentrationslager Theresienstadt","sas"]
+["sassen","wd-Q105463388","Sofie Sassen",1874,1943,"Konzentrationslager Theresienstadt","sas"],
+["sasvari","wd-Q116207128","Richard Sasvari",1894,null,null,"sas"]
 ]}

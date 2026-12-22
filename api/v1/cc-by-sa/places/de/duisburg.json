@@ -1,0 +1,21 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":11,
+"country":"DE",
+"label":"Duisburg",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-18b43866a7","Anna Manheim",1907,"memorial","Weseler Straße 12",51.50162,6.75807],
+["wp47-wp-e8f6ca3f85","August Zgorzelski",1904,"memorial","Rabbiner-Neumark-Weg",51.43625,6.76613],
+["wp47-wp-d26156c74b","Ernestine Windmann",1876,"memorial","Grünstraße 51",51.42768,6.76073],
+["wp47-wp-7969144712","Ida Meisels",1896,"memorial","Dahlstraße 13",51.5035,6.75061],
+["wp47-wp-c809a58ded","Jacob Hillmann",1890,"memorial","Landwehrstraße 75",51.45554,6.73664],
+["wp47-wp-fc4030aacc","Jakob Meisels",1892,"memorial","Dahlstraße 13",51.5035,6.75061],
+["wp47-wp-777f008f75","Mendel Manheim",1898,"memorial","Weseler Straße 12",51.50162,6.75807],
+["wp47-wp-e01c306d71","Paul Friederich",1909,"memorial","Rahmer Straße 22",51.38454,6.7406],
+["wp47-wp-bcccfb2e9d","Reinold Meisels",1916,"memorial","Dahlstraße 13",51.5035,6.75061],
+["wp47-wp-a204a4134c","Robert Katzenstein",1886,"memorial","Ludgeristraße 16",51.43139,6.78223],
+["wp47-wp-be3d17eedd","Walter Braumann",1897,"memorial","Düsseldorfer Straße 95",51.42832,6.76481]
+],
+"slug":"duisburg"}

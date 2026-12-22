@@ -1,0 +1,19 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":9,
+"country":"DE",
+"label":"Stuttgart",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-37139514d2","Ella Ast",1872,null,"Stuttgart","a"],
+["wp47-wp-f165c26aae","Esther Hommel",1875,null,"Stuttgart","ho"],
+["wp47-wp-c314524fc0","FELIX Sali",1877,null,"Stuttgart","sa"],
+["wp47-wp-5a99dd4f06","Heinrich Heuberger",1894,null,"Stuttgart","he"],
+["wp47-wp-e1e32455df","Justus Hommel",1897,null,"Stuttgart","ho"],
+["wp47-wp-2bfe707e01","Martha Leiss",1901,null,"Stuttgart","le"],
+["wp47-wp-fa75526aef","Max Hommel",1867,null,"Stuttgart","ho"],
+["wp47-wp-e48cbe4160","Pauline Sontheimer",1854,null,"Stuttgart","so"],
+["wp47-wp-956c99fbaf","Richard Schwarz",1912,null,"Stuttgart","sc"]
+],
+"slug":"stuttgart"}

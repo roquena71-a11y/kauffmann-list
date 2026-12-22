@@ -1,14 +1,18 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":5,
+"count":9,
 "kind":"death",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
 ["wd-Q133875346","Adolf Hein",1882,1935,"Hannover","hei"],
+["wd-Q56875677","Bernhard Grüneberg",1861,1935,null,"grune"],
 ["wd-Q138546791","Eliazer Asscher",1878,1935,"Amsterdam","as"],
+["wd-Q113445466","Else Levy",1891,1935,null,"levy"],
 ["wd-Q97461093","Emil Kitzinger",1873,1935,"Memmingen","ki"],
-["wd-Q20980189","Ernst Delbanco",1869,1935,"Hamburg","de"],
+["wd-Q20980189","Ernst Delbanco",1869,1935,"Hamburg","del"],
+["wd-Q50888407","Fritz Oerter",1869,1935,null,"or"],
+["wd-Q55673597","Richard Freise",1889,1935,null,"frei"],
 ["wd-Q2214673","Sally Epstein",1907,1935,"Berlin-Plötzensee","ep"]
 ],
 "year":1935}

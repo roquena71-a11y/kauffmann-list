@@ -1,0 +1,19 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":9,
+"country":"DE",
+"label":"Panketal",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-5367f86d95","Anna Gertrud Löwenthal",1889,"memorial","Zepernick, Poststraße 8",52.65618,13.53399],
+["wp47-wp-f5d8d759f4","Emil Hans Seelig",1904,"memorial","Zepernick, Hufelandstraße 10/11",52.64918,13.52289],
+["wp47-wp-31209a9680","Hedwig Seelig",1877,"memorial","Zepernick, Hufelandstraße 10/11",52.64918,13.52289],
+["wp47-wp-af88988330","Jenny Gold",1886,"memorial","Zepernick, Straußstraße 53",52.65405,13.55632],
+["wp47-wp-46e1496ffa","Moritz Löwenthal",1870,"memorial","Zepernick, Poststraße 8",52.65618,13.53399],
+["wp47-wp-705464c34e","Salomon Seelig",1875,"memorial","Zepernick, Hufelandstraße 10/11",52.64918,13.52289],
+["wp47-wp-6287cf35e2","Selma Kübler",1869,"memorial","Zepernick, Heinestraße 58",52.64802,13.51423],
+["wp47-wp-cac1470f3c","Walter Gustav Seelig",1906,"memorial","Zepernick, Hufelandstraße 10/11",52.64918,13.52289],
+["wp47-wp-99154bfc9c","Wolfgang Benning",1903,"memorial","Zepernick, Goslarer Straße 8",52.64868,13.55073]
+],
+"slug":"panketal"}

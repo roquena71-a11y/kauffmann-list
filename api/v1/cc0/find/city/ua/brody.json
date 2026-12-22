@@ -2,11 +2,11 @@
 "count":6,
 "country":"UA",
 "label":"Brody",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
-["wd-Q95109976","Berel Brak",1888,1943,"Brody","bra"],
+["wd-Q95109976","Berel Brak",1888,1943,"Brody","brak"],
 ["wd-Q95128063","Hinda Kahana",1902,1943,"Brody","kah"],
 ["wd-Q95116027","Khana Glantz",1910,1942,"Brody","gla"],
 ["wd-Q94976082","Moshe Halpern",1915,1942,"Brody","hal"],

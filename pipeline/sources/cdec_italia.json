@@ -1,0 +1,23 @@
+{
+  "id": "cdec_italia",
+  "name": "Fondazione Centro di Documentazione Ebraica Contemporanea (CDEC) — I nomi della Shoah Italiana",
+  "description": "Víctimas italianas de la Shoah documentadas por la Fondazione CDEC (Digital Library, I nomi della Shoah Italiana, CC BY 4.0). Solo víctimas (sin supervivientes ni muertes >= 1946); ciudad de residencia o nacimiento sin dirección de calle.",
+  "phase": 1,
+  "enabled": true,
+  "publish_allowed": true,
+  "adapter": "lamparas",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Fondazione Centro di Documentazione Ebraica Contemporanea (CDEC) — I nomi della Shoah Italiana (CC BY 4.0, https://digital-library.cdec.it/)",
+  "homepage": "https://digital-library.cdec.it/",
+  "license_family": "cc-by-4",
+  "id_prefix": "cdec",
+  "priority": 20,
+  "default_fate": "died_in_persecution",
+  "record_url_template": "https://dati.cdec.it/lod/shoah/person/{id}",
+  "link_label": "Fondazione CDEC — I nomi della Shoah Italiana",
+  "input": {
+    "dir": "data/cdec",
+    "strip_prefix": "cdec-"
+  }
+}

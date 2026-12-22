@@ -1,0 +1,18 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":8,
+"country":"DE",
+"label":"Chemnitz",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-cd37afba93","Alfred Ascher",1910,null,"Chemnitz","a"],
+["wp47-wp-5b88fad00b","Bodo Ritscher",1908,null,"Chemnitz","r"],
+["wp47-wp-4e465b5bb9","Else Schendel",1888,null,"Chemnitz","sc"],
+["wp47-wp-d313a8b4bb","Erich Jacoby",1892,null,"Chemnitz","j"],
+["wp47-wp-6a28407f32","Heinrich Neumann",1876,null,"Chemnitz","n"],
+["wp47-wp-ce2597b77f","Hugo Benda",1887,null,"Chemnitz","be"],
+["wp47-wp-e69b0ea027","Johannes Paudler",1901,null,"Chemnitz","p"],
+["wp47-wp-69e1ef5c60","Karl Otto",1902,null,"Chemnitz","o"]
+],
+"slug":"chemnitz"}

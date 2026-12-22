@@ -1,11 +1,15 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":30878,
+"count":30882,
 "country":"CZ",
 "label":"Konzentrationslager Theresienstadt",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":7,
 "pages":8,
 "rows":[
+["wd-Q105508884","Osias Weisinger",1866,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
+["wd-Q104219649","Oskar Bauer",1892,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
+["wd-Q104248826","Oskar Beneš",1894,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
+["wd-Q104249221","Oskar Beran",1891,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105354485","Oskar Blitzstein",1857,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104408437","Oskar Blumenfeld",1865,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104409267","Oskar Borges",1875,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
@@ -4001,10 +4005,6 @@
 ["wd-Q104652608","Sara Fuld",1858,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104654682","Sara Gappe",1878,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104653008","Sara Gerstmann",1863,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q104653037","Sara Gimnicher",1855,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q104653133","Sara Glogowski",1865,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q104673252","Sara Goldschmidt",1862,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q104673253","Sara Goldschmidt",1872,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q104673475","Sara Gordon",1865,"death","Konzentrationslager Theresienstadt",50.51028,14.14972]
+["wd-Q104653037","Sara Gimnicher",1855,"death","Konzentrationslager Theresienstadt",50.51028,14.14972]
 ],
 "slug":"konzentrationslager-theresienstadt"}

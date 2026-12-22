@@ -1,0 +1,20 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":10,
+"country":"DE",
+"label":"Heiligenhaus",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-9cab132034","Adele Jacobs",1888,"memorial","Hauptstraße 165",51.32625,6.97033],
+["wp47-wp-2538b5a121","Artur Jacobs",1883,"memorial","Südring 181",51.32436,6.9614],
+["wp47-wp-fb808145da","Franz Frerich",1883,"memorial","Am Rathaus, (nahe dem Stadtwerke-Pavillon)",51.32658,6.97164],
+["wp47-wp-b05def8cbd","Gustav Jacobs",1878,"memorial","Hauptstraße 165",51.32764,6.96907],
+["wp47-wp-1b8f72fa6a","Helene Jacobs",1884,"memorial","Hauptstraße 165",51.32764,6.96907],
+["wp47-wp-24ce369736","Hildegard Oss",1907,"memorial","Am Hefelmann-Park 1",51.32764,6.96907],
+["wp47-wp-a1030df49a","Karl Aron",1882,"memorial","Hauptstraße 252",51.32533,6.96209],
+["wp47-wp-c9196bc962","Meta Herz",1880,"memorial","Hauptstraße 165",51.32764,6.96907],
+["wp47-wp-167b0905f3","Rosa Aron",1882,"memorial","Hauptstraße 252",51.32533,6.96209],
+["wp47-wp-52e8b0b984","Siegmund Oss",1908,"memorial","Am Hefelmann-Park 1",51.32764,6.96907]
+],
+"slug":"heiligenhaus"}

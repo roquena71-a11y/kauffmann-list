@@ -1,0 +1,20 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":10,
+"country":"NL",
+"label":"Beverwijk",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-bc38762ab9","Benjamin Druijf",1907,"memorial","Bankenlaan 58",52.49314,4.64159],
+["wpgeo47-wp-be5c6a76e3","Benjamin Mauw",1881,"memorial","Zeestraat 54",52.4819,4.65285],
+["wpgeo47-wp-cc3e2b20ff","Duifje Druijf-Cohen",1911,"memorial","Bankenlaan 58",52.49314,4.64159],
+["wpgeo47-wp-d70a1d3782","Franciscus Cornelis Van Son",1900,"memorial","Voorstraat 10",52.49256,4.5919],
+["wpgeo47-wp-6fd4896098","Hendrik Stratmann",1896,"memorial","Bankenlaan 58",52.49314,4.64159],
+["wpgeo47-wp-20d3b79b71","Jacob Hartog Mauw",1915,"memorial","Zeestraat 54",52.4819,4.65285],
+["wpgeo47-wp-94bd4d0b7c","Marcus van Gelderen",1876,"memorial","Doctor Schuitstraat 19",52.48203,4.6492],
+["wpgeo47-wp-e085e03e3a","Mina Mauw-de Hond",1881,"memorial","Zeestraat 54",52.4819,4.65285],
+["wpgeo47-wp-0b21333855","Regina Poulina van Gelderen-Benninga",1876,"memorial","Doctor Schuitstraat 19",52.48203,4.6492],
+["wpgeo47-wp-9aa797e2c4","Roza Mauw",1909,"memorial","Zeestraat 54",52.4819,4.65285]
+],
+"slug":"beverwijk"}

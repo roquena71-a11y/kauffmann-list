@@ -1,0 +1,15 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":5,
+"country":"NL",
+"label":"Losser",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-41185cb822","David Kosters",1873,"memorial","Gronausestraat 163",52.25582,7.00971],
+["wpgeo47-wp-e090ee0135","Eva Kosters-Kleinhaus",1870,"memorial","Gronausestraat 163",52.25582,7.00971],
+["wpgeo47-wp-d01a44d5d7","Hanchen Zilversmit-Katz",1876,"memorial","Brinkstraat 14",52.26204,7.00803],
+["wpgeo47-wp-cc4501f971","Herman Zilversmit",1915,"memorial","Brinkstraat 14",52.26204,7.00803],
+["wpgeo47-wp-59ff0bbe75","Siegfried Zilversmit",1914,"memorial","Brinkstraat 14",52.26204,7.00803]
+],
+"slug":"losser"}

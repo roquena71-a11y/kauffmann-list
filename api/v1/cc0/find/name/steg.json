@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"steg",
 "rows":[
 ["steg","wd-Q105613774","Heřman Šteg",1898,null,null,"steg"],
@@ -8,5 +8,8 @@
 ["steger","wd-Q105504778","Ignaz Heinrich Steger",1868,1942,"Konzentrationslager Theresienstadt","steg"],
 ["stegerova","wd-Q105606353","Margareta Stegerová",1892,null,null,"steg"],
 ["stegman","wd-Q105458062","Frieda Stegman",1896,null,null,"steg"],
-["stegova","wd-Q105613775","Kateřina Štegová",1903,null,null,"steg"]
+["stegmann","wd-Q112916431","Anton Stegmann",1914,null,null,"steg"],
+["stegova","wd-Q105613772","Dorotea Štegová",1930,null,null,"steg"],
+["stegova","wd-Q105613775","Kateřina Štegová",1903,null,null,"steg"],
+["stegova","wd-Q105606351","Laura Štěgová",1929,null,null,"steg"]
 ]}

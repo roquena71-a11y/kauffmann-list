@@ -1,0 +1,15 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":5,
+"country":"DE",
+"label":"Bullay",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-0526b00b8a","Arthur Harf",1905,"memorial","Bahnhofstraße 24",50.05482,7.13259],
+["wp47-wp-a5098fea19","Gustav Harf",1872,"memorial","Bahnhofstraße 24",50.05482,7.13259],
+["wp47-wp-f1e2e8be33","Ida Harf",1900,"memorial","Bahnhofstraße 24",50.05482,7.13259],
+["wp47-wp-e355334cd7","Julius Harf",1899,"memorial","Bahnhofstraße 24",50.05482,7.13259],
+["wp47-wp-437fac3169","Lina Harf",1884,"memorial","Bahnhofstraße 24",50.05482,7.13259]
+],
+"slug":"bullay"}

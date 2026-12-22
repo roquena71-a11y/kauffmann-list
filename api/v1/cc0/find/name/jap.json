@@ -1,0 +1,9 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"jap",
+"rows":[
+["japha","wd-Q695508","Arnold Japha",1877,1943,"Halle (Saale)","jap"],
+["japhet","wd-Q104806991","Rachel Japhet",1867,1943,"Konzentrationslager Theresienstadt","pin"],
+["japkeova","wd-Q104811461","Eva-Marie Japkeová",1918,null,null,"jap"],
+["japkeova","wd-Q104811462","Izabela Japkeová",1885,null,null,"jap"]
+]}

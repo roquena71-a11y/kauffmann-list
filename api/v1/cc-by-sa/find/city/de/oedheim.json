@@ -1,0 +1,20 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":10,
+"country":"DE",
+"label":"Oedheim",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-80bb23209b","Alois Last",1897,null,"Oedheim","la"],
+["wp47-wp-a6bae0de95","Anna Mannheimer",1875,null,"Oedheim","ma"],
+["wp47-wp-619c67195c","Apolonia Schirmer",1879,null,"Oedheim","sc"],
+["wp47-wp-94b7543c70","Emil Baumgart",1881,null,"Oedheim","ba"],
+["wp47-wp-8953b9c9d3","Isaak Mergentheimer",1875,null,"Oedheim","me"],
+["wp47-wp-8316cb39e5","Josefine Heil",1910,null,"Oedheim","he"],
+["wp47-wp-06d441c873","Mina Mergentheimer",1888,null,"Oedheim","me"],
+["wp47-wp-29adfbe56d","Paula Röser",1915,null,"Oedheim","r"],
+["wp47-wp-1e716c5fb7","Rosa Mergentheimer",1869,null,"Oedheim","me"],
+["wp47-wp-efc5af5950","Wilhelmine Mergentheimer",1871,null,"Oedheim","me"]
+],
+"slug":"oedheim"}

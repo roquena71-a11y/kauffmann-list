@@ -1,0 +1,23 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":13,
+"country":"DE",
+"label":"Wolfenbüttel",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-e79e57f418","Alwine Pinkepank",1897,"memorial","Grundstraße 16",52.16402,10.52296],
+["wpgeo47-wp-fe890a6a9e","Berthold Moses",1895,"memorial","Am alten Tore 6",52.16374,10.53638],
+["wpgeo47-wp-975449cf83","Clara Reis",1867,"memorial","Lange Herzogstraße 26",52.16406,10.53927],
+["wpgeo47-wp-979ceb1fdc","Else Singer",1899,"memorial","Am alten Tore 6",52.16374,10.53638],
+["wpgeo47-wp-913a021b16","Emil Kramer",1878,"memorial","Breite Herzogstraße 27",52.16268,10.54003],
+["wpgeo47-wp-86aabe380b","Hans-Jürgen Reis",1911,"memorial","Lange Herzogstraße 26",52.16406,10.53927],
+["wpgeo47-wp-82d3f260c3","Henriette Rosenthal",1876,"memorial","Am alten Tore 6",52.16374,10.53638],
+["wpgeo47-wp-02c903a4ef","Henry Pinkepank",1893,"memorial","Grundstraße 16",52.16402,10.52296],
+["wpgeo47-wp-c3cd200fda","Klara Moses",1897,"memorial","Am alten Tore 6",52.16374,10.53638],
+["wpgeo47-wp-796e55d4a3","Kurt Kramer",1905,"memorial","Breite Herzogstraße 27",52.16268,10.54003],
+["wpgeo47-wp-cc7797f55b","Lieselotte Boas",1903,"memorial","Lange Herzogstraße 26",52.16406,10.53927],
+["wpgeo47-wp-87dc7133cb","Marianne Kramer",1877,"memorial","Breite Herzogstraße 27",52.16268,10.54003],
+["wpgeo47-wp-aa99c91db7","Otto Kramer",1904,"memorial","Breite Herzogstraße 27",52.16268,10.54003]
+],
+"slug":"wolfenbuttel"}

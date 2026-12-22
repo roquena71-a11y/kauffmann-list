@@ -1,0 +1,21 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":11,
+"country":"DE",
+"label":"Riedlingen",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-5345ec09c9","Albert Bernheim",1885,null,"Riedlingen","b"],
+["wpgeo47-wp-957f520b68","David Weil",1902,null,"Riedlingen","w"],
+["wpgeo47-wp-22e88c1413","Emma Oettinger",1859,null,"Riedlingen","o"],
+["wpgeo47-wp-5dc2a673f9","Ernst Walter Oettinger",1911,null,"Riedlingen","o"],
+["wpgeo47-wp-a11ec65cab","Herbert Oettinger",1895,null,"Riedlingen","o"],
+["wpgeo47-wp-b6ca015f0c","Herbert Oettinger",1895,null,"Riedlingen","o"],
+["wpgeo47-wp-569b7d7c50","Irma Bernheim",1893,null,"Riedlingen","b"],
+["wpgeo47-wp-0035b2283d","Isak Strauss",1872,null,"Riedlingen","st"],
+["wpgeo47-wp-57524e1db4","Karoline Carry Oettinger",1881,null,"Riedlingen","o"],
+["wpgeo47-wp-4d782e2634","Rosa Weil",1904,null,"Riedlingen","w"],
+["wpgeo47-wp-ebf986433c","Tekla Oettinger",1899,null,"Riedlingen","o"]
+],
+"slug":"riedlingen"}

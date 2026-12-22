@@ -1,0 +1,13 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"weiz",
+"rows":[
+["weizenberg","wd-Q105509670","Scheindel Weizenberg",1869,null,"Konzentrationslager Theresienstadt","weiz"],
+["weizenberg","wd-Q105509673","Simche Weizenberg",1863,1943,"Konzentrationslager Theresienstadt","weiz"],
+["weizmann","wd-Q105638169","Alfred Weizmann",1881,null,null,"weiz"],
+["weizmann","wd-Q105638170","Arnošt Weizmann",1898,null,null,"weiz"],
+["weizmann","wd-Q106870044","Paula Weizmann",1872,null,null,"weiz"],
+["weizmannova","wd-Q105638172","Bedřiška Weizmannová",1906,null,null,"weiz"],
+["weizmannova","wd-Q105638174","Eliška Weizmannová",1885,null,null,"weiz"],
+["weizmannova","wd-Q105638175","Gertruda Weizmannová",1931,null,null,"weiz"]
+]}

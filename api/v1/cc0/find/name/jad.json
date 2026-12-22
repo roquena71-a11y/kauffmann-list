@@ -1,0 +1,17 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"jad",
+"rows":[
+["jad","wd-Q104806830","Chinny Jad",1866,null,null,"jad"],
+["jad","wd-Q104806831","Eugenie Jad",1893,null,null,"jad"],
+["jad","wd-Q104806832","Halina Jad",1923,null,null,"jad"],
+["jadwiga","wd-Q117251316","Hedwig Zach/Jadwiga Zak",1885,null,null,"za"],
+["jadwiga","wd-Q115684045","Jadwiga Czarnecka",1922,null,null,"cz"],
+["jadwiga","wd-Q133043453","Jadwiga Dylik",1915,1943,null,"dy"],
+["jadwiga","wd-Q47088464","Jadwiga Dzido",1918,1985,"Warschau","dz"],
+["jadwiga","wd-Q104805986","Jadwiga Hornung",1870,1943,"Konzentrationslager Theresienstadt","hor"],
+["jadwiga","wd-Q115693747","Jadwiga Nawrot",1926,null,null,"na"],
+["jadwiga","wd-Q105392368","Jadwiga Siegmann",1880,null,null,"sie"],
+["jadwiga","wd-Q11715988","Jadwiga Tymek",1919,1944,null,"ty"],
+["jadwiga","wd-Q105508873","Jadwiga Weiser",1912,null,null,"weise"]
+]}

@@ -1,0 +1,20 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":10,
+"country":"NL",
+"label":"Nissewaard",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-c686cd2036","Adriana De Vries",1864,null,"Nissewaard","v"],
+["wpgeo47-wp-26e69f9ae6","Gustav Emanuël",1898,null,"Nissewaard","e"],
+["wpgeo47-wp-fcee2546b0","Henrika Levie-",1885,null,"Nissewaard","l"],
+["wpgeo47-wp-d4565ebedc","Jacob Levie",1851,null,"Nissewaard","l"],
+["wpgeo47-wp-aadc991720","Mina Levie-",1886,null,"Nissewaard","l"],
+["wpgeo47-wp-2c13ef5998","Philippus Levie",1878,null,"Nissewaard","l"],
+["wpgeo47-wp-ac4bbb21da","Pienas Jacob",1887,null,"Nissewaard","j"],
+["wpgeo47-wp-ec418f6690","Salomon Levie",1892,null,"Nissewaard","l"],
+["wpgeo47-wp-e9ee006df3","Simon Levie",1879,null,"Nissewaard","l"],
+["wpgeo47-wp-5b41ec52bc","Willemina Levie-levie",1888,null,"Nissewaard","l"]
+],
+"slug":"nissewaard"}

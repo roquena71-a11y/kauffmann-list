@@ -1,0 +1,17 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":7,
+"country":"NL",
+"label":"Doetinchem",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-c0f2a0b82c","Betje Slösser",1881,null,"Doetinchem","sl"],
+["wp47-wp-03d14901d2","Elisabeth van Buuren",1911,null,"Doetinchem","bu"],
+["wp47-wp-edf3f6cca3","Joseph van Buuren",1876,null,"Doetinchem","bu"],
+["wp47-wp-1b904296fe","Juda Slösser",1867,null,"Doetinchem","sl"],
+["wp47-wp-52a5019d74","Levie Slösser",1900,null,"Doetinchem","sl"],
+["wp47-wp-b0375fa165","Maria Blitz",1912,null,"Doetinchem","bl"],
+["wp47-wp-e20b3a6a99","Saartje Slösser",1869,null,"Doetinchem","sl"]
+],
+"slug":"doetinchem"}

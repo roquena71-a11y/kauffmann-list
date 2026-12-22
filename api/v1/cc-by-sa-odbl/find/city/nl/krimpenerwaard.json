@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":6,
+"country":"NL",
+"label":"Krimpenerwaard",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-6ea794d912","David Heiman Morisco",1912,null,"Krimpenerwaard","m"],
+["wpgeo47-wp-bb943a9d00","Francina Schenk-van Brink",1868,null,"Krimpenerwaard","b"],
+["wpgeo47-wp-43e834bca0","Geertruida Louise Snatager",1907,null,"Krimpenerwaard","sn"],
+["wpgeo47-wp-4a9321ce68","Gosina Cohen-van Brink",1878,null,"Krimpenerwaard","b"],
+["wpgeo47-wp-f9848fa88e","Hijman Schenk",1894,null,"Krimpenerwaard","sc"],
+["wpgeo47-wp-c220e9d922","Mathera Snatager-van Brink",1874,null,"Krimpenerwaard","b"]
+],
+"slug":"krimpenerwaard"}

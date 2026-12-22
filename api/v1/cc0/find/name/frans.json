@@ -1,0 +1,8 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"frans",
+"rows":[
+["frans","wd-Q109438483","Frans Cornelis Hijmans",1918,1944,null,"hij"],
+["frans","wd-Q126160454","Frans Dors",1901,1983,"Den Haag","do"],
+["fransman","wd-Q105655238","Alida Rooij-Fransman",1895,1944,"KZ Auschwitz","roo"]
+]}

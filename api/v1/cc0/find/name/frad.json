@@ -1,0 +1,19 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"frad",
+"rows":[
+["frada","wd-Q105372861","Frada Frieda Meyer",1875,null,"Konzentrationslager Theresienstadt","mey"],
+["fradchen","wd-Q105458655","Fradchen Stern",1861,1943,"Konzentrationslager Theresienstadt","stern_"],
+["fradel","wd-Q105466317","Chaje Fradel Landau",1856,1942,"Konzentrationslager Theresienstadt","land"],
+["fradel","wd-Q105464647","Fradel Birnbaum",1868,1943,"Konzentrationslager Theresienstadt","bir"],
+["fradel","wd-Q95116298","Fradel Forkosh",1887,1944,"KZ Auschwitz","fo"],
+["fradel","wd-Q105373504","Fradel Franziska Michaelis",1873,null,null,"mi"],
+["fradel","wd-Q104686216","Fradel Grünberger",1867,null,"Konzentrationslager Theresienstadt","grunb"],
+["fradel","wd-Q104685095","Fradel Hahn",1867,1944,"Konzentrationslager Theresienstadt","hah"],
+["fradel","wd-Q95127804","Fradel Heimler",1925,1944,"KZ Auschwitz","hei"],
+["fradel","wd-Q105520443","Fradel Klapholzová",1895,null,null,"kla"],
+["fradel","wd-Q105469370","Fradel Marder",1897,null,null,"mard"],
+["fradel","wd-Q95127919","Fradel Perlman",1905,1943,"Warschauer Ghetto","perl"],
+["fradel","wd-Q105502793","Fradel Schlesinger",1850,null,null,"schle"],
+["fradel","wd-Q105503846","Julie Fradel Schwarz",1876,null,null,"schwar"]
+]}

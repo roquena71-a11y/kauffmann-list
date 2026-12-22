@@ -1,0 +1,20 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":10,
+"country":"DE",
+"label":"Schifferstadt",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-4f09cccc86","Alice Liese Mängen",1907,"memorial","Alleestraße 8",49.38964,8.37033],
+["wp47-wp-1b3c7ccb83","Alice Mayer",1909,"memorial","Schillerplatz 4",49.38645,8.37365],
+["wp47-wp-a957ec548e","Erna Amalia Mayer",1901,"memorial","Schillerplatz 4",49.38645,8.37365],
+["wp47-wp-20b6a4c9c9","Heinz Mängen",1916,"memorial","Alleestraße 8",49.38964,8.37033],
+["wp47-wp-b7a5cd1898","Johanna Mayer",1876,"memorial","Schillerplatz 4",49.38645,8.37365],
+["wp47-wp-5579cafc99","Klara Mängen",1878,"memorial","Alleestraße 8",49.38964,8.37033],
+["wp47-wp-cba9e55359","Kurt Mayer",1904,"memorial","Schillerplatz 4",49.38645,8.37365],
+["wp47-wp-f4d6d3eb9b","Leo Levy",1900,"memorial","Bahnhofstraße 48",49.38858,8.37386],
+["wp47-wp-1a4af86f29","Meta Levy",1904,"memorial","Bahnhofstraße 48",49.38858,8.37386],
+["wp47-wp-eb62a66353","Rosa Levy",1872,"memorial","Bahnhofstraße 48",49.38858,8.37386]
+],
+"slug":"schifferstadt"}

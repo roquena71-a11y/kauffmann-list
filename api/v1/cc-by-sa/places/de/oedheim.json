@@ -1,0 +1,20 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":10,
+"country":"DE",
+"label":"Oedheim",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-80bb23209b","Alois Last",1897,"memorial","Klinge 6",49.23979,9.25415],
+["wp47-wp-a6bae0de95","Anna Mannheimer",1875,"memorial","Schulstraße, Ecke Klinge",49.24023,9.25483],
+["wp47-wp-619c67195c","Apolonia Schirmer",1879,"memorial","Hauptstraße 24",49.23977,9.25535],
+["wp47-wp-94b7543c70","Emil Baumgart",1881,"memorial","Hauptstraße 58",49.23891,9.25253],
+["wp47-wp-8953b9c9d3","Isaak Mergentheimer",1875,"memorial","Neuenstadter Straße 14",49.23991,9.2592],
+["wp47-wp-8316cb39e5","Josefine Heil",1910,"memorial","Mühlgasse 11",49.23954,9.25287],
+["wp47-wp-06d441c873","Mina Mergentheimer",1888,"memorial","Neuenstadter Straße 14",49.23991,9.2592],
+["wp47-wp-29adfbe56d","Paula Röser",1915,"memorial","Schlossstraße 7",49.24074,9.25779],
+["wp47-wp-1e716c5fb7","Rosa Mergentheimer",1869,"memorial","Neuenstadter Straße 14",49.23991,9.2592],
+["wp47-wp-efc5af5950","Wilhelmine Mergentheimer",1871,"memorial","Neuenstadter Straße 14",49.23991,9.2592]
+],
+"slug":"oedheim"}

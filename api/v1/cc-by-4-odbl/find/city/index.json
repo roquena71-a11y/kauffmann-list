@@ -1,5 +1,7 @@
 {"aliases":[],
 "columns":["key","country","slug","label","count","pages"],
-"meta":{"attribution":["Stadt Penzberg, «Stolpersteine der Stadt Penzberg» (CC BY 4.0, https://www.govdata.de/suche/daten/stolpersteine-der-stadt-penzberg; Daten verändert: Position per Adresse geokodiert)","Geokodierung: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-4-odbl/index.json","family":"cc-by-4-odbl","generated":"2026-12-21","license":"CC-BY-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by/4.0/","source_url":"https://www.govdata.de/suche/daten/stolpersteine-der-stadt-penzberg"},
-"rows":[],
+"meta":{"attribution":["Stadt Penzberg, «Stolpersteine der Stadt Penzberg» (CC BY 4.0, https://www.govdata.de/suche/daten/stolpersteine-der-stadt-penzberg; Daten verändert: Position per Adresse geokodiert)","Geokodierung: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-4-odbl/index.json","family":"cc-by-4-odbl","generated":"2026-12-22","license":"CC-BY-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by/4.0/","source_url":"https://www.govdata.de/suche/daten/stolpersteine-der-stadt-penzberg"},
+"rows":[
+["sindelsdorf","DE","sindelsdorf","Sindelsdorf",1,1]
+],
 "rule":"key = nombre del lugar normalizado: fold() (minúsculas, ß→ss, sin acentos, ä/ae→a, ö/oe→o, ü/ue→u) y sin espacios ni guiones. Busca la clave en rows; si hay varias filas (mismo nombre en otro país) usa country. Archivo: city/<country en minúsculas>/<slug>.json; páginas extra <slug>~2.json. aliases = nombres alternativos conocidos (exónimos) → key."}

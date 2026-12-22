@@ -1,0 +1,23 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":13,
+"country":"BE",
+"label":"Wallonien",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-8f056ffb61","Boruch Zlotnik",1890,"memorial","Rue Basse-Wez 289, Lüttich",50.63296,5.58813],
+["wpgeo47-wp-fa27dc2e14","Camille Cahen",1882,"memorial","Rue Léon Castilhon, 7, Arlon",49.6846,5.80904],
+["wpgeo47-wp-c4e8f869f6","Delicia Benrubi Pessah",1889,"memorial","Rue de la Coupe 42",50.45249,3.95185],
+["wpgeo47-wp-e3eb368846","Eglantine Petit-Pierre",1907,"memorial","Rue de la Régence, 37",50.41325,4.44641],
+["wpgeo47-wp-1f62e0d1d3","Emile Palate",1900,"memorial","Parc Astrid, (vor der Schule)",50.65156,5.60636],
+["wpgeo47-wp-76c80e74fb","Friedrich Hennes",1895,"memorial","Simarstraße 124",50.63897,6.02508],
+["wpgeo47-wp-eb0cd2ce72","Gizela Schabes-Teichner",1904,"memorial","Rue du Marché-au-Beurre, 28, Arlon",49.68373,5.81573],
+["wpgeo47-wp-1190b3580e","Irma Cahen",1878,"memorial","Rue Léon Castilhon, 7, Arlon",49.6846,5.80904],
+["wpgeo47-wp-9fe4ed020c","Jacques Ganzo",1893,"memorial","Rue des Fripiers 8",50.45214,3.95028],
+["wpgeo47-wp-3979d5d9fb","Julie Behr-Hoenel",1871,"memorial","Rue de Neufchâteau, 26, Arlon",49.68513,5.80785],
+["wpgeo47-wp-c2e766c9e6","Lucien Behr",1869,"memorial","Rue de Neufchâteau, 26, Arlon",49.68513,5.80785],
+["wpgeo47-wp-563e7fbd89","Oscar Petit",1905,"memorial","Rue de la Régence, 37",50.41325,4.44641],
+["wpgeo47-wp-c7693339c1","Rachel Ganzo Benrubi",1900,"memorial","Rue des Fripiers 8",50.45214,3.95028]
+],
+"slug":"wallonien"}

@@ -1,0 +1,21 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":11,
+"country":"NL",
+"label":"West Betuwe",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-08b003e2a5","Bernard Salomon van Straten",1881,"memorial","Molenstraat 10",51.82189,5.12445],
+["wp47-wp-f3bb08a96c","Catharina Andriesse",1886,"memorial","Dorpsdijk 33",51.88439,5.17933],
+["wp47-wp-b3cc4feb9e","Henri van Straten",1882,"memorial","Voorstraat 93",51.88392,5.19177],
+["wp47-wp-b437bbb3ab","Izaäk Kalker",1883,"memorial","Waalbandijk 15a",51.84269,5.38365],
+["wp47-wp-8d49aca43d","Jeanette van Straten-Blijdenstijn",1892,"memorial","Waaldijk 44",51.82092,5.12223],
+["wp47-wp-3524cd1a81","Louis van Straten",1881,"memorial","Dorpsdijk 33",51.88439,5.17933],
+["wp47-wp-a5bcfbc14c","Maria Kalker-van Blijdenstijn",1890,"memorial","Waalbandijk 15a",51.84269,5.38365],
+["wp47-wp-3042db3c53","Mozes van Straten",1891,"memorial","Waaldijk 44",51.82092,5.12223],
+["wp47-wp-1fa20cdca2","Rosetta de Vries-van Straten",1885,"memorial","Molenstraat 10",51.82189,5.12445],
+["wp47-wp-c2e888f37b","Samuel van Straten",1862,"memorial","Voorstraat 93",51.88392,5.19177],
+["wp47-wp-aad5a2d3f8","Sophia van Straten-van der Sluis",1897,"memorial","Molenstraat 10",51.82189,5.12445]
+],
+"slug":"west-betuwe"}

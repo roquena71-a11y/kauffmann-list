@@ -1,0 +1,21 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":11,
+"country":"NL",
+"label":"Hengelo",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-b530e157c7","Alfred Neumann",1895,"memorial","Nieuwstraat 16",52.26409,6.79439],
+["wpgeo47-wp-f70aa57f07","Antje van Gelder-de Leeuw",1869,"memorial","Eikstraat 26",52.26868,6.79394],
+["wpgeo47-wp-c0f7300e93","Benjamin van Gelder",1872,"memorial","Eikstraat 26",52.26868,6.79394],
+["wpgeo47-wp-8167846011","Bertha Goedhart-Goldschmidt",1867,"memorial","Drienerstraat 12",52.26476,6.79654],
+["wpgeo47-wp-348122294b","Gerrit Visser",1894,"memorial","Celebesstraat 16",52.26782,6.78417],
+["wpgeo47-wp-fb23f19ff9","Grietje Mendels-Wolf",1885,"memorial","Krabbenbosplein 12",52.25903,6.76739],
+["wpgeo47-wp-766c40b9a1","Heinrich Cahn",1878,"memorial","Nieuwstraat 13",52.26417,6.79473],
+["wpgeo47-wp-50ee0a93e1","Henriëtte Steinmann-van Gelder",1901,"memorial","Dennenbosweg 18",52.26914,6.79226],
+["wpgeo47-wp-cd9b706d43","Julius Steinmann",1888,"memorial","Dennenbosweg 18",52.26914,6.79226],
+["wpgeo47-wp-80b7d3b66f","Kaatje Goedhart",1858,"memorial","Drienerstraat 12",52.26476,6.79654],
+["wpgeo47-wp-8b093beac4","Moritz Schaap",1895,"memorial","Berfloweg 211",52.25208,6.79871]
+],
+"slug":"hengelo"}

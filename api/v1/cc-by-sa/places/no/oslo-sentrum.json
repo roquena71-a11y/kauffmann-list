@@ -1,0 +1,18 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":8,
+"country":"NO",
+"label":"Oslo-Sentrum",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-ea13660033","Benjamin Markus Leventhal",1909,"memorial","Biskop Gunnerus gate 3, (Ecke Fred Olsens gate)",59.91242,10.75061],
+["wp47-wp-5c27c094f2","Ernst Josef Adler",1910,"memorial","Akershusstranda 51",59.90497,10.74234],
+["wp47-wp-6b3a988737","Esther Leventhal",1913,"memorial","Biskop Gunnerus gate 3, (Ecke Fred Olsens gate)",59.91242,10.75061],
+["wp47-wp-465040e97b","Fritz Gustav Löwy",1870,"memorial","Akershusstranda 51",59.90497,10.74234],
+["wp47-wp-aba9ac846e","Max Oster",1884,"memorial","Rådhusgata 28",59.90975,10.74041],
+["wp47-wp-3a778179f2","Meta Hirschberg",1865,"memorial","Akershusstranda 51",59.90497,10.74234],
+["wp47-wp-bf9c80224b","Moses Katz",1874,"memorial","Sonja Henies plass, (vormals Karl XIIs gate)",59.91222,10.75447],
+["wp47-wp-0cdf2faa6a","Salomon Pinkowitz",1896,"memorial","Sonja Henies plass, (vormals Karl XIIs gate)",59.91222,10.75447]
+],
+"slug":"oslo-sentrum"}

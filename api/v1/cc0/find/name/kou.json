@@ -1,12 +1,24 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"kou",
 "rows":[
+["kouba","wd-Q106820941","Blanka Kouba",1913,1944,null,"kou"],
+["kouba","wd-Q111984728","Jaroslav Kouba",1905,1945,null,"kou"],
+["koubec","wd-Q111978163","Rudolf Koubec",1887,null,null,"kou"],
 ["koubek","wd-Q105657777","Bozena Koubek",1906,1942,"KZ Auschwitz","kou"],
 ["koubova","wd-Q105526681","Josefina Koubová",1897,null,null,"kou"],
 ["koudeka","wd-Q105657776","Katerina Koudeka",1896,null,"KZ Auschwitz","kou"],
+["koudela","wd-Q115690424","Ladislav Koudela",1906,1943,null,"kou"],
+["koudelka","wd-Q111984731","Adolf Koudelka",1895,null,null,"kou"],
+["koudelka","wd-Q12022704","Jan Koudelka",1889,1942,null,"kou"],
+["koudelka","wd-Q131538009","Vladimír Koudelka",1920,1942,null,"kou"],
 ["koudelkova","wd-Q105526682","Arnoštka Koudelková",1880,null,null,"kou"],
+["koudelova","wd-Q115737540","Josefa Koudelová",1900,1942,null,"kou"],
+["koudelova","wd-Q111984732","Věra Koudelová",1920,1942,null,"kou"],
+["koukal","wd-Q123258399","Rosa Koukal",1876,null,null,"kou"],
+["koukol","wd-Q111978167","Milan Koukol",1922,null,null,"kou"],
 ["kounova","wd-Q105650978","Josefa Kounová",1904,null,null,"kou"],
 ["kourilova","wd-Q105526684","Marie Valerie Kouřilová",1895,null,null,"kou"],
-["kous","wd-Q105654266","Johanna Franco Mendes-Kous",1913,null,null,"men"]
+["kous","wd-Q105654266","Johanna Franco Mendes-Kous",1913,null,null,"men"],
+["kousal","wd-Q115744290","František Kousal",1909,1942,null,"kou"]
 ]}

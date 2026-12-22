@@ -1,0 +1,14 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":4,
+"country":"DE",
+"label":"Wismar",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-8a6088a0bf","Charlotte Weingarten",1893,"memorial","Dr.-Unruh-Straße 1",53.88584,11.47175],
+["wp47-wp-29d89b99eb","Dr.-Ing. Adolf Weingarten",1889,"memorial","Dr.-Unruh-Straße 1",53.88584,11.47175],
+["wp47-wp-b2b458d107","Karl-Heinz Fraederich",1911,"memorial","Böttcherstr. 13 heutzutage Spielplatz",53.89311,11.46318],
+["wp47-wp-9cab5e79e7","Karl Kähler",1906,"memorial","Bliedenstr. 10",53.88904,11.46231]
+],
+"slug":"wismar"}

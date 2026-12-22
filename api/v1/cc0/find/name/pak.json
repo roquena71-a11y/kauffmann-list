@@ -1,0 +1,22 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"pak",
+"rows":[
+["paket","wd-Q105471129","Chaim Paket-Blodek",1863,null,null,"pak"],
+["paket","wd-Q105471130","Irma Paket-Blodek",1884,null,null,"pak"],
+["pakfeiffer","wd-Q105471131","Josefine Pakfeiffer",1872,1942,"Konzentrationslager Theresienstadt","pak"],
+["pakin","wd-Q95113617","Yisrael Pakin",1873,1942,"Ponary","pak"],
+["pakman","wd-Q95116451","Eliahu Pakman",1901,1942,"Biała Podlaska","pak"],
+["pakman","wd-Q95118324","Gitel Pakman",1924,1942,"Biała Podlaska","pak"],
+["pakman","wd-Q95122836","Miriam Pakman",1907,1942,"Biała Podlaska","pak"],
+["pakova","wd-Q106962498","Zdeňka Paková",1906,1942,null,"pak"],
+["pakscher","wd-Q105455280","Leopold Pakscher",1870,1942,"Konzentrationslager Theresienstadt","pak"],
+["pakter","wd-Q95119674","Lea Pakter",1898,1943,"KZ Auschwitz","pak"],
+["pakter","wd-Q94976160","Yaakov Pakter",1888,1943,"Ghetto Litzmannstadt","pak"],
+["paktor","wd-Q105657376","Bluma Paktor",1934,null,null,"pak"],
+["paktor","wd-Q105657374","Herszel Paktor",1936,null,null,"pak"],
+["paktor","wd-Q105657372","Leja Paktor",1933,null,null,"pak"],
+["pakula","wd-Q105455281","Pauline Pakula",1868,1943,"Konzentrationslager Theresienstadt","pak"],
+["pakulla","wd-Q105455282","Adolf Pakulla",1872,null,null,"pak"],
+["pakulla","wd-Q105455283","Bertha Pakulla",1870,1942,"Konzentrationslager Theresienstadt","pak"]
+]}

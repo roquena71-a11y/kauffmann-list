@@ -1,0 +1,10 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"frai",
+"rows":[
+["fraiberg","wd-Q95106518","Tzirel Fraiberg",1877,1944,"Ghetto Litzmannstadt","frai"],
+["fraim","wd-Q104544717","Fraim Fallek",1860,null,null,"fal"],
+["fraiman","wd-Q104544378","Elcia Fraiman",1937,null,null,"frai"],
+["fraiss","wd-Q104544173","Isidor Fraiss",1885,null,null,"frai"],
+["fraissova","wd-Q104544175","Pavla Fraissová",1888,null,null,"frai"]
+]}

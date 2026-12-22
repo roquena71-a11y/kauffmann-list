@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":6,
+"country":"DE",
+"label":"Bad Homburg vor der Höhe",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-2ba419b52e","Arthur Abelmann",1888,null,"Bad Homburg vor der Höhe","a"],
+["wpgeo47-wp-6e4b928c46","Bella Rothschild",1884,null,"Bad Homburg vor der Höhe","r"],
+["wpgeo47-wp-732db987ea","Edith Rotschild",1913,null,"Bad Homburg vor der Höhe","r"],
+["wpgeo47-wp-173fab3cd1","Nicolai Abelmann",1885,null,"Bad Homburg vor der Höhe","a"],
+["wpgeo47-wp-a7ed1a8520","Paul Abelmann",1879,null,"Bad Homburg vor der Höhe","a"],
+["wpgeo47-wp-0fd0d71bf3","Richard Zacharias Rothschild",1888,null,"Bad Homburg vor der Höhe","r"]
+],
+"slug":"bad-homburg-vor-der-hohe"}

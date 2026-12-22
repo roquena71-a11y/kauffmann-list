@@ -1,9 +1,10 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"stec",
 "rows":[
 ["stecher","wd-Q105513242","Rudolf Stecher",1896,1945,"Kleine Festung Theresienstadt","stec"],
 ["steckel","wd-Q105458059","Elisa Steckel",1872,null,null,"stec"],
+["steckelmacher","wd-Q105606307","Jiří Steckelmacher",1925,null,null,"stec"],
 ["steckelmacher","wd-Q105606309","Otto Steckelmacher",1891,null,null,"stec"],
 ["steckelmacherova","wd-Q105606306","Alice Steckelmacherová",1896,null,null,"stec"],
 ["steckelmacherova","wd-Q105606308","Olga Steckelmacherová",1881,null,null,"stec"],
@@ -14,9 +15,13 @@
 ["steckerl","wd-Q105504771","Pauline Steckerl",1872,1943,"Konzentrationslager Theresienstadt","stec"],
 ["steckerl","wd-Q105504772","Selma Steckerl",1880,null,null,"stec"],
 ["steckerlova","wd-Q105606311","Eliška Steckerlová",1890,null,null,"stec"],
+["stecki","wd-Q115737413","Jerzy Stecki",1921,1942,null,"stec"],
+["stecki","wd-Q115744355","Stanisław Stecki",1905,1942,null,"stec"],
+["steckiewicz","wd-Q115738354","Henryk Steckiewicz",1917,1945,null,"stec"],
 ["steckler","wd-Q105504773","Anna Steckler",1888,null,null,"stec"],
 ["steckler","wd-Q105606316","Emil Steckler",1892,1942,"Konzentrationslager Theresienstadt","stec"],
 ["steckler","wd-Q105606317","Felix Steckler",1899,null,null,"stec"],
+["steckler","wd-Q105651341","Hanuš Steckler",1921,null,null,"stec"],
 ["steckler","wd-Q105606319","Hugo Steckler",1883,1943,"Konzentrationslager Theresienstadt","stec"],
 ["steckler","wd-Q105606320","Hugo Steckler",1917,1945,"KZ-Außenlager Schwarzheide","stec"],
 ["steckler","wd-Q106871774","Leo Steckler",1893,null,null,"stec"],
@@ -31,5 +36,6 @@
 ["stecklmacher","wd-Q105606324","Bedřich Stecklmacher",1898,1943,"Konzentrationslager Theresienstadt","stec"],
 ["stecklmacher","wd-Q105606327","Oskar Stecklmacher",1880,null,null,"stec"],
 ["stecklmacher","wd-Q105606329","Otto Stecklmacher",1916,null,null,"stec"],
-["stecklmacherova","wd-Q105606325","Erna Stecklmacherová",1887,null,null,"stec"]
+["stecklmacherova","wd-Q105606325","Erna Stecklmacherová",1887,null,null,"stec"],
+["steczowicz","wd-Q115744719","Eugeniusz Steczowicz",1906,1942,null,"stec"]
 ]}

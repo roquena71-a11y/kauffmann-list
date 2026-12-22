@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":12,
+"country":"IT",
+"label":"Venezia",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-59e1de05fb","Abramo Melli",1902,null,"Venezia","m"],
+["wpgeo47-wp-551925c82a","Ada Melli",1899,null,"Venezia","m"],
+["wpgeo47-wp-bb3ea9cc4b","Amalia Melli",1894,null,"Venezia","m"],
+["wpgeo47-wp-9e4618b547","Anna Forti",1865,null,"Venezia","f"],
+["wpgeo47-wp-1ad9a85c9b","Anselmo Giuseppe Forti",1863,null,"Venezia","f"],
+["wpgeo47-wp-afdc04ebfa","Clementina Polacco",1875,null,"Venezia","p"],
+["wpgeo47-wp-41705837a0","Costanza Misano",1906,null,"Venezia","m"],
+["wpgeo47-wp-622f5ada3f","Elena Nacamulli",1916,null,"Venezia","n"],
+["wpgeo47-wp-9b70e40e1d","Enrichetta Melli",1890,null,"Venezia","m"],
+["wpgeo47-wp-76c86a8ec6","Giuditta Forti",1870,null,"Venezia","f"],
+["wpgeo47-wp-2b5b056be4","Marco Jarach",1877,null,"Venezia","j"],
+["wpgeo47-wp-89dad5ddaf","Vittorio Nacamulli",1908,null,"Venezia","n"]
+],
+"slug":"venezia"}

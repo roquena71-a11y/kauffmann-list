@@ -1,7 +1,10 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"berr",
 "rows":[
 ["berr","wd-Q135457572","Alain Charles Yvon Ivan Berr",1942,1945,"KZ Auschwitz","berr"],
-["berr","wd-Q135448912","Léa Josefina Berr",1915,1945,"KZ Auschwitz","berr"]
+["berr","wd-Q20899290","Antoinette Berr",1891,1944,null,"berr"],
+["berr","wd-Q434544","Hélène Berr",1921,1945,null,"berr"],
+["berr","wd-Q135448912","Léa Josefina Berr",1915,1945,"KZ Auschwitz","berr"],
+["berr","wd-Q17708992","Raymond Berr",1888,1944,null,"berr"]
 ]}

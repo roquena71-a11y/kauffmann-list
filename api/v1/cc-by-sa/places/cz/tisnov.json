@@ -1,0 +1,18 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":8,
+"country":"CZ",
+"label":"Tišnov",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-74c697cf96","Arnold Stránský",1882,"memorial","Brněnská 9",49.34761,16.42324],
+["wp47-wp-a30882e6a7","Hedvika Kellnerová",1888,"memorial","Jungmannova 86",49.34941,16.42037],
+["wp47-wp-3ccda667b7","Helena Kellnerová",1888,"memorial","Jungmannova 86",49.34941,16.42037],
+["wp47-wp-23efbd3ace","Heřman Stránský",1910,"memorial","Brněnská 9",49.34761,16.42324],
+["wp47-wp-4036fe9f60","Jakob Kellner",1873,"memorial","Jungmannova 86",49.34941,16.42037],
+["wp47-wp-7a70951c88","Leopold Östereicher",1894,"memorial","Klášterská 355",49.35041,16.41647],
+["wp47-wp-f17656c4e9","Terezie Kellnerová",1890,"memorial","Jungmannova 86",49.34941,16.42037],
+["wp47-wp-ae7e1b7c49","Žofie Spitzová",1867,"memorial","Brněnská 1710",49.34858,16.42219]
+],
+"slug":"tisnov"}

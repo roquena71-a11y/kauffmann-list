@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":6,
+"country":"DE",
+"label":"Lebach",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-919d327ff6","Alfred Oppenheimer",1883,"memorial","Zur Kirchmühle / Am Kreisel, Lebach",49.40655,6.91282],
+["wp47-wp-5046bf53ed","Amalie Oppenheimer",1883,"memorial","Zur Kirchmühle / Am Kreisel, Lebach",49.40655,6.91282],
+["wp47-wp-0cf7544071","Heinz Oppenheimer",1913,"memorial","Zur Kirchmühle / Am Kreisel, Lebach",49.40655,6.91282],
+["wp47-wp-a31a8a1083","Josef Biesel",1900,"memorial","Trierer Straße 10, Lebach",49.41174,6.91158],
+["wp47-wp-5def70c03d","Maria Baus",1915,"memorial","Trierer Straße 13, Lebach",49.41217,6.91119],
+["wp47-wp-1953fde74f","Nikolaus Brück",1900,"memorial","In der Hold 5, Niedersaubach",49.4244,6.91757]
+],
+"slug":"lebach"}

@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ac",
 "rows":[
 ["acathan","wd-Q104420039","Anna Cardozo-Acathan",1891,1944,"KZ Auschwitz","ca"],
@@ -9,7 +9,11 @@
 ["acathan","wd-Q104207760","Maurits Acathan",1907,1944,"KZ Auschwitz","ac"],
 ["acathan","wd-Q104207761","Rachel Acathan-Leon",1890,1944,"KZ Auschwitz","ac"],
 ["acathan","wd-Q104207762","Rebecca Acathan-Vaz Dias",1906,1944,"KZ Auschwitz","di"],
+["achac","wd-Q106870146","Achač Adler",1915,null,null,"adl"],
+["achill","wd-Q116787050","Achill Rappaport",1871,1941,null,"rap"],
+["achille","wd-Q66490676","Achille Lacroix",1893,1944,null,"lac"],
 ["achille","wd-Q113369471","Achille Lefschetz",1890,null,null,"lef"],
+["achilles","wd-Q94862237","Wolfgang Achilles Freiherr von Wieser",1887,1945,null,"wie"],
 ["acht","wd-Q104207763","Charlotte Acht",1873,null,null,"ac"],
 ["acht","wd-Q104207764","Hanni Acht",1874,null,null,"ac"],
 ["acht","wd-Q104207765","Liese Acht",1912,1943,"Terezín","ac"],
@@ -36,6 +40,7 @@
 ["ackermann","wd-Q104207797","Mina Ackermann",1881,null,null,"ac"],
 ["ackermann","wd-Q104207800","Mincie Ackermann",1888,1943,"Konzentrationslager Theresienstadt","ac"],
 ["ackermann","wd-Q104207802","Otto Ackermann",1873,null,null,"ac"],
+["ackermann","wd-Q104207805","Samuel Ackermann",1940,null,null,"ac"],
 ["ackermann","wd-Q104207807","Simche Ackermann",1850,1943,"Terezín","ac"],
 ["ackermannova","wd-Q104207811","Charlotta Ackermannová",1909,null,null,"ac"],
 ["acohen","wd-Q104207822","Esther Acohen Bella",1890,1944,"KZ Auschwitz","bel"],
@@ -44,5 +49,7 @@
 ["acohen","wd-Q104207817","Raphael Acohen",1911,null,null,"ac"],
 ["acohen","wd-Q104207820","Rozette Acohen",1906,1944,null,"ac"],
 ["acohen","wd-Q104207824","Sara Acohen Salzedo",1871,1944,null,"sal"],
-["acs","wd-Q104207827","Emerich Acs",1912,null,null,"ac"]
+["acohen","wd-Q142272078","Simcha Rabbie-Acohen",1902,1943,null,"rab"],
+["acs","wd-Q104207827","Emerich Acs",1912,null,null,"ac"],
+["acsova","wd-Q104207830","Růžena Acsová",1917,null,null,"ac"]
 ]}

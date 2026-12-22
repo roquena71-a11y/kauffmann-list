@@ -1,0 +1,10 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"paz",
+"rows":[
+["pazderski","wd-Q115752076","Antoni Pazderski",1925,1945,null,"paz"],
+["pazderski","wd-Q115695083","Julian Pazderski",1900,null,null,"paz"],
+["pazdersky","wd-Q17375960","Karel Pazderský",1894,1945,null,"paz"],
+["pazhenchevski","wd-Q95115813","Rivka Pazhenchevski",1902,1942,"Kłodawa","paz"],
+["pazurkiewicz","wd-Q115744796","Aleksander Pazurkiewicz",1905,1942,null,"paz"]
+]}

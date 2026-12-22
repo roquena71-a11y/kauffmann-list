@@ -1,0 +1,18 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":8,
+"country":"NL",
+"label":"Veenendaal",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-fc26d41974","Abraham Levie van Essen",1862,null,"Veenendaal","e"],
+["wp47-wp-86e7be5aec","Alfred Scheidemann",1884,null,"Veenendaal","sc"],
+["wp47-wp-39b4060e61","Anna van Essen-Koetser",1869,null,"Veenendaal","e"],
+["wp47-wp-25687f95da","Emilie Zippora Prins",1873,null,"Veenendaal","p"],
+["wp47-wp-02eb7b9913","Emma van Essen-Frankenstein",1862,null,"Veenendaal","e"],
+["wp47-wp-e481db3145","Leenhart Hermann van Essen",1894,null,"Veenendaal","e"],
+["wp47-wp-2a11fc11d2","Rachel Julia van Essen-Lopes de Leao Laguna",1891,null,"Veenendaal","la"],
+["wp47-wp-e0f2f9c368","Veronica Vrij-Krant",1909,null,"Veenendaal","v"]
+],
+"slug":"veenendaal"}

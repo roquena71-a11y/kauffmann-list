@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"lek",
 "rows":[
 ["lekhner","wd-Q95106145","Keila Lekhner",1924,1942,"Bels","lek"],
@@ -11,12 +11,16 @@
 ["lekner","wd-Q105556475","Emil Lekner",1869,null,null,"lek"],
 ["lekner","wd-Q105556476","Emil Lekner",1869,1942,"Konzentrationslager Theresienstadt","lek"],
 ["lekner","wd-Q105556477","Ervín Lekner",1896,null,null,"lek"],
+["lekner","wd-Q105556478","František Lekner",1930,null,null,"lek"],
 ["lekner","wd-Q105657894","Fritz Lekner",1913,1941,"KZ Mauthausen","lek"],
+["lekner","wd-Q105556483","Hanuš Martin Lekner",1935,null,null,"lek"],
 ["lekner","wd-Q105556484","Hugo Lekner",1880,null,null,"lek"],
+["lekner","wd-Q105556487","Jiří Lekner",1931,null,null,"lek"],
 ["lekner","wd-Q105556488","Josef Lekner",1895,1945,"KZ-Außenlager Ebensee","lek"],
 ["lekner","wd-Q105556489","Karel Lekner",1889,null,null,"lek"],
 ["lekner","wd-Q105556490","Karel Lekner",1905,null,null,"lek"],
 ["lekner","wd-Q105556494","Otto Lekner",1899,null,null,"lek"],
+["lekner","wd-Q105556495","Petr Pavel Lekner",1931,null,null,"lek"],
 ["lekner","wd-Q105556496","Rudolf Lekner",1892,1945,"KZ Dachau","lek"],
 ["lekner","wd-Q105556497","Rudolf Lekner",1913,1943,"KZ Auschwitz","lek"],
 ["lekner","wd-Q105556499","Salomon Lekner",1869,1944,"Konzentrationslager Theresienstadt","lek"],
@@ -37,6 +41,8 @@
 ["leknerova","wd-Q105556481","Kamila Leknerová",1868,1943,"Konzentrationslager Theresienstadt","lek"],
 ["leknerova","wd-Q105556491","Kateřina Leknerová",1866,null,null,"lek"],
 ["leknerova","wd-Q105556492","Marie Leknerová",1898,null,null,"lek"],
+["leknerova","wd-Q105642571","Marie Leknerová",1923,null,null,"lek"],
+["leknerova","wd-Q105556493","Nina Leknerová",1938,null,null,"lek"],
 ["leknerova","wd-Q105556498","Růžena Leknerová",1907,null,null,"lek"],
 ["leknerova","wd-Q105556502","Zdeňka Leknerová",1899,null,null,"lek"]
 ]}

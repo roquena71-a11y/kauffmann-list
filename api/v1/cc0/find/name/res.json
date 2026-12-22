@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"res",
 "rows":[
 ["resch","wd-Q105579600","Arnošt Resch",1899,1943,"Konzentrationslager Theresienstadt","res"],
@@ -10,6 +10,7 @@
 ["resch","wd-Q105472376","Sigmund Resch",1876,1944,"Konzentrationslager Theresienstadt","res"],
 ["resch","wd-Q105579606","Valtr Resch",1910,null,null,"res"],
 ["reschke","wd-Q105456820","Bertha Reschke",1874,null,null,"res"],
+["reschofszky","wd-Q104951503","Artúr Reschofszky",1889,1944,null,"res"],
 ["reschova","wd-Q105579604","Marie Reschová",1874,null,null,"res"],
 ["reschova","wd-Q105579605","Růžena Reschová",1854,1942,"Konzentrationslager Theresienstadt","res"],
 ["resek","wd-Q105579608","Karel Resek",1895,null,null,"res"],
@@ -17,11 +18,12 @@
 ["resekova","wd-Q105579609","Lucie Reseková",1875,null,null,"res"],
 ["resi","wd-Q104545036","Resi Fischmann",1873,null,null,"fischm"],
 ["resi","wd-Q104685676","Resi Grünbergová",1899,null,null,"grunb"],
-["resi","wd-Q105354995","Resi Katz",1915,null,null,"katz"],
+["resi","wd-Q105354995","Resi Katz",1915,null,null,"katz_"],
 ["resi","wd-Q105469658","Resi Metzger",1867,1945,"Konzentrationslager Theresienstadt","met"],
 ["resi","wd-Q105471379","Resi Piowati",1868,null,null,"pio"],
 ["resi","wd-Q105471909","Resi Pulgram",1884,null,null,"pu"],
 ["resi","wd-Q105504425","Resi Sperber",1862,null,null,"spe"],
+["resi","wd-Q136089050","Resi Weinberg",1902,null,null,"weinb"],
 ["resi","wd-Q105509387","Resi Weiss",1871,1943,"Konzentrationslager Theresienstadt","weiss_"],
 ["resi","wd-Q105510726","Resi Wohlstein",1859,1942,"Konzentrationslager Theresienstadt","woh"],
 ["resie","wd-Q104677536","Marta Resie Gottfriedová",1896,null,null,"got"],
@@ -33,6 +35,7 @@
 ["reskova","wd-Q105579607","Julie Resková",1859,1942,"Konzentrationslager Theresienstadt","res"],
 ["ressl","wd-Q105579612","Alfons Ressl",1895,null,null,"res"],
 ["ressmann","wd-Q105456821","Julie Ressmann",1866,1943,"Konzentrationslager Theresienstadt","res"],
+["restel","wd-Q116042756","Jan Restel",1905,1942,null,"res"],
 ["restin","wd-Q105456823","Adele Restin",1889,null,"Konzentrationslager Theresienstadt","res"],
 ["reszka","wd-Q105456824","Margarete Reszka",1907,null,null,"res"]
 ]}

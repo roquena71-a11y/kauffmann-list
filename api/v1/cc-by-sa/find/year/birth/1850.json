@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":7,
+"kind":"birth",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-921b18f930","Chaim Jonas Wolfenfeld",1850,null,null,"w"],
+["wp47-wp-d97449b540","Eduard Hafner",1850,null,"Graz","ha"],
+["wp47-wp-633d7e2bce","Jakob Essinger",1850,null,"Crailsheim","e"],
+["wp47-wp-faa5fc685f","Jettchen May",1850,null,"Lampertheim","ma"],
+["wp47-wp-c87776301c","Johanna Blankenstein",1850,null,"Cottbus","bl"],
+["wp47-wp-3d1c084711","Leopold Löwenstein",1850,null,"Weingarten (Baden)","lo"],
+["wp47-wp-1a0ac5280b","Simon Wolf",1850,null,"Oberhausen","w"]
+],
+"year":1850}

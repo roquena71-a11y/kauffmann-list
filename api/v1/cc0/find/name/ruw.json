@@ -1,6 +1,14 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ruw",
 "rows":[
-["ruwel","wd-Q105371548","Ruwel Maurer",1877,null,null,"mau"]
+["ruwa","wd-Q104252703","Ruwa Blachar",1936,null,null,"bla"],
+["ruwa","wd-Q104420303","Ruwa Brzozowski",1933,null,null,"brz"],
+["ruwa","wd-Q104544377","Ruwa Fiszer",1932,null,null,"fisz"],
+["ruwa","wd-Q105657272","Ruwa Moniak",1933,null,null,"mon"],
+["ruwa","wd-Q105657416","Ruwa Szermajster",1935,null,null,"sz"],
+["ruwa","wd-Q105656785","Ruwa Winik",1935,null,null,"win"],
+["ruwel","wd-Q105371548","Ruwel Maurer",1877,null,null,"mau"],
+["ruwin","wd-Q105657464","Ruwin Silber",1933,null,null,"sil"],
+["ruwin","wd-Q105656832","Ruwin Szajn",1933,null,null,"sz"]
 ]}

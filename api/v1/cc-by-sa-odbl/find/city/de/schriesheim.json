@@ -1,0 +1,15 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":5,
+"country":"DE",
+"label":"Schriesheim",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-42eea190e9","Alfons Schlösser",1911,null,"Schriesheim","sc"],
+["wpgeo47-wp-9437465573","Jette Schlösser",1883,null,"Schriesheim","sc"],
+["wpgeo47-wp-5810f3a629","Levi Schlösser",1876,null,"Schriesheim","sc"],
+["wpgeo47-wp-70fb67bfd6","Maria Katharina Fürderer",1899,null,"Schriesheim","f"],
+["wpgeo47-wp-38c6af51da","Valentin Bock",1874,null,"Schriesheim","b"]
+],
+"slug":"schriesheim"}

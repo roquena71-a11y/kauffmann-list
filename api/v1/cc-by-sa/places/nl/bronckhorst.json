@@ -1,0 +1,15 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":5,
+"country":"NL",
+"label":"Bronckhorst",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-6c47d62abb","Betje Jacobs-Goldsteen",1902,"memorial","Dorpsstraat 14",51.99495,6.22444],
+["wp47-wp-c0856c543d","Hendrik Kroon",1904,"memorial","Rijksweg 57-59",51.99804,6.21704],
+["wp47-wp-b21d9ae532","Marianne Belinfante-Lisser",1902,"memorial","Rijksweg 100",51.99686,6.22117],
+["wp47-wp-058373a69d","Robert Paul Belinfante",1905,"memorial","Rijksweg 100",51.99686,6.22117],
+["wp47-wp-6f0f326dce","Salomon Jacobs",1903,"memorial","Dorpsstraat 14",51.99495,6.22444]
+],
+"slug":"bronckhorst"}

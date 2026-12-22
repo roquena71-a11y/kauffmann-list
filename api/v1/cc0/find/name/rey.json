@@ -1,6 +1,9 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"rey",
 "rows":[
-["reyersbach","wd-Q105456844","Betty Reyersbach",1864,1943,"Konzentrationslager Theresienstadt","rey"]
+["rey","wd-Q106871552","Berta Rey",1901,null,null,"rey"],
+["reyersbach","wd-Q105456844","Betty Reyersbach",1864,1943,"Konzentrationslager Theresienstadt","rey"],
+["reyersbach","wd-Q123377844","Gretchen Henny Reyersbach",1883,null,null,"rey"],
+["reysa","wd-Q76142691","Reysa Bernson",1904,1944,null,"bern"]
 ]}

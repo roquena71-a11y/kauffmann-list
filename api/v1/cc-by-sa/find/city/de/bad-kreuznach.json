@@ -1,0 +1,17 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":7,
+"country":"DE",
+"label":"Bad Kreuznach",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-df585abb00","Albert Heymann",1891,null,"Bad Kreuznach","he"],
+["wp47-wp-b8e9545819","Auguste Oppenheimer",1863,null,"Bad Kreuznach","o"],
+["wp47-wp-5913bd43f8","Bertha Eilrich",1882,null,"Bad Kreuznach","e"],
+["wp47-wp-ff5d5f2c44","Edmund Wolf",1889,null,"Bad Kreuznach","w"],
+["wp47-wp-ecbee84211","Johanna Wolf",1869,null,"Bad Kreuznach","w"],
+["wp47-wp-e3cb734d9d","Joseph Michel",1876,null,"Bad Kreuznach","mi"],
+["wp47-wp-a6c9e09b60","Karoline Baruch",1862,null,"Bad Kreuznach","ba"]
+],
+"slug":"bad-kreuznach"}

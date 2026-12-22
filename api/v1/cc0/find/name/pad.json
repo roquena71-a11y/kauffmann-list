@@ -1,0 +1,10 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"pad",
+"rows":[
+["padawer","wd-Q105471125","Jakob Padawer",1892,null,null,"pad"],
+["paderstein","wd-Q105455261","Ernst Paderstein",1873,1942,"Konzentrationslager Theresienstadt","pad"],
+["padoukova","wd-Q105569019","Hermína Padouková",1900,1944,"Konzentrationslager Theresienstadt","pad"],
+["padourova","wd-Q106471046","Františka Paďourová",1912,null,null,"pad"],
+["padourova","wd-Q105569021","Olga Paďourová",1896,null,null,"pad"]
+]}

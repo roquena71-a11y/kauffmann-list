@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"run",
 "rows":[
 ["rund","wd-Q105389081","Adele Rund",1876,null,null,"ru"],
@@ -15,5 +15,6 @@
 ["rundt","wd-Q106821683","Josef Rundt",1890,1942,"KZ Majdanek","ru"],
 ["runes","wd-Q105473306","Josefine Runes",1865,null,null,"ru"],
 ["runge","wd-Q105389096","Helene Runge",1866,1943,"Konzentrationslager Theresienstadt","ru"],
-["rungeova","wd-Q105595509","Pavla Rungeová",1876,1943,"Konzentrationslager Theresienstadt","ru"]
+["rungeova","wd-Q105595509","Pavla Rungeová",1876,1943,"Konzentrationslager Theresienstadt","ru"],
+["runiewski","wd-Q115700604","Antoni Runiewski",1917,null,null,"ru"]
 ]}

@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":12,
+"country":"NL",
+"label":"Haaksbergen",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-7d3034190e","Alma S. Goldberg",1895,"memorial","Spoorstraat 2",52.15516,6.74163],
+["wpgeo47-wp-9d5427918f","Izak de Witte",1874,"memorial","Molenstraat 59",52.15239,6.74137],
+["wpgeo47-wp-9055868342","Jacob Frankenhuis",1884,"memorial","Blankenburgerstraat 5",52.15608,6.74146],
+["wpgeo47-wp-6120d368a6","Jonas H. Frankenhuis",1916,"memorial","Eibergsestraat 89",52.15201,6.73453],
+["wpgeo47-wp-7a2f4e5fb1","Joseph de Lieme",1911,"memorial","Jhr. von Heijdenstraat 20",52.15405,6.74416],
+["wpgeo47-wp-cee475e0cd","Joseph Soesman van Haren",1910,"memorial","Zeedijk 9",52.15317,6.74408],
+["wpgeo47-wp-43861364ab","Karl Frank",1902,"memorial","Blankenburg 21",52.15692,6.74299],
+["wpgeo47-wp-4d1109e79c","Meijer de Lieme",1879,"memorial","Jhr. von Heijdenstraat 20",52.15405,6.74416],
+["wpgeo47-wp-17d8ac0d60","Minna Goldberg-Coblenzer",1869,"memorial","Blankenburg 21",52.15692,6.74299],
+["wpgeo47-wp-f8a0a539af","Naatje de Lieme-van Bergen",1885,"memorial","Jhr. von Heijdenstraat 20",52.15405,6.74416],
+["wpgeo47-wp-ff5fe7f14b","Salomon Jonas Heiman Frankenhuis",1887,"memorial","Blankenburgerstraat 5",52.15608,6.74146],
+["wpgeo47-wp-df771abe9f","Sophie Joseph-Coblenzer",1871,"memorial","Spoorstraat 2 (oder Markt 1)",52.15516,6.74163]
+],
+"slug":"haaksbergen"}

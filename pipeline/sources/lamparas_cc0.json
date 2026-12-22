@@ -1,0 +1,20 @@
+{
+  "id": "lamparas_cc0",
+  "name": "Wikidata — víctimas de la Shoah (lámparas CC0 v59)",
+  "description": "Víctimas de la Shoah en Wikidata (CC0 1.0) publicadas como lámparas en data/lamparas/ (7 selectores Shoah de v59; sin supervivientes ni muertes >= 1946). Se exportan solo los metadatos CC0 de persona y ciudad de Wikidata, sin coordenadas de anclas OSM.",
+  "phase": 1,
+  "enabled": true,
+  "publish_allowed": true,
+  "adapter": "lamparas",
+  "license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "attribution": "Wikidata (CC0 1.0, https://www.wikidata.org)",
+  "homepage": "https://www.wikidata.org",
+  "license_family": "cc0",
+  "id_prefix": "wd",
+  "priority": 25,
+  "default_fate": "died_in_persecution",
+  "input": {
+    "dir": "data/lamparas"
+  }
+}

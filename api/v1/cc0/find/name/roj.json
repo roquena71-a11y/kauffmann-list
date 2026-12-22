@@ -1,7 +1,9 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"roj",
 "rows":[
+["roja","wd-Q4939262","Bolesław Roja",1876,1940,null,"roj"],
+["rojiczek","wd-Q105457141","Marianne Rojiczek",1926,null,null,"roj"],
 ["rojko","wd-Q105472630","Elisabeth Rojko",1875,1942,"Konzentrationslager Theresienstadt","roj"],
 ["rojko","wd-Q105472632","Sigmund Rojko",1870,1944,"Konzentrationslager Theresienstadt","roj"],
 ["rojs","wd-Q105457144","Elfriede Rojs",1910,null,null,"roj"],

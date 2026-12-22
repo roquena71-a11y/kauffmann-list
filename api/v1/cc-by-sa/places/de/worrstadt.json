@@ -1,0 +1,18 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":8,
+"country":"DE",
+"label":"Wörrstadt",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-798361ec81","Ernst Nathan",1901,"memorial","Friedrich-Ebert-Straße 64",49.84202,8.11356],
+["wp47-wp-f0d6949b3e","Gustav Kahn",1884,"memorial","Pariser Straße 70",49.83737,8.11601],
+["wp47-wp-5bdb14fea4","Julius Bronne",1875,"memorial","Pariser Straße 66",49.83751,8.11639],
+["wp47-wp-6fa7947d07","Julius Landau",1869,"memorial","Mühlbachstraße 12",49.83878,8.11634],
+["wp47-wp-b9bda6c135","Karl Leopold",1883,"memorial","Friedrich-Ebert-Straße 28",49.83923,8.11488],
+["wp47-wp-23a2b1c349","Karl Wolf",1877,"memorial","Hermannstraße 20",49.84059,8.11638],
+["wp47-wp-a1e1cb97d7","Klara Berney",1882,"memorial","Friedrich-Ebert-Straße 21",49.83894,8.11508],
+["wp47-wp-4e94b5da13","Max Bronne",1905,"memorial","Jakobsbrunnenstraße 8",49.83941,8.11587]
+],
+"slug":"worrstadt"}

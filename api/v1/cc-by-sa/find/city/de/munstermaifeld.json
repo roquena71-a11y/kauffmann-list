@@ -1,0 +1,19 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":9,
+"country":"DE",
+"label":"Münstermaifeld",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-ff81fcd142","Alex Kaufmann",1887,null,"Münstermaifeld","ka"],
+["wp47-wp-5ae406581a","Berta Kaufmann",1891,null,"Münstermaifeld","ka"],
+["wp47-wp-665323d303","Boleslaw Stachowiak",1914,null,"Münstermaifeld","st"],
+["wp47-wp-f022554dca","Friedrich Diewald",1898,null,"Münstermaifeld","d"],
+["wp47-wp-c1b62ac427","Josef Diewald",1897,null,"Münstermaifeld","d"],
+["wp47-wp-64cac5c823","Moritz Diewald",1881,null,"Münstermaifeld","d"],
+["wp47-wp-3c89f23d33","Selma Diewald",1890,null,"Münstermaifeld","d"],
+["wp47-wp-3cafaf7fa2","Setta Diewald",1863,null,"Münstermaifeld","d"],
+["wp47-wp-ae0701fb3b","Siegfried Diewald",1876,null,"Münstermaifeld","d"]
+],
+"slug":"munstermaifeld"}

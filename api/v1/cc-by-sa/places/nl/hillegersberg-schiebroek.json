@@ -1,0 +1,23 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":13,
+"country":"NL",
+"label":"Hillegersberg-Schiebroek",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-6e9fdff807","Alice Vles-Warendorf",1901,"memorial","Molenlaan 71",51.96147,4.5003],
+["wp47-wp-9717d16ecc","Debora Wurms-Naarden",1916,"memorial","Adrianalaan 165",51.9619,4.47446],
+["wp47-wp-e792ed0bef","Else Buxbaum",1889,"memorial","Maarten Dijkshoornlaan 17",51.96171,4.49697],
+["wp47-wp-f10b8a23bd","Engeltje Naarden-Barendse",1896,"memorial","Adrianalaan 165",51.9619,4.47446],
+["wp47-wp-6731ce9faa","Herman Cohen",1878,"memorial","Maarten Dijkshoornlaan 36",51.9612,4.49782],
+["wp47-wp-e38366fa20","Jacob Levie Cohen",1894,"memorial","Adrianalaan 165",51.9619,4.47446],
+["wp47-wp-107b2aea9a","Jonas Naarden",1893,"memorial","Adrianalaan 165",51.9619,4.47446],
+["wp47-wp-bc8fdfa337","Judith Schabracq",1882,"memorial","Adrianalaan 254",51.96427,4.46936],
+["wp47-wp-4ab436d10f","Louis Cohen",1913,"memorial","Maarten Dijkshoornlaan 36",51.9612,4.49782],
+["wp47-wp-8124f94373","Mozes Wurms",1914,"memorial","Adrianalaan 165",51.9619,4.47446],
+["wp47-wp-406aa42542","Rudolph Querido",1902,"memorial","Larikslaan 157",51.96064,4.4741],
+["wp47-wp-03e81e4a0c","Samuel Isidoor Vles",1897,"memorial","Molenlaan 71",51.96147,4.5003],
+["wp47-wp-6961550605","Simon Schabracq",1865,"memorial","Adrianalaan 254",51.96427,4.46936]
+],
+"slug":"hillegersberg-schiebroek"}

@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":12,
+"country":"DE",
+"label":"Nauen",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-386665e8a1","Bianka Homburger",1893,"memorial","Am Ritterfeld 22",52.6,12.8807],
+["wp47-wp-e130d08455","Elisabeth Löwenheim",1861,"memorial","Mittelstraße 2, (Eingang in der Lazarettstraße)",52.60545,12.87608],
+["wp47-wp-6871a30535","Else Lebram",1892,"memorial","Dammstraße 15",52.61123,12.88205],
+["wp47-wp-c17a179b8e","Emil Homburger",1894,"memorial","Am Ritterfeld 22",52.6,12.8807],
+["wp47-wp-4b9f8b2e17","Erna Laski",1896,"memorial","Dammstraße 17",52.6114,12.88218],
+["wp47-wp-2cc32f3a38","Ernst Lebram",1871,"memorial","Dammstraße 15",52.61123,12.88205],
+["wp47-wp-45166963a4","Hans-Georg Karl Anton von Ribbeck",1880,"memorial","Am Birnbaum",52.62626,12.75249],
+["wp47-wp-ec384ee243","Karl Thon",1895,"memorial","Berliner Straße 16",52.60461,12.87799],
+["wp47-wp-06bcc192b1","Lucie Laski",1900,"memorial","Dammstraße 17",52.6114,12.88218],
+["wp47-wp-60426e5b05","Michael Kukurudza",1895,"memorial","Berliner Straße 16",52.60458,12.87774],
+["wp47-wp-2825f7446b","Olga Philipp",1881,"memorial","Hamburger Straße 4",52.60578,12.87278],
+["wp47-wp-f6b8322bdb","Paul Jerchel",1902,"memorial","Paul-Jerchel-Straße 9",52.60365,12.8765]
+],
+"slug":"nauen"}

@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":142,
+"count":143,
 "country":"DE",
 "label":"KZ Bergen-Belsen",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
@@ -105,6 +105,7 @@
 ["wd-Q112158171","Marinus Kan",1891,"death","KZ Bergen-Belsen",52.7589,9.9071],
 ["wd-Q105464220","Martha Leibel",1868,"death","KZ Bergen-Belsen",52.7589,9.9071],
 ["wd-Q105464000","Martha Wittkower",1876,"death","KZ Bergen-Belsen",52.7589,9.9071],
+["wd-Q104545238","Mathilde Frankl",1920,"death","KZ Bergen-Belsen",52.7589,9.9071],
 ["wd-Q104805618","Maurits Kan",1917,"death","KZ Bergen-Belsen",52.7589,9.9071],
 ["wd-Q105656191","Maurits Wijnschenk",1913,"death","KZ Bergen-Belsen",52.7589,9.9071],
 ["wd-Q105656362","Max Hans Zilverberg",1921,"death","KZ Bergen-Belsen",52.7589,9.9071],

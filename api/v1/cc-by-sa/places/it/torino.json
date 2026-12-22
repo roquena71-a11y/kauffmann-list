@@ -1,0 +1,18 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":8,
+"country":"IT",
+"label":"Torino",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-65751a5821","Evelina Valbrega",1907,"memorial","via Giuseppe Baretti, 31",45.05596,7.66553],
+["wp47-wp-f0c397ff6b","Giovanni Abati",1901,"memorial","Via Porta Palatina, 17",45.07403,7.68372],
+["wp47-wp-c79f63ffc0","Giovanni Montrucchio",1904,"memorial","Via Nizza, 340",45.0233,7.66362],
+["wp47-wp-c00ef1231d","Giovanni Vittone",1909,"memorial","Corso Vercelli, 121",45.09606,7.69159],
+["wp47-wp-cfa15a7279","Leone Sinigaglia",1868,"memorial","Piazza Giambattista Bodoni (Conservatorio)",45.06302,7.68446],
+["wp47-wp-d016012693","Luigi Rosso",1903,"memorial","Via Principessa Clotilde 74",45.08325,7.6617],
+["wp47-wp-c48671dc74","Orazio Viana",1914,"memorial","Via Eusebio Bava, 43",45.06966,7.70236],
+["wp47-wp-a501202662","Osvaldo Ezechiele Levi",1885,"memorial","Corso Sommeiller, 31",45.05632,7.66974]
+],
+"slug":"torino"}

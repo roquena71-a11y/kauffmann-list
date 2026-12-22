@@ -1,0 +1,19 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"paw",
+"rows":[
+["pawa","wd-Q106467113","Aron Pawa",null,null,null,"paw"],
+["pawa","wd-Q105460747","Pawa Wapnitzki",1872,null,null,"wap"],
+["pawa","wd-Q105656740","Rywka Pawa",1933,null,null,"paw"],
+["pawel","wd-Q105455347","Minna Pawel",1866,1942,"Ghetto Theresienstadt","paw"],
+["pawel","wd-Q104544490","Pawel Feldmann",1906,1940,"KZ Gusen","fel"],
+["pawel","wd-Q115744625","Paweł Niemczok",1912,1942,null,"ni"],
+["pawel","wd-Q115746319","Paweł Sawicki",1897,1944,null,"saw"],
+["pawel","wd-Q60613127","Paweł Szczygieł",1878,1942,null,"sz"],
+["pawel","wd-Q115744508","Paweł Winiarz",1901,1942,null,"win"],
+["pawel","wd-Q27016875","Stanisław Paweł Maciątek",1889,1940,null,"mac"],
+["pawlik","wd-Q115738429","Józef Pawlik",1908,1945,null,"paw"],
+["pawlowicki","wd-Q105657086","Mejer Pawlowicki",1932,null,null,"paw"],
+["pawlowicz","wd-Q105657116","Kiwe Pawlowicz",1932,null,null,"paw"],
+["pawlowski","wd-Q115744715","Jan Pawłowski",1894,1942,null,"paw"]
+]}

@@ -1,0 +1,18 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":8,
+"country":"NL",
+"label":"Nunspeet",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-8e54ee0231","Annie Emilie Otten-Wolff",1907,null,"Nunspeet","o"],
+["wpgeo47-wp-facbd33fc3","Clara Rozette de Vries",1911,null,"Nunspeet","v"],
+["wpgeo47-wp-6ff575b60d","Henriëtte Lion-Herz",1881,null,"Nunspeet","l"],
+["wpgeo47-wp-279fb4a842","Jenny Canter-Löwenstein",1872,null,"Nunspeet","c"],
+["wpgeo47-wp-0805defca3","Joseph Lion",1875,null,"Nunspeet","l"],
+["wpgeo47-wp-e083282d73","Matthijs Canter",1866,null,"Nunspeet","c"],
+["wpgeo47-wp-22714cac7d","Mozes Jacobs",1905,null,"Nunspeet","j"],
+["wpgeo47-wp-e18616e6e3","Selly de Vries-Haas",1886,null,"Nunspeet","v"]
+],
+"slug":"nunspeet"}

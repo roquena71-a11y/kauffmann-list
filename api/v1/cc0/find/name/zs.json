@@ -1,0 +1,13 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"zs",
+"rows":[
+["zsigmond","wd-Q105506084","Karl Zsigmond",1888,null,null,"zs"],
+["zsigmond","wd-Q141341159","Zsigmond Rauscher",1865,1944,null,"rau"],
+["zsofi","wd-Q104218718","Zsofi Balázs",1916,1945,"Konzentrationslager Theresienstadt","bal"],
+["zsoldos","wd-Q30605233","Vera Zsoldos",1924,2016,"Budapest","zs"],
+["zsupnik","wd-Q95114234","Lea Zsupnik",1921,1944,"KZ Auschwitz","zs"],
+["zsuzsa","wd-Q104544359","Zsuzsa Faragó",1882,1945,"Konzentrationslager Theresienstadt","far"],
+["zsuzsa","wd-Q94977324","Zsuzsa Mérő",1936,1944,"KZ Auschwitz","mer"],
+["zsuzsanna","wd-Q56661281","Zsuzsanna Bánki",1912,1944,null,"ban"]
+]}

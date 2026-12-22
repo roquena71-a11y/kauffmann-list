@@ -1,0 +1,18 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":8,
+"country":"DE",
+"label":"Gondelsheim",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-ed0760957e","Amalie Beissinger",1875,"memorial","Bahnhofstraße 12",50.23426,6.4986],
+["wpgeo47-wp-4ef9680f98","Berta Beissinger",1910,"memorial","Bahnhofstraße 10",50.23437,6.49905],
+["wpgeo47-wp-7a36135dc6","Fanny Beissinger",1873,"memorial","Bahnhofstraße 10",50.23437,6.49905],
+["wpgeo47-wp-c11ada5ba3","Johanna Hedwig Beissinger",1905,"memorial","Bahnhofstraße 10",50.23437,6.49905],
+["wpgeo47-wp-a22eb7bcf5","Max Beissinger",1907,"memorial","Bahnhofstraße 10",50.23437,6.49905],
+["wpgeo47-wp-9e93f2c749","Moses Beissinger",1870,"memorial","Bahnhofstraße 12",50.23426,6.4986],
+["wpgeo47-wp-3329bedebc","Sophie Dreyfus",1860,"memorial","Jöhlingerstraße 3",49.05898,8.65733],
+["wpgeo47-wp-f1ae6867f1","Sophie Metzger",1877,"memorial","Jöhlingerstraße 3",49.05898,8.65733]
+],
+"slug":"gondelsheim"}

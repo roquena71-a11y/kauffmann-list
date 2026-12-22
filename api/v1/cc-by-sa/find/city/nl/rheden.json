@@ -1,0 +1,20 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":10,
+"country":"NL",
+"label":"Rheden",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-bb8a3382f2","Abraham van Baaren",1891,null,"Rheden","ba"],
+["wp47-wp-cd729ce310","Bella Levie-Samuel",1879,null,"Rheden","le"],
+["wp47-wp-539dae2678","Gerrit Plantagie",1897,null,"Rheden","p"],
+["wp47-wp-551d2c0f19","Isaac Velleman",1889,null,"Rheden","v"],
+["wp47-wp-b19c73a1f7","Isedoor Leeraar",1888,null,"Rheden","le"],
+["wp47-wp-862beb97ea","Lea Levie-Elte",1892,null,"Rheden","le"],
+["wp47-wp-ca70095dca","Louis Levie",1891,null,"Rheden","le"],
+["wp47-wp-da6b51867d","Mientjen Eva Velleman-Katz",1910,null,"Rheden","v"],
+["wp47-wp-79008d4ada","Rebekka van Baaren-Bolle",1895,null,"Rheden","ba"],
+["wp47-wp-6e4ca53464","Salomon Levie",1874,null,"Rheden","le"]
+],
+"slug":"rheden"}

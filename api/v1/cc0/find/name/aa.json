@@ -1,7 +1,8 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"aa",
 "rows":[
+["aa","wd-Q142267750","Betje Aa-van der Kar",1874,1944,null,"kar"],
 ["aach","wd-Q104207051","Johanna Aach",1883,null,null,"aa"],
 ["aach","wd-Q104207053","Leopold Aach",1873,1942,"Terezín","aa"],
 ["aal","wd-Q104207057","Barbara Aal",1938,1944,"KZ Auschwitz","aa"],
@@ -12,10 +13,17 @@
 ["aaltja","wd-Q105655807","Aaltja Voolen",1884,null,null,"vo"],
 ["aaltje","wd-Q105654558","Aaltje Grietje Lisser-Wolf",1908,null,null,"lis"],
 ["aaltje","wd-Q105655082","Aaltje Pijpemann-Coster",1906,null,null,"pij"],
+["aara","wd-Q106593964","Aara de Vries",1936,1944,null,"vr"],
+["aaron","wd-Q106474787","Aaron Akker",1895,1945,null,"ak"],
 ["aaron","wd-Q95124710","Aaron Cok",1875,1944,"KZ Auschwitz","cok"],
+["aaron","wd-Q142272043","Aäron Drielsma",1903,1943,null,"dr"],
+["aaron","wd-Q133264681","Aaron Kaminski",1890,1942,null,"kam"],
+["aaron","wd-Q134587773","Adolf Aaron Wagner",1898,null,null,"wag"],
+["aaron","wd-Q113457136","Else Aaron",1899,1936,null,"aa"],
 ["aaron","wd-Q104207063","Emmy Aaron",1877,null,null,"aa"],
 ["aaron","wd-Q104207064","Johanna Aaron",1874,1942,"Terezín","aa"],
 ["aaron","wd-Q104207065","Karl Aaron",1881,null,null,"aa"],
 ["aaron","wd-Q104207067","Ortrun Aaron",1902,1944,"Terezín","aa"],
-["aaron","wd-Q104207069","Rosa Aaron",1853,1942,"Terezín","aa"]
+["aaron","wd-Q104207069","Rosa Aaron",1853,1942,"Terezín","aa"],
+["aaron","wd-Q142272162","Valentijn Aäron Prins",1890,1942,null,"pri"]
 ]}

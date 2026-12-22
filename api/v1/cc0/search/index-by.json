@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"by",
 "rows":[
 ["wd-Q104421268","Albert Byck",1865,"Zbąszyń",52.25306,15.91778,"by"],
@@ -12,5 +12,10 @@
 ["wd-Q104421272","Leo Byk",1863,"Hradec nad Moravicí",49.871,17.87587,"by"],
 ["wd-Q104421269","Moritz Byk",1861,"Zbąszyń",52.25306,15.91778,"by"],
 ["wd-Q104421273","Johanna Bykiel",1866,"Grabow",53.27884,11.56453,"by"],
+["wd-Q115683401","Josef Bylina",1906,null,null,null,"by"],
+["wd-Q115737846","Władysław Bylina",1922,null,null,null,"by"],
+["wd-Q106819769","Rudolf Byšický",1881,null,null,null,"by"],
+["wd-Q115737198","Václav Bystřický",1894,null,null,null,"by"],
+["wd-Q136458048","Vera Bythiner",1904,null,null,null,"by"],
 ["wd-Q104421274","Herta Byttiner",1908,"Duisburg",51.43222,6.76111,"by"]
 ]}

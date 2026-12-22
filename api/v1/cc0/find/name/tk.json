@@ -1,6 +1,12 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"tk",
 "rows":[
-["tkach","wd-Q95112867","Khava Tkach",1914,1942,"Sarny","tk"]
+["tkach","wd-Q95112867","Khava Tkach",1914,1942,"Sarny","tk"],
+["tkachenko","wd-Q4458962","Semyon Tkachenko",1898,1945,null,"tk"],
+["tkacz","wd-Q105657504","Fruma Tkacz",1934,null,null,"tk"],
+["tkacz","wd-Q105657503","Mulka Tkacz",1934,null,null,"tk"],
+["tkaczyk","wd-Q115737605","Stanisław Tkaczyk",1916,1943,null,"tk"],
+["tkadlec","wd-Q115736967","Alois Tkadlec",1902,1942,null,"tk"],
+["tkadlec","wd-Q115737295","Jaroslav Tkadlec",1911,1942,null,"tk"]
 ]}

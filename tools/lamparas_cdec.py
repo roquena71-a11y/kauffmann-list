@@ -34,7 +34,7 @@ CDEC_WD_COORDS = os.environ.get('KL_CDEC_WD_COORDS', '/workspace/kl-seis-millone
 OUTD = os.path.join(REPO, 'data', 'cdec')
 M_LAT = 111320.0
 SP, CLEAR, H, R_IN = 8.0, 60.0, 100.0, 40.0
-VERSION = 54
+VERSION = 60
 
 FUENTE = 'Fondazione Centro di Documentazione Ebraica Contemporanea (CDEC) — I nomi della Shoah Italiana'
 FUENTE_URL = 'https://digital-library.cdec.it/'

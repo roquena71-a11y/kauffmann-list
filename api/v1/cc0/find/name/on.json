@@ -1,9 +1,24 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"on",
 "rows":[
+["on","wd-Q51383891","Aviva Bar-On",1932,null,null,"bar"],
+["onderek","wd-Q115694459","Oswald Onderek",1912,1944,null,"on"],
+["ondracek","wd-Q111985016","František Ondráček",1908,1942,null,"on"],
+["ondracek","wd-Q112962065","František Ondráček",1896,null,null,"on"],
+["ondracek","wd-Q111232891","Jaroslav Ondráček",1897,1941,null,"on"],
+["ondracek","wd-Q95477222","Jaroslav Ondráček",1910,null,null,"on"],
+["ondrak","wd-Q111985017","Cyril Ondrák",1882,1942,null,"on"],
+["ondrej","wd-Q104249730","Ondřej Berger",1924,null,null,"berge"],
+["ondrej","wd-Q105517479","Ondřej Gutmann",1921,null,null,"gutm"],
 ["ondrej","wd-Q105521185","Ondřej Klein",1881,null,null,"klein_"],
+["ondrej","wd-Q112962279","Ondřej Pecha",1891,null,null,"pec"],
 ["ondrej","wd-Q105644188","Ondřej Petr Troller",1924,1943,null,"tr"],
+["ondrej","wd-Q105579160","Ondřej Reinharz",1930,null,null,"rein"],
 ["ondrej","wd-Q105618777","Ondřej Weinberger",1913,null,null,"weinb"],
-["ondruskova","wd-Q105568268","Eliška Ondrušková",1901,null,null,"on"]
+["ondricek","wd-Q111985018","Josef Ondříček",1893,1942,null,"on"],
+["ondrousek","wd-Q95477225","Jaroslav Ondroušek",1901,1943,null,"on"],
+["ondruskova","wd-Q105568268","Eliška Ondrušková",1901,null,null,"on"],
+["oniman","wd-Q105657502","Nejma Oniman",1931,null,null,"on"],
+["oniszczuk","wd-Q115744627","Antoni Oniszczuk",1902,1942,null,"on"]
 ]}

@@ -1,0 +1,15 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":5,
+"country":"DE",
+"label":"Schieder-Schwalenberg",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-204a934013","Emmy Bachrach",1882,null,"Schieder-Schwalenberg","b"],
+["wpgeo47-wp-ae2f2628dc","Franziska Bachrach",1896,null,"Schieder-Schwalenberg","b"],
+["wpgeo47-wp-4b2def73eb","Gustav Bachrach",1875,null,"Schieder-Schwalenberg","b"],
+["wpgeo47-wp-c3f4c95213","Heinz Bachrach",1905,null,"Schieder-Schwalenberg","b"],
+["wpgeo47-wp-75a5f9ba1d","Hildegard Bachrach",1907,null,"Schieder-Schwalenberg","b"]
+],
+"slug":"schieder-schwalenberg"}

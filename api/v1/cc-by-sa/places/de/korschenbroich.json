@@ -1,0 +1,18 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":8,
+"country":"DE",
+"label":"Korschenbroich",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-cd2df9307a","Fanny Winter",1875,"memorial","Steinstraße 4",51.19067,6.50572],
+["wp47-wp-cf89d103a4","Gundula Winter",1865,"memorial","Hauptstraße 10",51.16772,6.57241],
+["wp47-wp-78dec15d5b","Hermann Schwarz",1867,"memorial","Mühlenstraße 34",51.1909,6.50141],
+["wp47-wp-cc637a2b64","Luise Schwarz",1881,"memorial","Mühlenstraße 47",51.19191,6.49922],
+["wp47-wp-6eabc59833","Mathilde Winter",1896,"memorial","An der Sandkaule 11",51.16414,6.57249],
+["wp47-wp-183b0a5e79","Meta Löwenstein",1910,"memorial","Kirchstraße 5",51.16669,6.56827],
+["wp47-wp-ce2f397d39","Walter Wolff",1906,"memorial","Friedensstraße 17",51.16432,6.57352],
+["wp47-wp-568d699a1f","Wolfgang ‘Benny’",1868,"memorial","Sebastianusstraße 29 (früher: Hochstraße 29)",51.18911,6.50254]
+],
+"slug":"korschenbroich"}

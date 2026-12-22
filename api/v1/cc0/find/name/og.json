@@ -1,9 +1,16 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"og",
 "rows":[
 ["oga","wd-Q95124757","Oga Feler",1900,1944,"KZ Auschwitz","fel"],
+["oglodek","wd-Q29016341","Jan Ogłódek",1899,1941,null,"og"],
+["oglon","wd-Q105471036","Erwin Oglon",1930,null,null,"og"],
+["oglon","wd-Q105471037","Heinz Chaim Oglon",1940,null,null,"og"],
 ["oglon","wd-Q105471039","Sali Oglon",1905,null,null,"og"],
+["ogrodnik","wd-Q105657108","Minia Ogrodnik",1937,null,null,"og"],
+["oguszewicz","wd-Q105657294","Doba Oguszewicz",1932,null,null,"og"],
+["oguszewicz","wd-Q105657295","Gedale Oguszewicz",1934,null,null,"og"],
+["oguszewicz","wd-Q105657218","Musi Oguszewicz",1936,null,null,"og"],
 ["ogutsch","wd-Q105454940","Jenny Ogutsch",1888,1942,"Konzentrationslager Theresienstadt","og"],
 ["ogutsch","wd-Q105454942","Wilhelm Ogutsch",1893,1944,"Konzentrationslager Theresienstadt","og"]
 ]}

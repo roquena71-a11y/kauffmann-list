@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":12,
+"country":"NL",
+"label":"Aa en Hunze",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-242eb03c57","Anna Schaap-Stein",1900,null,"Aa en Hunze","sc"],
+["wpgeo47-wp-6a84f9b548","Aron Schaap",1886,null,"Aa en Hunze","sc"],
+["wpgeo47-wp-ccb01841ae","Bendix Schaap",1892,null,"Aa en Hunze","sc"],
+["wpgeo47-wp-d548340d8d","Bernard Gottfriedt",1862,null,"Aa en Hunze","g"],
+["wpgeo47-wp-4720c44d74","Israël Maier Fischler",1895,null,"Aa en Hunze","f"],
+["wpgeo47-wp-0c91c099e4","Izaäk Meijer de Bruin",1908,null,"Aa en Hunze","b"],
+["wpgeo47-wp-b25f6471fc","Jeanette Meijer-Gottfriedt",1892,null,"Aa en Hunze","m"],
+["wpgeo47-wp-3e1043b650","Jenny Nijveen-Falke",1907,null,"Aa en Hunze","n"],
+["wpgeo47-wp-4c8ad5cbab","Millij Schaap-Simon",1898,null,"Aa en Hunze","sc"],
+["wpgeo47-wp-c3b378e7e5","Rachel Valk-de Jong",1898,null,"Aa en Hunze","j"],
+["wpgeo47-wp-d2b7fd0ba9","Simon Nijveen",1899,null,"Aa en Hunze","n"],
+["wpgeo47-wp-cf5de50d10","Simon Valk",1893,null,"Aa en Hunze","v"]
+],
+"slug":"aa-en-hunze"}

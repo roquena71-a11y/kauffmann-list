@@ -1,0 +1,19 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"rej",
+"rows":[
+["rej","wd-Q115746440","Kazimierz Rej",1892,1945,null,"rej"],
+["rejha","wd-Q115736949","Josef Rejha",1892,1942,null,"rej"],
+["rejla","wd-Q105657031","Rejla Rozenblum",1933,null,null,"roz"],
+["rejman","wd-Q105657264","Abram Rejman",1933,null,null,"rej"],
+["rejman","wd-Q105657263","Lejb Rejman",1931,null,null,"rej"],
+["rejskind","wd-Q105657421","Lutek Rejskind",1936,null,null,"rej"],
+["rejz","wd-Q105657431","Izer Rejz",1932,null,null,"rej"],
+["rejzel","wd-Q105656898","Rejzel Makowska",1925,null,null,"mak"],
+["rejzel","wd-Q105656851","Rejzel Rozenstejn",1937,null,null,"roz"],
+["rejzer","wd-Q105656796","Icchok Rejzer",1933,null,null,"rej"],
+["rejzin","wd-Q105657098","Mejlach Rejzin",1937,null,null,"rej"],
+["rejzla","wd-Q104420343","Rejzla Brisel",1933,null,null,"bri"],
+["rejzla","wd-Q105657126","Rejzla Moniek",1932,null,null,"mon"],
+["rejzla","wd-Q105657175","Rejzla Nowik",1935,null,null,"no"]
+]}

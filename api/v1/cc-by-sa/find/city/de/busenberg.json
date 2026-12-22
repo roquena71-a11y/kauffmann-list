@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":6,
+"country":"DE",
+"label":"Busenberg",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-31a1863970","Alfred Lazarus Schwarz",1889,null,"Busenberg","sc"],
+["wp47-wp-1067a3b06d","Berta Schwarz",1893,null,"Busenberg","sc"],
+["wp47-wp-051a37b2ec","Friederike Strauß",1866,null,"Busenberg","st"],
+["wp47-wp-ef060f11fb","Leo Isaak Levy",1900,null,"Busenberg","le"],
+["wp47-wp-5c949f5c7e","Meta Carola Levy",1904,null,"Busenberg","le"],
+["wp47-wp-97da8c8596","Simon Strauß",1863,null,"Busenberg","st"]
+],
+"slug":"busenberg"}

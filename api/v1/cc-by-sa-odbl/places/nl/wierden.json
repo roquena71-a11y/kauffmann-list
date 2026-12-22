@@ -1,0 +1,20 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":10,
+"country":"NL",
+"label":"Wierden",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-aa0ac62d61","Aron Samuel Samuel",1879,"memorial","Enter, Dorpsstraat 124",52.29327,6.57662],
+["wpgeo47-wp-f3ca940835","Bertha Spanjar-Salmagne",1885,"memorial","Zwiksweg 14",52.29914,6.57446],
+["wpgeo47-wp-67168e3763","Esther Samuel-Bamberg",1881,"memorial","Enter, Dorpsstraat 124",52.29327,6.57662],
+["wpgeo47-wp-01fb80b52c","Hartog Spanjar",1887,"memorial","Zwiksweg 14",52.29914,6.57446],
+["wpgeo47-wp-d48e9ed637","Israel Spanjar",1912,"memorial","Zwiksweg 14",52.29914,6.57446],
+["wpgeo47-wp-c60df1ebdd","Izak Samuël",1909,"memorial","Enter, Dorpsstraat 134",52.29327,6.57662],
+["wpgeo47-wp-e1c88ceb27","Johanna Leeser-Keizer",1873,"memorial","Wierden, Appelhofstraat 14",52.35824,6.59388],
+["wpgeo47-wp-1b89ff5e3c","Joseph Leeser",1874,"memorial","Wierden, Appelhofstraat 14",52.35824,6.59388],
+["wpgeo47-wp-985d5cb831","Lena Gesina Samuël-Rosendaal",1914,"memorial","Enter, Dorpsstraat 134",52.29327,6.57662],
+["wpgeo47-wp-8ff5907de8","Sophia Saartje Samuel-Zwarts",1894,"memorial","Enter, Dorpsstraat 126",52.29327,6.57662]
+],
+"slug":"wierden"}

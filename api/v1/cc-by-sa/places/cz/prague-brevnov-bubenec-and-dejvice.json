@@ -1,0 +1,13 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":3,
+"country":"CZ",
+"label":"Prague-Břevnov, Bubeneč and Dejvice",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-8ccd72d40a","Ařnost Glaser",1898,"memorial","Nad Královskou oborou 203/23",50.10298,14.41922],
+["wp47-wp-e31fca9aa8","Richard Aschner",1886,"memorial","Milady Horákové 848/90",50.09945,14.41831],
+["wp47-wp-48309fc1c3","Wilhelm Halpern",1890,"memorial","U páté baterie 937/42",50.09124,14.36556]
+],
+"slug":"prague-brevnov-bubenec-and-dejvice"}

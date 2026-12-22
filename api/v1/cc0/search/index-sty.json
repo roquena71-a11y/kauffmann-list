@@ -1,7 +1,12 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"sty",
 "rows":[
+["wd-Q111737011","Jaromír Stýblo",1909,null,null,null,"sty"],
+["wd-Q111978801","Jan Štych",1902,null,null,null,"sty"],
+["wd-Q115744091","Miroslav Stych",1922,null,null,null,"sty"],
 ["wd-Q105655699","Abram Styckin",1895,null,null,null,"sty"],
+["wd-Q115752436","Teodor Stypuła",1906,null,null,null,"sty"],
+["wd-Q9262975","Franciszek Styra",1882,null,null,null,"sty"],
 ["wd-Q105610955","Werner Stytzki",1910,null,null,null,"sty"]
 ]}

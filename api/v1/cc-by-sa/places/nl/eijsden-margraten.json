@@ -1,0 +1,21 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":11,
+"country":"NL",
+"label":"Eijsden-Margraten",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-2a2cc18dbd","Alexander Markx",1874,"memorial","Diepstraat 55",50.77568,5.70143],
+["wp47-wp-d766a1b0d6","Alphons Smeets",1887,"memorial","Steegstraat 3",50.77034,5.70064],
+["wp47-wp-60c92ad0cf","Bertha Markx-Leviticus",1874,"memorial","Diepstraat 55",50.77568,5.70143],
+["wp47-wp-b9a1d6ff0e","Bina Schaap-Cahnter",1866,"memorial","Stationsstraat 22",50.81074,5.71912],
+["wp47-wp-2ae15fb832","Carolina Isaac",1869,"memorial","Vroenhof 16",50.77747,5.70267],
+["wp47-wp-736ffd9634","Chretien Peusens",1907,"memorial","Rijksweg 258",50.7726,5.72339],
+["wp47-wp-efc3aa2ef4","Heiman Schaap",1866,"memorial","Stationsstraat 22",50.81074,5.71912],
+["wp47-wp-15c7c03b14","Hubert Smeets",1892,"memorial","Kapelkesstraat 14",50.77204,5.70897],
+["wp47-wp-6be82858bf","Jef Partouns",1911,"memorial","Jozef Partounsstraat 4",50.77303,5.71113],
+["wp47-wp-1fec153460","Seraphina Isaac",1870,"memorial","Vroenhof 16",50.77747,5.70267],
+["wp47-wp-c24c680602","Sigmond Stern",1872,"memorial","Kerkstraat 12",50.77639,5.70251]
+],
+"slug":"eijsden-margraten"}

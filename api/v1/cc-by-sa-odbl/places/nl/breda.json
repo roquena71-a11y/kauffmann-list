@@ -1,0 +1,15 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":5,
+"country":"NL",
+"label":"Breda",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-4d797f6835","Jacob Engelman",1872,"memorial","Doctor van Mierlostraat 14",51.58273,4.77841],
+["wpgeo47-wp-d2eb45336e","Marianna Koperberg",1887,"memorial","Doctor van Mierlostraat 14",51.58273,4.77841],
+["wpgeo47-wp-cee1ebf855","Nathan Roodveldt",1896,"memorial","Julianalaan 103",51.57882,4.76531],
+["wpgeo47-wp-b9d2e23a8f","Paula Herzfeld-Kroner",1900,"memorial","Teijchinélaan 18",51.56757,4.7782],
+["wpgeo47-wp-8064b83795","Sara Engelman-van Bueren",1879,"memorial","Doctor van Mierlostraat 14",51.58273,4.77841]
+],
+"slug":"breda"}

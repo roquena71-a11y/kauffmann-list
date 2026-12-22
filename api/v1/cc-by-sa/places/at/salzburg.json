@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":12,
+"country":"AT",
+"label":"Salzburg",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-799c3ebb43","Amalie Rosenfeld",1873,"memorial","Schallmooser Hauptstraße 6",47.805,13.0505],
+["wp47-wp-affbaa3510","Anna Bertha Königsegg",1883,"memorial","Salzachgässchen 3",47.8076,13.0353],
+["wp47-wp-597464336c","Beatrix Schmidt",1866,"memorial","Schwarzstraße / Friedrich-Gehmacher-Straße",47.80543,13.03943],
+["wp47-wp-39faac1947","Grete De Francesco",1893,"memorial","Franz-Josef-Straße 11 / Faberstraße 16",47.8075,13.0442],
+["wp47-wp-4148acb742","Hilde Friedmann",1899,"memorial","Haunspergstraße 25",47.8126,13.0389],
+["wp47-wp-05f2bb6fad","Hildegard Mayer",1902,"memorial","Lasserstraße 30",47.8085,13.0476],
+["wp47-wp-ab1333239f","Hubert Ranzenberger",1901,"memorial","Schallmooser Hauptstraße 8",47.8051,13.051],
+["wp47-wp-613a30e5f8","Johann Kampfer",1889,"memorial","Schallmooser Hauptstraße 12",47.80539,13.05171],
+["wp47-wp-cb877e4bf9","Josef Haager",1881,"memorial","Franz-Josef-Straße 5",47.8075,13.0428],
+["wp47-wp-a918635095","Julius Levi",1878,"memorial","Plainstraße 29",47.8121,13.04044],
+["wp47-wp-e137780b64","Rosalie Heinz",1881,"memorial","Lasserstraße 24",47.80826,13.04824],
+["wp47-wp-354ca4a5ef","Rupert Sinnhuber",1916,"memorial","Louise-Piëch-Straße 2",47.8156,13.0517]
+],
+"slug":"salzburg"}

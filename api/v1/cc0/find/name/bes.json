@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"bes",
 "rows":[
 ["besag","wd-Q104251519","Pauline Besag",1875,1942,"Konzentrationslager Theresienstadt","bes"],
@@ -7,8 +7,13 @@
 ["besen","wd-Q104251522","František F. Besen",1890,null,null,"bes"],
 ["besen","wd-Q104251524","Wolf Besen",1904,1945,null,"bes"],
 ["besenova","wd-Q104251527","Antonie Besenová",1903,null,null,"bes"],
+["besenova","wd-Q104251529","Herta Besenová",1928,null,null,"bes"],
 ["besenova","wd-Q104251532","Rosa Besenová",1901,null,null,"bes"],
+["besie","wd-Q104546649","Besie Feldmannová",1926,null,null,"fel"],
+["besnard","wd-Q136763815","Gaston Fernand Besnard",1901,1942,null,"bes"],
+["bess","wd-Q1120847","Jane Bess",1891,1944,null,"bes"],
 ["besschen","wd-Q105457743","Besschen Speier",1853,1942,"Konzentrationslager Theresienstadt","spe"],
+["bessemer","wd-Q81272478","Hermann Bessemer",1883,1943,null,"bes"],
 ["besser","wd-Q104251533","Elise Besser",1869,1942,"Konzentrationslager Theresienstadt","bes"],
 ["besser","wd-Q104251536","Flora Besser",1869,null,null,"bes"],
 ["besser","wd-Q104251537","Georg Besser",1868,null,null,"bes"],
@@ -22,7 +27,7 @@
 ["bessergluckova","wd-Q104251475","Helena Besserglücková",1894,null,null,"bes"],
 ["bessi","wd-Q104544741","Bessi Feder",1872,null,null,"fed"],
 ["bessi","wd-Q105459776","Bessi Sufrin",1873,null,null,"su"],
-["bessie","wd-Q105471967","Bessie Rapaport",1864,1942,"Konzentrationslager Theresienstadt","ra"],
+["bessie","wd-Q105471967","Bessie Rapaport",1864,1942,"Konzentrationslager Theresienstadt","rap"],
 ["bessie","wd-Q104654275","Feige Bessie Frucht",1865,null,null,"fru"],
 ["bessmertny","wd-Q2641826","Alexander Bessmertny",1888,1942,"Moabit","bes"],
 ["bestakova","wd-Q104251483","Hilda Beštáková",1900,null,null,"bes"],
@@ -33,5 +38,6 @@
 ["bester","wd-Q104251485","Sofie Bester",1870,null,null,"bes"],
 ["besterova","wd-Q104251488","Markéta Besterová",1903,null,null,"bes"],
 ["besztymt","wd-Q104251491","Benjamin Besztymt",1898,null,null,"bes"],
-["besztymt","wd-Q106406428","Else Besztymt",1898,null,null,"bes"]
+["besztymt","wd-Q106406428","Else Besztymt",1898,null,null,"bes"],
+["besztymt","wd-Q104251493","Judith Ester Besztymt",1926,null,null,"bes"]
 ]}

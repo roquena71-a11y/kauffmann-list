@@ -1,11 +1,14 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":30878,
+"count":30882,
 "country":"CZ",
 "label":"Konzentrationslager Theresienstadt",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":6,
 "pages":8,
 "rows":[
+["wd-Q105572213","Lucie Pergerová",1859,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
+["wd-Q105456291","Lucie Pulvermacher",1878,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
+["wd-Q105353908","Lucie Schrimmer",1874,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105601757","Lucie Seltenová",1904,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105463417","Lucie Stern",1901,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105614489","Lucie Taussigová",1866,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
@@ -1160,6 +1163,7 @@
 ["wd-Q105508090","Marie Wechsler",1870,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105460842","Marie Wedel",1864,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105460889","Marie Weiermann",1868,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
+["wd-Q105508216","Marie Weiger",1929,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105637825","Marie Weissensteinová",1859,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105619852","Marie Weissová",1897,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105509304","Marie Weisz",1874,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
@@ -4001,10 +4005,6 @@
 ["wd-Q106469733","Osias Goldstein",1873,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105473249","Osias Rubin",1867,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105505533","Osias Stirer",1869,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q105505940","Osias Sucher",1871,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q105508884","Osias Weisinger",1866,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q104219649","Oskar Bauer",1892,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q104248826","Oskar Beneš",1894,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q104249221","Oskar Beran",1891,"death","Konzentrationslager Theresienstadt",50.51028,14.14972]
+["wd-Q105505940","Osias Sucher",1871,"death","Konzentrationslager Theresienstadt",50.51028,14.14972]
 ],
 "slug":"konzentrationslager-theresienstadt"}

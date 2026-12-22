@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":12,
+"country":"IT",
+"label":"Meran",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-5b164a8327","Carlotta Zipper",1873,"memorial","Schafferstraße 19",46.66467,11.16743],
+["wp47-wp-a00062a9c7","Enrico Gittermann",1867,"memorial","Plankensteinstraße 4",46.66862,11.16661],
+["wp47-wp-d951081e6a","Giovanna Gregori",1890,"memorial","Manzonistraße 11",46.66874,11.15859],
+["wp47-wp-d277854c7a","Giuseppina Freund Balog",1874,"memorial","Otto-Huber-Straße 2",46.6702,11.1565],
+["wp47-wp-9c352a07eb","Jacob Augapfel",1871,"memorial","Goethestraße 15",46.67546,11.15368],
+["wp47-wp-d89d8e4b90","Jenny Dienstfertig Vogel",1866,"memorial","Alfieristraße 9",46.67579,11.15613],
+["wp47-wp-a6198bc5c9","Ludovico Balog",1869,"memorial","Otto-Huber-Straße 2",46.6702,11.1565],
+["wp47-wp-26e4651902","Meta Benjamin Sarason",1878,"memorial","Manzonistraße 13",46.66874,11.15858],
+["wp47-wp-a957173955","Regina Gentilli",1884,"memorial","Otto-Huber-Straße 36",46.67316,11.15662],
+["wp47-wp-573016d253","Richard Reitsamer",1901,"memorial","Laubengasse 71",46.67123,11.16371],
+["wp47-wp-98a3f6711d","Teresa Reich",1866,"memorial","Romstraße 44",46.66707,11.16209],
+["wp47-wp-ed8fefd920","Teresa Weiss",1895,"memorial","Ruprechtstraße 2",46.67047,11.15806]
+],
+"slug":"meran"}

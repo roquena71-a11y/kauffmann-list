@@ -2,7 +2,7 @@
 "count":24,
 "country":"RO",
 "label":"Iași",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
@@ -14,8 +14,8 @@
 ["wd-Q95119404","Izak Pikar",null,1941,"Iași","pik"],
 ["wd-Q95115925","Kalman Itzik",1912,1940,"Iași","i"],
 ["wd-Q95124631","Leib Peltzman",1923,1944,"Iași","pel"],
-["wd-Q95124157","Leon Pal",1893,1941,"Iași","pa"],
-["wd-Q95121206","Lupu Peretz",null,1941,"Iași","per"],
+["wd-Q95124157","Leon Pal",1893,1941,"Iași","pal"],
+["wd-Q95121206","Lupu Peretz",null,1941,"Iași","pere"],
 ["wd-Q95128080","Meir David",1914,1941,"Iași","da"],
 ["wd-Q95121722","Mendel Feldman",null,1941,"Iași","fel"],
 ["wd-Q94976843","Mikhal Ketraru",1894,1942,"Iași","ke"],
@@ -27,7 +27,7 @@
 ["wd-Q95111012","Wigder Cahane",1890,1941,"Iași","ca"],
 ["wd-Q95106020","Yaakov Fonia",1878,1943,"Iași","fo"],
 ["wd-Q95123243","Yanku Marko",null,1941,"Iași","mark"],
-["wd-Q95127536","Yitzkhak Pal",1915,1941,"Iași","pa"],
+["wd-Q95127536","Yitzkhak Pal",1915,1941,"Iași","pal"],
 ["wd-Q95110228","Yitzkhak Pikar",1906,1942,"Iași","pik"],
 ["wd-Q94976434","Yosef Segal",1905,1941,"Iași","seg"]
 ],

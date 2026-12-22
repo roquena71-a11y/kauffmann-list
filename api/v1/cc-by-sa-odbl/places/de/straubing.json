@@ -1,0 +1,17 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":7,
+"country":"DE",
+"label":"Straubing",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-5d17549b5f","Antonie Firnbacher",1870,"memorial","Lindenstraße 17",48.97281,12.67718],
+["wpgeo47-wp-749a7a4d94","Emil Löwenthal",1896,"memorial","Lindenstraße 17",48.97281,12.67718],
+["wpgeo47-wp-76cbcdbd1a","Georg Findl",1892,"memorial","Michaelsweg 25",48.92562,12.50183],
+["wpgeo47-wp-a30bc5c458","Karl Schwarzhaupt",1866,"memorial","Michaelsweg 25",48.92562,12.50183],
+["wpgeo47-wp-b30c6b23d2","Katharina Murr",1893,"memorial","Burggasse 40, (vor dem Ursulinenkloster)",48.88438,12.57336],
+["wpgeo47-wp-103e490023","Salomon Firnbacher",1868,"memorial","Lindenstraße 17",48.97281,12.67718],
+["wpgeo47-wp-fcffa7d905","Selma Sophie Löwenthal",1900,"memorial","Lindenstraße 17",48.97281,12.67718]
+],
+"slug":"straubing"}

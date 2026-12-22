@@ -1,0 +1,16 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"prefix":"q",
+"rows":[
+["quaas","wp47-wp-ccd9a5db1d","Ida Quaas",1893,null,"Naunhof","q"],
+["quaiattini","wp47-wp-a8229b6235","Giuseppe Quaiattini",1916,null,null,"q"],
+["quante","wp47-wp-b297901184","Eduard Quante",1891,null,"Emden","q"],
+["qurido","wp47-wp-214d5a9738","Emanuel Querido",1871,null,"Blaricum","q"],
+["qurido","wp47-wp-bdbc5ac204","Emanuel Querido",1871,null,"Laren","q"],
+["qurido","wp47-wp-d040a66fb3","Jane Querido-Kozijn",1866,null,"Laren","q"],
+["qurido","wp47-wp-ebbd5cc81b","Jane Querido-Kozijn",1866,null,"Blaricum","q"],
+["qurido","wp47-wp-569526cda1","Levie Querido",1882,null,"Utrecht","q"],
+["qurido","wp47-wp-18dd77eb39","Roosje Querido-Lever",1881,null,"Utrecht","q"],
+["qurido","wp47-wp-406aa42542","Rudolph Querido",1902,null,"Hillegersberg-Schiebroek","q"],
+["qurido","wp47-wp-0b30d78c51","Sara Hilversum-Querido",1905,null,"Utrecht","hi"]
+]}

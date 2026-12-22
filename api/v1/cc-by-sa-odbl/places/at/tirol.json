@@ -1,0 +1,17 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":7,
+"country":"AT",
+"label":"Tirol",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-27c0055eee","Albert Troppmair",1891,"memorial","Vögelsbergweg 2, Wattens",47.28678,11.59137],
+["wpgeo47-wp-fa2f65b857","Aloisia Magerle",1898,"memorial","Musikpavillon, Axams",47.23163,11.27867],
+["wpgeo47-wp-269b531033","Friedrich Tannert",1901,"memorial","Bahnhofstraße 11, Wattens",47.29148,11.59058],
+["wpgeo47-wp-2ae31041a1","Gertrude Tannert",1903,"memorial","Bahnhofstraße 11, Wattens",47.29148,11.59058],
+["wpgeo47-wp-6a32fd72be","Konrad Abenthung",1908,"memorial","Krapfengasse 3, Götzens",47.23648,11.31276],
+["wpgeo47-wp-834259fc58","Maria Jordan",1881,"memorial","Musikpavillon, Axams",47.23163,11.27867],
+["wpgeo47-wp-9fb2eea6f9","Simon Bachler",1877,"memorial","Franz-Strickner-Straße 2, (heutige Raiffeisenbank, vormals Gendarmerieposten), Wattens",47.29181,11.59236]
+],
+"slug":"tirol"}

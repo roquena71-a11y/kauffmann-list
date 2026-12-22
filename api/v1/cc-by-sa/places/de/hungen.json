@@ -1,0 +1,20 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":10,
+"country":"DE",
+"label":"Hungen",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-21a69911b4","Bertha Kahn",1871,"memorial","Raiffeisenstraße 1",50.4767,8.89424],
+["wp47-wp-7f87076395","Bertha Saalberg",1864,"memorial","Raiffeisenstraße 5",50.47719,8.89432],
+["wp47-wp-03ea031a07","Erna Charlotte Saalberg",1901,"memorial","Raiffeisenstraße 5",50.47719,8.89432],
+["wp47-wp-302db28846","Florenze Kahn",1900,"memorial","Raiffeisenstraße 1",50.4767,8.89424],
+["wp47-wp-60e62804cd","Frieda Gerendasi",1887,"memorial","Raiffeisenstraße 2",50.47643,8.89396],
+["wp47-wp-745202a54f","Julius Kahn",1867,"memorial","Raiffeisenstraße 1",50.4767,8.89424],
+["wp47-wp-57ba2b1ce9","Margarete Gerendasi",1913,"memorial","Raiffeisenstraße 2",50.47643,8.89396],
+["wp47-wp-1db77e690f","Max Emil Saalberg",1892,"memorial","Raiffeisenstraße 5",50.47719,8.89432],
+["wp47-wp-9ca697bf55","Max Erich Kahn",1912,"memorial","Raiffeisenstraße 1",50.4767,8.89424],
+["wp47-wp-dcd3fefff4","Samuel Gerendasi",1885,"memorial","Raiffeisenstraße 2",50.47643,8.89396]
+],
+"slug":"hungen"}

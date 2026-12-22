@@ -1,0 +1,10 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"sis",
+"rows":[
+["sisa","wd-Q106821916","Berta Sisa",1845,1942,null,"sis"],
+["siska","wd-Q106822074","Georgina Šiška",null,1943,null,"sis"],
+["sissel","wd-Q104250674","Sissel Berkowicz",1875,null,null,"berk"],
+["sissel","wd-Q105465246","Sissel Klein",1871,1943,"Konzentrationslager Theresienstadt","klein_"],
+["sister","wd-Q95124800","Flora Sister",1897,1943,"KZ Auschwitz","sis"]
+]}

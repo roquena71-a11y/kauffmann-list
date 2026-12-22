@@ -1,0 +1,21 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":11,
+"country":"DE",
+"label":"Leipzig",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-890199a02b","Adolf Rochmann",1910,null,"Leipzig","r"],
+["wp47-wp-9aea33021a","Chaim Sperling",1888,null,"Leipzig","sp"],
+["wp47-wp-09b508f8ca","Doba Hacker",1858,null,"Leipzig","ha"],
+["wp47-wp-8b5de776c9","Dr. Mojssej",1884,null,"Leipzig","mo"],
+["wp47-wp-8b19cf6e73","Elsa Rogger",1888,null,"Leipzig","r"],
+["wp47-wp-ad40c2bc63","Ewald Arnold",1905,null,"Leipzig","a"],
+["wp47-wp-4779d406a9","Fanny Rimalower",1855,null,"Leipzig","r"],
+["wp47-wp-0e4b098a71","Gisela Stauber",1902,null,"Leipzig","st"],
+["wp47-wp-bec3894d4f","Hannchen Hepner",1880,null,"Leipzig","he"],
+["wp47-wp-f475e35842","Käthe Leibel",1914,null,"Leipzig","le"],
+["wp47-wp-d38700c5ad","Ryfka Gang",1888,null,"Leipzig","g"]
+],
+"slug":"leipzig"}

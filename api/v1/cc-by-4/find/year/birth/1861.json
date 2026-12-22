@@ -1,0 +1,19 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":10,
+"kind":"birth",
+"meta":{"attribution":["Gemeente Den Haag (CC BY 4.0, https://data.overheid.nl/dataset/stolpersteine)","Geodaten Stadt Memmingen","Comune di Firenze / Regione Toscana (CC BY 4.0, https://dati.toscana.it/dataset/pietre-d-inciampo)","Ayuntamiento de Madrid, Placas Stolpersteine (CC BY 4.0, https://datos.madrid.es/dataset/300453-0-placas-stolpersteine)","Landeshauptstadt Kiel / Stadtarchiv Kiel, Stolpersteine in Kiel (CC BY 4.0, https://data.gov.de/suche/daten/stolpersteine-in-kiel)","Fondazione Centro di Documentazione Ebraica Contemporanea (CDEC) — I nomi della Shoah Italiana (CC BY 4.0, https://digital-library.cdec.it/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-4/index.json","family":"cc-by-4","generated":"2026-12-22","license":"CC-BY-4.0","license_url":"https://creativecommons.org/licenses/by/4.0/","source_url":"https://creativecommons.org/licenses/by/4.0/"},
+"page":1,
+"pages":1,
+"rows":[
+["cdec-8459","Davide Labi",1861,null,null,"l"],
+["cdec-6363","Emilia Rimini",1861,null,null,"r"],
+["cdec-1483","Giacobbe Cohen",1861,null,null,"co"],
+["cdec-7898","Giuseppe Turiel",1861,1944,null,"t"],
+["cdec-2069","Ida Diena",1861,1944,null,"d"],
+["cdec-5337","Marco Morpurgo",1861,1944,null,"m"],
+["cdec-3887","Regina Finzi",1861,1944,null,"f"],
+["cdec-8800","Rosina Jesi",1861,1944,null,"j"],
+["cdec-5201","Vittoria Luzzatto",1861,null,null,"l"],
+["cdec-6852","Vittorio Terni",1861,1944,null,"t"]
+],
+"year":1861}

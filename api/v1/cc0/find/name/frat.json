@@ -1,0 +1,10 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"frat",
+"rows":[
+["frater","wd-Q95123973","Bluma Frater",1890,1942,"KZ Auschwitz","frat"],
+["frater","wd-Q95109597","Moshe Frater",1900,1942,"Biała Podlaska","frat"],
+["frater","wd-Q95128922","Pinkhas Frater",1924,1942,"Biała Podlaska","frat"],
+["fratiska","wd-Q105601650","Fratiška Seinerová",1907,null,null,"sei"],
+["fratje","wd-Q105847197","Erna Fratje Michelsohn",1882,null,null,"mi"]
+]}

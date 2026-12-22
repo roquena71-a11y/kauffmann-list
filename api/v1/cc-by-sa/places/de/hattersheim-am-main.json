@@ -1,0 +1,19 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":9,
+"country":"DE",
+"label":"Hattersheim am Main",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-bf56ef000c","Dr. Elly Offenheimer",1903,"memorial","Kirchgrabenstraße 18",50.05055,8.49796],
+["wp47-wp-11744082fd","Dr. Siegfried Bloch",1882,"memorial","Kirchgrabenstraße 18",50.05055,8.49796],
+["wp47-wp-3055968352","Elen Bloch",1913,"memorial","Kirchgrabenstraße 18",50.05055,8.49796],
+["wp47-wp-6a94c22e2f","Ernst Offenheimer",1868,"memorial","Kirchgrabenstraße 18",50.05055,8.49796],
+["wp47-wp-9613b542fe","Heinrich Hauck",1897,"memorial","Sarceller Straße 7",50.06992,8.48479],
+["wp47-wp-ab8dedf902","Lucie Offenheimer",1868,"memorial","Kirchgrabenstraße 18",50.05055,8.49796],
+["wp47-wp-aa01719534","Marie Therese Bloch",1890,"memorial","Kirchgrabenstraße 18",50.05055,8.49796],
+["wp47-wp-4f7f575c0b","Selma David",1914,"memorial","Alte Mainstraße 18",50.05126,8.49994],
+["wp47-wp-5636cc6541","Sophie Maas",1874,"memorial","Sarceller Straße 7",50.06992,8.48479]
+],
+"slug":"hattersheim-am-main"}

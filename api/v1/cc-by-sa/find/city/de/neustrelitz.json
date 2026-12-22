@@ -1,0 +1,15 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":5,
+"country":"DE",
+"label":"Neustrelitz",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-7ebf03cf2c","Erna Landau",1887,null,"Neustrelitz","la"],
+["wp47-wp-9e10a648e0","Joseph Lewitsch",1892,null,"Neustrelitz","le"],
+["wp47-wp-0dbb8bb3e2","Maria Weber",1889,null,"Neustrelitz","w"],
+["wp47-wp-c06ebc31b0","Moses Max",1892,null,"Neustrelitz","ma"],
+["wp47-wp-c35e4a81fd","Nochim Uscherenko",1888,null,"Neustrelitz","u"]
+],
+"slug":"neustrelitz"}

@@ -1,0 +1,14 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":4,
+"country":"NL",
+"label":"Meppel",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-deb890be7e","Benjamin Kroon",1882,"memorial","Touwstraat 10",52.69884,6.19091],
+["wp47-wp-2d085f549f","Goldine de Horst-Simons",1904,"memorial","Comm. de Vos Van Steenwijklaan 22",52.70002,6.19835],
+["wp47-wp-1d27b65266","Meijer de Horst",1899,"memorial","Comm. de Vos Van Steenwijklaan 22",52.70002,6.19835],
+["wp47-wp-cb513a18b5","Rebekka Kroon-Ter Berg",1890,"memorial","Touwstraat 10",52.69884,6.19091]
+],
+"slug":"meppel"}

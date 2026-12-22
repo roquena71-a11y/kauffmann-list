@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"jor",
 "rows":[
 ["jordan","wd-Q104807200","Adele Jordan",1888,null,null,"jo"],
@@ -14,6 +14,7 @@
 ["jordan","wd-Q104807209","Helene Jordan",1871,1943,"Konzentrationslager Theresienstadt","jo"],
 ["jordan","wd-Q104805574","Irmgard Jordan-Blumenthal",1909,1944,"KZ Auschwitz","jo"],
 ["jordan","wd-Q104807210","Jakob Jordan",1874,null,null,"jo"],
+["jordan","wd-Q105567001","Jordan Neumann",1929,null,null,"neuman"],
 ["jordan","wd-Q104807211","Julius Jordan",1865,1942,"Konzentrationslager Theresienstadt","jo"],
 ["jordan","wd-Q104805575","Karl Jordan",1904,1944,null,"jo"],
 ["jordan","wd-Q104807212","Levi Jordan",1859,1942,"Konzentrationslager Theresienstadt","jo"],

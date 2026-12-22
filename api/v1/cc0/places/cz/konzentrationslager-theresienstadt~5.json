@@ -1,11 +1,12 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":30878,
+"count":30882,
 "country":"CZ",
 "label":"Konzentrationslager Theresienstadt",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":5,
 "pages":8,
 "rows":[
+["wd-Q104808238","Josef Hoffmann",1861,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104810054","Josef Hoffmann",1862,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104810055","Josef Hoffmann",1867,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104808083","Josef Hofmann",1865,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
@@ -493,6 +494,7 @@
 ["wd-Q105506722","Josefine Tieber",1871,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105507560","Josefine Vogelhuth",1875,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105508258","Josefine Weihs",1861,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
+["wd-Q105512293","Josefine Weiss",1924,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105509710","Josefine Wellisch",1873,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105509742","Josefine Weltmann",1860,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105507964","Josefine Weltsch",1879,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
@@ -3515,6 +3517,7 @@
 ["wd-Q105454550","Lilly Neumann",1882,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105471241","Lilly Perlberg",1901,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105577572","Lilly Presburgerová",1883,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
+["wd-Q105652832","Lilly Pulgram",1923,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105456309","Lilly Quirmbach",1877,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105459113","Lilly Sternfeld",1873,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105459420","Lilly Strauss",1876,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
@@ -4002,9 +4005,6 @@
 ["wd-Q105355349","Lucie Kaul",1869,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105361040","Lucie Lasker",1864,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105363626","Lucie Lewy",1879,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q105367152","Lucie Markus",1873,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q105572213","Lucie Pergerová",1859,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q105456291","Lucie Pulvermacher",1878,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q105353908","Lucie Schrimmer",1874,"death","Konzentrationslager Theresienstadt",50.51028,14.14972]
+["wd-Q105367152","Lucie Markus",1873,"death","Konzentrationslager Theresienstadt",50.51028,14.14972]
 ],
 "slug":"konzentrationslager-theresienstadt"}

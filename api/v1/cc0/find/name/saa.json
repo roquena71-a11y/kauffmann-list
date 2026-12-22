@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"saa",
 "rows":[
 ["saalberg","wd-Q105389149","Berta Saalberg",1864,1943,"Konzentrationslager Theresienstadt","saa"],
@@ -23,5 +23,8 @@
 ["saarova","wd-Q105595629","Hermina Saarová",1876,null,null,"saa"],
 ["saarova","wd-Q105595630","Josefina Saarová",1906,null,null,"saa"],
 ["saarova","wd-Q105595631","Marta Saarová",1888,null,null,"saa"],
+["saartje","wd-Q60282565","Saartje Cohen",1880,1943,null,"cohe"],
+["saartje","wd-Q142271984","Saartje de Leve-Odewald",1879,1943,null,"leve"],
+["saartje","wd-Q142272079","Saartje Turksma-Cohen",1898,1943,null,"tu"],
 ["saartje","wd-Q105655797","Saartje Veloman-Berg",1880,null,null,"ve"]
 ]}

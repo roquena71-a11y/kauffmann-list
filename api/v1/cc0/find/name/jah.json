@@ -1,0 +1,21 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"jah",
+"rows":[
+["jahl","wd-Q104806865","Johanna Anna Jahl",1870,1943,"Konzentrationslager Theresienstadt","jah"],
+["jahn","wd-Q97167","Lilli Jahn",1900,1944,"KZ Auschwitz-Birkenau","jah"],
+["jahnow","wd-Q1593358","Hedwig Jahnow",1879,1944,"Konzentrationslager Theresienstadt","jah"],
+["jahoda","wd-Q115737105","Antonín Jahoda",1903,1942,null,"jah"],
+["jahoda","wd-Q104811377","Erich Jahoda",1890,null,null,"jah"],
+["jahoda","wd-Q104808462","Gertrude Jahoda",1931,null,null,"jah"],
+["jahoda","wd-Q104808463","Hermine Jahoda",1888,null,null,"jah"],
+["jahoda","wd-Q104811379","Jiří Jahoda",1937,null,null,"jah"],
+["jahoda","wd-Q104811380","Otto Jahoda",1890,null,null,"jah"],
+["jahoda","wd-Q104808464","Robert Jahoda",1886,null,null,"jah"],
+["jahodova","wd-Q104811376","Ella Jahodová",1899,null,null,"jah"],
+["jahodova","wd-Q104811378","Eva Jahodová",1931,null,null,"jah"],
+["jahodova","wd-Q104807987","Olga Jahodová",1881,null,null,"jah"],
+["jahodova","wd-Q104811381","Růžena Jahodová",1904,null,null,"jah"],
+["jahodova","wd-Q104811382","Štěpánka Jahodová",1901,null,null,"jah"],
+["jahr","wd-Q104808465","Jetty Jahr",1894,null,null,"jah"]
+]}

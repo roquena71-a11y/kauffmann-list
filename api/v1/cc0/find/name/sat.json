@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"sat",
 "rows":[
 ["satori","wd-Q105473516","Hermann Satori",1859,1943,"Konzentrationslager Theresienstadt","sat"],
@@ -8,10 +8,16 @@
 ["satsch","wd-Q105389889","Leia Satsch",1867,1942,"Konzentrationslager Theresienstadt","sat"],
 ["sattler","wd-Q105596165","Alexandr Sattler",1889,null,null,"sat"],
 ["sattler","wd-Q105596166","Alfred Sattler",1863,1942,"Konzentrationslager Theresienstadt","sat"],
+["sattler","wd-Q106821707","Ernst Sattler",1881,1942,null,"sat"],
 ["sattler","wd-Q105473518","Fritz Sattler",1878,1942,"Konzentrationslager Theresienstadt","sat"],
 ["sattler","wd-Q105473519","Gabriele Sattler",1867,1943,"Konzentrationslager Theresienstadt","sat"],
+["sattler","wd-Q106871599","Heinz Sattler",1910,1943,null,"sat"],
+["sattler","wd-Q19969739","Jaja Sattler",1902,1944,null,"sat"],
 ["sattler","wd-Q105596170","Julius Sattler",1885,null,null,"sat"],
+["sattler","wd-Q105596172","Kamil Sattler",1936,null,null,"sat"],
+["sattler","wd-Q105596173","Karel Sattler",1932,null,null,"sat"],
 ["sattler","wd-Q105596175","Leo Sattler",1883,null,null,"sat"],
+["sattler","wd-Q105596183","Robert Sattler",1934,null,null,"sat"],
 ["sattler","wd-Q105596185","Rudolf Sattler",1891,null,null,"sat"],
 ["sattler","wd-Q105596186","Rudolf Sattler",1894,null,null,"sat"],
 ["sattlerova","wd-Q105596169","Berta Sattlerová",1877,null,null,"pollak"],
@@ -21,7 +27,9 @@
 ["sattlerova","wd-Q105596182","Regina Sattlerová",1911,null,null,"sat"],
 ["sattlerova","wd-Q105596187","Růžena Sattlerová",1889,null,null,"sat"],
 ["satz","wd-Q105473520","Gittel Satz",1861,1943,"Konzentrationslager Theresienstadt","sat"],
+["satz","wd-Q105596188","Jiří Satz",1931,null,null,"sat"],
 ["satz","wd-Q105596189","Nathan Satz",1871,null,null,"sat"],
+["satz","wd-Q105596191","Petr Satz",1934,null,null,"sat"],
 ["satz","wd-Q105596193","Zikmund Satz",1901,null,null,"sat"],
 ["satzova","wd-Q105596192","Regina Satzová",1900,null,null,"sat"]
 ]}

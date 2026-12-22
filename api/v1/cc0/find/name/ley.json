@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ley",
 "rows":[
 ["leya","wd-Q95123786","Leya Shlyakhov",null,1941,"Baraniwka","sh"],
@@ -7,6 +7,7 @@
 ["leyden","wd-Q1460771","Friedrich Leyden",1891,1944,"Konzentrationslager Theresienstadt","ley"],
 ["leyens","wd-Q105363681","Helene Leyens",1862,null,null,"ley"],
 ["leyens","wd-Q105363684","Klara Leyens",1869,null,null,"ley"],
+["leyens","wd-Q136469764","Leni Kohnke-Leyens",1903,1943,null,"kohnk"],
 ["leyser","wd-Q105363685","Alice Leyser",1877,1943,"Konzentrationslager Theresienstadt","ley"],
 ["leyser","wd-Q105363686","Arthur Leyser",1875,null,null,"ley"],
 ["leyser","wd-Q105361656","Auguste Leyser",1872,1943,"Konzentrationslager Theresienstadt","ley"],

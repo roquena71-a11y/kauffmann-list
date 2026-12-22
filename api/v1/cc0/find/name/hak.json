@@ -1,11 +1,15 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"hak",
 "rows":[
+["hak","wd-Q142271780","H. van der Hak",1891,1943,null,"hak"],
 ["hak","wd-Q95115641","Leibish Hak",1870,1942,"Hrubieszów","hak"],
+["hak","wd-Q142272377","Moritz van der Hak",1882,1942,null,"hak"],
 ["hakenova","wd-Q104704836","Růžena Hakenová",1906,null,null,"hak"],
 ["haker","wd-Q95126512","Bela Haker",1890,1941,"Iwano-Frankiwsk","hak"],
 ["hakerova","wd-Q104704837","Ema Hakerová",1877,null,null,"hak"],
 ["hakker","wd-Q125338113","Calman Hakker",1912,1943,"Vernichtungslager Sobibor","hak"],
+["hakker","wd-Q142267930","Levie Hakker",1910,1944,null,"hak"],
+["hakkie","wd-Q111817398","Hakkie Davids",1879,1943,null,"da"],
 ["hakova","wd-Q104704835","Greta Haková",1915,null,null,"hak"]
 ]}

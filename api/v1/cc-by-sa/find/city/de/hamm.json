@@ -1,0 +1,22 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":12,
+"country":"DE",
+"label":"Hamm",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-6e13bce8cc","Anna Mündheim",1886,null,"Hamm","mu"],
+["wp47-wp-acf438ebff","Arthur Lebenstein",1901,null,"Hamm","le"],
+["wp47-wp-81d51c9243","Edith Lebenstein",1910,null,"Hamm","le"],
+["wp47-wp-4635dfe7b3","Elisabeth Mündheim",1908,null,"Hamm","mu"],
+["wp47-wp-d2b419d345","Ella Olga Lebenstein",1904,null,"Hamm","le"],
+["wp47-wp-1df481a473","Emilie Liesegang",1876,null,"Hamm","li"],
+["wp47-wp-d94bd3e108","Emma Lebenstein",1865,null,"Hamm","le"],
+["wp47-wp-e25e83cae8","Hedwig Liesegang",1911,null,"Hamm","li"],
+["wp47-wp-7310cb3569","Karl Lebenstein",1906,null,"Hamm","le"],
+["wp47-wp-165f8fd4aa","Max Mündheim",1869,null,"Hamm","mu"],
+["wp47-wp-c89be5e1a5","Silberstein Anna",1868,null,"Hamm","a"],
+["wp47-wp-f24fa86c17","Wilhelm Lübke",1915,null,"Hamm","lu"]
+],
+"slug":"hamm"}

@@ -1,9 +1,14 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-21","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"loc",
 "rows":[
 ["lochem","wd-Q104544261","Judith Engelsman Lochem",1897,1944,"KZ Auschwitz","loc"],
+["locher","wd-Q142272097","Dina Piller-Locher",1915,1943,null,"pil"],
+["lochman","wd-Q104732918","Otakar Lochman",1913,null,null,"loc"],
+["lochner","wd-Q19969653","Heinrich Lochner",1899,1943,null,"loc"],
 ["locker","wd-Q105464745","Beile Locker",1864,1942,"Konzentrationslager Theresienstadt","loc"],
+["locker","wd-Q105466770","Hermann Locker",1936,null,null,"loc"],
 ["locker","wd-Q105466771","Moses Saul Locker",1894,null,null,"loc"],
+["locker","wd-Q123285869","Regina Locker",1898,null,null,"loc"],
 ["locker","wd-Q105466772","Sara Locker",1900,null,null,"loc"]
 ]}

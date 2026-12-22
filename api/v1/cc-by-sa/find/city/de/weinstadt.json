@@ -1,0 +1,19 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":9,
+"country":"DE",
+"label":"Weinstadt",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-4bf258335f","Alfred Herbst",1906,null,"Weinstadt","he"],
+["wp47-wp-1fe6dca181","Charles Scharff",1912,null,"Weinstadt","sc"],
+["wp47-wp-e39ede8a85","Christiane Marie Rühle",1893,null,"Weinstadt","r"],
+["wp47-wp-9be6e2e452","Emma Helene Wahl",1894,null,"Weinstadt","w"],
+["wp47-wp-edb636caf3","Ernst Gottlob Layer",1914,null,"Weinstadt","la"],
+["wp47-wp-ec06462774","Friederike Anna Linder",1889,null,"Weinstadt","li"],
+["wp47-wp-f08b98f336","Gotthilf Eugen Lenz",1916,null,"Weinstadt","le"],
+["wp47-wp-d014af81f5","Lydia Berta Häfner",1897,null,"Weinstadt","ha"],
+["wp47-wp-a984bf3720","Reinhold Wilhelm",1902,null,"Weinstadt","w"]
+],
+"slug":"weinstadt"}

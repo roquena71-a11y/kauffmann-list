@@ -1,0 +1,18 @@
+{"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"prefix":"jab",
+"rows":[
+["jabkiel","wd-Q104251759","Jabkiel Biber",1934,null,null,"bib"],
+["jablko","wd-Q104806396","Mira Jablko",1936,null,null,"jab"],
+["jablonowski","wd-Q104806435","Rebekka Jablonowski",1865,1942,"Konzentrationslager Theresienstadt","jab"],
+["jablonski","wd-Q104806436","Eva Jablonski",1884,null,null,"jab"],
+["jablonski","wd-Q104806437","Henriette Jablonski",1876,null,null,"jab"],
+["jablonski","wd-Q104806438","Ludwig Jablonski",1885,null,null,"jab"],
+["jablonski","wd-Q104806440","Saul Jablonski",1871,1942,"Konzentrationslager Theresienstadt","jab"],
+["jablonski","wd-Q104806444","Siegfried Jablonski",1874,null,null,"jab"],
+["jablonski","wd-Q115752108","Stanisław Jabłoński",1908,1945,null,"jab"],
+["jablonsky","wd-Q104808030","Franz Jablonsky",1912,1944,"Konzentrationslager Theresienstadt","jab"],
+["jablonsky","wd-Q106467896","Helene Jablonsky",1882,null,null,"jab"],
+["jablonsky","wd-Q104806447","Hermann Jablonsky",1869,null,null,"jab"],
+["jaburek","wd-Q106224450","Leopold Jabůrek",1881,1942,null,"jab"]
+]}

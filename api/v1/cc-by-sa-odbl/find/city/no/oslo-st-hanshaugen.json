@@ -1,0 +1,17 @@
+{"columns":["id","name","birth_year","death_year","place","people_prefix"],
+"count":7,
+"country":"NO",
+"label":"Oslo-St. Hanshaugen",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-900d7e2f81","Charles Meieranovski",1915,null,"Oslo-St. Hanshaugen","m"],
+["wpgeo47-wp-041d97e12e","Ida Oster",1885,null,"Oslo-St. Hanshaugen","o"],
+["wpgeo47-wp-8abc049f46","Markus Kermann",1891,null,"Oslo-St. Hanshaugen","k"],
+["wpgeo47-wp-7acbd42556","Moritz Meieranovski",1881,null,"Oslo-St. Hanshaugen","m"],
+["wpgeo47-wp-a4bd96755d","Morris Kermann",1914,null,"Oslo-St. Hanshaugen","k"],
+["wpgeo47-wp-6524cf3003","Olga Figge Kermann",1892,null,"Oslo-St. Hanshaugen","k"],
+["wpgeo47-wp-c7ce996995","Rosa Meieranovski",1880,null,"Oslo-St. Hanshaugen","m"]
+],
+"slug":"oslo-st-hanshaugen"}

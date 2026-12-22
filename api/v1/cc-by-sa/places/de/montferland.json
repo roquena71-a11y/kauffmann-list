@@ -1,0 +1,15 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":5,
+"country":"DE",
+"label":"Montferland",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-c89bcd8152","Jacob Bresler",1902,"memorial","Breideweg 7",51.94014,6.13596],
+["wp47-wp-631c6cba8b","Kajla Bresler-Simon",1904,"memorial","Breideweg 7",51.94014,6.13596],
+["wp47-wp-2c8150af5c","Paulina Löwenstein-Gans",1877,"memorial","Hoofdstraat 4",51.93793,6.12824],
+["wp47-wp-664c8fd617","Samuel Milgram",1912,"memorial","Wilhelminastraat 54",51.93613,6.13087],
+["wp47-wp-fae113e628","Simon Löwenstein",1877,"memorial","Hoofdstraat 4",51.93793,6.12824]
+],
+"slug":"montferland"}

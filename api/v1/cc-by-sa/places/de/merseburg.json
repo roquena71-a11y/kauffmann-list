@@ -1,0 +1,16 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":6,
+"country":"DE",
+"label":"Merseburg",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-02d0288f48","Adolf Reiser",1866,"memorial","Haackestraße 2",51.36783,11.99115],
+["wp47-wp-71f7cdd1a1","Albert Seemann",1873,"memorial","Dammstraße 15",51.35805,11.99583],
+["wp47-wp-b7b5a2381e","Henriette Pakulla",1878,"memorial","Neumarkt 72",51.35732,12.00342],
+["wp47-wp-cd5ce594a6","Josef Goldstein",1899,"memorial","Entenplan",51.35562,11.99758],
+["wp47-wp-ae4311bc78","Leonhard Blaßneck",1902,"memorial","Unter den Eichen",51.3375,11.97682],
+["wp47-wp-d78e5febcf","Walter Karl Waßermeyer",1901,"memorial","Herweghstraße 17",51.34803,11.99403]
+],
+"slug":"merseburg"}

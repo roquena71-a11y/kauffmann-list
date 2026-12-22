@@ -1,0 +1,14 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":4,
+"country":"BE",
+"label":"Etterbeek",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición geocodificada por dirección con Nominatim: © OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa-odbl/index.json","family":"cc-by-sa-odbl","generated":"2026-12-22","license":"CC-BY-SA-4.0 AND ODbL-1.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wpgeo47-wp-a46255719d","Emile Vanlerberghe",1901,"memorial","Rue Général Fivé 8",50.82887,4.3935],
+["wpgeo47-wp-8d95539c26","Marcel Stanislas Demonceau",1914,"memorial","Rue de Theux 84",50.83229,4.38205],
+["wpgeo47-wp-4d61d5f749","Omer Vandeuren",1914,"memorial","Rue de Ramskapelle 14",50.83034,4.40164],
+["wpgeo47-wp-8832f63668","René Blum",1897,"memorial","Avenue des Casernes 61",50.82728,4.39011]
+],
+"slug":"etterbeek"}

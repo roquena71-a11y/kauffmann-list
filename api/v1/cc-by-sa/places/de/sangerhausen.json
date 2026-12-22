@@ -1,0 +1,15 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":5,
+"country":"DE",
+"label":"Sangerhausen",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-439c617501","Franz Heymann",1875,"memorial","Alte Magdeburger Straße 2",51.47416,11.29999],
+["wp47-wp-b220fe3db4","Klara Merkelt",1901,"memorial","Schulgasse 4",51.47244,11.30093],
+["wp47-wp-030e292eee","Paul Beck",1900,"memorial","Bahnhofstraße/Marienanlage",51.47743,11.29588],
+["wp47-wp-d145cd2410","Sofie Luise Gorek",1877,"memorial","Rudolf-Breitscheid-Straße 11",51.47716,11.29799],
+["wp47-wp-ec608a700a","Walter Telemann",1906,"memorial","Bahnhofstraße 21",51.47739,11.29594]
+],
+"slug":"sangerhausen"}

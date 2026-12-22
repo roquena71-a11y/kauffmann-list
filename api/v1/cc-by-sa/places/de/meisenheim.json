@@ -1,0 +1,18 @@
+{"columns":["id","name","birth_year","role","detail","lat","lon"],
+"count":8,
+"country":"DE",
+"label":"Meisenheim",
+"meta":{"attribution":["Wikipedia contributors, artículos «Liste der Stolpersteine …» y equivalentes (de, nl, cs, it, en), CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/); cada registro enlaza el artículo y la versión (oldid) usados; autores en el historial de cada artículo","Posición de las filas neerlandesas sin coordenadas en el artículo: dirección localizada en la Basisregistratie Adressen en Gebouwen (BAG) vía PDOK Locatieserver, Kadaster, CC0 1.0 (https://www.pdok.nl/)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc-by-sa/index.json","family":"cc-by-sa","generated":"2026-12-22","license":"CC-BY-SA-4.0","license_url":"https://creativecommons.org/licenses/by-sa/4.0/","source_url":"https://de.wikipedia.org/wiki/Liste_der_Listen_der_Stolpersteine"},
+"page":1,
+"pages":1,
+"rows":[
+["wp47-wp-d21fe20aaf","Albert Loeb",1860,"memorial","Untergasse 49",49.70749,7.67217],
+["wp47-wp-73abad3e59","Elise Schlachter",1867,"memorial","Untergasse 11",49.70587,7.6723],
+["wp47-wp-c5d3b02f0a","Else Kaufmann",1912,"memorial","Obergasse 9",49.70625,7.67079],
+["wp47-wp-64300977f5","Gerti Löwenthal",1907,"memorial","Obergasse 9",49.70625,7.67079],
+["wp47-wp-f885dbb983","Robert Kaufmann",1908,"memorial","Obergasse 9",49.70625,7.67079],
+["wp47-wp-bf1bab5e8d","Rosa Kaufmann",1883,"memorial","Obergasse 9",49.70625,7.67079],
+["wp47-wp-6f8d07f75c","Selma Schlachter",1894,"memorial","Untergasse 11",49.70587,7.6723],
+["wp47-wp-41dfa5d5e9","Simon Schlachter",1858,"memorial","Untergasse 11",49.70587,7.6723]
+],
+"slug":"meisenheim"}

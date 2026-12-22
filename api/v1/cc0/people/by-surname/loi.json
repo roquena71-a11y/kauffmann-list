@@ -1,0 +1,6 @@
+{"count":1,
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"people":[
+{"birth_date":"1915","fate":"died_in_persecution","field_sources":{"birth_date":["lamparas_cc0"],"fate":["lamparas_cc0"],"name":["lamparas_cc0"]},"id":"wd-Q112916453","identifiers":{"wikidata":"Q112916453"},"links":[{"source_id":"lamparas_cc0","type":"wikidata","url":"https://www.wikidata.org/wiki/Q112916453"}],"name":"Richard Loichinger","places":[{"label":"München","locality":"München","role":"residence","source_id":"lamparas_cc0","wikidata":"Q1726"}],"sources":[{"attribution":"Wikidata (CC0 1.0, https://www.wikidata.org)","license":"CC0-1.0","record_id":"Q112916453","retrieved":"2026-12-21","source_id":"lamparas_cc0","url":"https://www.wikidata.org/wiki/Q112916453"}]}
+],
+"prefix":"loi"}
