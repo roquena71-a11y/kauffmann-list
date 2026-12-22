@@ -20,6 +20,7 @@
   const NAMES_Z = 18.2, NAMES_MAX = 6, SKY_SC = 0.45, REBASE_M = 15000;
   const IDX_URL = 'data/lamparas/index.json', CDIR = 'data/lamparas/c/', SDIR = 'data/lamparas/buscar/';
   const CDEC_IDX_URL = 'data/cdec/index.json', CDEC_CDIR = 'data/cdec/c/', CDEC_SDIR = 'data/cdec/buscar/';
+  const WO2_IDX_URL = 'data/wo2/index.json', WO2_CDIR = 'data/wo2/c/', WO2_SDIR = 'data/wo2/buscar/';
   const IDX_Z = 11, CITY_LOAD_Z = 14.6;                  // índice de ciudades desde z 11; lámparas de una ciudad desde z 14,6 (cuando se dibujan)
   const CITIES = [];                                    // del índice: {key, file, la, lo, n, r (grados), meta, state}
 
@@ -53,6 +54,13 @@
       plaqueSrcCdecOsm:'Datos: Fondazione CDEC — I nomi della Shoah Italiana (CC BY 4.0). Lugar de la lámpara: ayuntamiento, © OpenStreetMap contributors (ODbL).',
       listNoteCdec:(c,n)=>`${n} personas de la Fondazione CDEC (CC BY 4.0) vinculadas a ${c} sin placa en el mapa, por apellido. La lámpara marca la ciudad, no la casa.`,
       listNoteBoth:(c,n)=>`${n} personas de Wikidata (CC0) y Fondazione CDEC (CC BY 4.0) vinculadas a ${c} sin placa en el mapa, por apellido. La lámpara marca la ciudad, no la casa.`,
+      wo2Label:'WO2 Personen Oorlogsbronnen (Stichting WO2Net)',
+      plaqueCityWo2:'La lámpara marca la ciudad, no la casa: WO2 Personen Oorlogsbronnen solo da la ciudad de residencia, no la calle. Por eso su lámpara está en el cielo, sobre la ciudad.',
+      plaqueBirthWo2:'La lámpara marca su ciudad de nacimiento, no su casa: WO2 Personen Oorlogsbronnen no da dónde vivió esta persona, solo dónde nació. Por eso su lámpara está en el cielo, sobre su ciudad natal.',
+      plaqueSrcWo2:'Datos: WO2 Personen Oorlogsbronnen — Stichting WO2Net (CC BY-SA 4.0). Lugar de la lámpara: centro de la ciudad (WO2 Thesaurus / Wikidata, CC0 1.0).',
+      plaqueSrcWo2Osm:'Datos: WO2 Personen Oorlogsbronnen — Stichting WO2Net (CC BY-SA 4.0). Lugar de la lámpara: ayuntamiento, © OpenStreetMap contributors (ODbL).',
+      listNoteWo2:(c,n)=>`${n} personas de WO2 Personen Oorlogsbronnen (CC BY-SA 4.0) vinculadas a ${c} sin placa en el mapa, por apellido. La lámpara marca la ciudad, no la casa.`,
+      listNoteMulti:(c,n,srcs)=>`${n} personas (${srcs}) vinculadas a ${c} sin placa en el mapa, por apellido. La lámpara marca la ciudad, no la casa.`,
       tapHint:'Toca otra vez para ver la placa', plaqueClose:'Cerrar la placa' },
     de:{ lampLamparas:'Gedenklampen',
       lampLabel:(n,a)=>`Gedenklampe für ${n}, wohnte in ${a}. Eingabetaste öffnet die Gedenktafel.`,
@@ -82,6 +90,13 @@
       plaqueSrcCdecOsm:'Daten: Fondazione CDEC — I nomi della Shoah Italiana (CC BY 4.0). Ort der Lampe: Rathaus, © OpenStreetMap contributors (ODbL).',
       listNoteCdec:(c,n)=>`${n} Personen aus der Fondazione CDEC (CC BY 4.0) mit Bezug zu ${c} ohne Stein auf der Karte, nach Nachnamen. Die Lampe markiert die Stadt, nicht das Haus.`,
       listNoteBoth:(c,n)=>`${n} Personen aus Wikidata (CC0) und Fondazione CDEC (CC BY 4.0) mit Bezug zu ${c} ohne Stein auf der Karte, nach Nachnamen. Die Lampe markiert die Stadt, nicht das Haus.`,
+      wo2Label:'WO2 Personen Oorlogsbronnen (Stichting WO2Net)',
+      plaqueCityWo2:'Die Lampe markiert die Stadt, nicht das Haus: WO2 Personen Oorlogsbronnen nennt nur den Wohnort, keine Straße. Deshalb schwebt ihre Lampe im Himmel über der Stadt.',
+      plaqueBirthWo2:'Die Lampe markiert den Geburtsort, nicht das Haus: WO2 Personen Oorlogsbronnen nennt keinen Wohnort dieser Person, nur den Geburtsort. Deshalb schwebt ihre Lampe im Himmel über ihrer Geburtsstadt.',
+      plaqueSrcWo2:'Daten: WO2 Personen Oorlogsbronnen — Stichting WO2Net (CC BY-SA 4.0). Ort der Lampe: Stadtmitte (WO2 Thesaurus / Wikidata, CC0 1.0).',
+      plaqueSrcWo2Osm:'Daten: WO2 Personen Oorlogsbronnen — Stichting WO2Net (CC BY-SA 4.0). Ort der Lampe: Rathaus, © OpenStreetMap contributors (ODbL).',
+      listNoteWo2:(c,n)=>`${n} Personen aus WO2 Personen Oorlogsbronnen (CC BY-SA 4.0) mit Bezug zu ${c} ohne Stein auf der Karte, nach Nachnamen. Die Lampe markiert die Stadt, nicht das Haus.`,
+      listNoteMulti:(c,n,srcs)=>`${n} Personen (${srcs}) mit Bezug zu ${c} ohne Stein auf der Karte, nach Nachnamen. Die Lampe markiert die Stadt, nicht das Haus.`,
       tapHint:'Erneut tippen für die Gedenktafel', plaqueClose:'Gedenktafel schließen' },
     en:{ lampLamparas:'Memorial lamps',
       lampLabel:(n,a)=>`Memorial lamp for ${n}, lived in ${a}. Press Enter to open the plaque.`,
@@ -111,6 +126,13 @@
       plaqueSrcCdecOsm:'Data: Fondazione CDEC — I nomi della Shoah Italiana (CC BY 4.0). Lamp location: City Hall, © OpenStreetMap contributors (ODbL).',
       listNoteCdec:(c,n)=>`${n} people from Fondazione CDEC (CC BY 4.0) linked to ${c} with no plaque on the map, by surname. The lamp marks the city, not the house.`,
       listNoteBoth:(c,n)=>`${n} people from Wikidata (CC0) and Fondazione CDEC (CC BY 4.0) linked to ${c} with no plaque on the map, by surname. The lamp marks the city, not the house.`,
+      wo2Label:'WO2 Personen Oorlogsbronnen (Stichting WO2Net)',
+      plaqueCityWo2:'The lamp marks the city, not the house: WO2 Personen Oorlogsbronnen gives only the city of residence, not the street. That is why their lamp floats in the sky above the city.',
+      plaqueBirthWo2:'The lamp marks their town of birth, not their house: WO2 Personen Oorlogsbronnen gives no place where this person lived, only where they were born. That is why their lamp floats in the sky above their birthplace.',
+      plaqueSrcWo2:'Data: WO2 Personen Oorlogsbronnen — Stichting WO2Net (CC BY-SA 4.0). Lamp location: city centre (WO2 Thesaurus / Wikidata, CC0 1.0).',
+      plaqueSrcWo2Osm:'Data: WO2 Personen Oorlogsbronnen — Stichting WO2Net (CC BY-SA 4.0). Lamp location: City Hall, © OpenStreetMap contributors (ODbL).',
+      listNoteWo2:(c,n)=>`${n} people from WO2 Personen Oorlogsbronnen (CC BY-SA 4.0) linked to ${c} with no plaque on the map, by surname. The lamp marks the city, not the house.`,
+      listNoteMulti:(c,n,srcs)=>`${n} people (${srcs}) linked to ${c} with no plaque on the map, by surname. The lamp marks the city, not the house.`,
       tapHint:'Tap again to open the plaque', plaqueClose:'Close the plaque' }
   };
   for (const k of Object.keys(S)) if (typeof I18N !== 'undefined' && I18N[k]) Object.assign(I18N[k], S[k]);
@@ -644,12 +666,14 @@
         <p class="lp-place"><span class="lp-here">${esc(tr(l.t === 'n' ? 'hereBorn' : 'hereLived'))}</span> ${esc(place)}${l.r ? ' · ' + esc(l.r) : ''}</p>
         <p class="lp-wd">${l._src === 'cdec'
           ? `<a href="https://dati.cdec.it/lod/shoah/person/${esc(String(l.id).replace(/^cdec-/, ''))}" target="_blank" rel="noopener">${esc(tr('cdecLabel'))}</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>`
-          : `<a href="https://www.wikidata.org/wiki/${esc(l.id)}" target="_blank" rel="noopener">Wikidata ${esc(l.id)} (CC0)</a>`}</p>
+          : l._src === 'wo2'
+            ? `<a href="https://www.oorlogsbronnen.nl/person/${esc(String(l.id).replace(/^wo2-/, ''))}" target="_blank" rel="noopener">${esc(tr('wo2Label'))}</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>`
+            : `<a href="https://www.wikidata.org/wiki/${esc(l.id)}" target="_blank" rel="noopener">Wikidata ${esc(l.id)} (CC0)</a>`}</p>
       </div>
-      <p class="lp-note lp-city">${esc(tr(l._src === 'cdec' ? (l.t === 'n' ? 'plaqueBirthCdec' : 'plaqueCityCdec') : (l.t === 'n' ? (osmOf(l) ? 'plaqueBirth' : 'plaqueBirthWd') : (osmOf(l) ? 'plaqueCity' : 'plaqueCityWd'))))}</p>
+      <p class="lp-note lp-city">${esc(tr(l._src === 'cdec' ? (l.t === 'n' ? 'plaqueBirthCdec' : 'plaqueCityCdec') : l._src === 'wo2' ? (l.t === 'n' ? 'plaqueBirthWo2' : 'plaqueCityWo2') : (l.t === 'n' ? (osmOf(l) ? 'plaqueBirth' : 'plaqueBirthWd') : (osmOf(l) ? 'plaqueCity' : 'plaqueCityWd'))))}</p>
       <p class="lp-note">${esc(tr('plaqueNote'))} <span>${esc(tr('plaqueFuture'))}</span></p>
       <h3 class="lp-h">${esc(I18N[lang].research)}</h3>
-      <div class="lp-src">${items.length ? `<ul class="links">${items.join('')}</ul>` : ''}<p class="lp-small">${esc(I18N[lang].researchNote)}</p><p class="lp-small">${esc(tr(l._src === 'cdec' ? (osmOf(l) ? 'plaqueSrcCdecOsm' : 'plaqueSrcCdec') : (osmOf(l) ? 'plaqueSrc' : 'plaqueSrcWd')))}</p></div></div>`;
+      <div class="lp-src">${items.length ? `<ul class="links">${items.join('')}</ul>` : ''}<p class="lp-small">${esc(I18N[lang].researchNote)}</p><p class="lp-small">${esc(tr(l._src === 'cdec' ? (osmOf(l) ? 'plaqueSrcCdecOsm' : 'plaqueSrcCdec') : l._src === 'wo2' ? (osmOf(l) ? 'plaqueSrcWo2Osm' : 'plaqueSrcWo2') : (osmOf(l) ? 'plaqueSrc' : 'plaqueSrcWd')))}</p></div></div>`;
   }
   function openPlaque(id, fromKey){
     const l = BYID.get(id); if (!l) return;
@@ -728,13 +752,16 @@
     const e = SH[ch] = {rows: null};
     e.p = loadIndex().then(ix => {
       const pWd = (ix.buscar || []).includes(ch)
-        ? fetch(SDIR + ch + '.json').then(r => { if (!r.ok) throw new Error(SDIR + ch + ' ' + r.status); return r.json(); }).then(j => (j.p || []).map(r => ({id: r[0], n: r[1], ci: r[2], b: r[3], d: r[4], t: r[5] === 1 ? 'n' : '', _cdec: false, _nn: nrm(r[1]), _s: nrm(sk(r[1]))})))
+        ? fetch(SDIR + ch + '.json').then(r => { if (!r.ok) throw new Error(SDIR + ch + ' ' + r.status); return r.json(); }).then(j => (j.p || []).map(r => ({id: r[0], n: r[1], ci: r[2], b: r[3], d: r[4], t: r[5] === 1 ? 'n' : '', _src: 'wd', _nn: nrm(r[1]), _s: nrm(sk(r[1]))})))
         : Promise.resolve([]);
       const pCdec = (CDEC_IDX && (CDEC_IDX.buscar || []).includes(ch))
-        ? fetch(CDEC_SDIR + ch + '.json').then(r => r.ok ? r.json() : null).then(j => j ? (j.p || []).map(r => ({id: r[0], n: r[1], ci: r[2], b: r[3], d: r[4], t: r[5] === 1 ? 'n' : '', _cdec: true, _nn: nrm(r[1]), _s: nrm(sk(r[1]))})) : []).catch(() => [])
+        ? fetch(CDEC_SDIR + ch + '.json').then(r => r.ok ? r.json() : null).then(j => j ? (j.p || []).map(r => ({id: r[0], n: r[1], ci: r[2], b: r[3], d: r[4], t: r[5] === 1 ? 'n' : '', _src: 'cdec', _nn: nrm(r[1]), _s: nrm(sk(r[1]))})) : []).catch(() => [])
         : Promise.resolve([]);
-      return Promise.all([pWd, pCdec]).then(([a, b]) => {
-        e.rows = a.concat(b).sort((x, y) => x._s < y._s ? -1 : x._s > y._s ? 1 : (x.id < y.id ? -1 : 1));
+      const pWo2 = (WO2_IDX && (WO2_IDX.buscar || []).includes(ch))
+        ? fetch(WO2_SDIR + ch + '.json').then(r => r.ok ? r.json() : null).then(j => j ? (j.p || []).map(r => ({id: r[0], n: r[1], ci: r[2], b: r[3], d: r[4], t: r[5] === 1 ? 'n' : '', _src: 'wo2', _nn: nrm(r[1]), _s: nrm(sk(r[1]))})) : []).catch(() => [])
+        : Promise.resolve([]);
+      return Promise.all([pWd, pCdec, pWo2]).then(([a, b, c]) => {
+        e.rows = a.concat(b, c).sort((x, y) => x._s < y._s ? -1 : x._s > y._s ? 1 : (x.id < y.id ? -1 : 1));
         return e.rows;
       });
     }).catch(err => { delete SH[ch]; console.warn('lamparas', err); return []; });
@@ -745,7 +772,7 @@
     const e = SH[shardOf(toks)]; if (!e || !e.rows) return [];
     return e.rows.filter(l => { const w = l._nn.split(' '); return toks.every(t => w.some(x => x.startsWith(t))); });
   }
-  const rowCity = l => (l._cdec ? CDEC_IDX : IDX) && (l._cdec ? CDEC_IDX : IDX).ciudades[l.ci];
+  const rowCity = l => { const ix = l._src === 'cdec' ? CDEC_IDX : l._src === 'wo2' ? WO2_IDX : IDX; return ix && ix.ciudades[l.ci]; };
   const rowCityName = l => { const c = rowCity(l); return c ? ((lang === 'en' && c.en) || c.c) : ''; };
   function injectResults(){
     const list = document.getElementById('results'); if (!list) return;
@@ -853,7 +880,7 @@
         <p class="lp-kicker"><span class="lp-ico">${LAMP_SVG}</span>${esc(tr('listKicker'))}</p>
         <h2 id="lampPlaqueName">${esc(cn)}</h2>
         <div class="lp-rule" aria-hidden="true"><i></i></div>
-        <p class="lp-lnote">${esc(C.hasCdec ? (C.hasWd ? tr('listNoteBoth')(cn, fmtN(N)) : tr('listNoteCdec')(cn, fmtN(N))) : (NN ? tr('listNoteMix')(cn, fmtN(N), fmtN(N - NN), fmtN(NN)) : tr('listNote')(cn, fmtN(N))))}</p>
+        <p class="lp-lnote">${esc((() => { const srcs = []; if (C.hasWd) srcs.push('Wikidata, CC0'); if (C.hasCdec) srcs.push('Fondazione CDEC, CC BY 4.0'); if (C.hasWo2) srcs.push('WO2 Personen Oorlogsbronnen, CC BY-SA 4.0'); if (srcs.length > 1) return tr('listNoteMulti')(cn, fmtN(N), srcs.join(' + ')); if (C.hasWo2) return tr('listNoteWo2')(cn, fmtN(N)); if (C.hasCdec) return tr('listNoteCdec')(cn, fmtN(N)); return NN ? tr('listNoteMix')(cn, fmtN(N), fmtN(N - NN), fmtN(NN)) : tr('listNote')(cn, fmtN(N)); })())}</p>
       </div>
       <label class="lp-filter"><span class="lamp-sr">${esc(tr('filterPh'))}</span><input id="lampFilter" type="search" autocomplete="off" spellcheck="false" placeholder="${esc(tr('filterPh'))}"></label>
       <p class="lp-lcount" id="lampLCount" aria-live="polite"></p>
@@ -880,21 +907,22 @@
   // ---------- datos ----------
   const coll = new Intl.Collator('de', {sensitivity: 'base'}), sk = n => { const p = String(n).trim().split(/\s+/); return p[p.length - 1] + ' ' + p.slice(0, -1).join(' '); };
   const bySurname = (a, b) => coll.compare(sk(a.n), sk(b.n)) || (a.id < b.id ? -1 : 1);
-  let IDX = null, CDEC_IDX = null, idxP = null;
+  let IDX = null, CDEC_IDX = null, WO2_IDX = null, idxP = null;
   function loadIndex(){
     if (idxP) return idxP;
     const pWd = fetch(IDX_URL).then(r => { if (!r.ok) throw new Error(IDX_URL + ' ' + r.status); return r.json(); });
     const pCdec = fetch(CDEC_IDX_URL).then(r => r.ok ? r.json() : null).catch(() => null);
-    idxP = Promise.all([pWd, pCdec]).then(([j, cj]) => {
+    const pWo2 = fetch(WO2_IDX_URL).then(r => r.ok ? r.json() : null).catch(() => null);
+    idxP = Promise.all([pWd, pCdec, pWo2]).then(([j, cj, wj]) => {
       const add = [];
       for (const e of j.ciudades || []){
         if (!e || !e.k || !isFinite(e.la) || !isFinite(e.lo) || CITY[e.k]) continue;
         const meta = {ciudad: e.c, ciudad_en: e.en, ciudad_qid: e.q, lat: e.la, lon: e.lo, _osm: e.a === 'osm'};
-        const c = {key: e.k, file: CDIR + e.k + '.json', cdecFile: null, la: e.la, lo: e.lo, n: e.n, r: ((e.r || 0) + 200) / M_LAT, meta, state: null, p: null};
+        const c = {key: e.k, file: CDIR + e.k + '.json', cdecFile: null, wo2File: null, la: e.la, lo: e.lo, n: e.n, r: ((e.r || 0) + 200) / M_LAT, meta, state: null, p: null};
         CITIES.push(c);
         const lamp = {id: 'ciudad-' + c.key, _k: 'ciudad-' + c.key, n: e.c, _isCity: true, _city: c.key, _cnt: e.n, _F: 1, _hi: true, _meta: meta, _la: e.la, _lo: e.lo, _h: 140};
         BYID.set(lamp._k, lamp); CITYL.push(lamp); add.push(lamp);
-        CITY[c.key] = {meta, people: null, lamp, hasWd: true, hasCdec: false};
+        CITY[c.key] = {meta, people: null, lamp, hasWd: true, hasCdec: false, hasWo2: false};
       }
       for (const e of (cj && cj.ciudades) || []){
         if (!e || !e.k || !isFinite(e.la) || !isFinite(e.lo)) continue;
@@ -908,14 +936,32 @@
           continue;
         }
         const meta = {ciudad: e.c, ciudad_en: e.en, ciudad_qid: e.q, lat: e.la, lon: e.lo, _osm: e.a === 'osm'};
-        const c = {key: e.k, file: null, cdecFile: CDEC_CDIR + e.k + '.json', la: e.la, lo: e.lo, n: e.n, r: ((e.r || 0) + 200) / M_LAT, meta, state: null, p: null};
+        const c = {key: e.k, file: null, cdecFile: CDEC_CDIR + e.k + '.json', wo2File: null, la: e.la, lo: e.lo, n: e.n, r: ((e.r || 0) + 200) / M_LAT, meta, state: null, p: null};
         CITIES.push(c);
         const lamp = {id: 'ciudad-' + c.key, _k: 'ciudad-' + c.key, n: e.c, _isCity: true, _city: c.key, _cnt: e.n, _F: 1, _hi: true, _meta: meta, _la: e.la, _lo: e.lo, _h: 140};
         BYID.set(lamp._k, lamp); CITYL.push(lamp); add.push(lamp);
-        CITY[c.key] = {meta, people: null, lamp, hasWd: false, hasCdec: true};
+        CITY[c.key] = {meta, people: null, lamp, hasWd: false, hasCdec: true, hasWo2: false};
+      }
+      for (const e of (wj && wj.ciudades) || []){
+        if (!e || !e.k || !isFinite(e.la) || !isFinite(e.lo)) continue;
+        if (CITY[e.k]){
+          const c = cityByKey(e.k);
+          if (c && !c.wo2File){
+            c.wo2File = WO2_CDIR + e.k + '.json'; c.n += e.n;
+            c.r = Math.max(c.r, ((e.r || 0) + 200) / M_LAT);
+            CITY[e.k].lamp._cnt += e.n; CITY[e.k].hasWo2 = true;
+          }
+          continue;
+        }
+        const meta = {ciudad: e.c, ciudad_en: e.en, ciudad_qid: e.q, lat: e.la, lon: e.lo, _osm: e.a === 'osm'};
+        const c = {key: e.k, file: null, cdecFile: null, wo2File: WO2_CDIR + e.k + '.json', la: e.la, lo: e.lo, n: e.n, r: ((e.r || 0) + 200) / M_LAT, meta, state: null, p: null};
+        CITIES.push(c);
+        const lamp = {id: 'ciudad-' + c.key, _k: 'ciudad-' + c.key, n: e.c, _isCity: true, _city: c.key, _cnt: e.n, _F: 1, _hi: true, _meta: meta, _la: e.la, _lo: e.lo, _h: 140};
+        BYID.set(lamp._k, lamp); CITYL.push(lamp); add.push(lamp);
+        CITY[c.key] = {meta, people: null, lamp, hasWd: false, hasCdec: false, hasWo2: true};
       }
       placeNew(add);
-      IDX = j; CDEC_IDX = cj; loaded = true; ensure(); build(); renderList(true); checkLazy();
+      IDX = j; CDEC_IDX = cj; WO2_IDX = wj; loaded = true; ensure(); build(); renderList(true); checkLazy();
       if ((document.getElementById('q') || {}).value) injectResults();
       return j;
     }).catch(e => { idxP = null; console.warn('lamparas', e); throw e; });
@@ -929,18 +975,19 @@
         c.state = 'loading';
         const p1 = c.file ? fetch(c.file).then(r => { if (!r.ok) throw new Error(c.file + ' ' + r.status); return r.json(); }) : Promise.resolve(null);
         const p2 = c.cdecFile ? fetch(c.cdecFile).then(r => { if (!r.ok) throw new Error(c.cdecFile + ' ' + r.status); return r.json(); }) : Promise.resolve(null);
-        c.p = Promise.all([p1, p2]).then(([j1, j2]) => {
-          addCity(c, j1, j2); c.state = 'done'; build(); renderList(true);
+        const p3 = c.wo2File ? fetch(c.wo2File).then(r => { if (!r.ok) throw new Error(c.wo2File + ' ' + r.status); return r.json(); }) : Promise.resolve(null);
+        c.p = Promise.all([p1, p2, p3]).then(([j1, j2, j3]) => {
+          addCity(c, j1, j2, j3); c.state = 'done'; build(); renderList(true);
         }).catch(e => { c.state = null; c.p = null; console.warn('lamparas', e); throw e; });
       }
       return c.p;
     });
   }
-  function addCity(c, j1, j2){
-    const primary = j1 || j2 || {};
+  function addCity(c, j1, j2, j3){
+    const primary = j1 || j2 || j3 || {};
     const meta = Object.assign({}, c.meta, primary.meta || {}); meta._osm = /ODbL/.test(((primary.meta || {}).licencia || {}).ancla || '');
     const fresh = [];
-    for (const [j, src] of [[j1, 'wd'], [j2, 'cdec']]){
+    for (const [j, src] of [[j1, 'wd'], [j2, 'cdec'], [j3, 'wo2']]){
       if (!j) continue;
       const L = (j.lamps || []).filter(l => l && l.id && l.n && isFinite(l.la) && isFinite(l.lo) && isFinite(l.h));
       for (const l of L){ if (BYID.has(l.id)) continue; l._src = src; l._meta = meta; l._la = l.la; l._lo = l.lo; l._h = l.h; l._k = l.id; l._sky = true; l._S = 1; l._F = 1; l._nn = nrm(l.n); BYID.set(l._k, l); LAMPS.push(l); fresh.push(l); }
@@ -971,7 +1018,7 @@
       document.addEventListener('click', e => { if (e.target.closest('.lang button')) setTimeout(relabel, 0); });
       document.addEventListener('keydown', e => { if (e.key === 'Escape'){ if (openId) closePlaque(true); else if (tapId){ tapId = null; refreshTip(); } } });
       window.KLLamps = {open: openPlaque, close: closePlaque, light, fly: flyToLamp, lamps: LAMPS, cities: CITY, hit: hitAt, headPx, inView, skyK, cityK,
-        loadIndex, loadCity, loadShard, matches, index: () => IDX, cdecIndex: () => CDEC_IDX, allCities: () => CITIES, totalCount: () => (IDX && isFinite(IDX.n) ? IDX.n : 0) + (CDEC_IDX && isFinite(CDEC_IDX.n) ? CDEC_IDX.n : 0),
+        loadIndex, loadCity, loadShard, matches, index: () => IDX, cdecIndex: () => CDEC_IDX, wo2Index: () => WO2_IDX, allCities: () => CITIES, totalCount: () => (IDX && isFinite(IDX.n) ? IDX.n : 0) + (CDEC_IDX && isFinite(CDEC_IDX.n) ? CDEC_IDX.n : 0) + (WO2_IDX && isFinite(WO2_IDX.n) ? WO2_IDX.n : 0),
         get openId(){ return openId; }, get litKey(){ return litKey; },
         // v57: el filtro del contador cambió: rehacer lo que no es WebGL (nombre al pasar, lista accesible, luz y nombres fijos)
         refreshFilter(){ if (lampsOff()){ tapId = null; hoverId = null; focusId = null; if (openId) closePlaque(false); } paintHighlight(); renderList(true); refreshTip(); paintLit(); paintNames(); if (map.triggerRepaint) map.triggerRepaint(); },

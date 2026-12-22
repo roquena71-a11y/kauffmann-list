@@ -119,6 +119,16 @@
       ],
       "source_url": "https://www.govdata.de/suche/daten/stolpersteine-der-stadt-penzberg",
       "description": "Placas de Penzberg (Stadt Penzberg, CC BY 4.0) cuya posición se obtuvo geocodificando la dirección con Nominatim (OpenStreetMap, ODbL 1.0). Se aplican las dos licencias (atribución a la Stadt Penzberg y a OpenStreetMap; share-alike de ODbL). Familia separada de cc-by-4 y de ODbL."
+    },
+    "cc-by-sa-4": {
+      "license": "CC-BY-SA-4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": [
+        "WO2 Personen Oorlogsbronnen (Stichting WO2Net), CC BY-SA 4.0 (https://data.oorlogsbronnen.nl/datasets; https://creativecommons.org/licenses/by-sa/4.0/)",
+        "WO2 Thesaurus (NIOD / Stichting WO2Net), CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)"
+      ],
+      "source_url": "https://data.oorlogsbronnen.nl/datasets",
+      "description": "Lámparas conmemorativas de víctimas de la Shoah y persecución nazi procedentes de WO2 Personen Oorlogsbronnen (Stichting WO2Net, Países Bajos), bajo CC BY-SA 4.0 (grafo personen únicamente; nunca collecties CC BY-NC-SA 4.0). Familia separada de CC0 (Wikidata), CC BY 4.0 (CDEC) y ODbL."
     }
   }
 }

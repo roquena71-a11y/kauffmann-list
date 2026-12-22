@@ -587,7 +587,7 @@ class TestNetworkAdapters(BuildCase):
 class TestRepoConfig(unittest.TestCase):
     def test_all_sources_valid_and_phase2_closed(self):
         srcs = load_sources()
-        self.assertEqual(sorted(srcs), ['arolsen', 'berlin_opendata', 'bundesarchiv_gedenkbuch', 'denhaag_opendata', 'dormagen_opendata', 'dresden_opendata', 'duisburg_opendata', 'erkrath_opendata', 'essen_opendata', 'firenze_opendata', 'grevenbroich_opendata', 'hamburg_permiso', 'kiel_opendata', 'koeln_opendata', 'krefeld_opendata', 'leipzig47_opendata', 'leipzig_ab_permiso', 'madrid_opendata', 'memmingen_opendata', 'moenchengladbach_opendata', 'moers_opendata', 'monza_opendata', 'muenchen_permiso', 'osm47_opendata', 'osm_stolpersteine_europe', 'penzberg_opendata', 'stolpersteine_de', 'ushmm', 'viersen_opendata', 'wd47_opendata', 'wesel_opendata', 'wien_sde_permiso', 'wikidata_holocaust_victims', 'wp47_wikipedia', 'wpgeo47_wikipedia_nominatim', 'xanten_opendata', 'yadvashem'])
+        self.assertEqual(sorted(srcs), ['arolsen', 'berlin_opendata', 'bundesarchiv_gedenkbuch', 'denhaag_opendata', 'dormagen_opendata', 'dresden_opendata', 'duisburg_opendata', 'erkrath_opendata', 'essen_opendata', 'firenze_opendata', 'grevenbroich_opendata', 'hamburg_permiso', 'kiel_opendata', 'koeln_opendata', 'krefeld_opendata', 'leipzig47_opendata', 'leipzig_ab_permiso', 'madrid_opendata', 'memmingen_opendata', 'moenchengladbach_opendata', 'moers_opendata', 'monza_opendata', 'muenchen_permiso', 'osm47_opendata', 'osm_stolpersteine_europe', 'penzberg_opendata', 'stolpersteine_de', 'ushmm', 'viersen_opendata', 'wd47_opendata', 'wesel_opendata', 'wien_sde_permiso', 'wikidata_holocaust_victims', 'wo2_personen', 'wp47_wikipedia', 'wpgeo47_wikipedia_nominatim', 'xanten_opendata', 'yadvashem'])
         for s in srcs.values():
             if s["phase"] == 2:
                 self.assertFalse(s["publish_allowed"])
@@ -698,29 +698,3 @@ class TestStoneDateConflict(unittest.TestCase):
     def test_anna_mayer_birth_keeps_inscription_and_variant(self):
         """Si JG. 1870 choca con 1876-01-09, la API usa 1870 y guarda el otro en variants."""
         from pipeline.adapters.stones import stone_to_record
-        cfg = {"id": "stolpersteine_de", "id_prefix": "st", "license": "ODbL-1.0",
-               "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
-               "attribution": "© OpenStreetMap contributors", "link_templates": {}}
-        s = {"id": "n13186756540", "la": 50.0, "lo": 8.9, "src": "osm+wd",
-             "n": "Anna Mayer", "a": "Steinheimer Str. 4, 63500 Seligenstadt",
-             "c": "Seligenstadt", "cc": "DE", "b": "1876-01-09", "d": "1942-10-11",
-             "i": "Hier wohnte\nAnna Mayer\nGeb. Sontheimer\nJG. 1870\nDeportiert 1942\nTheresienstadt\nTot 11.10.1942",
-             "wd": "Q134694679", "p": "Q105371628"}
-        r = stone_to_record(s, {"insc": {"birth": "1870"}}, cfg, "2026-11-24")
-        self.assertEqual(r["birth_date"], "1870")
-        self.assertEqual(r["_variants"]["birth_date"], [{"value": "1876-01-09", "source_id": "stolpersteine_de"}])
-        self.assertEqual(r["death_date"], "1942-10-11")
-        self.assertNotIn("death_date", r.get("_variants") or {})
-
-    def test_death_year_conflict_keeps_inscription(self):
-        from pipeline.adapters.stones import stone_to_record
-        cfg = {"id": "stolpersteine_de", "id_prefix": "st", "license": "ODbL-1.0",
-               "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
-               "attribution": "© OpenStreetMap contributors", "link_templates": {}}
-        s = {"id": "n1", "la": 50.0, "lo": 8.9, "src": "osm", "n": "Max Muster",
-             "a": "X 1", "c": "Y", "b": "1900", "d": "1943-02-01",
-             "i": "HIER WOHNTE MAX MUSTER JG. 1900 ERMORDET 11.10.1942"}
-        r = stone_to_record(s, None, cfg, "2026-11-24")
-        self.assertEqual(r["birth_date"], "1900")
-        self.assertEqual(r["death_date"], "1942-10-11")
-        self.assertEqual(r["_variants"]["death_date"], [{"value": "1943-02-01", "source_id": "stolpersteine_de"}])

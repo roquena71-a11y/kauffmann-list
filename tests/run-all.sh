@@ -44,6 +44,7 @@ tail -1 /tmp/kl-ciclo.log
 # v50: lámparas de München y Wien (CC0 + ancla OSM): formato, ≥ 60 m de toda placa, 0 duplicados con las placas, 0 excluidas
 "$PYTHON" tests/lamparas-check.py
 "$PYTHON" tests/cdec-check.py
+"$PYTHON" tests/wo2-check.py
 # Pipeline y puerta para IA (find/, OpenAPI, llms.txt, robots, JSON-LD). Si fallan, el script falla.
 "$PYTHON" -m unittest discover -s pipeline/tests -t . > /tmp/kl-unittest.log 2>&1 || { tail -40 /tmp/kl-unittest.log; exit 1; }
 tail -3 /tmp/kl-unittest.log

@@ -1,10 +1,10 @@
 {
- "version": 60,
+ "version": 61,
  "note": "Fuente \u00fanica de la versi\u00f3n. Cambiar solo con tests/bump-version.py",
  "hashes": {
   "2d/app.js": "90575e4e56b53e89",
   "2d/style.css": "40a93c53e2989308",
-  "app3d.js": "2d8d3d74cf66488a",
+  "app3d.js": "556e550a9b7134dc",
   "columns.js": "69252dcd01186668",
   "counter.js": "782dba7a77e0b611",
   "dedupe.js": "7d9e6c8c5fc79a4c",
@@ -24,7 +24,7 @@
   "icons/icon.svg": "29fc36e971afb115",
   "icons/logo-cabecera.webp": "1204fc78efe06b83",
   "imagery.js": "41427f52c64c96c4",
-  "lamparas.js": "32ae7afe4e36291f",
+  "lamparas.js": "55359d49ddc4ac3b",
   "legal.css": "99ddb35fca5d2f02",
   "mapui.css": "fee69292d05ea409",
   "mapui.js": "a45424442ab683be",
