@@ -97,9 +97,10 @@ def run(b, name, vp, mobile):
     nums = pg.evaluate("""async () => {
       const j = await (await fetch('data/lamparas/index.json')).json();
       const cj = await fetch('data/cdec/index.json').then(r => r.ok ? r.json() : null).catch(() => null);
+      const wj = await fetch('data/wo2/index.json').then(r => r.ok ? r.json() : null).catch(() => null);
       const np = (TILEMODE && window.KL_OV) ? KL_OV.ndata : DATA.length;
-      const nl = (j.n || 0) + ((cj && cj.n) || 0);
-      const sum = (j.ciudades || []).reduce((a, c) => a + (c.n || 0), 0) + (((cj && cj.ciudades) || []).reduce((a, c) => a + (c.n || 0), 0));
+      const nl = (j.n || 0) + ((cj && cj.n) || 0) + ((wj && wj.n) || 0);
+      const sum = (j.ciudades || []).reduce((a, c) => a + (c.n || 0), 0) + (((cj && cj.ciudades) || []).reduce((a, c) => a + (c.n || 0), 0)) + (((wj && wj.ciudades) || []).reduce((a, c) => a + (c.n || 0), 0));
       return {np, nl, sum};
     }""")
     s = pg.evaluate(STATE_JS)
