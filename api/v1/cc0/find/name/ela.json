@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ela",
 "rows":[
 ["ela","wd-Q104208322","Ela Adlerová",1901,null,null,"adl"],
@@ -19,7 +19,7 @@
 ["ela","wd-Q104422036","Ela Brochová",1919,null,null,"bro"],
 ["ela","wd-Q104422298","Ela Brumlíková",1891,null,null,"bru"],
 ["ela","wd-Q104422590","Ela Bullatá",1888,null,null,"bul"],
-["ela","wd-Q104447548","Ela Deutschová",1905,null,null,"deu"],
+["ela","wd-Q104447548","Ela Deutschová",1905,null,null,"de"],
 ["ela","wd-Q104448466","Ela Ecksteinová",1884,null,null,"ec"],
 ["ela","wd-Q104448467","Ela Ecksteinová",1908,null,null,"ec"],
 ["ela","wd-Q104448713","Ela Ehrlichová",1896,null,null,"eh"],
@@ -29,7 +29,6 @@
 ["ela","wd-Q104546741","Ela Feldscharková",1884,null,null,"fel"],
 ["ela","wd-Q104547298","Ela Fischerová",1890,null,null,"fische"],
 ["ela","wd-Q104547937","Ela Fischlová",1896,null,null,"fischl"],
-["ela","wd-Q111724331","Ela Freund",1925,null,null,"freund"],
 ["ela","wd-Q104654962","Ela Freundová",1888,null,null,"freund"],
 ["ela","wd-Q104654964","Ela Freundová",1893,null,null,"freund"],
 ["ela","wd-Q104654966","Ela Freundová",1903,null,null,"freund"],

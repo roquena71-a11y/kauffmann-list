@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"hr",
 "rows":[
 ["hrabak","wd-Q110897640","Eduard Hrabák",1914,1998,"Ascot","hr"],
@@ -10,7 +10,6 @@
 ["hradecky","wd-Q112859648","Vojtěch Hradecký",1893,null,null,"hr"],
 ["hradil","wd-Q116194854","Alois Hradil",1909,1942,null,"hr"],
 ["hradil","wd-Q115744268","Josef Hradil",1890,1942,null,"hr"],
-["hradil","wd-Q106658773","Ladislav Hradil",1924,null,null,"hr"],
 ["hradilova","wd-Q104810810","Růžena Hradilová",1871,null,null,"hr"],
 ["hrazdira","wd-Q115736854","Ludvík Hrazdíra",1903,1941,null,"hr"],
 ["hrazdira","wd-Q111962163","Richard Hrazdira",1912,null,null,"hr"],
@@ -22,7 +21,6 @@
 ["hrdlicka","wd-Q111962168","Jan Hrdlička",1913,null,null,"hr"],
 ["hrdlicka","wd-Q111984597","Jiří Hrdlička",1922,1942,null,"hr"],
 ["hrdlicka","wd-Q104810820","Josef Hrdlička",1922,null,null,"hr"],
-["hrdlicka","wd-Q111977957","Karel Hrdlička",1920,null,null,"hr"],
 ["hrdlicka","wd-Q95099428","Karel Hrdlička",1884,1942,null,"hr"],
 ["hrdlicka","wd-Q104810823","Max Hrdlička",1870,null,null,"hr"],
 ["hrdlickova","wd-Q104810816","Alžběta Hrdličková",1890,null,null,"hr"],
@@ -53,7 +51,6 @@
 ["hrusak","wd-Q95453984","František Hrušák",1890,null,null,"hr"],
 ["hruska","wd-Q115736870","František Hruška",1901,1942,null,"hr"],
 ["hruska","wd-Q106820622","Georg Hruska",1922,1942,null,"hr"],
-["hruska","wd-Q106658891","Miloslav Hruška",1925,null,null,"hr"],
 ["hruskova","wd-Q111984605","Anna Hrušková",1876,1942,null,"hr"],
 ["hruskova","wd-Q104810830","Kamila Hrušková",1884,1943,"Konzentrationslager Theresienstadt","hr"],
 ["hryniewicz","wd-Q100943579","Edward Hryniewicz",1906,1942,null,"hr"]

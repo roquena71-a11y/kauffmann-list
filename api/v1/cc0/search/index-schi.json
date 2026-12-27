@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"schi",
 "rows":[
 ["wd-Q105513105","Moses Schiblovski",null,"Konzentrationslager Theresienstadt",50.51028,14.14972,"schib"],
@@ -90,7 +90,6 @@
 ["wd-Q105596943","Vilém Schick",1869,null,null,null,"schic"],
 ["wd-Q105596944","Vilém Schick",1879,null,null,null,"schic"],
 ["wd-Q105596945","Vilém Schick",1921,null,null,null,"schic"],
-["wd-Q111978631","Vilém Schick",1920,null,null,null,"schic"],
 ["wd-Q105596947","Vítězslav Schick",1876,null,null,null,"schic"],
 ["wd-Q105473816","Wilhelm Schick",1871,"Konzentrationslager Theresienstadt",50.51028,14.14972,"schic"],
 ["wd-Q116171808","Wilhelm Schick",1927,null,null,null,"schic"],
@@ -612,7 +611,6 @@
 ["wd-Q105597201","Mojžíš Schindler",1887,null,null,null,"schin"],
 ["wd-Q105390650","Norbert Schindler",1935,null,null,null,"schin"],
 ["wd-Q105597204","Oskar Schindler",1891,"Louny",50.35708,13.79676,"schin"],
-["wd-Q106475849","Otto Schindler",1919,null,null,null,"schin"],
 ["wd-Q106821764","Otto Schindler",1888,null,null,null,"schin"],
 ["wd-Q106821760","Paul Israel Schindler",1915,null,null,null,"schin"],
 ["wd-Q105597205","Petr Schindler",1924,null,null,null,"schin"],

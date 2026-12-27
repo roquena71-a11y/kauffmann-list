@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"dr",
 "rows":[
 ["drab","wd-Q104447033","Franziska Drab",1859,null,null,"dr"],
@@ -30,7 +30,6 @@
 ["drachsler","wd-Q116171876","Eva Drachsler",1924,1942,null,"dr"],
 ["drachsler","wd-Q104447039","Evelyne Drachsler",1931,null,null,"dr"],
 ["drachsler","wd-Q104447040","Marianne Drachsler",1905,null,null,"dr"],
-["draganova","wd-Q111967659","Carmen Draganová",1922,null,null,"dr"],
 ["drago","wd-Q105556457","Drago Leitner",1924,null,null,"lei"],
 ["drahotsky","wd-Q112261490","Josef Drahotský",1895,1941,null,"dr"],
 ["draht","wd-Q104447041","Sara Draht",1869,null,null,"dr"],
@@ -92,7 +91,6 @@
 ["drechslerova","wd-Q104447982","Terezie Drechslerová",1904,null,null,"dr"],
 ["drector","wd-Q104449698","Josef Drector",1912,1945,"KZ Dachau","dr"],
 ["drees","wd-Q142272270","Henriette Viool-Drees",1886,1942,null,"vi"],
-["dreese","wd-Q127258403","Gerard Dreese",1925,null,null,"dr"],
 ["dreese","wd-Q142267852","Marianne Speijer-Dreese",1896,1943,null,"spe"],
 ["dreger","wd-Q115686257","Borys Dreger",1912,null,null,"dr"],
 ["dreger","wd-Q115686258","Eugeniusz Dreger",1911,null,null,"dr"],

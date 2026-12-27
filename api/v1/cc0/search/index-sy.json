@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"sy",
 "rows":[
 ["wd-Q105657130","Chone Sybirska",1935,"Białystok",53.13236,23.16867,"sy"],
@@ -16,7 +16,6 @@
 ["wd-Q105506056","Szolde Sygall",1877,"Konzentrationslager Theresienstadt",50.51028,14.14972,"sy"],
 ["wd-Q111962472","Augustin Syka",1884,null,null,null,"sy"],
 ["wd-Q105657279","Fejga Sykarewicz",1932,"Białystok",53.13236,23.16867,"sy"],
-["wd-Q106467152","Wolf Sykarewicz",null,null,null,null,"sy"],
 ["wd-Q64827930","Jan Sýkora",1876,null,null,null,"sy"],
 ["wd-Q58906494","Vilém Sýkora",1873,null,null,null,"sy"],
 ["wd-Q2193118","Kazimierz Sykulski",1882,null,null,null,"sy"],

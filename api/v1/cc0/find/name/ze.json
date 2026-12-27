@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ze",
 "rows":[
 ["zeborah","wd-Q105373665","Zeborah Michels",1868,1944,"Konzentrationslager Theresienstadt","mi"],
@@ -378,7 +378,6 @@
 ["zelman","wd-Q105657017","Lejb Zelman",1934,null,null,"ze"],
 ["zelman","wd-Q105657016","Lejzer Zelman",1934,null,null,"ze"],
 ["zelman","wd-Q94976535","Zelman Beatus",1905,1942,"KZ Auschwitz","bea"],
-["zelman","wd-Q106467120","Zelman Portnoj",null,null,null,"por"],
 ["zelmanoviczova","wd-Q105640870","Josefina Zelmanoviczová",1927,null,null,"ze"],
 ["zelmanovits","wd-Q105640872","Jakub Zelmanovits",1903,null,null,"ze"],
 ["zelmanovits","wd-Q105640873","Šalomoun Zelmanovits",1890,null,null,"ze"],
@@ -474,7 +473,6 @@
 ["zenner","wd-Q105462659","Josef Zenner",1859,1943,"Konzentrationslager Theresienstadt","ze"],
 ["zenner","wd-Q105463693","Karolina Zenner",1868,1943,"Konzentrationslager Theresienstadt","ze"],
 ["zenon","wd-Q115752362","Zenon Cegliński",1926,1945,null,"ce"],
-["zenon","wd-Q115684049","Zenon Czarnecki",1922,null,null,"cz"],
 ["zenon","wd-Q111010025","Zenon Kazimierz Wysocki",1903,null,null,"wy"],
 ["zenon","wd-Q115738332","Zenon Kowalski",1902,1945,null,"kow"],
 ["zenon","wd-Q116699085","Zenon Kruza",1900,1945,null,"kru"],

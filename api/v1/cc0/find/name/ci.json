@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ci",
 "rows":[
 ["ciaputa","wd-Q115736895","Antonín Ciaputa",1895,1942,null,"ci"],
@@ -129,7 +129,6 @@
 ["ciszek","wd-Q115737959","Antoni Ciszek",1903,1945,null,"ci"],
 ["ciszek","wd-Q115737764","Władysław Ciszek",1917,1944,null,"ci"],
 ["citron","wd-Q104420453","Barend Isaak Citroen",1875,1945,"Konzentrationslager Theresienstadt","ci"],
-["citron","wd-Q107276420","Joseph Citroen",1891,1972,null,"ci"],
 ["citron","wd-Q104421627","Leo Citron",1872,1942,"Konzentrationslager Theresienstadt","ci"],
 ["citron","wd-Q123698416","Marcelle Citroen",1899,1945,null,"ci"],
 ["citron","wd-Q109939782","Roelof Citroen",1884,1942,null,"ci"],

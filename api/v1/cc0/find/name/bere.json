@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"bere",
 "rows":[
 ["bereg","wd-Q104544835","Bereg Fenster",1940,null,null,"fen"],
@@ -15,7 +15,6 @@
 ["berel","wd-Q95109976","Berel Brak",1888,1943,"Brody","brak"],
 ["berel","wd-Q95127867","Berel Paril",1904,1944,"KZ Auschwitz","par"],
 ["berel","wd-Q94976071","Berel Perlshtein",1895,1942,"Warschau","perl"],
-["berel","wd-Q106467116","Berel Pitluk",null,null,null,"pit"],
 ["berel","wd-Q95108158","Berel Plotnik",1901,1943,"Pinsk","pl"],
 ["berel","wd-Q105656928","Berel Sztejn",1936,null,null,"sz"],
 ["berel","wd-Q105657428","Berel Szwarcberg",1935,null,null,"sz"],

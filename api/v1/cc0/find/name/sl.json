@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"sl",
 "rows":[
 ["slaby","wd-Q115744071","Jaroslav Slabý",1890,1941,null,"sl"],
@@ -102,7 +102,6 @@
 ["slava","wd-Q95115634","Slava Pesis",1914,1943,"Kremenez","pes"],
 ["slava","wd-Q94977308","Slava Prezma",1893,1941,"Daugavpils","pre"],
 ["slava","wd-Q105579552","Sláva Reitlerová",1888,null,null,"reit"],
-["slavicek","wd-Q111978648","František Slavíček",1916,null,null,"sl"],
 ["slavicek","wd-Q63136635","František Slavíček",1890,1942,null,"sl"],
 ["slavicek","wd-Q111985246","Otakar Slavíček",1920,1942,null,"sl"],
 ["slavickova","wd-Q111985247","Ludmila Slavíčková",1925,1942,null,"sl"],

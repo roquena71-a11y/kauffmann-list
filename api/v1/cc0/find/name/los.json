@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"los",
 "rows":[
 ["los","wd-Q111731835","František Los",1903,null,null,"los"],
@@ -12,7 +12,6 @@
 ["loschinski","wd-Q105512317","Leib Loschinski",1860,null,"Konzentrationslager Theresienstadt","los"],
 ["loschinski","wd-Q105354313","Paul Loschinski",1878,1944,"Konzentrationslager Theresienstadt","los"],
 ["loschinski","wd-Q105365990","Paul Loschinski",1876,null,null,"los"],
-["loschitz","wd-Q106470660","Alfred Loschitz",1935,null,null,"los"],
 ["loschitz","wd-Q105559555","Herbert Loschitz",1897,1942,null,"los"],
 ["loschitzova","wd-Q105559554","Frieda Loschitzová",1903,null,null,"los"],
 ["loschitzova","wd-Q105559557","Pavla Loschitzová",1886,null,null,"los"],

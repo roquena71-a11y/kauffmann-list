@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"sto",
 "rows":[
 ["stoberova","wd-Q105610311","Eliška Stoberová",1905,null,null,"sto"],
@@ -25,7 +25,6 @@
 ["stockel","wd-Q105354342","Susanne Stöckel",1887,1943,"Konzentrationslager Theresienstadt","sto"],
 ["stockelmacher","wd-Q105658075","Ludwig Stöckelmacher",1884,1941,"KZ Mauthausen","sto"],
 ["stocker","wd-Q116717732","Karl Stocker",1905,1945,null,"sto"],
-["stocker","wd-Q112916492","Willibald Stocker",1916,null,null,"sto"],
 ["stockhamer","wd-Q108061053","Natan Note Stockhamer",1895,null,null,"sto"],
 ["stockhammer","wd-Q105610312","Abraham Stockhammer",1899,null,null,"sto"],
 ["stockhammer","wd-Q105610313","Erik Stockhammer",1933,null,null,"sto"],
@@ -66,7 +65,6 @@
 ["stokinger","wd-Q105657768","Antonie Stokinger",1878,1942,"KZ Auschwitz","sto"],
 ["stoklaskova","wd-Q105610350","Gertruda Stoklásková",1905,null,null,"sto"],
 ["stoklosa","wd-Q115744696","Leonard Stokłosa",1915,1942,null,"sto"],
-["stokolska","wd-Q106467147","Cyla Stokolska",null,null,null,"sto"],
 ["stokvis","wd-Q142272218","Debora Stokvis-Farbstein",1881,1943,null,"sto"],
 ["stokvis","wd-Q105655675","Lea Stokvis-Montezinos",1875,null,null,"sto"],
 ["stolar","wd-Q105657366","Mejsze Stolar",1938,null,null,"sto"],

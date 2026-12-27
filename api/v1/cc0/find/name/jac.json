@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"jac",
 "rows":[
 ["jac","wd-Q105641583","Jac Bergen",1908,1945,"Kleine Festung Theresienstadt","berge"],
@@ -258,7 +258,6 @@
 ["jacob","wd-Q105462834","Jacob Zydower",1869,null,null,"zy"],
 ["jacob","wd-Q123140599","Jacques Jacob Arend",1908,1943,null,"ar"],
 ["jacob","wd-Q104806522","Jakob Jacob",1876,null,null,"jac"],
-["jacob","wd-Q115657062","Jean Jacob",1925,null,null,"jac"],
 ["jacob","wd-Q104806523","Jeanette Jacob",1876,1942,"Konzentrationslager Theresienstadt","jac"],
 ["jacob","wd-Q104806524","Johanna Jacob",1861,1942,"Konzentrationslager Theresienstadt","jac"],
 ["jacob","wd-Q104806525","Josef Jacob",1875,null,null,"jac"],
@@ -404,7 +403,6 @@
 ["jacobs","wd-Q104544259","Elsje Engelsman-Jacobs",1912,1944,"KZ Auschwitz","en"],
 ["jacobs","wd-Q104806616","Franziska Jacobs",1895,1944,null,"jac"],
 ["jacobs","wd-Q106593415","Grete Jacobs",1908,null,null,"jac"],
-["jacobs","wd-Q123225779","Helga Jacobs",1929,null,null,"jac"],
 ["jacobs","wd-Q104805533","Hella Jacobs-Stein",1879,1944,"KZ Auschwitz","jac"],
 ["jacobs","wd-Q142272304","Iwan Jacob Jacobs",1899,1943,null,"jac"],
 ["jacobs","wd-Q123225805","Iwan Jacobs",1897,null,null,"jac"],
@@ -419,7 +417,6 @@
 ["jacobs","wd-Q104805535","Michel Jacobs",1919,1945,"KZ Bergen-Belsen","jac"],
 ["jacobs","wd-Q104806631","Minna Jacobs",1859,1943,"Konzentrationslager Theresienstadt","jac"],
 ["jacobs","wd-Q123234145","Minna Jacobs",1901,null,null,"jac"],
-["jacobs","wd-Q106470070","Rolf Jacobs",1933,null,null,"jac"],
 ["jacobs","wd-Q104221770","Rosa Beer-Jacobs",1898,1944,"KZ Auschwitz","bee"],
 ["jacobs","wd-Q104806632","Rosalie Jacobs",1867,1942,"Konzentrationslager Theresienstadt","jac"],
 ["jacobs","wd-Q104806633","Ruth Jacobs",1938,null,null,"jac"],
@@ -730,6 +727,5 @@
 ["jacubowitz","wd-Q104806973","Leopold Jacubowitz",1872,1944,"Konzentrationslager Theresienstadt","jac"],
 ["jacubowski","wd-Q104806827","David Jacubowski",1875,null,null,"jac"],
 ["jacubowski","wd-Q104808109","Fritze Jacubowski",1874,1942,"Konzentrationslager Theresienstadt","jac"],
-["jacubowski","wd-Q104806828","Helene Jacubowski",1875,null,null,"jac"],
-["jaczewski","wd-Q107485360","Marek Jaczewski",1926,null,null,"jac"]
+["jacubowski","wd-Q104806828","Helene Jacubowski",1875,null,null,"jac"]
 ]}

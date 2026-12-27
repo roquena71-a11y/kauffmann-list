@@ -1,7 +1,7 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
 "count":197,
 "kind":"birth",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
@@ -73,7 +73,7 @@
 ["wd-Q105390192","Fanny Rosenthal",1853,1942,"Konzentrationslager Theresienstadt","rosent"],
 ["wd-Q105392321","Fanny Sieburth",1853,1942,"Konzentrationslager Theresienstadt","sie"],
 ["wd-Q104547354","Felix Fischer",1853,1942,"Konzentrationslager Theresienstadt","fische"],
-["wd-Q104424802","Ferdinand Dessauer",1853,1942,"Konzentrationslager Theresienstadt","des"],
+["wd-Q104424802","Ferdinand Dessauer",1853,1942,"Konzentrationslager Theresienstadt","de"],
 ["wd-Q104706531","Františka Hermanová",1853,1942,"Konzentrationslager Theresienstadt","herm"],
 ["wd-Q105471275","Franziska Petz",1853,1942,"Konzentrationslager Theresienstadt","pet"],
 ["wd-Q105503952","Franziska Schweinburg",1853,1943,"Konzentrationslager Theresienstadt","schwe"],

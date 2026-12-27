@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"frid",
 "rows":[
 ["frid","wd-Q104654098","Gisela Frid",1867,1943,"Konzentrationslager Theresienstadt","frid"],
@@ -10,8 +10,8 @@
 ["frida","wd-Q104421238","Frida Busack",1868,null,null,"bus"],
 ["frida","wd-Q104420500","Frida Cohn",1866,1943,"Konzentrationslager Theresienstadt","cohn"],
 ["frida","wd-Q104422922","Frída Czimetová",1900,null,null,"cz"],
-["frida","wd-Q95128662","Frida Deicher",1882,1943,"Lwiw","dei"],
-["frida","wd-Q123162054","Frida Dessau",1869,null,null,"des"],
+["frida","wd-Q95128662","Frida Deicher",1882,1943,"Lwiw","de"],
+["frida","wd-Q123162054","Frida Dessau",1869,null,null,"de"],
 ["frida","wd-Q104447750","Frida Diamantová",1895,null,null,"di"],
 ["frida","wd-Q95125421","Frida Falk",1910,1942,"Dąbrowa Górnicza","fal"],
 ["frida","wd-Q95119322","Frida Farkovitz",1926,1944,"KZ Bergen-Belsen","far"],

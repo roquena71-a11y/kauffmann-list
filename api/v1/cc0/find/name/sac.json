@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"sac",
 "rows":[
 ["sacerdote","wd-Q116486943","Paul Sacerdote",1869,1944,null,"sac"],
@@ -12,7 +12,6 @@
 ["sacher","wd-Q105465271","Sacher Kleiner",1868,1942,"Konzentrationslager Theresienstadt","kleine"],
 ["sacher","wd-Q105464383","Sacher Rosenzweig",1871,1944,"Konzentrationslager Theresienstadt","rosenz"],
 ["sacherova","wd-Q105595719","Klára Sacherová",1866,1942,"Konzentrationslager Theresienstadt","sac"],
-["sachnowitz","wd-Q11975185","Herman Sachnowitz",1921,1978,null,"sac"],
 ["sachs","wd-Q142272086","Abraham Emanuel Sachs",1899,1945,null,"sac"],
 ["sachs","wd-Q105389176","Albert Sachs",1863,1943,"Konzentrationslager Theresienstadt","sac"],
 ["sachs","wd-Q105389178","Albert Sachs",1874,null,null,"sac"],

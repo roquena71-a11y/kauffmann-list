@@ -1,11 +1,9 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ew",
 "rows":[
 ["ewa","wd-Q104446747","Ewa Dorn",1936,null,null,"do"],
-["ewa","wd-Q106871143","Ewa Kraub",null,null,null,"kraub"],
 ["ewa","wd-Q60244372","Ewa Sanders",1887,1943,null,"san"],
-["ewa","wd-Q106594033","Ewa Zacharia-Grokop",null,null,null,"za"],
 ["ewala","wd-Q105579966","Ewala Ritterová",1863,1942,"Konzentrationslager Theresienstadt","rit"],
 ["ewald","wd-Q104549174","Emma Ewald",1865,1943,"Konzentrationslager Theresienstadt","ew"],
 ["ewald","wd-Q104653650","Ewald Friedländer",1880,1944,"KZ Auschwitz","friedl"],

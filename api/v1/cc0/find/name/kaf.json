@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"kaf",
 "rows":[
 ["kaff","wd-Q95462667","Bernard Kaff",1905,1944,"Oświęcim","kaf"],
@@ -48,7 +48,6 @@
 ["kafka","wd-Q104808818","Hugo Kafka",1875,null,null,"kaf"],
 ["kafka","wd-Q104812290","Hugo Kafka",1892,null,null,"kaf"],
 ["kafka","wd-Q104808599","Ignatz Kafka",1856,1943,"Konzentrationslager Theresienstadt","kaf"],
-["kafka","wd-Q106659661","Jaroslav Kafka",1920,null,null,"kaf"],
 ["kafka","wd-Q104812300","Jindřich Kafka",1869,null,null,"kaf"],
 ["kafka","wd-Q104806636","Jiří Kafka",1919,1943,"KZ Auschwitz","kaf"],
 ["kafka","wd-Q104812302","Jiří Kafka",1932,null,null,"kaf"],
@@ -117,7 +116,6 @@
 ["kafkova","wd-Q104812229","Alice Kafková",1896,null,null,"kaf"],
 ["kafkova","wd-Q104812231","Alžběta Kafková",1905,null,null,"kaf"],
 ["kafkova","wd-Q104812232","Anežka Kafková",1869,null,null,"kaf"],
-["kafkova","wd-Q104732387","Anita Kafková",1917,null,null,"kaf"],
 ["kafkova","wd-Q104812233","Anna Kafková",1885,null,null,"kaf"],
 ["kafkova","wd-Q104812235","Anna Kafková",1886,null,null,"kaf"],
 ["kafkova","wd-Q104812236","Anna Kafková",1889,null,null,"kaf"],

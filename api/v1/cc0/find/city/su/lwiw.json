@@ -2,7 +2,7 @@
 "count":151,
 "country":"SU",
 "label":"Lwiw",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
@@ -47,7 +47,7 @@
 ["wd-Q95113836","Ester Herman",1903,1942,"Lwiw","herm"],
 ["wd-Q94977117","Eta Fogel",1897,1942,"Lwiw","fo"],
 ["wd-Q95117618","Fania Gersten",null,1943,"Lwiw","ger"],
-["wd-Q95128662","Frida Deicher",1882,1943,"Lwiw","dei"],
+["wd-Q95128662","Frida Deicher",1882,1943,"Lwiw","de"],
 ["wd-Q95124789","Frida Fesler",1895,1941,"Lwiw","fes"],
 ["wd-Q95116386","Frida Pres",1893,1941,"Lwiw","pre"],
 ["wd-Q95116648","Getzel Pirnikash",1916,1942,"Lwiw","pir"],

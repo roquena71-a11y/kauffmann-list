@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"bec",
 "rows":[
 ["becca","wd-Q105392684","Becca Simon",1880,null,null,"sim"],
@@ -72,7 +72,6 @@
 ["beck","wd-Q104220501","Ervín Beck",1905,null,null,"bec"],
 ["beck","wd-Q104220504","Ervín Beck",1912,1943,"KZ Auschwitz","bec"],
 ["beck","wd-Q104220506","Ester Ernestine Beck",1865,1942,"Konzentrationslager Theresienstadt","bec"],
-["beck","wd-Q17321561","Evelyn Torton Beck",1933,null,null,"bec"],
 ["beck","wd-Q104220510","Evžen Beck",1891,1942,"Łódź","bec"],
 ["beck","wd-Q104220514","Ferdinand Beck",1879,null,null,"bec"],
 ["beck","wd-Q104220516","František Beck",1896,null,null,"bec"],
@@ -210,7 +209,6 @@
 ["beck","wd-Q104220884","Vilém Beck",1914,null,null,"bec"],
 ["beck","wd-Q106819573","Viliam Beck",1884,1942,null,"bec"],
 ["beck","wd-Q104220888","Vítězslav Beck",1890,null,null,"bec"],
-["beck","wd-Q111724203","Walter Beck",1921,null,null,"bec"],
 ["beck","wd-Q136129952","Walter-Nathan Beck",1912,1940,"Camp de Gurs","bec"],
 ["beck","wd-Q104220890","Willi Beck",1895,null,null,"bec"],
 ["beck","wd-Q104220892","Wolf Beck",1863,1943,"Terezín","bec"],
@@ -441,7 +439,6 @@
 ["beckova","wd-Q104221438","Zuzana Becková",1925,null,null,"bec"],
 ["becski","wd-Q104221442","Miklos Becski",1910,null,null,"bec"],
 ["becskiova","wd-Q104221446","Edith Becskiová",1921,null,null,"bec"],
-["becvar","wd-Q95180380","Adolf Bečvář",1921,null,null,"bec"],
 ["becvar","wd-Q115737171","Václav Bečvář",1895,1942,null,"bec"],
 ["becvarova","wd-Q104221449","Olga Bečvářová",1867,1942,"Terezín","bec"]
 ]}

@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"kah",
 "rows":[
 ["kahan","wd-Q104812401","Edvard Kahan",1938,null,null,"kah"],
@@ -392,6 +392,5 @@
 ["kahnova","wd-Q104812474","Vilemina Kahnová",1903,null,null,"kah"],
 ["kahnstein","wd-Q104808796","Hedwig Kahnstein",null,1943,null,"kah"],
 ["kahriger","wd-Q104807736","Gerd Kahriger",1928,null,null,"kah"],
-["kahriger","wd-Q104807737","Marcell Kahriger",1930,null,null,"kah"],
-["kahriger","wd-Q106470133","Wolfgang Kahriger",1932,null,null,"kah"]
+["kahriger","wd-Q104807737","Marcell Kahriger",1930,null,null,"kah"]
 ]}

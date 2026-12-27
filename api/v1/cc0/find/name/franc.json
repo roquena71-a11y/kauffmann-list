@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"franc",
 "rows":[
 ["franc","wd-Q134625318","Franc Fertala",1904,1969,null,"fer"],
@@ -52,7 +52,6 @@
 ["franciszek","wd-Q115705253","Franciszek Sunderland",1898,null,null,"su"],
 ["franciszek","wd-Q116699007","Franciszek Świderski",1907,1945,null,"sw"],
 ["franciszek","wd-Q115705262","Franciszek Szmagaj",1899,1944,null,"sz"],
-["franciszek","wd-Q115705266","Franciszek Sztora",1929,null,null,"sz"],
 ["franciszek","wd-Q115715803","Franciszek Wilk",1909,null,null,"wil"],
 ["franciszek","wd-Q115752441","Franciszek Wróblewski",1898,1944,null,"wr"],
 ["franciszek","wd-Q9263106","Franciszek Zawada",1898,null,null,"za"],
@@ -75,7 +74,6 @@
 ["francken","wd-Q105354594","Martha Francken",1889,null,null,"franc"],
 ["franco","wd-Q105654260","Albert Franco-Mendes",1905,null,null,"franc"],
 ["franco","wd-Q105654261","Benoit Franco-Mendes",1869,null,null,"franc"],
-["franco","wd-Q42088931","Hans Franco Mendes",1890,1951,"Oegstgeest","men"],
 ["franco","wd-Q105654263","Jachebet Franco Mendes-Pimentel",1891,null,null,"men"],
 ["franco","wd-Q105654266","Johanna Franco Mendes-Kous",1913,null,null,"men"],
 ["franco","wd-Q105654267","Louisa Franco-Mendes Costa",1865,1944,"Konzentrationslager Theresienstadt","cos"],

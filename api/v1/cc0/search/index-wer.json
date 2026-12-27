@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"wer",
 "rows":[
 ["wd-Q105461381","Marta Werbalowski",1863,"Konzentrationslager Theresienstadt",50.51028,14.14972,"wer"],
@@ -149,7 +149,6 @@
 ["wd-Q105656115","Henriette Werner-Schwarz",1867,"Konzentrationslager Theresienstadt",50.51028,14.14972,"wer"],
 ["wd-Q105460771","Rachel Werschowski",1874,"Kaunas",54.9,23.93333,"wer"],
 ["wd-Q105638468","Ludvík Wersin-Modlinger",1899,null,null,null,"wer"],
-["wd-Q115715789","Aleksander Werstak",1919,null,null,null,"wer"],
 ["wd-Q106822281","Bernard Werthamer",1921,null,null,null,"wer"],
 ["wd-Q105461399","Babette Werthan",1861,null,null,null,"wer"],
 ["wd-Q105461400","Adolf Wertheim",1865,null,null,null,"wer"],
@@ -200,7 +199,6 @@
 ["wd-Q105461433","Julius Wertheim",1875,"Konzentrationslager Theresienstadt",50.51028,14.14972,"wer"],
 ["wd-Q105461434","Julius Wertheim",1878,null,null,null,"wer"],
 ["wd-Q105461435","Klara Wertheim",1865,null,null,null,"wer"],
-["wd-Q106467175","Krysia Wertheim",null,null,null,null,"wer"],
 ["wd-Q105461436","Leopold Wertheim",1891,null,null,null,"wer"],
 ["wd-Q105461437","Louis Wertheim",1869,null,null,null,"wer"],
 ["wd-Q105509843","Ludwig Wertheim",1873,"Konzentrationslager Theresienstadt",50.51028,14.14972,"wer"],

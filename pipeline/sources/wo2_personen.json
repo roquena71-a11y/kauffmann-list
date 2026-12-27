@@ -30,7 +30,6 @@
     "strip_prefix": "wo2-",
     "retrieved": "2026-12-22"
   },
-  "default_fate": "died_in_persecution",
   "link_label": "WO2 Personen Oorlogsbronnen",
   "record_url_template": "https://www.oorlogsbronnen.nl/person/{id}"
 }

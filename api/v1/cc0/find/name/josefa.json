@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"josefa",
 "rows":[
 ["josefa","wd-Q106820649","Amalie Josefa Jacobsohn",1898,1941,null,"jac"],
@@ -40,7 +40,7 @@
 ["josefa","wd-Q104423024","Josefa Čapková",1871,null,"Vernichtungslager Treblinka","ca"],
 ["josefa","wd-Q104419750","Josefa Červenková",1908,null,null,"ce"],
 ["josefa","wd-Q104419600","Josefa Czuczková",1871,1942,"Konzentrationslager Theresienstadt","cz"],
-["josefa","wd-Q104446788","Josefa Deutschová",1867,1942,"Konzentrationslager Theresienstadt","deu"],
+["josefa","wd-Q104446788","Josefa Deutschová",1867,1942,"Konzentrationslager Theresienstadt","de"],
 ["josefa","wd-Q104448199","Josefa Dubová",1856,1942,"Konzentrationslager Theresienstadt","du"],
 ["josefa","wd-Q104448889","Josefa Eisenmannová",1877,null,null,"eise"],
 ["josefa","wd-Q104449199","Josefa Eisnerová",1891,null,null,"eisn"],

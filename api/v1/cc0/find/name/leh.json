@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"leh",
 "rows":[
 ["lehfeldt","wd-Q105361431","Emilie Lehfeldt",1872,1942,"Konzentrationslager Theresienstadt","leh"],
@@ -113,7 +113,6 @@
 ["lehmeier","wd-Q105361561","Louis Lehmeier",1872,null,null,"leh"],
 ["lehmeier","wd-Q105361562","Max Lehmeier",1874,null,null,"leh"],
 ["lehndorff","wd-Q105556354","Arno Lehndorff",1882,null,null,"leh"],
-["lehner","wd-Q111724372","Bruno Lehner",1929,null,null,"leh"],
 ["lehner","wd-Q105466537","Johanna Lehner",1866,1943,"Konzentrationslager Theresienstadt","leh"],
 ["lehner","wd-Q106871203","Ludmila Lehner",1913,null,null,"leh"],
 ["lehner","wd-Q112916489","Otto Lehner",1903,null,null,"leh"],
@@ -121,7 +120,6 @@
 ["lehnerova","wd-Q105556355","Erna Lehnerová",1898,null,null,"leh"],
 ["lehnert","wd-Q105466539","Cornelia Lehnert",1868,1942,"Konzentrationslager Theresienstadt","leh"],
 ["lehnert","wd-Q105556356","Harry E. Lehnert",1926,1942,"KZ Majdanek","leh"],
-["lehnert","wd-Q106871204","Ilse Paula Lehnert",1916,null,null,"leh"],
 ["lehnert","wd-Q105556358","Karel Lehnert",1891,1942,"KZ Majdanek","leh"],
 ["lehnert","wd-Q106871206","Paul Lehnert Karl",1885,null,null,"kar"],
 ["lehnertova","wd-Q105556357","Hermína Lehnertová",1873,1943,"Konzentrationslager Theresienstadt","leh"],

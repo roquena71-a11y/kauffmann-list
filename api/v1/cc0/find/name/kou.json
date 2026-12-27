@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"kou",
 "rows":[
 ["kouba","wd-Q106820941","Blanka Kouba",1913,1944,null,"kou"],
@@ -16,7 +16,6 @@
 ["koudelova","wd-Q115737540","Josefa Koudelová",1900,1942,null,"kou"],
 ["koudelova","wd-Q111984732","Věra Koudelová",1920,1942,null,"kou"],
 ["koukal","wd-Q123258399","Rosa Koukal",1876,null,null,"kou"],
-["koukol","wd-Q111978167","Milan Koukol",1922,null,null,"kou"],
 ["kounova","wd-Q105650978","Josefa Kounová",1904,null,null,"kou"],
 ["kourilova","wd-Q105526684","Marie Valerie Kouřilová",1895,null,null,"kou"],
 ["kous","wd-Q105654266","Johanna Franco Mendes-Kous",1913,null,null,"men"],

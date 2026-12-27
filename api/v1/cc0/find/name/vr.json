@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"vr",
 "rows":[
 ["vrana","wd-Q115737182","Richard Vrána",1901,1942,null,"vr"],
@@ -27,7 +27,6 @@
 ["vrba","wd-Q105617274","Jindřich Vrba",1936,null,null,"vr"],
 ["vrba","wd-Q105617275","Jiří Vrba",1928,null,null,"vr"],
 ["vrba","wd-Q105617276","Jiří Vrba",1930,null,null,"vr"],
-["vrba","wd-Q95438238","Jiří Vrba",1924,null,null,"vr"],
 ["vrba","wd-Q105617277","Josef Vrba",1888,null,null,"vr"],
 ["vrba","wd-Q105617279","Josef Vrba",1896,null,null,"vr"],
 ["vrba","wd-Q105617280","Josef Vrba",1898,null,null,"vr"],
@@ -114,7 +113,7 @@
 ["vries","wd-Q142267902","Esther de Vries-Goudsmit",1902,1943,null,"vr"],
 ["vries","wd-Q142267734","Evalina Vries-van der Wijk",1881,1942,null,"wij"],
 ["vries","wd-Q138780549","Flory de Vries",1917,1985,"Den Haag","vr"],
-["vries","wd-Q106593963","Frieda Vries {de}",1869,1943,"Konzentrationslager Theresienstadt","de_"],
+["vries","wd-Q106593963","Frieda Vries {de}",1869,1943,"Konzentrationslager Theresienstadt","de"],
 ["vries","wd-Q105460492","Gelli Vries",1864,1944,"Konzentrationslager Theresienstadt","vr"],
 ["vries","wd-Q105654541","Greta Lijin Vries",1904,1945,null,"vr"],
 ["vries","wd-Q105655866","Hanna Vries",1925,1945,null,"vr"],

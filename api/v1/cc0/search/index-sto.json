@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"sto",
 "rows":[
 ["wd-Q105610311","Eliška Stoberová",1905,null,null,null,"sto"],
@@ -24,7 +24,6 @@
 ["wd-Q105354342","Susanne Stöckel",1887,"Berlin",52.51667,13.38333,"sto"],
 ["wd-Q105658075","Ludwig Stöckelmacher",1884,"Boskovice",49.48754,16.66,"sto"],
 ["wd-Q116717732","Karl Stocker",1905,null,null,null,"sto"],
-["wd-Q112916492","Willibald Stocker",1916,null,null,null,"sto"],
 ["wd-Q108061053","Natan Note Stockhamer",1895,null,null,null,"sto"],
 ["wd-Q105610312","Abraham Stockhammer",1899,null,null,null,"sto"],
 ["wd-Q105610313","Erik Stockhammer",1933,null,null,null,"sto"],
@@ -64,7 +63,6 @@
 ["wd-Q105657768","Antonie Stokinger",1878,"KZ Auschwitz",50.03583,19.17833,"sto"],
 ["wd-Q105610350","Gertruda Stoklásková",1905,null,null,null,"sto"],
 ["wd-Q115744696","Leonard Stokłosa",1915,null,null,null,"sto"],
-["wd-Q106467147","Cyla Stokolska",null,null,null,null,"sto"],
 ["wd-Q142272218","Debora Stokvis-Farbstein",1881,null,null,null,"sto"],
 ["wd-Q105655675","Lea Stokvis-Montezinos",1875,null,null,null,"sto"],
 ["wd-Q105657366","Mejsze Stolar",1938,"Białystok",53.13236,23.16867,"sto"],

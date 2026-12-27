@@ -292,9 +292,49 @@ def main():
         bad('index.html no carga lamparas.js')
     if re.search(r'lamparas/(index|c/|buscar)', idxh):
         bad('index.html precarga datos de lámparas (deben cargarse bajo demanda)')
-    # 11–12. fuentes CC0 originales (si están)
+    # 10b. Fase 0 (A1/H-01/H-07): comprobación INCONDICIONAL de fechas de muerte (< 1933 o >= 1946),
+    #      pipeline/suppressed.json en todos los conjuntos de lámparas y ausencia de default_fate.
+    supp_path = os.path.join(ROOT, 'pipeline', 'suppressed.json')
+    supp_ids = set()
+    if not os.path.exists(supp_path):
+        bad('falta pipeline/suppressed.json')
+    else:
+        for sid in (json.load(open(supp_path, encoding='utf-8')).get('ids') or []):
+            supp_ids.add(sid)
+            if sid.startswith('wd-Q'):
+                supp_ids.add(sid[3:])
+            elif sid.startswith('Q') and sid[1:].isdigit():
+                supp_ids.add('wd-' + sid)
+    for cfg_name in ('lamparas_cc0.json', 'cdec_italia.json', 'wo2_personen.json'):
+        cfg_p = os.path.join(ROOT, 'pipeline', 'sources', cfg_name)
+        if os.path.exists(cfg_p) and 'default_fate' in json.load(open(cfg_p, encoding='utf-8')):
+            bad(f'default_fate prohibido sigue presente en pipeline/sources/{cfg_name}')
+    for dname in ('lamparas', 'cdec', 'wo2'):
+        bad_lt33, bad_ge46, bad_supp = [], [], []
+        for fp in sorted(glob.glob(os.path.join(ROOT, 'data', dname, 'c', '*.json'))):
+            for p in (json.load(open(fp, encoding='utf-8')).get('lamps') or []):
+                pid = str(p.get('id') or '')
+                if pid in supp_ids or ('wd-' + pid) in supp_ids:
+                    bad_supp.append(pid)
+                m = re.search(r'(1[789]\d{2}|20\d{2})', str(p.get('d') or ''))
+                if m:
+                    dy = int(m.group(1))
+                    if dy < 1933:
+                        bad_lt33.append((pid, p.get('d')))
+                    elif dy >= 1946:
+                        bad_ge46.append((pid, p.get('d')))
+        if bad_lt33:
+            bad(f'data/{dname}: {len(bad_lt33)} lámparas con muerte < 1933: {bad_lt33[:5]}')
+        if bad_ge46:
+            bad(f'data/{dname}: {len(bad_ge46)} lámparas con muerte >= 1946: {bad_ge46[:5]}')
+        if bad_supp:
+            bad(f'data/{dname}: {len(bad_supp)} IDs de pipeline/suppressed.json presentes: {bad_supp[:5]}')
+
+    # 11–12. fuentes CC0 originales (OBLIGATORIAS: si faltan wd.sqlite o pool.jsonl, FALLA — nunca OK silencioso)
     extra = []
-    if os.path.exists(os.path.join(TODO, 'wd.sqlite')) and os.path.exists(os.path.join(TODO, 'pool.jsonl')):
+    if not (os.path.exists(os.path.join(TODO, 'wd.sqlite')) and os.path.exists(os.path.join(TODO, 'pool.jsonl'))):
+        bad(f'faltan wd.sqlite o pool.jsonl en {TODO} (control CC0/muertes obligatorio, no puede omitirse)')
+    else:
         pool = set()
         for line in open(os.path.join(TODO, 'pool.jsonl'), encoding='utf-8'):
             pool.add(json.loads(line)['qid'])

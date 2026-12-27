@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"may",
 "rows":[
 ["may","wd-Q105385423","Adolf May",1871,null,null,"may"],
@@ -132,7 +132,6 @@
 ["mayer","wd-Q105371713","Dr. Gustav Mayer",1871,1942,"Konzentrationslager Theresienstadt","may"],
 ["mayer","wd-Q105371661","Edmund Mayer-Frank",1866,1943,"Konzentrationslager Theresienstadt","may"],
 ["mayer","wd-Q105563912","Egon Mayer",1892,1942,"KZ Majdanek","may"],
-["mayer","wd-Q106470779","Egon Mayer",1923,null,null,"may"],
 ["mayer","wd-Q105371662","Elisabeth Mayer",1873,null,null,"may"],
 ["mayer","wd-Q105371663","Elisabeth Mayer",1884,null,null,"may"],
 ["mayer","wd-Q105371664","Elisabeth Mayer",1894,null,null,"may"],

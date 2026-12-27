@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"koz",
 "rows":[
 ["kozacz","wd-Q115744714","Marian Kozacz",1904,1942,null,"koz"],
@@ -18,7 +18,6 @@
 ["kozel","wd-Q95457288","Jaroslav Kozel",1919,1942,null,"koz"],
 ["kozelkova","wd-Q105526728","Františka Kozelková",1901,null,null,"koz"],
 ["kozeluch","wd-Q115690892","Stanislaus Koželuch",1910,null,null,"koz"],
-["kozerski","wd-Q115690893","Henryk Kozerski",1925,null,null,"koz"],
 ["kozhokaru","wd-Q94975734","Rivka Kozhokaru",null,1941,"Transnistrien","koz"],
 ["kozicki","wd-Q115744200","Józef Kozicki",1907,1942,null,"koz"],
 ["koziol","wd-Q115752479","Edward Kozioł",1914,1945,null,"koz"],
@@ -43,7 +42,6 @@
 ["kozlowski","wd-Q115737945","Henryk Kozłowski",1907,1945,null,"koz"],
 ["kozlowski","wd-Q115737838","Józef Kozłowski",1900,1945,null,"koz"],
 ["kozlowski","wd-Q122599342","Ludwik Kozłowski",1910,null,null,"koz"],
-["kozlowski","wd-Q102249517","Nechama Epstein-Kozlowski",1922,null,null,"ep"],
 ["kozlowski","wd-Q115744682","Roman Kozłowski",1912,1942,null,"koz"],
 ["kozlowski","wd-Q115746401","Władysław Kozłowski",1923,1945,null,"koz"],
 ["kozower","wd-Q105356231","Gisela Kozower",1908,null,null,"herz"],

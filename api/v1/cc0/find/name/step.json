@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"step",
 "rows":[
 ["stepan","wd-Q116044223","Hanuš Štěpán",1912,null,null,"step"],
@@ -67,7 +67,7 @@
 ["stepanka","wd-Q104411583","Štěpánka Bondyová",1881,null,null,"bon"],
 ["stepanka","wd-Q104411670","Štěpánka Borgesová",1884,null,null,"bor"],
 ["stepanka","wd-Q104412093","Štěpánka Braunová",1880,null,null,"brau"],
-["stepanka","wd-Q104447705","Štěpánka Deutschová",1884,null,null,"deu"],
+["stepanka","wd-Q104447705","Štěpánka Deutschová",1884,null,null,"de"],
 ["stepanka","wd-Q104545918","Štěpánka Fantová",1880,null,null,"fan"],
 ["stepanka","wd-Q104546725","Štěpánka Feldmannová",1905,null,null,"fel"],
 ["stepanka","wd-Q104547797","Štěpánka Fischerová",1888,null,null,"fische"],

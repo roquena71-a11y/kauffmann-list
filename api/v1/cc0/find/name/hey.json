@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"hey",
 "rows":[
 ["hey","wd-Q104704512","Teme Toni Hey",1862,null,null,"hey"],
@@ -130,7 +130,7 @@
 ["heymann","wd-Q104702435","Margot Heymann",1908,null,null,"rin"],
 ["heymann","wd-Q104702436","Marie Heymann",1856,1942,"Konzentrationslager Theresienstadt","hey"],
 ["heymann","wd-Q104702437","Martha Heymann",1860,1942,"Konzentrationslager Theresienstadt","goldsc"],
-["heymann","wd-Q104703162","Martha Heymann",1868,1944,"Konzentrationslager Theresienstadt","dem"],
+["heymann","wd-Q104703162","Martha Heymann",1868,1944,"Konzentrationslager Theresienstadt","de"],
 ["heymann","wd-Q104702438","Martin Heymann",1874,1944,"Konzentrationslager Theresienstadt","hey"],
 ["heymann","wd-Q104707367","Martin Heymann",1869,1942,"Konzentrationslager Theresienstadt","hey"],
 ["heymann","wd-Q104703241","Mathilde Heymann",1875,null,null,"schm"],

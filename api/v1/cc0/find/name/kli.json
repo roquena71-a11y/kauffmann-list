@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"kli",
 "rows":[
 ["kliatzko","wd-Q105355719","Gertrude Kliatzko",1909,null,null,"kli"],
@@ -45,7 +45,6 @@
 ["klimova","wd-Q105521578","Ida Klimová",1890,null,null,"kli"],
 ["klimpelova","wd-Q105642466","Filipina Klimpelová",1870,1942,"Konzentrationslager Theresienstadt","kli"],
 ["klimpelova","wd-Q105521580","Mimi Klimpelová",1917,null,null,"kli"],
-["klimpke","wd-Q115689754","Erich Klimpke",1918,null,null,"kli"],
 ["klimpl","wd-Q105651671","Egon Klimpl",1902,1942,null,"kli"],
 ["klimpl","wd-Q105521582","František Klimpl",1904,1943,"Konzentrationslager Theresienstadt","kli"],
 ["klimpl","wd-Q106820831","Friedrich Klimpl",1887,1944,null,"kli"],

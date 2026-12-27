@@ -1,7 +1,7 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
 "count":489,
 "kind":"birth",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
@@ -263,7 +263,7 @@
 ["wd-Q104448199","Josefa Dubová",1856,1942,"Konzentrationslager Theresienstadt","du"],
 ["wd-Q104704927","Josefina Hammerschlagová",1856,1942,"Konzentrationslager Theresienstadt","ham"],
 ["wd-Q105640188","Josefina Wotitzká",1856,1943,"Konzentrationslager Theresienstadt","wot"],
-["wd-Q104446897","Josefine Deutsch",1856,1942,"Konzentrationslager Theresienstadt","deu"],
+["wd-Q104446897","Josefine Deutsch",1856,1942,"Konzentrationslager Theresienstadt","de"],
 ["wd-Q106406590","Josephine Davidsohn",1856,1944,null,"da"],
 ["wd-Q105507832","Juda Waldapfel",1856,1942,"Konzentrationslager Theresienstadt","wal"],
 ["wd-Q105354725","Julia Kapralik-Keller",1856,1944,"Konzentrationslager Theresienstadt","neuman"],

@@ -45,6 +45,7 @@ tail -1 /tmp/kl-ciclo.log
 "$PYTHON" tests/lamparas-check.py
 "$PYTHON" tests/cdec-check.py
 "$PYTHON" tests/wo2-check.py
+"$PYTHON" tests/suppressed-propagation-check.py
 # Pipeline y puerta para IA (find/, OpenAPI, llms.txt, robots, JSON-LD). Si fallan, el script falla.
 "$PYTHON" -m unittest discover -s pipeline/tests -t . > /tmp/kl-unittest.log 2>&1 || { tail -40 /tmp/kl-unittest.log; exit 1; }
 tail -3 /tmp/kl-unittest.log

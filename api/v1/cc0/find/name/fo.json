@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"fo",
 "rows":[
 ["foboianshek","wd-Q95118858","Mordekhai Foboianshek",1911,1942,"Vernichtungslager Treblinka","fo"],
@@ -204,7 +204,6 @@
 ["fonio","wd-Q95128012","Dezider Fonio",1896,1945,"Deutschland","fo"],
 ["fonseca","wd-Q105715968","Hermann da Fonseca-Wollheim",1893,1944,"KZ Buchenwald","fo"],
 ["fonseca","wd-Q105658261","Rebecca Vaz Dias-Costa Fonseca",1897,null,null,"fo"],
-["fontana","wd-Q115686315","Tadeusz Fontana",1921,null,null,"fo"],
 ["fontein","wd-Q94975504","Ester Fontein",1916,1943,"KZ Auschwitz","fo"],
 ["fontek","wd-Q95126762","Sara Fontek",1882,1941,"Vernichtungslager Belzec","fo"],
 ["forberg","wd-Q95106272","Miriam Forberg",1891,1942,"Vernichtungslager Treblinka","fo"],
@@ -374,7 +373,6 @@
 ["fothe","wd-Q104542822","Rosa Fothe",1883,null,null,"fo"],
 ["foucks","wd-Q104544172","Oskar Foucks",1882,1942,null,"fo"],
 ["foukal","wd-Q112244236","Václav Foukal",1904,1942,null,"fo"],
-["fous","wd-Q111962106","Josef Fous",1919,null,null,"fo"],
 ["fousek","wd-Q111984471","Antonín Fousek",1904,1941,null,"fo"],
 ["fousek","wd-Q111784426","František Fousek",1905,1943,null,"fo"]
 ]}

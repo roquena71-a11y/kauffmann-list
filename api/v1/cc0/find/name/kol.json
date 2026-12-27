@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"kol",
 "rows":[
 ["kolaja","wd-Q104684714","Kolaja Gutmann",1870,1943,"Konzentrationslager Theresienstadt","gutm"],
@@ -93,7 +93,6 @@
 ["kolek","wd-Q106820903","Emil Kolek",1923,1942,null,"kol"],
 ["kolek","wd-Q105525428","Oskar Kolek",1879,null,null,"kol"],
 ["koler","wd-Q94975712","Rakhel Koler",null,1943,"KZ Auschwitz","kol"],
-["kolesnyk","wd-Q95138521","Alexander Kolesnyk",1933,null,null,"kol"],
 ["kolib","wd-Q105465737","Benjamin Kolib",1880,1942,"Konzentrationslager Theresienstadt","kol"],
 ["kolichova","wd-Q105525429","Helena Kolichová",1911,null,null,"kol"],
 ["kolieb","wd-Q105465739","Chane Kolieb",1878,null,null,"kol"],
@@ -273,7 +272,6 @@
 ["kolluchova","wd-Q105525977","Lily Kolluchová",1906,null,null,"kol"],
 ["kolm","wd-Q106871108","Gertrud Kolm",1897,null,null,"kol"],
 ["kolm","wd-Q106871106","Gisela Kolm",1904,null,null,"kol"],
-["kolm","wd-Q111724364","Isidor Kolm",1925,null,null,"kol"],
 ["kolm","wd-Q106871107","Rudolf Kolm",1895,null,null,"kol"],
 ["kolman","wd-Q115736860","Jaroslav Kolman",1897,1942,null,"kol"],
 ["kolman","wd-Q15831733","Petr Kolman",1937,2022,"Deutsch-Wagram","kol"],
@@ -303,7 +301,6 @@
 ["kolodziejczyk","wd-Q115737933","Stanisław Kołodziejczyk",1908,1945,null,"kol"],
 ["kolodziejczyk","wd-Q115738288","Stefan Kołodziejczyk",1912,1945,null,"kol"],
 ["kolodzinsky","wd-Q122208660","Julius Kolodzinsky",1874,null,"KZ Auschwitz","kol"],
-["koloman","wd-Q106870458","Koloman Edelmann",1919,null,null,"ed"],
 ["koloman","wd-Q104687247","Koloman Hacker",1896,1945,"KZ Dachau","hac"],
 ["koloman","wd-Q104707039","Koloman Herškovič",1913,null,null,"hers"],
 ["koloman","wd-Q105465618","Koloman Kohn",1881,null,null,"kohn_"],
@@ -315,6 +312,5 @@
 ["kolowrat","wd-Q105465779","Wilhelmine Gisela Kolowrat",1871,1943,"KZ Auschwitz","kol"],
 ["kolska","wd-Q105525990","Františka Kolská",1865,null,null,"kol"],
 ["kolski","wd-Q105355783","Moses Kolski",1859,1942,"Konzentrationslager Theresienstadt","kol"],
-["kolsky","wd-Q105356058","Leiser Kolsky",1858,1942,"Konzentrationslager Theresienstadt","kol"],
-["koltun","wd-Q106467065","Chaja Koltun",null,null,null,"kol"]
+["kolsky","wd-Q105356058","Leiser Kolsky",1858,1942,"Konzentrationslager Theresienstadt","kol"]
 ]}

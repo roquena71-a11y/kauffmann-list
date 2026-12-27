@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"fro",
 "rows":[
 ["wd-Q104652255","Abraham Fröhlich",1868,null,null,null,"fro"],
@@ -95,7 +95,6 @@
 ["wd-Q104653813","Pavel Fröhlich",1903,"KZ Auschwitz",50.03583,19.17833,"fro"],
 ["wd-Q104656551","Pavel Fröhlich",1906,"Prag",50.0875,14.42139,"fro"],
 ["wd-Q105642669","Pavel Fröhlich",1920,null,null,null,"fro"],
-["wd-Q111724336","Pavel Fröhlich",1924,null,null,null,"fro"],
 ["wd-Q104652304","Regine Fröhlich",1868,"Wodzisław Śląski",50.0,18.45,"fro"],
 ["wd-Q104656553","Robert Fröhlich",1905,null,null,null,"fro"],
 ["wd-Q104652307","Rosa Fröhlich",1867,"Konzentrationslager Theresienstadt",50.51028,14.14972,"fro"],
@@ -262,7 +261,6 @@
 ["wd-Q94976979","Beniamin Frost",1905,"Vernichtungslager Belzec",50.37167,23.4575,"fro"],
 ["wd-Q95129596","Bluma Frost",null,"Vernichtungslager Kulmhof",52.15389,18.72306,"fro"],
 ["wd-Q104652369","Dorothea Frost",1863,"Konzentrationslager Theresienstadt",50.51028,14.14972,"fro"],
-["wd-Q106469614","Edith Frost",1922,"Wien",48.20833,16.3725,"fro"],
 ["wd-Q104652370","Ernestine Elfriede Frost",1875,"Konzentrationslager Theresienstadt",50.51028,14.14972,"fro"],
 ["wd-Q104652371","Friederike Frost",1865,"Miłosław",52.2067,17.4831,"fro"],
 ["wd-Q95120489","Gitel Frost",null,"Zagórów",52.16556,17.89167,"fro"],

@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"mac",
 "rows":[
 ["mac","wd-Q106821230","Otilie Mac",1907,1943,null,"mac"],
@@ -18,7 +18,6 @@
 ["machala","wd-Q115736912","Alois Machala",1897,1942,null,"mac"],
 ["machala","wd-Q116038947","Josef Machala",1900,null,null,"mac"],
 ["machalica","wd-Q115737958","Bolesław Machalica",1906,1945,null,"mac"],
-["machat","wd-Q104733006","František Machát",1917,null,null,"mac"],
 ["machatova","wd-Q105562208","Helena Machatová",1884,null,null,"mac"],
 ["machatova","wd-Q105562211","Johanna Machatová",1875,null,null,"mac"],
 ["machauf","wd-Q105469194","Pinkas Machauf",1875,1942,"Konzentrationslager Theresienstadt","mac"],

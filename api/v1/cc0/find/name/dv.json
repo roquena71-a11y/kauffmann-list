@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"dv",
 "rows":[
 ["dvora","wd-Q95121418","Dvora Breder",null,1942,"Beresne","bre"],
@@ -48,7 +48,6 @@
 ["dvora","wd-Q95127906","Dvora Tziring",1902,1943,"Iwano-Frankiwsk","tz"],
 ["dvora","wd-Q95127069","Dvora Vakhenhauzer",1911,1942,"KZ Majdanek","va"],
 ["dvora","wd-Q94977085","Dvora Veinshtein",1870,1940,"Bessarabien","ve"],
-["dvoracek","wd-Q95144939","Bořivoj Dvořáček",1920,null,null,"dv"],
 ["dvorak","wd-Q111736947","Antonín Dvořák",1882,null,null,"dv"],
 ["dvorak","wd-Q112838944","Bedřich Dvořák",1893,null,null,"dv"],
 ["dvorak","wd-Q112838969","František Dvořák",1891,null,null,"dv"],

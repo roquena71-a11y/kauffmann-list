@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ag",
 "rows":[
 ["agai","wd-Q19702917","Béla Ágai",1871,1944,null,"ag"],
@@ -55,10 +55,8 @@
 ["agnes","wd-Q104673599","Agnes Gottschalk",1872,1942,"Konzentrationslager Theresienstadt","got"],
 ["agnes","wd-Q105354613","Agnes Götz",1869,1944,"Konzentrationslager Theresienstadt","fal"],
 ["agnes","wd-Q104673850","Agnes Gross",1883,null,null,"gros"],
-["agnes","wd-Q115688487","Agnes Hanstein",1926,null,null,"han"],
 ["agnes","wd-Q104701505","Agnes Heller",1873,null,null,"wolff"],
 ["agnes","wd-Q94776936","Agnes Holzmann",1863,1942,"Konzentrationslager Theresienstadt","hol"],
-["agnes","wd-Q115688517","Agnes Horwath",1924,null,null,"hor"],
 ["agnes","wd-Q105083711","Agnes Jacob",1872,1943,"Ghetto Theresienstadt","jac"],
 ["agnes","wd-Q104806766","Agnes Jacoby",1856,1942,"Konzentrationslager Theresienstadt","jac"],
 ["agnes","wd-Q104807076","Agnes Joachimsohn",1899,null,null,"jo"],

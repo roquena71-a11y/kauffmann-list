@@ -127,7 +127,7 @@ Promise.all([
   '../data/wesel-added-20261216.json',
   '../data/hamburg-added-20261220.json',
   '../data/penzberg-added-20261221.json'
-].map(u => fetch(u).then(r => r.json()))).then(parts => {
+].map(u => fetch(u).then(r => (r.status === 404 && /\/(muenchen|wiensde|leipzigab|hamburg)-added-\d+\.json$/.test(u)) ? {stones:[]} : r.json()))).then(parts => {
   DATA = parts.reduce((acc, p) => acc.concat((p && p.stones) || []), []);
   for (const s of DATA) {
     s._t = norm([s.n, s.a, s.c, s.cd].join(' ')).split(' ');

@@ -1,7 +1,7 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
 "count":283,
 "kind":"birth",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
@@ -65,7 +65,7 @@
 ["wd-Q105460914","Bertha Weil",1854,1942,"Konzentrationslager Theresienstadt","weil"],
 ["wd-Q84817","Berthold Hatschek",1854,1941,null,"hat"],
 ["wd-Q104207989","Betty Adler",1854,1942,"Terezín","adl"],
-["wd-Q104447547","Cecilie Deutschová",1854,null,null,"deu"],
+["wd-Q104447547","Cecilie Deutschová",1854,null,null,"de"],
 ["wd-Q105511249","Chaje Ziefer",1854,1942,"Konzentrationslager Theresienstadt","zi"],
 ["wd-Q105465054","Charlotte Kerpen",1854,1942,"Konzentrationslager Theresienstadt","ke"],
 ["wd-Q105466624","Charlotte Lewe",1854,1942,"Konzentrationslager Theresienstadt","lew"],

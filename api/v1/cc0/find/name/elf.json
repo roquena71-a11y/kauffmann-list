@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"elf",
 "rows":[
 ["elfer","wd-Q95124540","Menuha Elfer",null,1941,"Transnistrien","el"],
@@ -59,7 +59,6 @@
 ["elfriede","wd-Q104420462","Elfriede Bresler",1873,null,null,"bre"],
 ["elfriede","wd-Q104421181","Elfriede Büchner",1899,null,null,"buc"],
 ["elfriede","wd-Q104423444","Elfriede Cohn",1889,null,null,"cohn"],
-["elfriede","wd-Q106870404","Elfriede Czucska",1919,null,null,"cz"],
 ["elfriede","wd-Q104450250","Elfriede Elkeles",1891,null,null,"pop"],
 ["elfriede","wd-Q123166309","Elfriede Falk",1904,null,null,"fal"],
 ["elfriede","wd-Q105361937","Elfriede Fanny Lessing",1873,null,null,"les"],

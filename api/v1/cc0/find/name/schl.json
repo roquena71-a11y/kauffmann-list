@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"schl",
 "rows":[
 ["schlachcic","wd-Q105390666","Dorothea Schlachcic",1865,1943,"Konzentrationslager Theresienstadt","schla"],
@@ -91,7 +91,6 @@
 ["schleiferova","wd-Q105597259","Julie Schleiferová",1870,null,null,"schle"],
 ["schleiferova","wd-Q105597260","Růžena Schleiferová",1905,null,null,"schle"],
 ["schleiferova","wd-Q105597261","Žofie Schleiferová",1878,null,null,"schle"],
-["schleifstein","wd-Q6286880","Joseph Schleifstein",1941,null,null,"schle"],
 ["schleim","wd-Q105597264","Egon J. Schleim",1899,null,null,"schle"],
 ["schleim","wd-Q105597268","Hugo Schleim",1869,1944,"Konzentrationslager Theresienstadt","schle"],
 ["schleim","wd-Q105597269","Josef Schleim",1920,null,null,"schle"],
@@ -769,7 +768,6 @@
 ["schlosserova","wd-Q105598609","Marie Schlosserová",1861,1942,"Konzentrationslager Theresienstadt","schlo"],
 ["schlosserova","wd-Q105598610","Marta Schlosserová",1893,null,null,"schlo"],
 ["schlosserova","wd-Q105598612","Renée Schlosserová",1935,null,null,"schlo"],
-["schlossmann","wd-Q105591","Arthur Schloßmann",1867,1932,null,"schlo"],
 ["schlossmann","wd-Q105502849","Ciwje Schlossmann",1869,null,null,"schlo"],
 ["schlossmann","wd-Q23710550","Joseph Schloßmann",1860,1943,"Konzentrationslager Theresienstadt","schlo"],
 ["schlossmann","wd-Q105390929","Marianne Schlossmann",1861,1942,"Konzentrationslager Theresienstadt","schlo"],

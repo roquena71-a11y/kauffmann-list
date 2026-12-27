@@ -1,17 +1,44 @@
-"""Adaptador 'lamparas': lee conjuntos de lámparas por ciudad (data/cdec/ CC BY 4.0 y data/lamparas/ CC0).
+"""Adaptador 'lamparas': lee conjuntos de lámparas por ciudad (data/cdec/ CC BY 4.0, data/lamparas/ CC0, data/wo2/ CC BY-SA 4.0).
 
 Solo lectura: no modifica los archivos de origen. No emite coordenadas de anclas OSM en familias CC0.
+Fase 0 (H-01 / A2): eliminado default_fate; exige prueba individual verificada de fallecimiento/persecución
+(fecha de muerte 1933–1945 o respaldo institucional individual en evidence_file) para no anular possibly_living().
 """
 import glob
 import os
 import re
 
-from ..util import REPO_ROOT, clean_str, load_json, normalize_date
+from ..util import REPO_ROOT, clean_str, date_year, load_json, normalize_date
 
 QID_RE = re.compile(r"^Q[0-9]+$")
 
 
+def _load_evidence(inp):
+    ev_path = inp.get("evidence_file")
+    ev_key = inp.get("evidence_key")
+    if not ev_path:
+        return {}
+    full = ev_path if os.path.isabs(ev_path) else os.path.join(REPO_ROOT, ev_path)
+    if not os.path.exists(full):
+        return {}
+    data = load_json(full)
+    return (data.get(ev_key) if ev_key else data) or {}
+
+
+def _individual_fate(pid, death_date, evidence):
+    """Determina fate y fate_basis únicamente con prueba individual por registro (sin default_fate)."""
+    dy = date_year(death_date)
+    if dy is not None and 1933 <= dy <= 1945:
+        return "died_in_persecution", "death_date"
+    basis = evidence.get(pid)
+    if basis:
+        return "died_in_persecution", basis
+    return "unknown", None
+
+
 def fetch(cfg, ctx):
+    if "default_fate" in cfg:
+        raise ValueError("default_fate está prohibido en %s (Fase 0 H-01/A2): exige prueba individual" % cfg.get("id"))
     sid = cfg["id"]
     inp = cfg.get("input") or {}
     base_dir = os.path.join(REPO_ROOT, inp["dir"])
@@ -21,7 +48,7 @@ def fetch(cfg, ctx):
     strip_prefix = inp.get("strip_prefix") or ""
     url_tpl = cfg.get("record_url_template")
     link_label = cfg.get("link_label") or cfg.get("name")
-    default_fate = cfg.get("default_fate") or "unknown"
+    evidence = _load_evidence(inp)
     id_prefix = cfg["id_prefix"]
     lic = cfg["license"]
     attr = cfg["attribution"]
@@ -66,6 +93,9 @@ def fetch(cfg, ctx):
                     pl["wikidata"] = cq
                 places.append(pl)
 
+            death_date = normalize_date(lamp.get("d"))
+            fate, fate_basis = _individual_fate(pid, death_date, evidence)
+
             yield {
                 "id": pid,
                 "subject_type": "person",
@@ -75,10 +105,10 @@ def fetch(cfg, ctx):
                 "birth_name": None,
                 "birth_date": normalize_date(lamp.get("b")),
                 "birth_place": city if is_birth else None,
-                "death_date": normalize_date(lamp.get("d")),
+                "death_date": death_date,
                 "death_place": None,
-                "fate": default_fate,
-                "fate_basis": None,
+                "fate": fate,
+                "fate_basis": fate_basis,
                 "deportations": [],
                 "places": places,
                 "memorials": [],

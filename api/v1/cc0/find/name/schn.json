@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"schn",
 "rows":[
 ["schnabel","wd-Q105502895","Adolf Schnabel",1898,null,null,"schn"],
@@ -347,7 +347,6 @@
 ["schnitzer","wd-Q106871677","Bertholdine Schnitzer",1879,null,null,"schn"],
 ["schnitzer","wd-Q105502957","Daniel Schnitzer",1893,null,null,"schn"],
 ["schnitzer","wd-Q105502958","David Schnitzer",1895,null,null,"schn"],
-["schnitzer","wd-Q106871679","Erhardt Schnitzer Herbert",null,null,null,"herb"],
 ["schnitzer","wd-Q106871678","Gertruda Schnitzer",1894,null,null,"schn"],
 ["schnitzer","wd-Q105391117","Grete Schnitzer",1876,null,null,"schn"],
 ["schnitzer","wd-Q105502959","Jetty Jachet Schnitzer",1865,1943,"Konzentrationslager Theresienstadt","schn"],

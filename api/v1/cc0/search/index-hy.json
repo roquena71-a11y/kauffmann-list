@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"hy",
 "rows":[
 ["wd-Q104811229","Eduard Hybš",1923,null,null,null,"hy"],
@@ -15,7 +15,6 @@
 ["wd-Q60270098","J.B. Hymans",1891,null,null,null,"hy"],
 ["wd-Q112860739","Josef Hynek",1893,null,null,null,"hy"],
 ["wd-Q104806071","Antonie Hyngaard",1860,"Konzentrationslager Theresienstadt",50.51028,14.14972,"hy"],
-["wd-Q106870965","Helene Hyngar",null,null,null,null,"hy"],
 ["wd-Q104811236","Anna Hynková",1901,null,null,null,"hy"],
 ["wd-Q104806645","Jaroslav Hysek",1910,"KZ Auschwitz",50.03583,19.17833,"hy"],
 ["wd-Q115737617","Alois Hyvnar",1912,null,null,null,"hy"],

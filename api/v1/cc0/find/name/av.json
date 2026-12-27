@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"av",
 "rows":[
 ["avellis","wd-Q104211053","Clara Avellis",1869,null,null,"av"],
@@ -7,7 +7,6 @@
 ["avigdor","wd-Q94976441","Avigdor Prekhner",1903,1942,"Vernichtungslager Treblinka","pre"],
 ["avigdor","wd-Q95128842","Avigdor Profinta",1874,1941,"KZ Auschwitz","pro"],
 ["avigdor","wd-Q108237183","David Avigdor",1897,1943,null,"av"],
-["aviva","wd-Q51383891","Aviva Bar-On",1932,null,null,"bar"],
 ["aviva","wd-Q104221045","Aviva M. Becková",1935,null,null,"bec"],
 ["aviva","wd-Q95115173","Aviva Pechauer",1926,1944,"Budapest","pec"],
 ["avraham","wd-Q95115251","Avraham Adler",1902,1944,"KZ Auschwitz","adl"],

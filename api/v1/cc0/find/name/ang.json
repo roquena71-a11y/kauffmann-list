@@ -1,11 +1,10 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ang",
 "rows":[
 ["angel","wd-Q106870173","Erich Angel",1888,1943,null,"an"],
 ["angel","wd-Q104209644","Ing. Egon Angel",1888,null,null,"an"],
 ["angel","wd-Q104209645","Margarete Angel",1882,1943,"Terezín","an"],
-["angel","wd-Q26214516","Paulette Angel Rosenberg",1927,null,null,"rosenb"],
 ["angel","wd-Q95118331","Simkha Angel",null,1942,"Transnistrien","an"],
 ["angela","wd-Q104208800","Angela Albrechtová",1889,null,null,"alb"],
 ["angela","wd-Q104249471","Angela Berger",1867,1943,"Konzentrationslager Theresienstadt","berge"],

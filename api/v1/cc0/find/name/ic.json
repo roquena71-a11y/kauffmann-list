@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ic",
 "rows":[
 ["icchok","wd-Q104409116","Icchok Braun",1932,null,null,"brau"],
@@ -52,7 +52,6 @@
 ["ickovicova","wd-Q104805468","Margareta Ickovičová",1919,null,null,"i"],
 ["ickovicova","wd-Q104811239","Marie Ickovičová",1901,null,null,"i"],
 ["ickovics","wd-Q104811237","Ignác Ickovics",1917,null,null,"i"],
-["ickovits","wd-Q106869967","Regina Ickovits",1926,null,null,"i"],
 ["icze","wd-Q104544370","Icze Fisz",1933,null,null,"fisz"],
 ["iczkoviczova","wd-Q104088602","Gizela Iczkoviczová",1916,null,null,"i"],
 ["iczkowics","wd-Q106820638","Bela Iczkowics",1901,1943,null,"i"],

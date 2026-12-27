@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"iv",
 "rows":[
 ["iva","wd-Q95103474","Iva Šmakalová",1888,1942,null,"sm"],
@@ -7,7 +7,7 @@
 ["ivan","wd-Q104209591","Ivan Ančelovič",1943,null,null,"an"],
 ["ivan","wd-Q104249617","Ivan Berger",1935,null,null,"berge"],
 ["ivan","wd-Q104421690","Ivan Bretschneider",1892,null,null,"bre"],
-["ivan","wd-Q104423325","Ivan Dečmar",1937,null,null,"dec"],
+["ivan","wd-Q104423325","Ivan Dečmar",1937,null,null,"de"],
 ["ivan","wd-Q104448347","Ivan Dušner",1928,null,null,"du"],
 ["ivan","wd-Q104448745","Ivan Ehrlich",1935,null,null,"eh"],
 ["ivan","wd-Q104543769","Ivan Erdödi",1926,null,null,"er"],
@@ -43,7 +43,6 @@
 ["ivo","wd-Q105518976","Hanuš Ivo Kauders",1929,null,null,"kau"],
 ["ivo","wd-Q104210124","Ivo Arnstein",1933,null,null,"ar"],
 ["ivo","wd-Q104220558","Ivo Beck",1938,null,null,"bec"],
-["ivo","wd-Q111724205","Ivo Beneš",1934,null,null,"ben"],
 ["ivo","wd-Q104249201","Ivo Beran",1930,null,null,"bera"],
 ["ivo","wd-Q104656980","Ivo Fuchs",1932,null,null,"fuc"],
 ["ivo","wd-Q104685215","Ivo Grünn",1928,null,null,"grunn"],

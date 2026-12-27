@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"koh",
 "rows":[
 ["koh","wd-Q105355938","Adelheid Koh",1863,1942,"Konzentrationslager Theresienstadt","koh_"],
@@ -918,7 +918,6 @@
 ["kohn","wd-Q105465695","Siegfried Kohn",1874,1942,"Konzentrationslager Theresienstadt","kohn_"],
 ["kohn","wd-Q105643391","Siegfried Kohn",1875,null,null,"kohn_"],
 ["kohn","wd-Q106869986","Siegfried Kohn",1887,null,null,"kohn_"],
-["kohn","wd-Q106871101","Siegfried Kohn",1919,null,null,"kohn_"],
 ["kohn","wd-Q105465696","Sigmund Kohn",1869,1943,"Konzentrationslager Theresienstadt","kohn_"],
 ["kohn","wd-Q126811903","Sigmund Kohn",1877,1942,"Ahlem","kohn_"],
 ["kohn","wd-Q105525137","Simon Kohn",1867,1944,"Konzentrationslager Theresienstadt","kohn_"],
@@ -1354,7 +1353,6 @@
 ["kohnova","wd-Q105523934","Hana Kohnová",1939,null,null,"kohnov"],
 ["kohnova","wd-Q105523930","Hana Mirjam Kohnová",1931,1944,"KZ Stutthof","kohnov"],
 ["kohnova","wd-Q105523937","Hanna Kohnová",1942,1942,"Konzentrationslager Theresienstadt","kohnov"],
-["kohnova","wd-Q111724363","Hanna Kohnová",1923,null,null,"kohnov"],
 ["kohnova","wd-Q105523938","Hansi Kohnová",1905,null,null,"kohnov"],
 ["kohnova","wd-Q105523952","Hedvika Kohnová",1869,1942,"Konzentrationslager Theresienstadt","kohnov"],
 ["kohnova","wd-Q105523953","Hedvika Kohnová",1875,null,null,"kohnov"],

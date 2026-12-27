@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"lon",
 "rows":[
 ["lon","wd-Q142267585","Flora Nathans-van Loen",1883,1944,null,"lon"],
@@ -21,7 +21,6 @@
 ["london","wd-Q105559511","Robert London",1876,null,null,"lon"],
 ["london","wd-Q105365897","Rosa London",1868,null,null,"lon"],
 ["london","wd-Q105365898","Rosa London",1872,null,null,"lon"],
-["london","wd-Q106467090","Rywa London",null,null,null,"lon"],
 ["london","wd-Q105365901","Selma London",1888,1942,"Konzentrationslager Theresienstadt","lon"],
 ["london","wd-Q105365902","Sophie London",1888,null,null,"lon"],
 ["london","wd-Q105559512","Zikmund London",1880,null,null,"lon"],

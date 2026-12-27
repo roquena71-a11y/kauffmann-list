@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"fro",
 "rows":[
 ["frohlich","wd-Q104652255","Abraham Fröhlich",1868,null,null,"fro"],
@@ -95,7 +95,6 @@
 ["frohlich","wd-Q104653813","Pavel Fröhlich",1903,1943,"KZ Auschwitz","fro"],
 ["frohlich","wd-Q104656551","Pavel Fröhlich",1906,null,null,"fro"],
 ["frohlich","wd-Q105642669","Pavel Fröhlich",1920,null,null,"fro"],
-["frohlich","wd-Q111724336","Pavel Fröhlich",1924,null,null,"fro"],
 ["frohlich","wd-Q104652304","Regine Fröhlich",1868,null,null,"fro"],
 ["frohlich","wd-Q104656553","Robert Fröhlich",1905,null,null,"fro"],
 ["frohlich","wd-Q104652307","Rosa Fröhlich",1867,1943,"Konzentrationslager Theresienstadt","fro"],
@@ -274,7 +273,6 @@
 ["frost","wd-Q94976979","Beniamin Frost",1905,1942,"Vernichtungslager Belzec","fro"],
 ["frost","wd-Q95129596","Bluma Frost",null,1942,"Vernichtungslager Kulmhof","fro"],
 ["frost","wd-Q104652369","Dorothea Frost",1863,1942,"Konzentrationslager Theresienstadt","fro"],
-["frost","wd-Q106469614","Edith Frost",1922,null,null,"fro"],
 ["frost","wd-Q104652370","Ernestine Elfriede Frost",1875,1943,"Konzentrationslager Theresienstadt","fro"],
 ["frost","wd-Q104652371","Friederike Frost",1865,1943,"Konzentrationslager Theresienstadt","fro"],
 ["frost","wd-Q95120489","Gitel Frost",null,1941,"Zagórów","fro"],

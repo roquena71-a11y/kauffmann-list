@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"te",
 "rows":[
 ["tea","wd-Q105556465","Tea Leitnerová",1912,null,null,"lei"],
@@ -554,7 +554,7 @@
 ["terezie","wd-Q104422704","Terezie Bustinová",1868,null,null,"bus"],
 ["terezie","wd-Q104423133","Terezie Červinková",1882,null,null,"ce"],
 ["terezie","wd-Q104424851","Terezie Chlebková",1883,null,null,"ch"],
-["terezie","wd-Q104447706","Terezie Deutschová",1889,null,null,"deu"],
+["terezie","wd-Q104447706","Terezie Deutschová",1889,null,null,"de"],
 ["terezie","wd-Q104446188","Terezie Doctorová",1888,null,null,"do"],
 ["terezie","wd-Q104447982","Terezie Drechslerová",1904,null,null,"dr"],
 ["terezie","wd-Q104448226","Terezie Dubová",1886,null,null,"du"],
@@ -757,7 +757,6 @@
 ["terhoch","wd-Q105655718","Walter Terhoch",1913,1945,"Schwarzheide","te"],
 ["terka","wd-Q18028437","Terka Csillag",1867,1942,"Konzentrationslager Theresienstadt","cs"],
 ["terkelova","wd-Q105614822","Ida Terkelová",1883,null,null,"te"],
-["terlikowski","wd-Q115752491","Józef Terlikowski",1922,null,null,"te"],
 ["terna","wd-Q105614824","Jan Terna",1893,null,null,"te"],
 ["terna","wd-Q105614826","Tomáš Terna",1926,null,null,"te"],
 ["terner","wd-Q105643208","Isidor Terner",1890,null,null,"te"],

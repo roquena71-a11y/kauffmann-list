@@ -761,3 +761,29 @@ class TestLamparasAndOpenSync(unittest.TestCase):
         self.assertFalse(srcs["hamburg_permiso"]["enabled"])
         self.assertFalse(srcs["hamburg_permiso"]["publish_allowed"])
         self.assertEqual(srcs["penzberg_opendata"]["mapping"].get("fate"), {"const": "murdered"})
+
+
+class TestFase0LamparasNoDefaultFate(unittest.TestCase):
+    def test_no_default_fate_in_lamp_source_configs(self):
+        srcs = load_sources()
+        for sid in ("lamparas_cc0", "cdec_italia", "wo2_personen"):
+            self.assertNotIn("default_fate", srcs[sid], f"{sid} no debe tener default_fate")
+
+    def test_adapter_rejects_default_fate(self):
+        from pipeline.adapters import lamparas
+        class _Ctx:
+            limit = None
+        with self.assertRaises(ValueError):
+            list(lamparas.fetch({"id": "test", "default_fate": "died_in_persecution", "input": {"dir": "data/lamparas"},
+                                 "id_prefix": "wd", "license": "CC0-1.0", "attribution": "test"}, _Ctx()))
+
+    def test_nodate_without_evidence_is_excluded_by_possibly_living(self):
+        from pipeline.adapters.lamparas import _individual_fate
+        from pipeline.policy import possibly_living
+        fate, basis = _individual_fate("wd-Q999999999", None, {})
+        self.assertEqual(fate, "unknown")
+        self.assertIsNone(basis)
+        self.assertTrue(possibly_living({"birth_date": "1934-03-28", "death_date": None, "fate": fate}, 2026))
+        fate2, basis2 = _individual_fate("wd-Q999999999", "1942-05-01", {})
+        self.assertEqual((fate2, basis2), ("died_in_persecution", "death_date"))
+        self.assertFalse(possibly_living({"birth_date": "1934-03-28", "death_date": "1942-05-01", "fate": fate2}, 2026))

@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"eg",
 "rows":[
 ["egbert","wd-Q130336063","Egbert Kipke",1910,null,null,"ki"],
@@ -98,13 +98,12 @@
 ["egon","wd-Q104419842","Egon Buchhalter",1916,null,null,"buc"],
 ["egon","wd-Q104422712","Egon Butschowitz",1898,null,null,"but"],
 ["egon","wd-Q104423015","Egon Čapek",1902,null,null,"ca"],
-["egon","wd-Q104419803","Egon Deimel",1880,null,null,"dei"],
-["egon","wd-Q104423441","Egon Deutsch",1910,null,null,"deu"],
+["egon","wd-Q104419803","Egon Deimel",1880,null,null,"de"],
+["egon","wd-Q104423441","Egon Deutsch",1910,null,null,"de"],
 ["egon","wd-Q104447830","Egon Doktor",1922,null,null,"do"],
 ["egon","wd-Q104448300","Egon Dukes",1914,null,null,"du"],
 ["egon","wd-Q104446795","Egon Eichner",1875,1941,"KZ Mauthausen","eic"],
 ["egon","wd-Q104545399","Egon Engelsrath",1899,null,null,"en"],
-["egon","wd-Q123260153","Egon Ernst Kreuzer",1920,null,null,"kre"],
 ["egon","wd-Q104545692","Egon Ertl",1933,null,null,"er"],
 ["egon","wd-Q104546113","Egon Fantl",1912,1942,null,"fan"],
 ["egon","wd-Q104543597","Egon Felsenberg",1911,1944,"KZ-Außenlager Schwarzheide","fel"],
@@ -127,7 +126,6 @@
 ["egon","wd-Q112255","Egon Friedell",1878,1938,null,"friede"],
 ["egon","wd-Q104656560","Egon Fröhlich",1928,null,null,"fro"],
 ["egon","wd-Q105575650","Egon G. Popper",1929,null,null,"pop"],
-["egon","wd-Q12765183","Egon Gál",1940,null,null,"ga"],
 ["egon","wd-Q104657697","Egon Gelbkopf",1914,null,null,"gel"],
 ["egon","wd-Q104653421","Egon Gerstel",1888,null,null,"ger"],
 ["egon","wd-Q66363963","Egon Glas",1904,1941,null,"gla"],
@@ -198,10 +196,8 @@
 ["egon","wd-Q116171764","Egon Mauler",1924,1942,null,"mau"],
 ["egon","wd-Q105654721","Egon Mayberg",1894,null,null,"may"],
 ["egon","wd-Q105563912","Egon Mayer",1892,1942,"KZ Majdanek","may"],
-["egon","wd-Q106470779","Egon Mayer",1923,null,null,"may"],
 ["egon","wd-Q106821287","Egon Mendl",1894,1942,"Konzentrationslager Neuengamme","men"],
 ["egon","wd-Q105564719","Egon Metzl",1896,null,null,"met"],
-["egon","wd-Q111724383","Egon Mohl",1933,null,null,"moh"],
 ["egon","wd-Q105565138","Egon Morgenstern",1897,null,null,"mor"],
 ["egon","wd-Q105565139","Egon Morgenstern",1922,null,null,"mor"],
 ["egon","wd-Q105565409","Egon Müller",1911,null,null,"mul"],
@@ -306,5 +302,5 @@
 ["egon","wd-Q104208008","Ing. Egon Adler",1882,null,null,"adl"],
 ["egon","wd-Q104209644","Ing. Egon Angel",1888,null,null,"an"],
 ["egon","wd-Q105654703","Jacob Egon Marchand",1917,1945,null,"marc"],
-["egon","wd-Q104447634","Karel Egon Deutsch",1930,null,null,"deu"]
+["egon","wd-Q104447634","Karel Egon Deutsch",1930,null,null,"de"]
 ]}

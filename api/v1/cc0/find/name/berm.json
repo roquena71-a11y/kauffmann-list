@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"berm",
 "rows":[
 ["berman","wd-Q105362672","Berman Levy",1879,1944,"Konzentrationslager Theresienstadt","levy"],
@@ -37,7 +37,6 @@
 ["bermann","wd-Q104250938","Henriette Bermann",1869,1942,"Konzentrationslager Theresienstadt","berm"],
 ["bermann","wd-Q104250939","Ida Bermann",1873,null,null,"berm"],
 ["bermann","wd-Q104250940","Jiří Bermann",1933,null,null,"berm"],
-["bermann","wd-Q95149525","Jiří Bermann",1910,1976,null,"berm"],
 ["bermann","wd-Q104250941","Josef Bermann",1924,1942,"KZ Majdanek","berm"],
 ["bermann","wd-Q111721905","Josef Bermann",1878,null,null,"berm"],
 ["bermann","wd-Q106474862","Julie Bermann",1901,null,null,"berm"],

@@ -1,11 +1,10 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"kai",
 "rows":[
 ["kai","wd-Q21008965","Kai Feinberg",1921,1995,null,"fei"],
 ["kaiduschova","wd-Q104812476","Irma Kaiduschová",1899,null,null,"kai"],
 ["kaijser","wd-Q105655319","Ruth Rosenberg-Kaijser",1907,null,null,"rosenb"],
-["kaikoni","wd-Q115689178","Frieda Kaikoni",1923,null,null,"kai"],
 ["kail","wd-Q105654979","Kail Nothmann",1926,1944,"KZ Auschwitz","no"],
 ["kaim","wd-Q9371616","Wawrzyniec Kaim",1896,1940,null,"kai"],
 ["kain","wd-Q106822081","Kain Tabak",1905,1943,null,"tab"],

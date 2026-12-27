@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"rog",
 "rows":[
 ["rog","wd-Q142272217","David Roeg",1917,1943,null,"rog"],
@@ -7,7 +7,6 @@
 ["rog","wd-Q105654269","Lena Gans-Roeg",1913,1944,"KZ Auschwitz","ga"],
 ["rog","wd-Q139862480","Selma Adele Roeg",1931,1943,null,"rog"],
 ["rogalla","wd-Q115698455","Johann Rogalla",1885,null,null,"rog"],
-["rogalski","wd-Q115698456","Konrad Rogalski",1924,null,null,"rog"],
 ["rogasner","wd-Q105457109","Elise Rogasner",1898,null,null,"rog"],
 ["rogasner","wd-Q106471264","Ludwig Rogasner",1889,null,null,"rog"],
 ["rogel","wd-Q105580185","Abraham Rogel",1887,null,null,"rog"],
@@ -17,8 +16,6 @@
 ["roger","wd-Q105580189","Hynek Roger",1875,1944,"Konzentrationslager Theresienstadt","rog"],
 ["roger","wd-Q105580191","Josef Roger",1876,null,null,"rog"],
 ["roger","wd-Q105580192","Kurt Roger",1907,null,null,"rog"],
-["roger","wd-Q115688548","Roger Jeanne",1924,null,null,"je"],
-["roger","wd-Q115693615","Roger Ledy",1921,null,null,"ledy"],
 ["roger","wd-Q135913844","Roger Pincet",1899,1945,null,"pin"],
 ["rogerova","wd-Q105650780","Elsa Rogerová",1893,null,null,"rog"],
 ["rogerova","wd-Q105651203","Emilie Rogerová",1875,null,null,"rog"],

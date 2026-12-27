@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"berl",
 "rows":[
 ["berl","wd-Q104421134","Akiwa Berl Karl Brummer",1875,null,null,"bru"],
@@ -17,7 +17,6 @@
 ["berl","wd-Q95113864","Berl Fridman",1898,1942,"Belgien","frid"],
 ["berl","wd-Q95122361","Berl Fris",null,1945,"Kutno","fris"],
 ["berl","wd-Q104701507","Berl Heller",1862,null,null,"helle"],
-["berl","wd-Q123221625","Berl-Jonathan Hirschberg",1938,null,null,"hirsch"],
 ["berl","wd-Q105526914","Berl Kranz",1869,1942,"Konzentrationslager Theresienstadt","kran"],
 ["berl","wd-Q105657293","Berl Krawiecki",1934,null,null,"kraw"],
 ["berl","wd-Q105466588","Berl Lemler",1890,null,null,"lem"],
@@ -83,7 +82,6 @@
 ["berliner","wd-Q108089","Cora Berliner",1890,1942,"Maly Trostinez","berl"],
 ["berliner","wd-Q104250767","David Berliner",1858,1942,"Konzentrationslager Theresienstadt","berl"],
 ["berliner","wd-Q104250771","Edith Berliner",1868,1942,"Konzentrationslager Theresienstadt","berl"],
-["berliner","wd-Q106469108","Edith Berliner",1925,null,null,"berl"],
 ["berliner","wd-Q104250776","Ervín Berliner",1912,null,null,"berl"],
 ["berliner","wd-Q104250779","Eva Berliner",1867,null,null,"berl"],
 ["berliner","wd-Q104250782","Frieda Berliner",1872,1943,"Konzentrationslager Theresienstadt","berl"],

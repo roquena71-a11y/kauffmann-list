@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"sl",
 "rows":[
 ["wd-Q115744071","Jaroslav Slabý",1890,null,null,null,"sl"],
@@ -96,7 +96,6 @@
 ["wd-Q105603652","Berta Slatnerová",1894,null,null,null,"sl"],
 ["wd-Q105603655","Emilie Slatnerová",1865,null,null,null,"sl"],
 ["wd-Q105603659","Žofie Slatnerová",1884,null,null,null,"sl"],
-["wd-Q111978648","František Slavíček",1916,null,null,null,"sl"],
 ["wd-Q63136635","František Slavíček",1890,null,null,null,"sl"],
 ["wd-Q111985246","Otakar Slavíček",1920,null,null,null,"sl"],
 ["wd-Q111985247","Ludmila Slavíčková",1925,null,null,null,"sl"],

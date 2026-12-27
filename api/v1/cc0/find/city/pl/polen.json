@@ -2,7 +2,7 @@
 "count":73,
 "country":"PL",
 "label":"Polen",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
@@ -41,7 +41,7 @@
 ["wd-Q95110897","Meir Pikelni",1900,1942,"Polen","pik"],
 ["wd-Q94976718","Mendel Ajbuszyc",null,1942,"Polen","aj"],
 ["wd-Q95127707","Michal Ber",1880,1940,"Polen","ber_"],
-["wd-Q95121156","Mindl Deser",1878,1940,"Polen","des"],
+["wd-Q95121156","Mindl Deser",1878,1940,"Polen","de"],
 ["wd-Q95115496","Mordekhai Bergman",1920,1943,"Polen","bergm"],
 ["wd-Q95122355","Mordekhai Prishkulnik",1907,1941,"Polen","pri"],
 ["wd-Q94976364","Mordekhai Shtoib",1912,1943,"Polen","sh"],

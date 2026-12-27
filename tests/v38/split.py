@@ -5,12 +5,12 @@ ni data/align-v24.json (solo los LEE); escribe data/v38/:
   points.json      puntos de dibujo de las placas visibles (mismo orden que VISIBLE en v37) y luces de casa
   tiles/tNNNN.json las MISMAS placas (objetos sin tocar) por zona, con un búfer alrededor; + ix (orden original) + entradas de align
   ids/NN.json      id → número de tesela (64 trozos por hash del id): para abrir un enlace #s=<id> sin bajar nada más
-  search.json      índice de búsqueda (campos que usa search() de v37, ya fusionados los duplicados) + tesela de cada placa
+  search.json      índice de búsqueda (campos que usa search() de v37, ya fusionados los duplicados) + tesela, fuente (src) y licencia (lic)
 
 Uso:
   split.py build REF.json [--out DIR]   REF = volcado de la carga completa (tests/v38/dump_reference.py, ?tiles=0)
   split.py check                        comprobación SIN navegador (CI): huellas de las fuentes, teselas e ids regenerados byte a byte,
-                                        coherencia del resumen y del índice de búsqueda con las teselas.
+                                        coherencia del resumen y del índice de búsqueda (incl. src y lic) con las teselas.
 """
 import json, re, sys, os, math, hashlib, collections, bisect, gzip
 
@@ -20,6 +20,47 @@ MAXN = 2500                          # placas como máximo en el núcleo de una 
 MINLA = 0.004                        # lado mínimo (grados de latitud) al subdividir
 BUF_LA, BUF_LO = 0.0035, 0.0055      # búfer alrededor del núcleo (~390 m N-S, ~380 m E-O en Alemania)
 NSHARD = 64
+
+MIXED_LICENSE = (
+    "Colección mixta por fuente (ver columnas src y lic en data/v38/search.json, LICENCIAS.md y api/v1/index.json): "
+    "ODbL-1.0 (OpenStreetMap), CC0-1.0 (Wikidata y datos abiertos CC0), licencias abiertas municipales "
+    "(CC-BY, CC-BY-3.0-DE, CC-BY-4.0, CC-BY-SA-4.0, dl-de/zero-2-0, dl-de/by-2-0) y 4 fuentes con permiso escrito "
+    "solo para visualización en este mapa (LicenseRef-permiso-escrito-solo-mapa)."
+)
+
+SOURCE_LICENSES = {
+    "odbl": "ODbL-1.0",
+    "berlin": "CC-BY",
+    "koeln": "dl-de/zero-2-0",
+    "moenchengladbach": "dl-de/zero-2-0",
+    "denhaag": "CC-BY-4.0",
+    "krefeld": "dl-de/zero-2-0",
+    "monza": "CC0-1.0",
+    "viersen": "dl-de/zero-2-0",
+    "memmingen": "CC-BY-4.0",
+    "moers": "dl-de/zero-2-0",
+    "grevenbroich": "CC0-1.0",
+    "firenze": "CC-BY-4.0",
+    "xanten": "dl-de/zero-2-0",
+    "dresden": "dl-de/by-2-0",
+    "erkrath": "dl-de/zero-2-0",
+    "dormagen": "dl-de/zero-2-0",
+    "osm47": "ODbL-1.0",
+    "wd47": "CC0-1.0",
+    "leipzig47": "dl-de/by-2-0 AND ODbL-1.0",
+    "wp47": "CC-BY-SA-4.0",
+    "wpgeo47": "CC-BY-SA-4.0 AND ODbL-1.0",
+    "essen": "dl-de/by-2-0",
+    "duisburg": "CC-BY-3.0-DE",
+    "madrid": "CC-BY-4.0",
+    "muenchen": "LicenseRef-permiso-escrito-solo-mapa",
+    "wien_sde": "LicenseRef-permiso-escrito-solo-mapa",
+    "leipzig_ab": "LicenseRef-permiso-escrito-solo-mapa",
+    "kiel": "CC-BY-4.0",
+    "wesel": "dl-de/zero-2-0",
+    "hamburg": "LicenseRef-permiso-escrito-solo-mapa",
+    "penzberg": "CC-BY-4.0 AND ODbL-1.0",
+}
 
 def dumps(o):
     return json.dumps(o, ensure_ascii=False, separators=(',', ':'))
@@ -35,12 +76,25 @@ def added_files():
 def sources():
     return ['data/stones.json'] + [f for _, f in added_files()] + ['data/align-v24.json']
 
-def load_items():
+def load_items_with_provenance():
     base = json.load(open(os.path.join(ROOT, 'data/stones.json'), encoding='utf-8'))
     items = [(s, 0) for s in base['stones']]
+    prov = {str(s['id']): ('odbl', SOURCE_LICENSES['odbl']) for s in base['stones']}
+    attrs = []
+    for a in (base.get('meta') or {}).get('attribution') or []:
+        if a not in attrs: attrs.append(a)
     for key, f in added_files():
         j = json.load(open(os.path.join(ROOT, f), encoding='utf-8'))
-        items += [(s, 1) for s in j.get('stones', [])]
+        lic = SOURCE_LICENSES.get(key) or ((j.get('meta') or {}).get('license') or 'unknown')
+        for s in j.get('stones', []):
+            items.append((s, 1))
+            prov[str(s['id'])] = (key, lic)
+        for a in (j.get('meta') or {}).get('attribution') or []:
+            if a not in attrs: attrs.append(a)
+    return items, prov, attrs
+
+def load_items():
+    items, _, _ = load_items_with_provenance()
     return items
 
 def pos(s):
@@ -86,7 +140,6 @@ def build_tiles(items, align):
         a, b = bisect.bisect_left(las, so - BUF_LA), bisect.bisect_right(las, n + BUF_LA)
         sel = sorted(i for i in order[a:b] if so - BUF_LA <= P[i][0] < n + BUF_LA and w - BUF_LO <= P[i][1] < e + BUF_LO)
         base_i = [i for i in sel if not items[i][1]]; add_i = [i for i in sel if items[i][1]]
-        # entradas de data/align-v24.json que tocan alguna placa de la tesela (núcleo o búfer); el cliente las aplica solo si tiene el grupo entero
         ids_here = {str(items[i][0]['id']) for i in sel}
         al = [g for g in align['g'] if any(str(x) in ids_here for x in g[4:])]
         placed += sum(1 for g in al if w <= g[1] / S < e and so <= g[0] / S < n)
@@ -106,32 +159,36 @@ def build_ids(items, core_tile):
     return {'%02d.json' % k: dumps(v) for k, v in enumerate(shards)}
 
 def source_parts():
-    items = load_items()
+    items, prov, attrs = load_items_with_provenance()
     align = json.load(open(os.path.join(ROOT, 'data/align-v24.json'), encoding='utf-8'))
     files, index, core_tile = build_tiles(items, align)
     ids = build_ids(items, core_tile)
     src = {p: sha(os.path.join(ROOT, p)) for p in sources()}
-    return items, align, files, index, core_tile, ids, src
+    return items, align, files, index, core_tile, ids, src, prov, attrs
 
 def q(x): return int(round(x * S))
 
-def build_ref_parts(ref, items, align, index, core_tile, src):
+def build_ref_parts(ref, items, align, index, core_tile, src, prov, attrs):
     assert len(items) == ref['ndata'], (len(items), ref['ndata'])
     tile_of = {str(s['id']): core_tile[i] for i, (s, _) in enumerate(items)}
-    # puntos: mismo orden que VISIBLE (el agrupado de cuadros de MapLibre depende del orden)
     pts, px, pa, po = [], [], 0, 0
     for k, (lo, la) in enumerate(ref['pts']):
         a, o = q(la), q(lo)
-        if a / S != la or o / S != lo: px.append([k, la, lo])     # no cabe exacto en ×1e7: valor exacto aparte
+        if a / S != la or o / S != lo: px.append([k, la, lo])
         pts += [a - pa, o - po]; pa, po = a, o
     lights = []
-    for lo, la, n in ref['lights']: lights += [q(la), q(lo), n]  # luces de casa: centro del grupo redondeado a 1 cm
+    for lo, la, n in ref['lights']: lights += [q(la), q(lo), n]
     sr = ref['search']
     assert len(sr) == ref['nvis'] == len(ref['pts'])
     col = lambda k: [r[k] for r in sr]
     search = {'v': 38, 'id': col(0), 'n': col(1), 'a': col(2), 'sub': col(3), 'c': col(4), 'cc': col(5), 'b': col(6), 'p': col(7),
-              't': [tile_of[r[0]] for r in sr]}
-    lite = {'v': 38, 'meta': ref['meta'], 'n': ref['nvis'], 'ndata': ref['ndata'], 'q': S,
+              't': [tile_of[r[0]] for r in sr],
+              'src': [prov[r[0]][0] for r in sr],
+              'lic': [prov[r[0]][1] for r in sr]}
+    meta = dict(ref['meta'])
+    meta['license'] = MIXED_LICENSE
+    meta['attribution'] = attrs
+    lite = {'v': 38, 'meta': meta, 'n': ref['nvis'], 'ndata': ref['ndata'], 'q': S,
             'countries': [[c['cc'], c['n'], c['w'], c['s'], c['e'], c['nn']] for c in ref['countries']],
             'cities': ref['cities'], 'a0': ref['a0'], 'tiles': index, 'align_step': align['step'],
             'nshard': NSHARD, 'src': src}
@@ -140,7 +197,6 @@ def build_ref_parts(ref, items, align, index, core_tile, src):
     return lite, out
 
 def finish_lite(lite, out, files, ids):
-    # tamaño (gzip, como lo sirve GitHub Pages) de «Guardar el mapa para usarlo sin conexión»: resumen, búsqueda, ids y teselas
     gz = lambda t: len(gzip.compress(t.encode('utf-8'), 6, mtime=0))
     tot = sum(gz(t) for t in list(out.values()) + list(files.values()) + list(ids.values())) + gz(dumps(lite))
     lite['offline_mb'] = max(1, round(tot / 1e6))
@@ -152,14 +208,14 @@ def write_all(out, top, files, ids):
     for sub, group in (('tiles', files), ('ids', ids)):
         d = os.path.join(out, sub)
         for f in os.listdir(d):
-            if f not in group: os.remove(os.path.join(d, f))     # solo dentro de data/v38/<sub>/ (archivos generados)
+            if f not in group: os.remove(os.path.join(d, f))
         for f, txt in group.items(): open(os.path.join(d, f), 'w', encoding='utf-8').write(txt)
     for f, txt in top.items(): open(os.path.join(out, f), 'w', encoding='utf-8').write(txt)
 
 def cmd_build(ref_path, out):
     ref = json.load(open(ref_path, encoding='utf-8'))
-    items, align, files, index, core_tile, ids, src = source_parts()
-    lite, top = build_ref_parts(ref, items, align, index, core_tile, src)
+    items, align, files, index, core_tile, ids, src, prov, attrs = source_parts()
+    lite, top = build_ref_parts(ref, items, align, index, core_tile, src, prov, attrs)
     top = finish_lite(lite, top, files, ids)
     write_all(out, top, files, ids)
     tot = sum(len(t.encode()) for t in files.values())
@@ -167,14 +223,35 @@ def cmd_build(ref_path, out):
           f'max {max(i[5] for i in index)}; lite {len(top["lite.json"].encode())/1e3:.0f} KB, points {len(top["points.json"].encode())/1e3:.0f} KB, '
           f'search {len(top["search.json"].encode())/1e6:.2f} MB')
 
+def cmd_refresh_meta():
+    """Actualiza columnas src/lic en data/v38/search.json y meta.license/meta.attribution en data/v38/lite.json sin tocar puntos/teselas."""
+    out = os.path.join(ROOT, 'data/v38')
+    items, align, files, index, core_tile, ids, src, prov, attrs = source_parts()
+    lite = json.load(open(os.path.join(out, 'lite.json'), encoding='utf-8'))
+    points_txt = open(os.path.join(out, 'points.json'), encoding='utf-8').read()
+    search = json.load(open(os.path.join(out, 'search.json'), encoding='utf-8'))
+    search['src'] = [prov[sid][0] for sid in search['id']]
+    search['lic'] = [prov[sid][1] for sid in search['id']]
+    lite['meta']['license'] = MIXED_LICENSE
+    lite['meta']['attribution'] = attrs
+    top = {'points.json': points_txt, 'search.json': dumps(search)}
+    top = finish_lite(lite, top, files, ids)
+    for fn in ('lite.json', 'search.json'):
+        open(os.path.join(out, fn), 'w', encoding='utf-8').write(top[fn])
+    print(f'v38 refresh-meta OK: search src/lic ({len(search["id"])} filas), lite.meta.attribution ({len(attrs)} fuentes)')
+
 def cmd_check():
     out = os.path.join(ROOT, 'data/v38'); err = []
     lite = json.load(open(os.path.join(out, 'lite.json'), encoding='utf-8'))
     points = json.load(open(os.path.join(out, 'points.json'), encoding='utf-8'))
     search = json.load(open(os.path.join(out, 'search.json'), encoding='utf-8'))
-    items, align, files, index, core_tile, ids, src = source_parts()
+    items, align, files, index, core_tile, ids, src, prov, attrs = source_parts()
     if lite['src'] != src:
         err.append('las fuentes cambiaron y data/v38 no se regeneró: ' + ', '.join(p for p in src if lite['src'].get(p) != src[p]))
+    if lite['meta'].get('license') != MIXED_LICENSE:
+        err.append('lite.json: meta.license no declara colección mixta actualizada')
+    if lite['meta'].get('attribution') != attrs:
+        err.append('lite.json: meta.attribution no cubre todas las fuentes actuales')
     for sub, group in (('tiles', files), ('ids', ids)):
         have = set(os.listdir(os.path.join(out, sub)))
         if have != set(group): err.append(f'{sub}: archivos distintos ({len(have ^ set(group))})')
@@ -185,12 +262,15 @@ def cmd_check():
     if lite['ndata'] != len(items): err.append('ndata')
     if sum(c[1] for c in lite['countries']) != len(items): err.append('suma de países != placas')
     if len(points['pts']) != 2 * lite['n'] or len(search['id']) != lite['n']: err.append('n de puntos/búsqueda')
+    if search.get('src') != [prov[sid][0] for sid in search['id']]:
+        err.append('search.json: columna src ausente o incoherente con las fuentes')
+    if search.get('lic') != [prov[sid][1] for sid in search['id']]:
+        err.append('search.json: columna lic ausente o incoherente con las fuentes')
     if sum(c[0] for c in lite['a0']) != lite['n']: err.append('suma de a0 != visibles')
     tile_of = {str(s['id']): core_tile[i] for i, (s, _) in enumerate(items)}
     bad = [i for i, sid in enumerate(search['id']) if tile_of.get(sid) != search['t'][i]]
     if bad: err.append(f'búsqueda: {len(bad)} placas con tesela distinta')
     if len(set(search['id'])) != len(search['id']): err.append('búsqueda: ids repetidos')
-    # cada placa visible está en el índice de búsqueda y su punto cae dentro del búfer de su tesela
     Q = points['q']; la = lo = 0; px = {k: (a, o) for k, a, o in points['px']}
     for k in range(lite['n']):
         la += points['pts'][2 * k]; lo += points['pts'][2 * k + 1]
@@ -200,12 +280,14 @@ def cmd_check():
     if err:
         print('FALLA v38 split check:\n  ' + '\n  '.join(err[:20])); sys.exit(1)
     print(f'OK v38 split check: fuentes sin cambios (sha256 de {len(src)} archivos), {len(files)} teselas y {len(ids)} trozos de ids '
-          f'idénticos al regenerarlos, {lite["n"]} puntos/entradas de búsqueda coherentes')
+          f'idénticos al regenerarlos, {lite["n"]} puntos/entradas de búsqueda (con src y lic) coherentes')
 
 if __name__ == '__main__':
     if len(sys.argv) >= 3 and sys.argv[1] == 'build':
         out = sys.argv[sys.argv.index('--out') + 1] if '--out' in sys.argv else os.path.join(ROOT, 'data/v38')
         cmd_build(sys.argv[2], out)
+    elif len(sys.argv) == 2 and sys.argv[1] == 'refresh-meta':
+        cmd_refresh_meta()
     elif len(sys.argv) == 2 and sys.argv[1] == 'check':
         cmd_check()
     else:

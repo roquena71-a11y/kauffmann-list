@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"bei",
 "rows":[
 ["beicht","wd-Q104222296","Edith Beicht",1895,null,null,"bei"],
@@ -134,7 +134,6 @@
 ["beinkolesova","wd-Q104222514","Markéta Beinkolesová",1888,null,null,"bei"],
 ["beinkolesova","wd-Q104222517","Růžena Beinkolesová",1885,null,null,"bei"],
 ["beirach","wd-Q104703864","Beirach Hessel",1866,1942,"Konzentrationslager Theresienstadt","hes"],
-["beischl","wd-Q112916493","Karl Beischl",1918,null,null,"bei"],
 ["beiser","wd-Q104222520","Bedřich Beiser",1881,null,null,"bei"],
 ["beiser","wd-Q104222522","Bertha Beiser",1871,1943,"Ghetto Theresienstadt","bei"],
 ["beiser","wd-Q104222525","Joel Beiser",1872,1943,"Terezín","bei"],

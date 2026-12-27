@@ -13,11 +13,12 @@
   "license_family": "cc-by-4",
   "id_prefix": "cdec",
   "priority": 20,
-  "default_fate": "died_in_persecution",
   "record_url_template": "https://dati.cdec.it/lod/shoah/person/{id}",
   "link_label": "Fondazione CDEC — I nomi della Shoah Italiana",
   "input": {
     "dir": "data/cdec",
-    "strip_prefix": "cdec-"
+    "strip_prefix": "cdec-",
+    "evidence_file": "pipeline/lamparas_evidence.json",
+    "evidence_key": "cdec_italia"
   }
 }

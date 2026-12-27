@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"koz",
 "rows":[
 ["wd-Q115744714","Marian Kozacz",1904,null,null,null,"koz"],
@@ -18,7 +18,6 @@
 ["wd-Q95457288","Jaroslav Kozel",1919,null,null,null,"koz"],
 ["wd-Q105526728","Františka Kozelková",1901,null,null,null,"koz"],
 ["wd-Q115690892","Stanislaus Koželuch",1910,null,null,null,"koz"],
-["wd-Q115690893","Henryk Kozerski",1925,null,null,null,"koz"],
 ["wd-Q94975734","Rivka Kozhokaru",null,"Rumänien",46.0,25.0,"koz"],
 ["wd-Q115744200","Józef Kozicki",1907,null,null,null,"koz"],
 ["wd-Q115752479","Edward Kozioł",1914,null,null,null,"koz"],

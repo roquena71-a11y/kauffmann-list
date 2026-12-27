@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ob",
 "rows":[
 ["obarowski","wd-Q115745026","Jan Obarowski",1897,1944,null,"ob"],
@@ -73,7 +73,6 @@
 ["oboril","wd-Q115737407","Jan Obořil",1900,1942,null,"ob"],
 ["obritzki","wd-Q105454874","Ruchel Obritzki",1876,null,null,"ob"],
 ["obrzadek","wd-Q116698894","Konstanty Obrządek ?",1901,1945,null,"kon"],
-["obselka","wd-Q106471016","Josef Obselka",1916,null,null,"ob"],
 ["obst","wd-Q105454875","Arthur Obst",1875,null,null,"ob"],
 ["obst","wd-Q105471016","Ernst Obst",1901,1945,"KZ Dachau","ob"],
 ["obst","wd-Q115694442","Feliks Obst",1904,null,null,"ob"],

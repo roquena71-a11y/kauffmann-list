@@ -2,7 +2,7 @@
 "count":67,
 "country":"PL",
 "label":"KZ Stutthof",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
@@ -71,7 +71,7 @@
 ["wd-Q95113720","Shorel Lipskind",1886,1945,"KZ Stutthof","lip"],
 ["wd-Q106819517","Stefanie Aufrichtig",1899,1944,"KZ Stutthof","au"],
 ["wd-Q123721441","Thea Westfeld",1899,1944,"KZ Stutthof","wes"],
-["wd-Q95108417","Tzila Derchin",1903,1944,"KZ Stutthof","der"],
+["wd-Q95108417","Tzila Derchin",1903,1944,"KZ Stutthof","de"],
 ["wd-Q95107484","Yitzkhak Ioakhim",1913,1945,"KZ Stutthof","i"]
 ],
 "slug":"kz-stutthof"}

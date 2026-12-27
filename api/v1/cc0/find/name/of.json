@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"of",
 "rows":[
 ["ofenbach","wd-Q105656758","Musia Ofenbach",1932,null,null,"of"],
@@ -41,7 +41,6 @@
 ["offnerova","wd-Q105642018","Josefina Offnerová",1868,1942,"Konzentrationslager Theresienstadt","of"],
 ["offnerova","wd-Q105652102","Regina Offnerová",1891,null,null,"of"],
 ["ofner","wd-Q105568154","Alfred Ofner",1874,1942,"Konzentrationslager Theresienstadt","of"],
-["ofner","wd-Q111978449","Alfred Ofner",1919,null,null,"of"],
 ["ofner","wd-Q105568158","Arnošt Ofner",1896,null,null,"of"],
 ["ofner","wd-Q105568163","Erich Ofner",1917,null,null,"of"],
 ["ofner","wd-Q105568165","Ervín Ofner",1908,null,null,"of"],

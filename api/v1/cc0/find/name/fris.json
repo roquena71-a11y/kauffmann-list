@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"fris",
 "rows":[
 ["fris","wd-Q95122361","Berl Fris",null,1945,"Kutno","fris"],
@@ -182,7 +182,6 @@
 ["frischova","wd-Q104656321","Hedvika Frischová",1879,null,null,"fris"],
 ["frischova","wd-Q104656320","Helena Frischová",1921,null,null,"fris"],
 ["frischova","wd-Q104656322","Hilda Frischová",1890,null,null,"fris"],
-["frischova","wd-Q104656325","Ida Frischová",1875,1932,null,"fris"],
 ["frischova","wd-Q104656327","Jana Frischová",1890,null,null,"fris"],
 ["frischova","wd-Q104653584","Karolina Frischová",1900,null,null,"fris"],
 ["frischova","wd-Q104656335","Karolina Frischová",1895,null,null,"fris"],

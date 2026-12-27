@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"sid",
 "rows":[
 ["sida","wd-Q111986470","Bohuslav Šída",1884,1944,null,"sid"],
@@ -27,7 +27,6 @@
 ["sidlofova","wd-Q105611353","Marta Šidlofová",1904,null,null,"sid"],
 ["sidlofova","wd-Q105611354","Marta Šidlofová",1904,null,null,"sid"],
 ["sidlova","wd-Q105611338","Serena Šidlová",1897,null,null,"sid"],
-["sidney","wd-Q106781071","Sidney Mermelstein",1921,null,null,"mer"],
 ["sidon","wd-Q105504094","Adolf Sidon",1865,null,"Vernichtungslager Treblinka","sid"],
 ["sidon","wd-Q106821889","Alexander Sidon",1896,1944,null,"sid"],
 ["sidon","wd-Q105601825","Cäcilie Sidon",1886,null,null,"sid"],
@@ -137,7 +136,6 @@
 ["sidonie","wd-Q105640053","Sidonie Wolfensteinová",1911,null,null,"wolfe"],
 ["sidonius","wd-Q104547789","Sidonius Fischer",1921,null,null,"fische"],
 ["sidonius","wd-Q104809664","Sidonius Hönigsfeld",1934,null,null,"hon"],
-["sidonius","wd-Q111724515","Sidonius Jelinek",1921,null,null,"je"],
 ["sidonova","wd-Q105601828","Pavla Sidonová",1889,1943,"Konzentrationslager Theresienstadt","sid"],
 ["sidonova","wd-Q105652364","Viola Sidonová",1905,null,null,"sid"],
 ["sidor","wd-Q105564839","Sidor Mindlin",1895,null,null,"mi"],

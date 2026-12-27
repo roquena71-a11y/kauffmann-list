@@ -1,7 +1,7 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":75,
+"count":74,
 "kind":"birth",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
@@ -72,7 +72,6 @@
 ["wd-Q104411748","Tomáš Brada",1943,null,null,"brad"],
 ["wd-Q104706395","Tomáš Petr Heller",1943,null,null,"helle"],
 ["wd-Q105593667","Tomáš Rosenkranz",1943,null,null,"rosenk"],
-["wd-Q106469351","Uri Davidsohn",1943,null,null,"da"],
 ["wd-Q105616318","Věra Vodičková",1943,1943,"Konzentrationslager Theresienstadt","vo"],
 ["wd-Q104420012","Viktor Jochanan Buzaglo",1943,1944,"KZ Auschwitz","buz"],
 ["wd-Q105580010","Vilém Ritter",1943,null,null,"rit"],

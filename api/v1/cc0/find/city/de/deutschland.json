@@ -2,7 +2,7 @@
 "count":20,
 "country":"DE",
 "label":"Deutschland",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
@@ -20,7 +20,7 @@
 ["wd-Q94976706","Meir Einhorn",1898,1945,"Deutschland","ein"],
 ["wd-Q95126996","Rishka Lipnik",1892,1942,"Deutschland","lip"],
 ["wd-Q95128067","Rivka Rozenshein",1925,1942,"Deutschland","roz"],
-["wd-Q94977276","Samuil Denes",1872,1944,"Deutschland","den"],
+["wd-Q94977276","Samuil Denes",1872,1944,"Deutschland","de"],
 ["wd-Q95109319","Vila Nussenfeld",1919,1944,"Deutschland","nu"],
 ["wd-Q94977006","Yekutiel Zeidenfeld",1921,1944,"Deutschland","ze"],
 ["wd-Q94975644","Yosef Fuks",1914,1944,"Deutschland","fuk"],

@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"sv",
 "rows":[
 ["wd-Q89370767","Jan Švábeník",1886,null,null,null,"sv"],
@@ -21,7 +21,6 @@
 ["wd-Q105613885","Juda Hersch Švartz",1893,null,null,null,"sv"],
 ["wd-Q104779215","František Svátek",1914,null,null,null,"sv"],
 ["wd-Q105611215","Kamila Svátková",1883,null,null,null,"sv"],
-["wd-Q95441728","Josef Svatoň",1922,null,null,null,"sv"],
 ["wd-Q111985322","František Svatoš",1902,null,null,null,"sv"],
 ["wd-Q111985321","Josef Svatoš",1896,null,null,null,"sv"],
 ["wd-Q111985320","Rudolf Svatoš",1905,null,null,null,"sv"],
@@ -44,7 +43,6 @@
 ["wd-Q112968947","František Svoboda",1894,null,null,null,"sv"],
 ["wd-Q105611220","Gustav Svoboda",1875,null,null,null,"sv"],
 ["wd-Q111985329","Jan Svoboda",1900,null,null,null,"sv"],
-["wd-Q12023148","Jan Svoboda",1922,null,null,null,"sv"],
 ["wd-Q105611226","Jindřich Svoboda",1889,null,null,null,"sv"],
 ["wd-Q125695259","Jiří Svoboda",1923,null,null,null,"sv"],
 ["wd-Q105611227","Josef Svoboda",1872,null,null,null,"sv"],

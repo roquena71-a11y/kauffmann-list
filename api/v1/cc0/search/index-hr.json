@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"hr",
 "rows":[
 ["wd-Q110897640","Eduard Hrabák",1914,"Wien",48.20833,16.3725,"hr"],
@@ -10,7 +10,6 @@
 ["wd-Q112859648","Vojtěch Hradecký",1893,null,null,null,"hr"],
 ["wd-Q116194854","Alois Hradil",1909,null,null,null,"hr"],
 ["wd-Q115744268","Josef Hradil",1890,null,null,null,"hr"],
-["wd-Q106658773","Ladislav Hradil",1924,null,null,null,"hr"],
 ["wd-Q104810810","Růžena Hradilová",1871,null,null,null,"hr"],
 ["wd-Q115736854","Ludvík Hrazdíra",1903,null,null,null,"hr"],
 ["wd-Q111962163","Richard Hrazdira",1912,null,null,null,"hr"],
@@ -22,7 +21,6 @@
 ["wd-Q111962168","Jan Hrdlička",1913,null,null,null,"hr"],
 ["wd-Q111984597","Jiří Hrdlička",1922,null,null,null,"hr"],
 ["wd-Q104810820","Josef Hrdlička",1922,null,null,null,"hr"],
-["wd-Q111977957","Karel Hrdlička",1920,null,null,null,"hr"],
 ["wd-Q95099428","Karel Hrdlička",1884,null,null,null,"hr"],
 ["wd-Q104810823","Max Hrdlička",1870,null,null,null,"hr"],
 ["wd-Q104810816","Alžběta Hrdličková",1890,null,null,null,"hr"],
@@ -53,7 +51,6 @@
 ["wd-Q95453984","František Hrušák",1890,null,null,null,"hr"],
 ["wd-Q115736870","František Hruška",1901,null,null,null,"hr"],
 ["wd-Q106820622","Georg Hruska",1922,null,null,null,"hr"],
-["wd-Q106658891","Miloslav Hruška",1925,null,null,null,"hr"],
 ["wd-Q111984605","Anna Hrušková",1876,null,null,null,"hr"],
 ["wd-Q104810830","Kamila Hrušková",1884,"Konzentrationslager Theresienstadt",50.51028,14.14972,"hr"],
 ["wd-Q100943579","Edward Hryniewicz",1906,null,null,null,"hr"]

@@ -1,8 +1,7 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"lej",
 "rows":[
-["leja","wd-Q106467023","Leja Dojlidzka",null,null,null,"do"],
 ["leja","wd-Q95110871","Leja Fichtrajber",1917,1942,"Włodawa","fic"],
 ["leja","wd-Q105656903","Leja Klibowska",1934,null,null,"kli"],
 ["leja","wd-Q105656902","Leja Kopyta",1936,null,null,"kop"],
@@ -19,7 +18,6 @@
 ["lejb","wd-Q104446739","Lejb Dynowicz",1932,null,null,"dy"],
 ["lejb","wd-Q104446738","Lejb Elkes",1932,null,null,"el"],
 ["lejb","wd-Q104544388","Lejb Flikier",1932,null,null,"fli"],
-["lejb","wd-Q106467033","Lejb Goelman",null,null,null,"golm"],
 ["lejb","wd-Q104685991","Lejb Grynszpan",1931,null,null,"gre"],
 ["lejb","wd-Q104806392","Lejb Jezierski",1932,null,null,"je"],
 ["lejb","wd-Q105657260","Lejb Kaufman",1931,null,null,"kau"],

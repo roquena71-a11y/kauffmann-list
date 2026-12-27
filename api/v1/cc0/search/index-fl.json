@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"fl",
 "rows":[
 ["wd-Q104543662","Richard Flaaschner",1874,null,null,null,"fla"],
@@ -697,7 +697,6 @@
 ["wd-Q104548379","Arnošt Florczyk",1915,"Konzentrationslager Theresienstadt",50.51028,14.14972,"flo"],
 ["wd-Q104548381","Leopold Florczyk",1913,null,null,null,"flo"],
 ["wd-Q78578910","Jan Florian",1897,null,null,null,"flo"],
-["wd-Q115686311","Josef Florian",1927,null,null,null,"flo"],
 ["wd-Q115752380","Zbigniew Florkowski",1914,null,null,null,"flo"],
 ["wd-Q104548354","Edita Florová",1926,null,null,null,"flo"],
 ["wd-Q104548355","Hermína Florová",1902,null,null,null,"flo"],

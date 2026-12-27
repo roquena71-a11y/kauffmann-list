@@ -69,6 +69,9 @@ jobs:
       - name: Validar
         run: python3 -m pipeline validate
 
+      - name: Comprobar propagación de retiradas (suppressed.json)
+        run: python3 tests/suppressed-propagation-check.py
+
       # Falla si el JSON para agentes no cuadra: sha256, JSON parseable (todo api/), recuentos, fechas, versión.
       - name: Comprobar el JSON para agentes
         run: python3 tests/agentes-json-check.py --site . --full
@@ -93,11 +96,27 @@ jobs:
       - name: Comprobar el resumen de la carga rápida (v38)
         run: python3 tests/v38/split.py check
 
-      - name: Montar el sitio
+      - name: Montar el sitio (lista blanca estricta — Fase 0 H-02/A3/H-08)
         run: |
-          mkdir _site
-          rsync -a --exclude '.git' --exclude '.github' --exclude '_site' \
-                   --exclude 'pipeline' --exclude 'docs' --exclude 'tests' --exclude 'contador' --exclude '__pycache__' ./ _site/
+          rm -rf _site && mkdir -p _site
+          # Archivos raíz estrictamente públicos (excluye _v47.._v56, tools, informes, colaboracion, capturas, shots, ESTADO-*, INFORME-*, *.csv)
+          for f in .nojekyll 404.html LICENCIAS.md index.html impressum.html datenschutz.html correcciones.html \
+                   app3d.js columns.js counter.js dedupe.js imagery.js lamparas.js mapui.js mejoras.js people.js plaquetext.js source-links.js sw.js \
+                   legal.css mapui.css style.css style3d.css manifest.webmanifest \
+                   kauffmann-list.jsonld llms.txt llms-full.txt robots.txt sitemap.xml; do
+            [ -f "$f" ] && cp -a "$f" _site/
+          done
+          # Carpetas públicas permitidas
+          for d in .well-known 2d api fonts geo icons media proyecto vendor; do
+            [ -d "$d" ] && rsync -a --exclude '__pycache__' "$d/" "_site/$d/"
+          done
+          # data/ excluyendo archivos de descarga masiva de socios con permiso limitado (A3: 2.045 filas)
+          rsync -a --exclude '__pycache__' \
+                   --exclude 'hamburg-added-*.json' \
+                   --exclude 'muenchen-added-*.json' \
+                   --exclude 'wiensde-added-*.json' \
+                   --exclude 'leipzigab-added-*.json' \
+                   data/ _site/data/
 
       - uses: actions/configure-pages@v5
 

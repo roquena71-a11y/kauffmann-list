@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"wr",
 "rows":[
 ["wd-Q105517926","Eleonora Haaseová Wranau",1901,null,null,null,"wr"],
@@ -20,7 +20,6 @@
 ["wd-Q115744922","Walenty Wróbel",1901,null,null,null,"wr"],
 ["wd-Q115752441","Franciszek Wróblewski",1898,null,null,null,"wr"],
 ["wd-Q115738303","Wacław Wróblewski",1900,null,null,null,"wr"],
-["wd-Q106467183","Judes Wrona",null,null,null,null,"wr"],
 ["wd-Q105513415","Lev Wrona",1911,null,null,null,"wr"],
 ["wd-Q105657247","Rochla Wrona",1933,"Białystok",53.13236,23.16867,"wr"],
 ["wd-Q115737994","Stanisław Wronka",1901,null,null,null,"wr"],
@@ -40,7 +39,5 @@
 ["wd-Q105462467","Celina Wrzeszynski",1870,"Posen",52.40833,16.93361,"wr"],
 ["wd-Q95114053","Tova Wrzonski",1920,"Łódź",51.75,19.46667,"wr"],
 ["wd-Q94977153","Yaakov Wrzonski",1910,"Łódź",51.75,19.46667,"wr"],
-["wd-Q115715851","Jan Wrzosek",1921,null,null,null,"wr"],
-["wd-Q115746390","Władysław Wrzosek",1895,null,null,null,"wr"],
-["wd-Q115715852","Kajetan Wrzoskowicz",1928,null,null,null,"wr"]
+["wd-Q115746390","Władysław Wrzosek",1895,null,null,null,"wr"]
 ]}

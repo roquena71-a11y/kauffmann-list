@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"alz",
 "rows":[
 ["alzbeta","wd-Q104207308","Alžběta Abelesová",1871,null,null,"ab"],
@@ -49,7 +49,7 @@
 ["alzbeta","wd-Q104422610","Alžběta Bunzlová",1860,1942,"Konzentrationslager Theresienstadt","bun"],
 ["alzbeta","wd-Q104422671","Alžběta Buschová",1907,null,null,"bus"],
 ["alzbeta","wd-Q104423168","Alžběta Dahlová",1891,null,null,"da"],
-["alzbeta","wd-Q104446754","Alžběta Deutschová",1903,1942,"KZ Auschwitz","deu"],
+["alzbeta","wd-Q104446754","Alžběta Deutschová",1903,1942,"KZ Auschwitz","de"],
 ["alzbeta","wd-Q104447849","Alžběta Dombiová",1927,null,null,"do"],
 ["alzbeta","wd-Q104447940","Alžběta Drachová",1900,null,null,"dr"],
 ["alzbeta","wd-Q104448285","Alžběta Dükerová",1888,null,null,"du"],
@@ -100,7 +100,6 @@
 ["alzbeta","wd-Q104656033","Alžběta Friedmannová",1888,null,null,"friedm"],
 ["alzbeta","wd-Q104656034","Alžběta Friedmannová",1907,null,null,"friedm"],
 ["alzbeta","wd-Q104655477","Alžběta Friedová",1890,null,null,"friedo"],
-["alzbeta","wd-Q106469600","Alžběta Frintová",1922,null,null,"frin"],
 ["alzbeta","wd-Q104656375","Alžběta Frischmannová",1887,null,null,"fris"],
 ["alzbeta","wd-Q104656595","Alžběta Frühzeitigová",1905,null,null,"fru"],
 ["alzbeta","wd-Q104656806","Alžběta Fuchsová",1888,null,null,"fuc"],

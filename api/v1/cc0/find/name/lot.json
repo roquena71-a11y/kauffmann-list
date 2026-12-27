@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"lot",
 "rows":[
 ["lot","wd-Q105391940","Lot Seelig",1862,1942,"Konzentrationslager Theresienstadt","see"],
@@ -168,7 +168,6 @@
 ["lotte","wd-Q105521119","Lotte Kleinová",1867,1943,"Konzentrationslager Theresienstadt","kleino"],
 ["lotte","wd-Q105642734","Lotte Kohnová",1872,null,null,"kohnov"],
 ["lotte","wd-Q105651840","Lotte Koppelová",1907,null,null,"kop"],
-["lotte","wd-Q123258467","Lotte Krakauer",1937,null,null,"krak"],
 ["lotte","wd-Q105527475","Lotte Krausová",1898,1945,null,"krauso"],
 ["lotte","wd-Q105466323","Lotte Landau",1898,null,null,"land"],
 ["lotte","wd-Q105361918","Lotte Leser",1887,null,null,"les"],
@@ -191,7 +190,6 @@
 ["lotte","wd-Q105642840","Lotte Renné Levyová",1929,null,null,"levy"],
 ["lotte","wd-Q105387906","Lotte Rosenberg",1908,null,null,"rosenb"],
 ["lotte","wd-Q105472922","Lotte Rosenstingl",1895,null,null,"rosens"],
-["lotte","wd-Q123412442","Lotte Rothenberg",1919,null,null,"rot"],
 ["lotte","wd-Q21031843","Lotte Rotholz",1923,1943,"KZ Auschwitz","rot"],
 ["lotte","wd-Q105389613","Lotte Salomon",1902,null,null,"sal"],
 ["lotte","wd-Q105604398","Lotte Spieglerová",1894,null,null,"spie"],

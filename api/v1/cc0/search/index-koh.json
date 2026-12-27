@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"koh",
 "rows":[
 ["wd-Q105355938","Adelheid Koh",1863,"Konzentrationslager Theresienstadt",50.51028,14.14972,"koh_"],
@@ -927,7 +927,6 @@
 ["wd-Q105465695","Siegfried Kohn",1874,"Konzentrationslager Theresienstadt",50.51028,14.14972,"kohn_"],
 ["wd-Q105643391","Siegfried Kohn",1875,null,null,null,"kohn_"],
 ["wd-Q106869986","Siegfried Kohn",1887,null,null,null,"kohn_"],
-["wd-Q106871101","Siegfried Kohn",1919,null,null,null,"kohn_"],
 ["wd-Q105465696","Sigmund Kohn",1869,"Wien",48.20833,16.3725,"kohn_"],
 ["wd-Q126811903","Sigmund Kohn",1877,"Inowrocław",52.79583,18.26111,"kohn_"],
 ["wd-Q105525137","Simon Kohn",1867,"Konzentrationslager Theresienstadt",50.51028,14.14972,"kohn_"],
@@ -1360,7 +1359,6 @@
 ["wd-Q105523934","Hana Kohnová",1939,"Jihlava",49.40028,15.59056,"kohnov"],
 ["wd-Q105523930","Hana Mirjam Kohnová",1931,"Prag",50.0875,14.42139,"kohnov"],
 ["wd-Q105523937","Hanna Kohnová",1942,"Konzentrationslager Theresienstadt",50.51028,14.14972,"kohnov"],
-["wd-Q111724363","Hanna Kohnová",1923,null,null,null,"kohnov"],
 ["wd-Q105523938","Hansi Kohnová",1905,null,null,null,"kohnov"],
 ["wd-Q105523952","Hedvika Kohnová",1869,"Konzentrationslager Theresienstadt",50.51028,14.14972,"kohnov"],
 ["wd-Q105523953","Hedvika Kohnová",1875,null,null,null,"kohnov"],

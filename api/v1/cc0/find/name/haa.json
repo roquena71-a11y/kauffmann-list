@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"haa",
 "rows":[
 ["haack","wd-Q104685909","Kurt Haack",1903,1945,null,"haa"],
@@ -17,7 +17,7 @@
 ["haake","wd-Q104684822","Bruno Haake",1874,1942,"Konzentrationslager Theresienstadt","haa"],
 ["haake","wd-Q104684825","Harriet Haake",1884,null,null,"lang"],
 ["haalman","wd-Q60252732","Philip Levie Haalman",1887,1942,null,"haa"],
-["haan","wd-Q106593324","Aron Haan {de}",1904,1945,null,"de_"],
+["haan","wd-Q106593324","Aron Haan {de}",1904,1945,null,"de"],
 ["haan","wd-Q105517733","Artur Haan",1878,null,null,"haa"],
 ["haan","wd-Q104685911","Asser Haan",1893,1945,"KZ Dachau","haa"],
 ["haan","wd-Q104687143","Emma Haan",1864,null,null,"haa"],
@@ -110,7 +110,6 @@
 ["haas","wd-Q105517801","František Haas",1909,null,null,"haa"],
 ["haas","wd-Q104687154","Franziska Haas",1878,null,null,"haa"],
 ["haas","wd-Q123200646","Friedrich Haas",1904,null,null,"haa"],
-["haas","wd-Q111724345","Fritz Haas",1927,null,null,"haa"],
 ["haas","wd-Q104687156","Gustav Haas",1875,1942,"Konzentrationslager Theresienstadt","haa"],
 ["haas","wd-Q105517809","Gustav Haas",1859,1942,"Konzentrationslager Theresienstadt","haa"],
 ["haas","wd-Q105517810","Gustav Haas",1866,1942,"Konzentrationslager Theresienstadt","haa"],

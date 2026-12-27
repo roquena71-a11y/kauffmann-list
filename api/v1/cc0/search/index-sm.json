@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"sm",
 "rows":[
 ["wd-Q95103471","František Šmakal",1896,null,null,null,"sm"],
@@ -27,8 +27,6 @@
 ["wd-Q105611399","Adéla Šmererová",1898,null,null,null,"sm"],
 ["wd-Q105642128","Sidonie Šmererová",1923,null,null,null,"sm"],
 ["wd-Q111985252","Antonín Smetana",1905,null,null,null,"sm"],
-["wd-Q111724413","Edith Smetana",1920,null,null,null,"sm"],
-["wd-Q111724523","Ernest Smetana",1929,null,null,null,"sm"],
 ["wd-Q105603683","Evžen Smetana",1900,null,null,null,"sm"],
 ["wd-Q105603682","Günter Smetana",1927,null,null,null,"sm"],
 ["wd-Q105603684","Hanuš Smetana",1899,"Mährisch Ostrau",49.8418,18.2916,"sm"],
@@ -64,7 +62,6 @@
 ["wd-Q94975898","Malka Smit",1897,"KZ Auschwitz",50.03583,19.17833,"sm"],
 ["wd-Q18746048","Josef Smítka",1919,null,null,null,"sm"],
 ["wd-Q105603703","Anna Smohlová",1872,null,null,null,"sm"],
-["wd-Q115705206","Jerzy Smolaga",1925,null,null,null,"sm"],
 ["wd-Q115744929","Stanisław Smolak",1917,null,null,null,"sm"],
 ["wd-Q4425151","Hirsch Smolar",1905,"Zambrów",52.98528,22.24222,"sm"],
 ["wd-Q111985253","Jaroslav Smolek",1912,null,null,null,"sm"],

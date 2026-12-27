@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"iw",
 "rows":[
 ["iwa","wd-Q104208728","Iwa Ajzenberg",1934,null,null,"aj"],
@@ -7,7 +7,6 @@
 ["iwan","wd-Q104808447","Gisela Iwan",1873,null,null,"i"],
 ["iwan","wd-Q104219539","Iwan Bauchwitz",1893,1943,"Terezín","bauc"],
 ["iwan","wd-Q105354501","Iwan Blumenhein",1897,null,null,"blu"],
-["iwan","wd-Q115683205","Iwan Bojko",1926,null,null,"boj"],
 ["iwan","wd-Q104543111","Iwan Fränkel",1886,null,null,"franke"],
 ["iwan","wd-Q104673866","Iwan Gross",1899,null,null,"gros"],
 ["iwan","wd-Q123685328","Iwan Isaak Valk",1896,1945,null,"va"],

@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"san",
 "rows":[
 ["sancer","wd-Q105611321","Hanuš Šancer",1922,null,null,"san"],
@@ -150,7 +150,6 @@
 ["sandor","wd-Q95106190","Sandor Frex",1898,1944,"KZ Auschwitz","frex"],
 ["sandor","wd-Q104690422","Sandor Grünfeld",1906,1945,"KZ Dachau","grunf"],
 ["sandor","wd-Q104687054","Sandor Günser",1862,1942,"Konzentrationslager Theresienstadt","gun"],
-["sandor","wd-Q106869954","Sandor Guttmann",null,null,null,"gutt"],
 ["sandor","wd-Q104703615","Sandor Heim",1871,1942,"Konzentrationslager Theresienstadt","hei"],
 ["sandor","wd-Q104703985","Sandor Hirschmann",1899,null,null,"hirsch"],
 ["sandor","wd-Q104805297","Sandor Kalmer",1892,null,null,"kal"],

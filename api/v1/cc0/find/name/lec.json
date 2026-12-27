@@ -1,10 +1,9 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"lec",
 "rows":[
 ["lech","wd-Q96212401","Aleksander Lech Kłopotowski",1895,1944,null,"klo"],
 ["lech","wd-Q115752119","Józef Lech",1919,1945,null,"lec"],
-["lech","wd-Q115688549","Lech Jedlecki",1923,null,null,"je"],
 ["lech","wd-Q115752281","Lech Obidziński",1927,1945,null,"ob"],
 ["lech","wd-Q115697745","Lech Rabski",1915,null,null,"rab"],
 ["lecheta","wd-Q115693602","Kazimierz Lecheta",1911,null,null,"lec"],
@@ -45,7 +44,6 @@
 ["lechnerova","wd-Q105556397","Valerie Lechnerová",1895,null,null,"lec"],
 ["lechnerova","wd-Q105556402","Věra Lechnerová",1931,null,null,"lec"],
 ["lechnerova","wd-Q105556403","Žofie Lechnerová",1858,1943,"Konzentrationslager Theresienstadt","lec"],
-["lechowicz","wd-Q102769067","Dyonizy Lechowicz",1927,null,null,"lec"],
 ["lechziner","wd-Q105361884","Amalie Lechziner",1877,null,null,"lec"],
 ["leckner","wd-Q106821039","Josef Leckner",1872,1943,null,"lec"],
 ["lecknerova","wd-Q105561615","Julie Lecknerová",1868,null,null,"lec"]

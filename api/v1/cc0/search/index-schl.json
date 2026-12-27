@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"schl",
 "rows":[
 ["wd-Q105390666","Dorothea Schlachcic",1865,"Konzentrationslager Theresienstadt",50.51028,14.14972,"schla"],
@@ -84,7 +84,6 @@
 ["wd-Q105597259","Julie Schleiferová",1870,null,null,null,"schle"],
 ["wd-Q105597260","Růžena Schleiferová",1905,null,null,null,"schle"],
 ["wd-Q105597261","Žofie Schleiferová",1878,null,null,null,"schle"],
-["wd-Q6286880","Joseph Schleifstein",1941,null,null,null,"schle"],
 ["wd-Q105597264","Egon J. Schleim",1899,null,null,null,"schle"],
 ["wd-Q105597268","Hugo Schleim",1869,"Konzentrationslager Theresienstadt",50.51028,14.14972,"schle"],
 ["wd-Q105597269","Josef Schleim",1920,null,null,null,"schle"],
@@ -757,7 +756,6 @@
 ["wd-Q105598609","Marie Schlosserová",1861,"Konzentrationslager Theresienstadt",50.51028,14.14972,"schlo"],
 ["wd-Q105598610","Marta Schlosserová",1893,null,null,null,"schlo"],
 ["wd-Q105598612","Renée Schlosserová",1935,"Trutnov",50.56105,15.9128,"schlo"],
-["wd-Q105591","Arthur Schloßmann",1867,null,null,null,"schlo"],
 ["wd-Q105502849","Ciwje Schlossmann",1869,null,null,null,"schlo"],
 ["wd-Q23710550","Joseph Schloßmann",1860,"Wiesenfeld",49.9936,9.68119,"schlo"],
 ["wd-Q105390929","Marianne Schlossmann",1861,"Konzentrationslager Theresienstadt",50.51028,14.14972,"schlo"],

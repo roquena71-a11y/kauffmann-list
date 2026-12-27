@@ -13,8 +13,9 @@
   "license_family": "cc0",
   "id_prefix": "wd",
   "priority": 25,
-  "default_fate": "died_in_persecution",
   "input": {
-    "dir": "data/lamparas"
+    "dir": "data/lamparas",
+    "evidence_file": "pipeline/lamparas_evidence.json",
+    "evidence_key": "lamparas_cc0"
   }
 }

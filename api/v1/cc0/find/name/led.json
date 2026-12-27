@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"led",
 "rows":[
 ["leda","wd-Q105656347","Emilie Zadick-Leda",1882,null,null,"za"],
@@ -125,7 +125,6 @@
 ["lederer","wd-Q105651932","František Lederer",1935,null,null,"ledere"],
 ["lederer","wd-Q105657887","František Lederer",1904,1941,"KZ Mauthausen","ledere"],
 ["lederer","wd-Q106821070","František Lederer",1896,1943,null,"ledere"],
-["lederer","wd-Q95181872","František Lederer",1930,null,null,"ledere"],
 ["lederer","wd-Q104543677","Frieda Fantl-Lederer",1890,null,null,"ledere"],
 ["lederer","wd-Q105361295","Frieda Lederer",1876,null,null,"ledere"],
 ["lederer","wd-Q105555809","Gerhard Lederer",1911,null,null,"ledere"],
@@ -355,7 +354,6 @@
 ["lederer","wd-Q105643858","Vilém Lederer",1879,null,null,"ledere"],
 ["lederer","wd-Q105643855","Walter Lederer",1907,null,null,"ledere"],
 ["lederer","wd-Q105643857","Walter Lederer",1916,null,null,"ledere"],
-["lederer","wd-Q111962282","Wolfgang Lederer",1918,null,null,"ledere"],
 ["lederer","wd-Q105556314","Zdeněk Lederer",1934,null,null,"ledere"],
 ["lederer","wd-Q105556318","Zikmund Lederer",1864,1942,"Konzentrationslager Theresienstadt","ledere"],
 ["lederer","wd-Q105556319","Zikmund Lederer",1880,null,null,"ledere"],
@@ -736,6 +734,5 @@
 ["lednerova","wd-Q105556330","Gusta Lednerová",1898,null,null,"ledn"],
 ["lednerova","wd-Q105556332","Olga Lednerová",1932,null,null,"ledn"],
 ["ledofsky","wd-Q116171309","Alfred Ledofsky",1879,1942,null,"ledo"],
-["ledofsky","wd-Q105651023","Geza Ledofsky",1876,null,null,"ledo"],
-["ledy","wd-Q115693615","Roger Ledy",1921,null,null,"ledy"]
+["ledofsky","wd-Q105651023","Geza Ledofsky",1876,null,null,"ledo"]
 ]}

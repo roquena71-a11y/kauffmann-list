@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"hek",
 "rows":[
 ["heks","wd-Q104705600","Emil Hekš",1885,null,null,"hek"],
@@ -26,7 +26,6 @@
 ["heksova","wd-Q104701001","Emma Hekšová",1892,null,null,"hek"],
 ["heksova","wd-Q104705602","Hana Hekšová",1919,null,null,"hek"],
 ["heksova","wd-Q104705603","Hermína Hekšová",1887,null,null,"hek"],
-["heksova","wd-Q104705604","Jana Hekšová",1921,null,null,"hek"],
 ["heksova","wd-Q104705610","Josefina Hekšová",1882,null,null,"hek"],
 ["heksova","wd-Q104705613","Karolína Hekšová",1906,null,null,"hek"],
 ["heksova","wd-Q104705614","Malvína Hekšová",1916,null,null,"hek"],

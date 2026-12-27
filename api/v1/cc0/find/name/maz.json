@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"maz",
 "rows":[
 ["mazanec","wd-Q107505734","Karel Mazanec",1897,null,null,"maz"],
@@ -9,8 +9,6 @@
 ["mazliach","wd-Q105564156","Jacques Mazliach",1885,null,null,"maz"],
 ["mazliach","wd-Q105469546","Paula Mazliach",1868,1943,"Konzentrationslager Theresienstadt","maz"],
 ["mazo","wd-Q105656646","Szejna Mazo",1935,null,null,"maz"],
-["mazur","wd-Q115693687","Edward Mazur",1924,null,null,"maz"],
-["mazur","wd-Q115693688","Janina Mazur",1917,null,null,"maz"],
 ["mazura","wd-Q105466402","Joachim Langbank-Mazura",1875,null,null,"lang"],
 ["mazurek","wd-Q115737384","Adam Mazurek",1902,1942,null,"maz"],
 ["mazurkiewicz","wd-Q115693689","Albin Mazurkiewicz",1896,null,null,"maz"],

@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ron",
 "rows":[
 ["rona","wd-Q105472647","Adele Rona",1871,1943,"Konzentrationslager Theresienstadt","ron"],
@@ -10,7 +10,6 @@
 ["ronaiova","wd-Q105580227","Magdalena Rónaiová",1902,null,null,"ron"],
 ["ronald","wd-Q105654215","Harry Ronald Rosenbaum",1944,1944,"KZ Auschwitz","rosenb"],
 ["ronald","wd-Q104248528","Ralph Ronald Belinfante",1936,1944,"KZ Auschwitz","bel"],
-["ronald","wd-Q106474785","Ronald Adler",1935,null,null,"adl"],
 ["ronald","wd-Q104409061","Ronald Bonn",1935,1944,"KZ Auschwitz","bon"],
 ["ronald","wd-Q105563464","Ronald Matějka",1929,null,null,"mat"],
 ["ronald","wd-Q105642154","Ronald Porges",1934,null,null,"por"],

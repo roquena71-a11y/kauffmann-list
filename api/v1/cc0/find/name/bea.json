@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"bea",
 "rows":[
 ["beamt","wd-Q104220361","Arnošt Beamt",1889,1944,"Konzentrationslager Theresienstadt","bea"],
@@ -47,7 +47,6 @@
 ["beatrix","wd-Q104655491","Beatrix Friedová",1885,null,null,"friedo"],
 ["beatrix","wd-Q104656302","Beatrix Frischová",1882,null,null,"fris"],
 ["beatrix","wd-Q104653221","Beatrix Fuchsová",1900,null,null,"fuc"],
-["beatrix","wd-Q106870859","Beatrix Häutler",1919,null,null,"hau"],
 ["beatrix","wd-Q104703732","Beatrix Hermann",1871,1943,"Konzentrationslager Theresienstadt","herm"],
 ["beatrix","wd-Q104706730","Beatrix Herrmannová",1888,null,null,"herr"],
 ["beatrix","wd-Q104706731","Beatrix Herrmannová",1893,null,null,"herr"],
@@ -61,7 +60,6 @@
 ["beatrix","wd-Q105522059","Beatrix Königová",1889,null,null,"kon"],
 ["beatrix","wd-Q105642824","Beatrix Langerová",1887,null,null,"lang"],
 ["beatrix","wd-Q105558597","Beatrix Löwyová",1872,null,null,"lowyo"],
-["beatrix","wd-Q115693662","Beatrix Malik",1916,null,null,"mal"],
 ["beatrix","wd-Q105563043","Beatrix Margoliusová",1896,null,null,"marg"],
 ["beatrix","wd-Q105372058","Beatrix Meier",1885,null,null,"mei"],
 ["beatrix","wd-Q105572080","Beatrix Pelcová",1896,null,null,"pel"],

@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"sh",
 "rows":[
 ["shabel","wd-Q94976445","Herman Shabel",1897,1942,"Vernichtungslager Belzec","sh"],
@@ -221,7 +221,6 @@
 ["shlomo","wd-Q95111261","Shlomo Rosenberg",1902,1939,"Warschau","rosenb"],
 ["shlomo","wd-Q95127933","Shlomo Roshinek",1900,1943,"KZ Auschwitz","rosh"],
 ["shlomo","wd-Q95116160","Shlomo Rotman",1914,1942,"Vernichtungslager Treblinka","rot"],
-["shlomo","wd-Q561422","Shlomo Selinger",1928,null,null,"sel"],
 ["shlomo","wd-Q94977076","Shlomo Sheiner",1921,1942,"Kolomyja","sh"],
 ["shlomo","wd-Q95121758","Shlomo Shvartzman",1895,1942,"Białystok","sh"],
 ["shlomo","wd-Q95128970","Shlomo Tabak",null,1943,"Stryj","tab"],

@@ -2,7 +2,7 @@
 "count":97,
 "country":"DE",
 "label":"KZ Buchenwald",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
@@ -10,7 +10,7 @@
 ["wd-Q104805582","Abraham Kaas",1907,1945,"KZ Buchenwald","kaa"],
 ["wd-Q105604937","Adolf Spitzer",1913,1945,"KZ Buchenwald","spit"],
 ["wd-Q105617238","Adolf Vrba",1893,1945,"KZ Buchenwald","vr"],
-["wd-Q104423407","Alfred Deutsch",1915,1945,"KZ Buchenwald","deu"],
+["wd-Q104423407","Alfred Deutsch",1915,1945,"KZ Buchenwald","de"],
 ["wd-Q104707257","Alfred Herzog",1890,1945,"KZ Buchenwald","herz"],
 ["wd-Q105520747","Arnošt Klein",1909,1945,"KZ Buchenwald","klein_"],
 ["wd-Q105657805","Arnošt Reimann",1908,1941,"KZ Buchenwald","reim"],

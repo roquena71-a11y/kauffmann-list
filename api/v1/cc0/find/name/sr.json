@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"sr",
 "rows":[
 ["sr","wd-Q2787984","Hermannus van Tongeren sr.",1876,1941,null,"sr"],
@@ -39,7 +39,7 @@
 ["srul","wd-Q105469969","Srul Neger",1881,null,null,"neg"],
 ["srul","wd-Q105456067","Srul Poremba",1900,null,null,"por"],
 ["srul","wd-Q105657527","Srul Winik",1933,null,null,"win"],
-["srulik","wd-Q94976657","Srulik Denker",1917,1942,"Vernichtungslager Treblinka","den"],
+["srulik","wd-Q94976657","Srulik Denker",1917,1942,"Vernichtungslager Treblinka","de"],
 ["srulowicz","wd-Q105606180","Eduard Srulowicz",1880,null,null,"sr"],
 ["srulowiczova","wd-Q105606181","Marie Srulowiczová",1895,null,null,"sr"]
 ]}

@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ec",
 "rows":[
 ["echeverria","wd-Q115495016","María Josefa Sansberro Echeverría",1895,1944,null,"ec"],
@@ -108,7 +108,6 @@
 ["eckstein","wd-Q104447160","Lucie Eckstein",1921,null,null,"ec"],
 ["eckstein","wd-Q104448531","Ludvík Eckstein",1919,1942,"KZ Majdanek","ec"],
 ["eckstein","wd-Q106870456","Marta Eckstein",1912,null,null,"ec"],
-["eckstein","wd-Q115686279","Martha Eckstein",1925,null,null,"ec"],
 ["eckstein","wd-Q104449874","Martin Eckstein",1882,null,null,"ec"],
 ["eckstein","wd-Q104446252","Max Eckstein",1888,1941,null,"ec"],
 ["eckstein","wd-Q104446394","Max Eckstein",1896,null,null,"ec"],

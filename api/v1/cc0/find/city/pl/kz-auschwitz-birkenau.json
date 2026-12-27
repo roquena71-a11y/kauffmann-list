@@ -2,7 +2,7 @@
 "count":72,
 "country":"PL",
 "label":"KZ Auschwitz-Birkenau",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
@@ -53,7 +53,7 @@
 ["wd-Q88141","Magda Spiegel",1897,1944,"KZ Auschwitz-Birkenau","spie"],
 ["wd-Q132139340","Margarete Ollendorff",1879,1943,"KZ Auschwitz-Birkenau","ol"],
 ["wd-Q22692819","Markéta Liebesná",1898,1944,"KZ Auschwitz-Birkenau","lie"],
-["wd-Q104424806","Minna Dessauer",1880,null,"KZ Auschwitz-Birkenau","des"],
+["wd-Q104424806","Minna Dessauer",1880,null,"KZ Auschwitz-Birkenau","de"],
 ["wd-Q1563270","Otto Bernstein",1887,1943,"KZ Auschwitz-Birkenau","bern"],
 ["wd-Q22692820","Otto Liebesný",1894,1944,"KZ Auschwitz-Birkenau","lie"],
 ["wd-Q141552209","Paul Hinrichsen",1912,1943,"KZ Auschwitz-Birkenau","hin"],

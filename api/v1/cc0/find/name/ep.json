@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ep",
 "rows":[
 ["ep","wd-Q113239981","Nicole Duplan, ép. Maunoury",1869,1942,null,"mau"],
@@ -196,8 +196,6 @@
 ["epstein","wd-Q104545601","Maximilian Epstein",1900,null,null,"ep"],
 ["epstein","wd-Q104545603","Mořic Epstein",1883,null,null,"ep"],
 ["epstein","wd-Q104544000","Moritz Epstein",1877,1942,"Łódź","ep"],
-["epstein","wd-Q106870503","Mozes Epstein",null,null,null,"ep"],
-["epstein","wd-Q102249517","Nechama Epstein-Kozlowski",1922,null,null,"ep"],
 ["epstein","wd-Q104549086","Olga Epstein",1869,1943,"Konzentrationslager Theresienstadt","ep"],
 ["epstein","wd-Q104544270","Oskar Epstein",1899,1945,null,"ep"],
 ["epstein","wd-Q104549087","Oskar Epstein",1873,null,null,"ep"],

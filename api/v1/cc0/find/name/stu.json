@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"stu",
 "rows":[
 ["stubberud","wd-Q6217003","Johannes Stubberud",1891,1942,null,"stu"],
@@ -40,7 +40,6 @@
 ["studnik","wd-Q105657382","Sula Studnik",1932,null,null,"stu"],
 ["stufka","wd-Q105613789","Pavel Štufka",1912,null,null,"stu"],
 ["stufkova","wd-Q105613787","Markéta Štufková",1906,null,null,"stu"],
-["stuhl","wd-Q104964346","Lazar Stuhl",1930,2003,null,"stu"],
 ["stuhler","wd-Q105459573","Adolf Stühler",1869,null,null,"stu"],
 ["stuhler","wd-Q105459574","Amalie Stühler",1888,null,null,"stu"],
 ["stuhler","wd-Q105459575","Jette Stühler",1856,1942,"Konzentrationslager Theresienstadt","stu"],

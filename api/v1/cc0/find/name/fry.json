@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"fry",
 "rows":[
 ["fryauf","wd-Q115752132","Henryk Fryauf",1904,1945,null,"fry"],
@@ -19,7 +19,6 @@
 ["frydman","wd-Q104653786","Aron Frydman",1938,null,null,"fry"],
 ["frydman","wd-Q104653787","Elka Frydman",1931,null,null,"fry"],
 ["frydman","wd-Q104653749","Estera Frydman",1931,null,null,"fry"],
-["frydman","wd-Q106467029","Mira Frydman",null,null,null,"fry"],
 ["frydman","wd-Q104653754","Oska Frydman",1932,null,null,"fry"],
 ["frydman","wd-Q104653788","Rywka Frydman",1931,null,null,"fry"],
 ["frydman","wd-Q104653780","Salomon Frydman",1931,null,null,"fry"],

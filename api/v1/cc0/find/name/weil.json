@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"weil",
 "rows":[
 ["weil","wd-Q105618282","Adalbert Weil",1866,1944,"Konzentrationslager Theresienstadt","weil"],
@@ -112,7 +112,6 @@
 ["weil","wd-Q105460935","Hedwig Weil",1880,1943,"Konzentrationslager Theresienstadt","weil"],
 ["weil","wd-Q105460936","Hedwig Weil",1881,null,null,"weil"],
 ["weil","wd-Q105656004","Hedwig Weil Majer",1911,1944,null,"maj"],
-["weil","wd-Q111724428","Herbert Weil",1923,null,null,"weil"],
 ["weil","wd-Q105618428","Heřman Weil",1896,null,null,"weil"],
 ["weil","wd-Q105460937","Hermine Weil",1862,1943,"Ghetto Theresienstadt","weil"],
 ["weil","wd-Q105508339","Hermine Weil",1870,1942,"Konzentrationslager Theresienstadt","weil"],
@@ -180,7 +179,6 @@
 ["weil","wd-Q105460964","Konrad Weil",1872,1942,"Konzentrationslager Theresienstadt","weil"],
 ["weil","wd-Q105618507","Kurt Weil",1900,null,null,"weil"],
 ["weil","wd-Q105460965","Laura Weil",1871,1943,"Konzentrationslager Theresienstadt","weil"],
-["weil","wd-Q124400285","Leila Weil-Hart",1923,2007,"Orange","weil"],
 ["weil","wd-Q105618508","Leo Weil",1883,null,"Maly Trostinez","weil"],
 ["weil","wd-Q105460966","Leopold Weil",1862,1942,"Konzentrationslager Theresienstadt","weil"],
 ["weil","wd-Q105618512","Leopold Weil",1850,1942,"Konzentrationslager Theresienstadt","weil"],

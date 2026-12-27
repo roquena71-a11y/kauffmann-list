@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"kos",
 "rows":[
 ["kos","wd-Q105526582","Alfred Kos",1906,null,null,"kos"],
@@ -55,7 +55,6 @@
 ["koserova","wd-Q105522409","Františka Köserová",1881,null,null,"kos"],
 ["koserova","wd-Q105522413","Irma Köserová",1900,null,null,"kos"],
 ["koshitzki","wd-Q95120885","Yosef Koshitzki",null,1942,"Vernichtungslager Belzec","kos"],
-["kosiarski","wd-Q102715965","Ludwik Kosiarski",1921,null,null,"kos"],
 ["kosiba","wd-Q103056859","Kazimierz Kosiba",1893,1942,null,"kos"],
 ["kosik","wd-Q115744154","Antonín Kosík",1894,1942,null,"kos"],
 ["kosimer","wd-Q105464246","Heide Kosimer",1852,1943,null,"kos"],
@@ -118,7 +117,6 @@
 ["kosova","wd-Q105526586","Marie Kosová",1884,null,null,"kos"],
 ["kosovski","wd-Q95115722","Perel Kosovski",1874,1942,"Vernichtungslager Treblinka","kos"],
 ["koss","wd-Q105465920","Malvine Koss",1868,1944,"Konzentrationslager Theresienstadt","kos"],
-["koss","wd-Q106475366","Nelly Koss",1928,null,null,"kos"],
 ["kosse","wd-Q105356194","Täubchen Kosse",1863,1943,"Konzentrationslager Theresienstadt","kos"],
 ["kossen","wd-Q28064349","Cornelia Kossen",1897,1943,null,"kos"],
 ["kosser","wd-Q105465921","Laura Lea Kosser",1866,1943,"Konzentrationslager Theresienstadt","hor"],

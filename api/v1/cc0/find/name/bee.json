@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"bee",
 "rows":[
 ["beeck","wd-Q104221473","Amalie Beeck",1861,1944,"Terezín","bee"],
@@ -26,7 +26,6 @@
 ["beer","wd-Q104221541","David Beer",1932,null,null,"bee"],
 ["beer","wd-Q104221545","Edgar Beer",1883,null,null,"bee"],
 ["beer","wd-Q104221556","Edie Beer",1866,1942,"Terezín","bee"],
-["beer","wd-Q110311579","Edith Beer",1921,null,null,"bee"],
 ["beer","wd-Q104221560","Eduard Beer",1888,null,null,"bee"],
 ["beer","wd-Q104221563","Egon Beer",1907,null,null,"bee"],
 ["beer","wd-Q104221574","Egon Beer",1907,null,null,"bee"],

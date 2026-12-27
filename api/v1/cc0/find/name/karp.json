@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"karp",
 "rows":[
 ["karp","wd-Q105464584","Flora Karp",1864,1943,"Konzentrationslager Theresienstadt","kar"],
@@ -38,7 +38,6 @@
 ["karpeles","wd-Q105518343","Bedřich Karpeles",1896,null,null,"kar"],
 ["karpeles","wd-Q105464836","Charlotte Karpeles",1875,null,null,"kar"],
 ["karpeles","wd-Q105464837","David Karpeles",1864,1944,"Konzentrationslager Theresienstadt","kar"],
-["karpeles","wd-Q106475296","Elisabeth Karpeles",1924,null,null,"kar"],
 ["karpeles","wd-Q105518346","Emil Karpeles",1894,null,null,"kar"],
 ["karpeles","wd-Q105518347","Emil Karpeles",1910,null,null,"kar"],
 ["karpeles","wd-Q105518352","Ervín Karpeles",1900,null,null,"kar"],

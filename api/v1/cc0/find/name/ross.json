@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ross",
 "rows":[
 ["ross","wd-Q106468202","Klara Ross",1898,null,null,"ross"],
@@ -23,7 +23,6 @@
 ["rossi","wd-Q111962415","Leopold Rossi",1901,null,null,"ross"],
 ["rossine","wd-Q573654","Wladimir Dawidowitsch Baranow-Rossiné",1888,1944,null,"bar"],
 ["rossje","wd-Q104544336","Rossje Frank",1926,1945,"KZ Bergen-Belsen","frank_"],
-["rosskamm","wd-Q106475782","Dorothea Rosskamm",1920,null,null,"ross"],
 ["rosskamm","wd-Q105388643","Irma Rosskamm",1908,null,null,"ross"],
 ["rosskamm","wd-Q105388644","Paula Rosskamm",1895,null,null,"ross"],
 ["rosskamm","wd-Q105464558","Siegbert Rosskamm",1886,1943,"Konzentrationslager Theresienstadt","ross"],
@@ -60,7 +59,6 @@
 ["rossova","wd-Q105593882","Olga Rossová",1886,null,null,"ross"],
 ["rossova","wd-Q105593885","Vilemina Rossová",1898,null,null,"ross"],
 ["rosswald","wd-Q105388650","Alice Rosswald",1876,null,null,"ross"],
-["rosswald","wd-Q123412397","Denny Rosswald",1939,null,null,"ross"],
 ["rosswald","wd-Q123412401","Kurt Rosswald",1914,null,null,"ross"],
 ["rosswald","wd-Q123412406","Olga Rosswald",1912,null,null,"ross"]
 ]}

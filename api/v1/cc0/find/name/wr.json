@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"wr",
 "rows":[
 ["wranau","wd-Q105517926","Eleonora Haaseová Wranau",1901,null,null,"wr"],
@@ -19,7 +19,6 @@
 ["wrobel","wd-Q115744922","Walenty Wróbel",1901,1943,null,"wr"],
 ["wroblewski","wd-Q115752441","Franciszek Wróblewski",1898,1944,null,"wr"],
 ["wroblewski","wd-Q115738303","Wacław Wróblewski",1900,1945,null,"wr"],
-["wrona","wd-Q106467183","Judes Wrona",null,null,null,"wr"],
 ["wrona","wd-Q105513415","Lev Wrona",1911,1945,null,"wr"],
 ["wrona","wd-Q105657247","Rochla Wrona",1933,null,null,"wr"],
 ["wronka","wd-Q115737994","Stanisław Wronka",1901,1945,null,"wr"],
@@ -38,7 +37,5 @@
 ["wrzeszynski","wd-Q105462467","Celina Wrzeszynski",1870,null,null,"wr"],
 ["wrzonski","wd-Q95114053","Tova Wrzonski",1920,1944,"KZ Auschwitz","wr"],
 ["wrzonski","wd-Q94977153","Yaakov Wrzonski",1910,1940,"Łódź","wr"],
-["wrzosek","wd-Q115715851","Jan Wrzosek",1921,null,null,"wr"],
-["wrzosek","wd-Q115746390","Władysław Wrzosek",1895,1945,null,"wr"],
-["wrzoskowicz","wd-Q115715852","Kajetan Wrzoskowicz",1928,null,null,"wr"]
+["wrzosek","wd-Q115746390","Władysław Wrzosek",1895,1945,null,"wr"]
 ]}

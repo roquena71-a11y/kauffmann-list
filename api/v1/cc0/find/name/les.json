@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"les",
 "rows":[
 ["les","wd-Q105654480","Abraham Les",1896,null,null,"les"],
@@ -150,7 +150,5 @@
 ["lessner","wd-Q105362077","Irma Lessner",1893,null,null,"les"],
 ["lessova","wd-Q105556579","Anna Lessová",1905,null,null,"les"],
 ["leszczynski","wd-Q115752257","Kazimierz Leszczyński",1905,1945,null,"les"],
-["leszczynski","wd-Q115738169","Stanisław Leszczyński",1923,1945,null,"les"],
-["leszek","wd-Q115693562","Leszek Kubski",1918,null,null,"kub"],
-["leszner","wd-Q106467081","Gitla Leszner",null,null,null,"les"]
+["leszczynski","wd-Q115738169","Stanisław Leszczyński",1923,1945,null,"les"]
 ]}

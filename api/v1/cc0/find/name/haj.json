@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"haj",
 "rows":[
 ["haj","wd-Q104702433","Markus Háj",1899,1945,"Konzentrationslager Theresienstadt","haj"],
@@ -79,13 +79,11 @@
 ["hajkova","wd-Q104704831","Růžena Hájková",1903,null,null,"haj"],
 ["hajkova","wd-Q104704832","Růžena Hájková",1910,null,null,"haj"],
 ["hajkova","wd-Q104704833","Truda Hájková",1917,null,null,"haj"],
-["hajkova","wd-Q102282479","Věra Hájková-Duxová",1924,null,null,"haj"],
 ["hajkova","wd-Q104704834","Vilma Hájková",1907,null,null,"haj"],
 ["hajkowski","wd-Q9392883","Zygmunt Hajkowski",1889,1942,null,"haj"],
 ["hajny","wd-Q111977850","Josef Hajný",1896,null,null,"haj"],
 ["hajos","wd-Q104701128","István Hajós",1897,1942,"Łódź","haj"],
 ["hajos","wd-Q104701129","István Hajós",1905,null,null,"haj"],
 ["hajosova","wd-Q104701131","Lilly Hajosová",1904,null,null,"haj"],
-["hajowsky","wd-Q104703422","Marie Wilhelmine Hajowsky",1881,null,null,"haj"],
-["hajtmar","wd-Q111956359","Miroslav Hajtmar",1921,null,null,"haj"]
+["hajowsky","wd-Q104703422","Marie Wilhelmine Hajowsky",1881,null,null,"haj"]
 ]}

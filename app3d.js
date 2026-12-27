@@ -1249,7 +1249,8 @@ async function loadFull(){
     ['penzberg', 'data/penzberg-added-20261221.json']
   ];
   const pre = (typeof window !== 'undefined' && window.__klPre) || {};
-  const fetchJson = u => fetch(u).then(r => { if (!r.ok) throw new Error(u+' '+r.status); return r.json(); });
+  const partnerOnly = /\/(muenchen|wiensde|leipzigab|hamburg)-added-\d+\.json$/;
+  const fetchJson = u => fetch(u).then(r => { if (r.status === 404 && partnerOnly.test(u)) return {stones:[], meta:null}; if (!r.ok) throw new Error(u+' '+r.status); return r.json(); });
   const getJson = u => pre[u] ? Promise.resolve(pre[u]).catch(() => fetchJson(u)) : fetchJson(u);
   // v34: los sidecars (fechas en conflicto, fotos añadidas) se piden en paralelo pero NO retrasan el mapa; la ficha y la búsqueda los esperan.
   sidecarsStart();

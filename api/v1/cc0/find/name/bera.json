@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"bera",
 "rows":[
 ["berall","wd-Q104249184","Julie Berall",1870,1942,"Konzentrationslager Theresienstadt","bera"],
@@ -41,7 +41,6 @@
 ["beranek","wd-Q112801071","Josef Beránek",1897,null,null,"bera"],
 ["beranek","wd-Q115736954","Ludvík Beránek",1907,1942,null,"bera"],
 ["beranek","wd-Q115737576","Václav Beránek",1898,1943,null,"bera"],
-["berankova","wd-Q106474836","Berta Beránková",1920,null,null,"bera"],
 ["beranova","wd-Q104249238","Anna Beranová",1875,null,null,"bera"],
 ["beranova","wd-Q104249240","Anna Beranová",1888,null,null,"bera"],
 ["beranova","wd-Q104249242","Anna Beranová",1898,null,null,"bera"],

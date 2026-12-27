@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"kag",
 "rows":[
 ["kagan","wd-Q104806469","Arki Kagan",1933,null,null,"kag"],
@@ -7,7 +7,6 @@
 ["kagan","wd-Q104806363","Elka Kagan",1931,null,null,"kag"],
 ["kagan","wd-Q104808790","Jaques Kagan",1916,1945,null,"kag"],
 ["kagan","wd-Q104806459","Mejszel Kagan",1932,null,null,"kag"],
-["kagan","wd-Q106467052","Mojzesz Kagan",null,null,null,"kag"],
 ["kagan","wd-Q104806364","Motel Kagan",1933,null,null,"kag"],
 ["kaganovich","wd-Q95109617","Alik Kaganovich",1933,1941,"Babyn Jar","kag"],
 ["kaganowicz","wd-Q104806346","Chaja Kaganowicz",1934,null,null,"kag"]

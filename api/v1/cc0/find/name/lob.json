@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"lob",
 "rows":[
 ["lob","wd-Q105364652","Adolf Löb",1886,1943,"Konzentrationslager Theresienstadt","lob"],
@@ -195,7 +195,6 @@
 ["lobl","wd-Q105557403","Jan Löbl",1925,null,null,"lob"],
 ["lobl","wd-Q105643883","Jan Löbl",1915,null,null,"lob"],
 ["lobl","wd-Q105557405","Jaroslav Löbl",1896,null,null,"lob"],
-["lobl","wd-Q104676557","Jindřich Gold-Löbl",1926,null,null,"goldl"],
 ["lobl","wd-Q105557406","Jindřich Löbl",1869,null,null,"lob"],
 ["lobl","wd-Q105557407","Jindřich Löbl",1881,null,null,"lob"],
 ["lobl","wd-Q105557408","Jindřich Löbl",1888,null,null,"lob"],

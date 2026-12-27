@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"pas",
 "rows":[
 ["pasch","wd-Q105455326","Elias Pasch",1879,1943,"Konzentrationslager Theresienstadt","pas"],
@@ -76,7 +76,6 @@
 ["pashkovski","wd-Q95113709","Meir Pashkovski",1905,1941,"Jonava","pas"],
 ["pasierb","wd-Q113681932","Marcin Pasierb",1896,1942,null,"pas"],
 ["pasinkowski","wd-Q105657132","Chaim Pasinkowski",1932,null,null,"pas"],
-["pasinska","wd-Q106467112","Roma Pasinska",null,null,null,"pas"],
 ["paskesz","wd-Q105471173","Geza Paskesz",1893,null,null,"pas"],
 ["paskesz","wd-Q105471175","Katharina Paskesz",1896,null,null,"pas"],
 ["paskovitz","wd-Q94976418","Aharon Paskovitz",1906,1943,"Serock","pas"],

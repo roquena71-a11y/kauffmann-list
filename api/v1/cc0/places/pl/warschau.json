@@ -1,8 +1,8 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":185,
+"count":184,
 "country":"PL",
 "label":"Warschau",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
@@ -72,7 +72,6 @@
 ["wd-Q95108256","Ignatz Pordvinski",1904,"death","Warschau",52.23,21.01111],
 ["wd-Q95129307","Ita Fogel",1914,"death","Warschau",52.23,21.01111],
 ["wd-Q130403195","Izydor Fajnberg",1904,"death","Warschau",52.23,21.01111],
-["wd-Q47088464","Jadwiga Dzido",1918,"death","Warschau",52.23,21.01111],
 ["wd-Q105657642","Jindřich Roudnický",1909,"death","Warschau",52.23,21.01111],
 ["wd-Q94976384","Kalman Probershtein",1918,"death","Warschau",52.23,21.01111],
 ["wd-Q105618490","Karel Weil",1899,"death","Warschau",52.23,21.01111],

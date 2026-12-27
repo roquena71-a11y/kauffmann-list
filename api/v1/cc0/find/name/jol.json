@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"jol",
 "rows":[
 ["jol","wd-Q104807101","Agnes Joel",1864,1942,"Konzentrationslager Theresienstadt","jo"],
@@ -41,7 +41,7 @@
 ["jolan","wd-Q104703608","Jolan Heilpern",1893,null,null,"hei"],
 ["jolan","wd-Q105465600","Jolan Kohn",1902,null,null,"kohn_"],
 ["jolana","wd-Q104209556","Jolana Amborová",1912,null,null,"am"],
-["jolana","wd-Q104447619","Jolana Deutschová",1879,null,null,"deu"],
+["jolana","wd-Q104447619","Jolana Deutschová",1879,null,null,"de"],
 ["jolana","wd-Q104448847","Jolana Eichenbaumová",1912,null,null,"eic"],
 ["jolana","wd-Q104704926","Jolana Hammerschlagová",1878,1942,"Konzentrationslager Theresienstadt","ham"],
 ["jolana","wd-Q104810520","Jolana Holzerová",1891,null,null,"hol"],

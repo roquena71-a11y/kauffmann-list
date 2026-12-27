@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"schw",
 "rows":[
 ["wd-Q105391576","Abraham Schwab",1869,"Konzentrationslager Theresienstadt",50.51028,14.14972,"schwab"],
@@ -121,7 +121,6 @@
 ["wd-Q106471506","Elisabeth Schwartz",1899,null,null,null,"schwar"],
 ["wd-Q105503765","Emanuel Schwartz",1935,"Deutschkreutz",47.60167,16.62806,"schwar"],
 ["wd-Q105391626","Flora Schwartz",1869,"Konzentrationslager Theresienstadt",50.51028,14.14972,"schwar"],
-["wd-Q111724522","Friedrich Schwartz",1922,null,null,null,"schwar"],
 ["wd-Q105503766","Hadassa Schwartz",1940,null,null,null,"schwar"],
 ["wd-Q105391629","Hermann Schwartz",1872,null,null,null,"schwar"],
 ["wd-Q105503768","Ignaz Schwartz",1899,null,null,null,"schwar"],
@@ -450,7 +449,6 @@
 ["wd-Q105503823","Henriette Schwarz",1860,"Konzentrationslager Theresienstadt",50.51028,14.14972,"schwar"],
 ["wd-Q105503824","Henriette Schwarz",1884,null,null,null,"schwar"],
 ["wd-Q105600580","Herbert Schwarz",1931,null,null,null,"schwar"],
-["wd-Q106471513","Herbert Schwarz",1928,null,null,null,"schwar"],
 ["wd-Q105600581","Heřman Schwarz",1861,"Pilsen",49.74139,13.3825,"schwar"],
 ["wd-Q105600583","Heřman Schwarz",1882,null,null,null,"schwar"],
 ["wd-Q105600584","Heřman Schwarz",1936,null,null,null,"schwar"],

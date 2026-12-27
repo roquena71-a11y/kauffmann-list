@@ -1,9 +1,8 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"jau",
 "rows":[
 ["jaulus","wd-Q104808821","Anna Jaulus",1870,1945,"Konzentrationslager Theresienstadt","jau"],
 ["jaulusova","wd-Q104811480","Adéla Jaulusová",1872,null,null,"jau"],
-["jauris","wd-Q111956375","Josef Jauris",1922,null,null,"jau"],
 ["jaurnig","wd-Q104807032","Fanny Jauernig",1865,1943,"Konzentrationslager Theresienstadt","jau"]
 ]}

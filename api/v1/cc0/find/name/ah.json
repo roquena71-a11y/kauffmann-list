@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ah",
 "rows":[
 ["aharon","wd-Q94976569","Aharon Bartnovski",1857,1942,"Białystok","bar"],
@@ -29,7 +29,6 @@
 ["ahren","wd-Q138607721","Ahren Gordon",1928,1942,null,"gor"],
 ["ahrens","wd-Q104208644","Bertha Ahrens",1868,1942,"Terezín","ah"],
 ["ahrens","wd-Q104208649","Elise Ahrens",1865,1942,"Ghetto Theresienstadt","ah"],
-["ahrens","wd-Q110305735","Isidor Ahrens",1924,null,null,"ah"],
 ["ahrensberg","wd-Q104208653","Frieda Ahrensberg",1896,null,null,"ah"],
 ["ahrensberg","wd-Q104208655","Karl Ahrensberg",1881,1944,"Konzentrationslager Theresienstadt","ar"],
 ["ahronfeld","wd-Q104208660","Clothilde Ahronfeld",1875,null,null,"ah"],

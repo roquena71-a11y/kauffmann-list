@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ham",
 "rows":[
 ["hamacek","wd-Q104701134","Arnošt Hamáček",1897,null,null,"ham"],
@@ -42,7 +42,6 @@
 ["hamburger","wd-Q104701912","Flora Hamburger",1934,1944,"KZ Auschwitz","ham"],
 ["hamburger","wd-Q104700874","František Hamburger",1932,null,null,"ham"],
 ["hamburger","wd-Q104699870","Georg Hamburger",1891,1944,"Konzentrationslager Theresienstadt","ham"],
-["hamburger","wd-Q123202163","Gerda Hamburger",1917,null,null,"ham"],
 ["hamburger","wd-Q104699871","Guda Hamburger",1859,1942,"Konzentrationslager Theresienstadt","ham"],
 ["hamburger","wd-Q104704880","Gustav Hamburger",1876,null,null,"ham"],
 ["hamburger","wd-Q104699875","Hans Hamburger",1872,1942,"Konzentrationslager Theresienstadt","ham"],
@@ -91,7 +90,6 @@
 ["hamburger","wd-Q104700875","Otto Hamburger",1893,null,null,"ham"],
 ["hamburger","wd-Q104703445","Pauline Hamburger",1867,null,null,"ham"],
 ["hamburger","wd-Q104701137","Quido Hamburger",1874,null,null,"ham"],
-["hamburger","wd-Q123202213","Rahel Hamburger",1940,null,null,"ham"],
 ["hamburger","wd-Q104699909","Recha Hamburger",1882,1943,"Konzentrationslager Theresienstadt","ham"],
 ["hamburger","wd-Q104699912","Regine Hamburger",1889,null,null,"ham"],
 ["hamburger","wd-Q23899067","Richard Hamburger",1884,1940,null,"ham"],
@@ -322,7 +320,6 @@
 ["hampel","wd-Q104703461","Amalie Hampel",1861,null,null,"ham"],
 ["hampel","wd-Q104699789","Johanna Hämpel",1880,null,null,"ham"],
 ["hampl","wd-Q115737567","František Hampl",1908,1942,null,"ham"],
-["hampl","wd-Q111984526","Ota Hampl",1923,null,null,"ham"],
 ["hampl","wd-Q11925862","Vojtěch Hampl",1872,1944,null,"ham"],
 ["hamplova","wd-Q115737558","Jiřina Hamplová",1911,1942,null,"ham"]
 ]}

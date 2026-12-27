@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"schm",
 "rows":[
 ["wd-Q16222626","Grete Schmahl-Wolf",1882,"Wien",48.20833,16.3725,"schm"],
@@ -122,7 +122,6 @@
 ["wd-Q104816280","Henriette Schmidt",1912,null,null,null,"schm"],
 ["wd-Q105513124","Henry Schmidt",1903,"Kleine Festung Theresienstadt",50.5125,14.15722,"schm"],
 ["wd-Q105610910","Ilsa Strossová",1905,"Brünn",49.19528,16.60833,"schm"],
-["wd-Q115702575","Ingeborg Schmidt",1928,null,null,null,"schm"],
 ["wd-Q105390975","Isak Schmidt",1871,"Konzentrationslager Theresienstadt",50.51028,14.14972,"schm"],
 ["wd-Q105390978","Jakob Schmidt",1861,"Konzentrationslager Theresienstadt",50.51028,14.14972,"schm"],
 ["wd-Q105390980","Johanna Schmidt",1870,"Konzentrationslager Theresienstadt",50.51028,14.14972,"schm"],

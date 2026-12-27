@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"kom",
 "rows":[
 ["koma","wd-Q105525992","Jiří Hanuš Koma",1939,null,null,"kom"],
@@ -80,7 +80,6 @@
 ["komorner","wd-Q116171123","Max Komorner",1895,1942,null,"kom"],
 ["komornik","wd-Q105465789","Valerie Komornik",1898,null,null,"kom"],
 ["komorowska","wd-Q105657492","Chana Komorowska",1934,null,null,"kom"],
-["komorowski","wd-Q115690409","Jerzy Komorowski",1925,null,null,"kom"],
 ["komova","wd-Q105525991","Alice Komová",1910,null,null,"kom"],
 ["kompalla","wd-Q11792825","Norbert Kompalla",1907,1942,null,"kom"],
 ["kompert","wd-Q105643408","Adolf Kompert",1881,1942,null,"kom"],

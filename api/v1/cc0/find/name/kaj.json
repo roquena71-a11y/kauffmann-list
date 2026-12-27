@@ -1,11 +1,10 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"kaj",
 "rows":[
 ["kaja","wd-Q104808629","Kaja Kalisch",1863,null,null,"kal"],
 ["kajak","wd-Q115752224","Konstanty Kajak",1906,1945,null,"kaj"],
 ["kajari","wd-Q104807966","Marie Kajari",1863,1943,"Konzentrationslager Theresienstadt","kaj"],
 ["kajetan","wd-Q115695088","Kajetan Perkowski",1889,null,null,"perk"],
-["kajetan","wd-Q115715852","Kajetan Wrzoskowicz",1928,null,null,"wr"],
 ["kajpr","wd-Q112943946","Karel Kajpr",1892,null,null,"kaj"]
 ]}

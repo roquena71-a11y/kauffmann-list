@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"am",
 "rows":[
 ["amalia","wd-Q104219789","Amalia Baum",1889,null,null,"baum"],
@@ -15,7 +15,6 @@
 ["amalia","wd-Q105470933","Amalia Neuschüller",1878,1943,"Konzentrationslager Theresienstadt","neus"],
 ["amalia","wd-Q105575446","Amalia Pollatschková",1882,null,null,"pollat"],
 ["amalia","wd-Q105472543","Amalia Ritscher",1869,1942,"Konzentrationslager Theresienstadt","rit"],
-["amalia","wd-Q111359567","Amalia Ritter",1920,null,null,"rit"],
 ["amalia","wd-Q105598855","Amalia Schneiderová",1875,null,null,"schn"],
 ["amalia","wd-Q105504408","Amalia Speiser",1891,null,null,"spe"],
 ["amalia","wd-Q105504856","Amalia Steiner",1862,1942,"Konzentrationslager Theresienstadt","steine"],

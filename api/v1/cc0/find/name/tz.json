@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"tz",
 "rows":[
 ["tzadik","wd-Q95109201","Tzadik Levi",1900,1941,"Belgrad","levi"],
@@ -13,7 +13,7 @@
 ["tzesia","wd-Q95124741","Tzesia Prozanski",1887,1942,"Kowel","pro"],
 ["tzigman","wd-Q95107813","Sara Tzigman",null,1942,"KZ Auschwitz","tz"],
 ["tzila","wd-Q94976401","Tzila Chosnek",null,1944,"Krakau","ch"],
-["tzila","wd-Q95108417","Tzila Derchin",1903,1944,"KZ Stutthof","der"],
+["tzila","wd-Q95108417","Tzila Derchin",1903,1944,"KZ Stutthof","de"],
 ["tzila","wd-Q95111311","Tzila Falk",1907,1942,"Lwiw","fal"],
 ["tzila","wd-Q95126807","Tzila Fogelbaum",1909,1943,"Ternopil","fo"],
 ["tzila","wd-Q94975602","Tzila Grinberg",1906,1942,"Vilnius","gri"],

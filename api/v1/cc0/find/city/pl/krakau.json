@@ -2,7 +2,7 @@
 "count":53,
 "country":"PL",
 "label":"Krakau",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
@@ -31,7 +31,7 @@
 ["wd-Q94977208","Miriam Perlman",1892,1943,"Krakau","perl"],
 ["wd-Q95127885","Miriam Przechodzki",1912,1942,"Krakau","prz"],
 ["wd-Q95119669","Miril Fas",1869,1942,"Krakau","fas"],
-["wd-Q95121429","Mordekhai Dener",1908,1942,"Krakau","den"],
+["wd-Q95121429","Mordekhai Dener",1908,1942,"Krakau","de"],
 ["wd-Q95109138","Naftali Fas",1920,1942,"Krakau","fas"],
 ["wd-Q95129811","Pepka Palterer",1897,1941,"Krakau","pal"],
 ["wd-Q95108396","Regina Forshirem",1887,1942,"Krakau","fo"],

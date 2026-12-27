@@ -1,9 +1,8 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"jaa",
 "rows":[
 ["jaan","wd-Q106870987","Artur Jaan",1915,null,null,"jaa"],
-["jaap","wd-Q63958855","Jaap d' Oliveira",1908,1978,"Amsterdam","do"],
 ["jaap","wd-Q47518604","Jaap Drukker",1881,1944,null,"dr"],
 ["jaap","wd-Q27899270","Jaap Nunes Vaz",1906,1943,null,"va"],
 ["jaap","wd-Q2183740","Jaap Sajet",1916,1942,null,"saj"],

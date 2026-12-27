@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ri",
 "rows":[
 ["wd-Q95123121","Yitzkhak Riba",1914,"Warschauer Ghetto",52.25,21.0,"rib"],
@@ -578,7 +578,6 @@
 ["wd-Q105457016","Käthe Rischowsky",1894,"Konzentrationslager Theresienstadt",50.51028,14.14972,"ris"],
 ["wd-Q105643977","Selig Rismann",1889,null,null,null,"ris"],
 ["wd-Q106475753","Karoline Rist",1885,null,null,null,"ris"],
-["wd-Q115698450","Günther Ritsch",1916,null,null,null,"rit"],
 ["wd-Q105472542","Alfred Ritscher",1861,"Konzentrationslager Theresienstadt",50.51028,14.14972,"rit"],
 ["wd-Q105472543","Amalia Ritscher",1869,"Konzentrationslager Theresienstadt",50.51028,14.14972,"rit"],
 ["wd-Q105472545","Cilli Ritscher",1873,"Konzentrationslager Theresienstadt",50.51028,14.14972,"rit"],
@@ -588,7 +587,6 @@
 ["wd-Q105457022","Herbert Ritschke",1902,null,null,null,"rit"],
 ["wd-Q106471261","Marie Rittberg",1888,null,null,null,"rit"],
 ["wd-Q105579952","Alfons Ritter",1887,null,null,null,"rit"],
-["wd-Q111359567","Amalia Ritter",1920,null,null,null,"rit"],
 ["wd-Q105579956","Artur Ritter",1904,null,null,null,"rit"],
 ["wd-Q105579348","Augustina Reismannová",1880,null,null,null,"rit"],
 ["wd-Q105651198","Bedřich Ritter",1900,null,null,null,"rit"],

@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ke",
 "rows":[
 ["kecik","wd-Q115744754","Wiesław Kęcik",1922,1942,null,"ke"],
@@ -392,7 +392,6 @@
 ["kessler","wd-Q105355429","Eugen Kessler",1876,null,null,"ke"],
 ["kessler","wd-Q105465077","Fanny Kessler",1869,null,null,"ke"],
 ["kessler","wd-Q105655702","Frieda Süsskind-Kessler",1885,null,null,"su"],
-["kessler","wd-Q123254662","Gertrud Kessler",1924,null,null,"ke"],
 ["kessler","wd-Q105465078","Gertrude Kessler",1926,null,null,"ke"],
 ["kessler","wd-Q105520182","Hanuš Kessler",1908,1944,null,"ke"],
 ["kessler","wd-Q105358289","Helene Kessler",1889,null,null,"ke"],

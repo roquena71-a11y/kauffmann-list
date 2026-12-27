@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"pf",
 "rows":[
 ["pfahl","wd-Q105455485","Helene Pfahl",1871,1943,"Konzentrationslager Theresienstadt","pf"],
@@ -51,7 +51,6 @@
 ["pfeffer","wd-Q105471283","Sofie Pfeffer",1868,null,null,"pf"],
 ["pfeffer","wd-Q105572407","Vilém Pfeffer",1904,null,null,"pf"],
 ["pfeffer","wd-Q105572408","Vítězslav Pfeffer",1898,1942,"Konzentrationslager Theresienstadt","pf"],
-["pfefferberg","wd-Q324455","Leopold Pfefferberg",1913,2001,"Beverly Hills","pag"],
 ["pfefferbluth","wd-Q106471084","Mina Pfefferblüth",1870,1943,"Konzentrationslager Theresienstadt","pf"],
 ["pfefferkorn","wd-Q105572410","Bohdan Pfefferkorn",1891,null,null,"pf"],
 ["pfefferkorn","wd-Q105572411","Josef Pfefferkorn",1857,1942,"Konzentrationslager Theresienstadt","pf"],

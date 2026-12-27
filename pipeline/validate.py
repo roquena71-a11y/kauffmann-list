@@ -80,6 +80,8 @@ def validate(out=None, sources=None, suppressed=None, max_bytes=MAX_BYTES):
                     if keys & suppressed:
                         errors.append("%s %s: id retirado presente" % (rel, p["id"]))
     errors.extend(_check_find(out))
+    if suppressed and os.path.abspath(out) == os.path.abspath(os.path.join(REPO_ROOT, "api", "v1")):
+        errors.extend(_check_map_suppressed(suppressed))
     return {"errors": errors, "warnings": warnings, "files": n_files, "people": n_people, "bytes": total,
             "max_bytes": biggest, "max_file": biggest_file}
 
@@ -118,3 +120,32 @@ def _check_find(out):
                 if not os.path.exists(os.path.join(base, "city", cc.lower(), name + ".json")):
                     errors.append("%s/find/city: falta %s/%s.json" % (fam, cc.lower(), name))
     return errors
+
+
+def _check_map_suppressed(suppressed):
+    """Fase 0 (H-07): ningún ID de pipeline/suppressed.json puede quedar en data/lamparas, data/cdec, data/wo2 ni data/v38."""
+    import glob as _glob
+    exp = set(suppressed)
+    for x in list(suppressed):
+        if x.startswith("wd-Q"):
+            exp.add(x[3:])
+        elif x.startswith("Q") and x[1:].isdigit():
+            exp.add("wd-" + x)
+    errs = []
+    for dname in ("lamparas", "cdec", "wo2"):
+        for fp in _glob.glob(os.path.join(REPO_ROOT, "data", dname, "c", "*.json")):
+            for p in (load_json(fp).get("lamps") or []):
+                lid = str(p.get("id") or "")
+                if lid in exp or ("wd-" + lid) in exp:
+                    errs.append("data/%s/c/%s: id retirado %s presente" % (dname, os.path.basename(fp), lid))
+        for fp in _glob.glob(os.path.join(REPO_ROOT, "data", dname, "buscar", "*.json")):
+            for r in (load_json(fp).get("p") or []):
+                lid = str(r[0]) if r else ""
+                if lid in exp or ("wd-" + lid) in exp:
+                    errs.append("data/%s/buscar/%s: id retirado %s presente" % (dname, os.path.basename(fp), lid))
+    sp = os.path.join(REPO_ROOT, "data", "v38", "search.json")
+    if os.path.exists(sp):
+        for sid in (load_json(sp).get("id") or []):
+            if str(sid) in exp:
+                errs.append("data/v38/search.json: id retirado %s presente" % sid)
+    return errs

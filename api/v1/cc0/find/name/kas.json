@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"kas",
 "rows":[
 ["kas","wd-Q105657275","Abram Kas",1931,null,null,"kas"],
@@ -102,10 +102,8 @@
 ["kaswin","wd-Q105464873","Feige Kaswin",1881,null,null,"kas"],
 ["kaszewska","wd-Q105656996","Rachela Kaszewska",1932,null,null,"kas"],
 ["kaszewski","wd-Q105656994","Mejer Kaszewski",1931,null,null,"kas"],
-["kaszman","wd-Q106467063","Choma Kaszman",null,null,null,"kas"],
 ["kasztan","wd-Q105354856","Bertha Kasztan",1891,null,null,"kas"],
 ["kasztan","wd-Q106470171","Hans Kasztan",1905,null,null,"kas"],
-["kasztan","wd-Q123236016","Hella Kasztan",1924,null,null,"kas"],
 ["kasztor","wd-Q105642690","Ernst Kasztor",1892,null,null,"kas"],
 ["kasztor","wd-Q105518532","Jiří Géza Kasztor",1901,1942,"KZ Majdanek","kas"],
 ["kasztorova","wd-Q105642691","Elisabeth Kasztorová",1899,null,null,"kas"]

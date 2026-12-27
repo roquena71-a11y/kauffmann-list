@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ap",
 "rows":[
 ["apel","wd-Q95128372","Nekhama Apel",1914,1944,"KZ Auschwitz","ap"],
@@ -34,8 +34,6 @@
 ["apfelbaum","wd-Q104209799","Martha Apfelbaum",1870,null,null,"ap"],
 ["apfelbaum","wd-Q104209804","Rosalie Apfelbaum",1865,1942,"Terezín","ap"],
 ["apfelbaum","wd-Q104209805","Zierel Apfelbaum",1880,null,null,"ap"],
-["apfeldorfer","wd-Q111724194","Alice Apfeldorfer",1934,null,null,"ap"],
-["apfeldorfer","wd-Q111724195","Jeannette Apfeldorfer",1931,null,null,"ap"],
 ["apfeldorfer","wd-Q104209807","Jonas Apfeldörfer",1912,null,null,"ap"],
 ["apfeldorferova","wd-Q104209808","Věra Augusta Apfeldörferová",1921,null,null,"ap"],
 ["apfelgrun","wd-Q104209809","Rosa Apfelgrün",1874,null,null,"ap"],
@@ -115,7 +113,6 @@
 ["apt","wd-Q95009030","Ludwig Richard Apt",1876,1945,"KZ Bergen-Belsen","ap"],
 ["apte","wd-Q104209875","Michal Apte",1884,null,null,"ap"],
 ["apter","wd-Q131581963","David Apter",1874,1940,"Jerichow","ap"],
-["apter","wd-Q106870178","Else Apter",1918,null,null,"ap"],
 ["apter","wd-Q104209876","Froim Apter",1866,1944,"Terezín","ap"],
 ["apter","wd-Q104209877","Jindřich Apter",1894,null,null,"ap"],
 ["apter","wd-Q104209878","Libe Apter",1872,1943,"Terezín","ap"],

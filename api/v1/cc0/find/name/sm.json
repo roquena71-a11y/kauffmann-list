@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"sm",
 "rows":[
 ["smaja","wd-Q104207441","Šmaja Abisch Adler",1918,null,null,"adl"],
@@ -29,8 +29,6 @@
 ["smererova","wd-Q105611399","Adéla Šmererová",1898,null,null,"sm"],
 ["smererova","wd-Q105642128","Sidonie Šmererová",1923,null,null,"sm"],
 ["smetana","wd-Q111985252","Antonín Smetana",1905,1942,null,"sm"],
-["smetana","wd-Q111724413","Edith Smetana",1920,null,null,"sm"],
-["smetana","wd-Q111724523","Ernest Smetana",1929,null,null,"sm"],
 ["smetana","wd-Q105603683","Evžen Smetana",1900,null,null,"sm"],
 ["smetana","wd-Q105603682","Günter Smetana",1927,null,null,"sm"],
 ["smetana","wd-Q105603684","Hanuš Smetana",1899,1945,null,"sm"],
@@ -71,7 +69,6 @@
 ["smit","wd-Q94975898","Malka Smit",1897,1942,"KZ Auschwitz","sm"],
 ["smitka","wd-Q18746048","Josef Smítka",1919,1945,null,"sm"],
 ["smohlova","wd-Q105603703","Anna Smohlová",1872,null,null,"sm"],
-["smolaga","wd-Q115705206","Jerzy Smolaga",1925,null,null,"sm"],
 ["smolak","wd-Q115744929","Stanisław Smolak",1917,1943,null,"sm"],
 ["smolar","wd-Q4425151","Hirsch Smolar",1905,1993,"Tel Aviv-Jaffa","sm"],
 ["smolek","wd-Q111985253","Jaroslav Smolek",1912,1945,null,"sm"],

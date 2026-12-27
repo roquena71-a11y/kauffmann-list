@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"hu",
 "rows":[
 ["wd-Q111731819","Čeněk Hubáček",1891,null,null,null,"hu"],
@@ -342,7 +342,6 @@
 ["wd-Q95115051","Feiga Hus",1882,"KZ Auschwitz",50.03583,19.17833,"hu"],
 ["wd-Q104811095","Františka Husáková",1892,null,null,null,"hu"],
 ["wd-Q104811096","Hedvika Husáková",1887,null,null,null,"hu"],
-["wd-Q111956367","Miroslav Husarek",1924,null,null,null,"hu"],
 ["wd-Q104808164","Ernestine Husch",1869,"Ghetto Theresienstadt",50.51588,14.1482,"hu"],
 ["wd-Q104805213","Armin Huschak",1932,null,null,null,"hu"],
 ["wd-Q95099516","Artur Huschak",1897,null,null,null,"hu"],

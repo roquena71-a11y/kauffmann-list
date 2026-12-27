@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"wen",
 "rows":[
 ["wencel","wd-Q115738300","Jan Wencel",1905,1945,null,"wen"],
@@ -89,6 +89,5 @@
 ["wenzel","wd-Q112916483","Walter von Wenzel",1897,null,null,"wen"],
 ["wenzel","wd-Q104542599","Wenzel Anton Heinrich Finger",1864,1943,"Konzentrationslager Theresienstadt","fin"],
 ["wenzel","wd-Q130312791","Wenzel Grzyl",1892,null,null,"grz"],
-["wenzel","wd-Q130366741","Wenzel Novák",1884,null,null,"no"],
-["wenzel","wd-Q115698445","Wenzel Renkiewicz",1923,null,null,"ren"]
+["wenzel","wd-Q130366741","Wenzel Novák",1884,null,null,"no"]
 ]}

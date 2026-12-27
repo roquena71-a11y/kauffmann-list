@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"y",
 "rows":[
 ["yaakov","wd-Q16129204","Avraham Yaakov Freidenberg",1865,1943,null,"frei"],
@@ -9,7 +9,7 @@
 ["yaakov","wd-Q95124546","Yaakov Birnbakh",1857,1942,"Vernichtungslager Belzec","bir"],
 ["yaakov","wd-Q95123502","Yaakov Brandman",1899,1942,"KZ Majdanek","bran"],
 ["yaakov","wd-Q95114667","Yaakov Broide",1901,1943,"Warschau","bro"],
-["yaakov","wd-Q95123702","Yaakov Dezho",1923,1944,"KZ Auschwitz","dez"],
+["yaakov","wd-Q95123702","Yaakov Dezho",1923,1944,"KZ Auschwitz","de"],
 ["yaakov","wd-Q95125502","Yaakov Dultz",1899,1943,"Minsk","du"],
 ["yaakov","wd-Q94976581","Yaakov Emanuel",1876,1942,"KZ Auschwitz","em"],
 ["yaakov","wd-Q95110036","Yaakov Fagot",1888,1942,"Warschauer Ghetto","fag"],
@@ -276,7 +276,7 @@
 ["yerakhmiel","wd-Q95106450","Yerakhmiel Mordkhovitz",null,1944,"Białystok","mor"],
 ["yermiyahu","wd-Q95115737","Yermiyahu Pik",1901,1942,"Vernichtungslager Kulmhof","pik"],
 ["yermiyahu","wd-Q94975787","Yermiyahu Proper",1865,1939,"Ternopil","pro"],
-["yerukham","wd-Q95106052","Yerukham Deskal",1918,1944,"KZ Auschwitz","des"],
+["yerukham","wd-Q95106052","Yerukham Deskal",1918,1944,"KZ Auschwitz","de"],
 ["yeshayahu","wd-Q94975624","Yeshayahu Fogelman",1911,1941,"Skuodas","fo"],
 ["yeshayahu","wd-Q94975114","Yeshayahu Frosh",1926,1944,"Sboriw","fro"],
 ["yeshayahu","wd-Q95109662","Yeshayahu Gordon",1871,1941,"Švenčionys","gor"],
@@ -587,7 +587,6 @@
 ["yvona","wd-Q105580562","Yvona Remiová",1908,null,null,"rem"],
 ["yvonna","wd-Q105593841","Yvonna Rosenzweigová",1936,null,null,"rosenz"],
 ["yvonne","wd-Q116200555","Yvonne Baratte",1910,1945,"KZ Ravensbrück","bar"],
-["yvonne","wd-Q123163271","Yvonne Ehrlich",1921,null,null,"eh"],
 ["yvonne","wd-Q104674134","Yvonne Goedhart",1925,1944,"KZ Auschwitz","god"],
 ["yzio","wd-Q95109429","Yzio Putermilkh",1927,1943,"Vernichtungslager Treblinka","pu"]
 ]}

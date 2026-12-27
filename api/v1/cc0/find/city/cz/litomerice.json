@@ -2,7 +2,7 @@
 "count":21,
 "country":"CZ",
 "label":"Litoměřice",
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
 "pages":1,
 "rows":[
@@ -12,7 +12,7 @@
 ["wd-Q105353849","Alfred Simon",1899,1945,"Litoměřice","sim"],
 ["wd-Q105527126","Arnošt Kraus",1904,1945,"Litoměřice","kraus_"],
 ["wd-Q105563937","František Mayer",1903,1945,"Litoměřice","may"],
-["wd-Q104423421","Fritz Deutsch",1925,1945,"Litoměřice","deu"],
+["wd-Q104423421","Fritz Deutsch",1925,1945,"Litoměřice","de"],
 ["wd-Q104706169","Jiří Jan Heller",1915,1945,"Litoměřice","helle"],
 ["wd-Q105595960","Josef Salus",1892,1945,"Litoměřice","sal"],
 ["wd-Q104812582","Julius Kammermann",1901,1945,"Litoměřice","kam"],

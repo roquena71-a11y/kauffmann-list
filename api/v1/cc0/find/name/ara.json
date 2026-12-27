@@ -1,5 +1,5 @@
 {"columns":["token","id","name","birth_year","death_year","place","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"ara",
 "rows":[
 ["ara","wd-Q105469832","Nechume Ara Mühlstein",1874,null,null,"muh"],
@@ -11,7 +11,7 @@
 ["aram","wd-Q104209889","Herz Aram",1885,1944,"KZ Auschwitz","ar"],
 ["aranka","wd-Q104405711","Aranka Blochová",1906,null,null,"blo"],
 ["aranka","wd-Q855023","Aranka Böhm",1893,1944,null,"boh"],
-["aranka","wd-Q104423388","Aranka Deutelbaumová",1891,null,null,"deu"],
+["aranka","wd-Q104423388","Aranka Deutelbaumová",1891,null,null,"de"],
 ["aranka","wd-Q104543994","Aranka Engelová",1883,null,null,"en"],
 ["aranka","wd-Q104542498","Aranka Fekete",1881,1945,"Konzentrationslager Theresienstadt","fek"],
 ["aranka","wd-Q95117077","Aranka Fogel",1894,1944,"KZ Auschwitz","fo"],

@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"kol",
 "rows":[
 ["wd-Q115746484","Stanisław Kolankowski",1926,null,null,null,"kol"],
@@ -91,7 +91,6 @@
 ["wd-Q106820903","Emil Kolek",1923,null,null,null,"kol"],
 ["wd-Q105525428","Oskar Kolek",1879,"Dambořice",49.0383,16.91758,"kol"],
 ["wd-Q94975712","Rakhel Koler",null,"KZ Auschwitz",50.03583,19.17833,"kol"],
-["wd-Q95138521","Alexander Kolesnyk",1933,null,null,null,"kol"],
 ["wd-Q105465737","Benjamin Kolib",1880,"Konzentrationslager Theresienstadt",50.51028,14.14972,"kol"],
 ["wd-Q105525429","Helena Kolichová",1911,null,null,null,"kol"],
 ["wd-Q105465739","Chane Kolieb",1878,"Wien",48.20833,16.3725,"kol"],
@@ -270,7 +269,6 @@
 ["wd-Q105525977","Lily Kolluchová",1906,null,null,null,"kol"],
 ["wd-Q106871108","Gertrud Kolm",1897,"Mladá Boleslav",50.4125,14.90639,"kol"],
 ["wd-Q106871106","Gisela Kolm",1904,null,null,null,"kol"],
-["wd-Q111724364","Isidor Kolm",1925,null,null,null,"kol"],
 ["wd-Q106871107","Rudolf Kolm",1895,null,null,null,"kol"],
 ["wd-Q115736860","Jaroslav Kolman",1897,null,null,null,"kol"],
 ["wd-Q15831733","Petr Kolman",1937,"Bratislava",48.1517,17.10931,"kol"],
@@ -305,6 +303,5 @@
 ["wd-Q105465779","Wilhelmine Gisela Kolowrat",1871,"KZ Auschwitz",50.03583,19.17833,"kol"],
 ["wd-Q105525990","Františka Kolská",1865,null,null,null,"kol"],
 ["wd-Q105355783","Moses Kolski",1859,"Konzentrationslager Theresienstadt",50.51028,14.14972,"kol"],
-["wd-Q105356058","Leiser Kolsky",1858,"Konzentrationslager Theresienstadt",50.51028,14.14972,"kol"],
-["wd-Q106467065","Chaja Koltun",null,null,null,null,"kol"]
+["wd-Q105356058","Leiser Kolsky",1858,"Konzentrationslager Theresienstadt",50.51028,14.14972,"kol"]
 ]}

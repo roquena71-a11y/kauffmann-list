@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","locality","lat","lon","people_prefix"],
-"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-22","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
+"meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"kos",
 "rows":[
 ["wd-Q105526582","Alfred Kos",1906,null,null,null,"kos"],
@@ -54,7 +54,6 @@
 ["wd-Q105522409","Františka Köserová",1881,null,null,null,"kos"],
 ["wd-Q105522413","Irma Köserová",1900,null,null,null,"kos"],
 ["wd-Q95120885","Yosef Koshitzki",null,"Polen",52.0,19.0,"kos"],
-["wd-Q102715965","Ludwik Kosiarski",1921,null,null,null,"kos"],
 ["wd-Q103056859","Kazimierz Kosiba",1893,null,null,null,"kos"],
 ["wd-Q115744154","Antonín Kosík",1894,null,null,null,"kos"],
 ["wd-Q105464246","Heide Kosimer",1852,null,null,null,"kos"],
@@ -116,7 +115,6 @@
 ["wd-Q105526586","Marie Kosová",1884,null,null,null,"kos"],
 ["wd-Q95115722","Perel Kosovski",1874,"Warschau",52.23,21.01111,"kos"],
 ["wd-Q105465920","Malvine Koss",1868,"Konzentrationslager Theresienstadt",50.51028,14.14972,"kos"],
-["wd-Q106475366","Nelly Koss",1928,null,null,null,"kos"],
 ["wd-Q104652914","Erna Gellert",1887,"Berlin",52.51667,13.38333,"kos"],
 ["wd-Q105356194","Täubchen Kosse",1863,"Rogoźno",52.74917,16.99972,"kos"],
 ["wd-Q28064349","Cornelia Kossen",1897,null,null,null,"kos"],
