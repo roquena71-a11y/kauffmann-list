@@ -11,7 +11,8 @@
   "wo2-98c18d0d-3f23-4fdd-9a77-138b34508470": "No es víctima: propietario del edificio (anne_frank_stichting)",
   "wo2-a85b6bda-f1fc-4291-8fad-1c69f7dbe393": "No es víctima: madre de una ayudante (anne_frank_stichting)",
   "wo2-5731f1de-ba3a-4f3f-9e24-8a8f07e6641e": "No es víctima: escritor mencionado en el diario (anne_frank_stichting)",
-  "wo2-77c74667-2dc7-4fc2-a84e-acf4533ad4f4": "No es víctima: ayudante, murió de enfermedad (anne_frank_stichting)"
+  "wo2-77c74667-2dc7-4fc2-a84e-acf4533ad4f4": "No es víctima: ayudante, murió de enfermedad (anne_frank_stichting)",
+  "Q104219603": "Duplicado: redirige a Q95127038; la lámpara y la ficha se conservan con el ID de destino"
  },
  "no_superviviente": [
   "Q137439912",
@@ -23,13 +24,16 @@
   "Q107505734": "resistencia contra el comunismo (posguerra)",
   "Q107506164": "resistencia contra el comunismo (posguerra)",
   "Q88966": "descripción: muerto en 2000",
-  "Q1120847": "descripción: muerta en 1970",
-  "Q123034745": "preso en Mauthausen 1939-45"
+  "Q123034745": "preso en Mauthausen 1939-45",
+  "Q22691394": "revisión manual: preso funcionario y kapo en Auschwitz (P106); testimonios sobre participación en asesinatos con fenol",
+  "Q781168": "revisión manual: general del ejército eslovaco aliado del Eje, condecorado con la Cruz de Caballero (P166)",
+  "Q121067657": "revisión manual: muerte por cáncer, causas naturales (P1196=Q3739104), en Múnich en 1940",
+  "Q9263769": "revisión manual: muerte en un bombardeo (P509=Q678146) en mayo de 1940",
+  "Q6202160": "revisión manual: murió en La Habana en 1941 después de ser liberado de Buchenwald"
  },
  "wo2_unknown": {
   "wo2-7b248e8c-09a1-4bb2-9ee8-811d0b8e2390": "solo anne_frank_stichting como prueba anterior",
   "wo2-7d073416-276a-49f3-83af-eb39f1ecd7c9": "solo anne_frank_stichting como prueba anterior",
-  "wo2-a3b522f2-a1d1-4b3c-b0fe-8f899d45d983": "solo anne_frank_stichting como prueba anterior",
   "wo2-cff1bf4a-4cd3-408f-bc11-e07e5639a999": "solo anne_frank_stichting como prueba anterior",
   "wo2-ff0b4d0b-01a3-46cb-99e4-0dc5b7153530": "solo anne_frank_stichting como prueba anterior",
   "wo2-59810309-1ab0-43c5-91ba-ed333b48680e": "muerte en Londres el 1945-09-12"
@@ -40,5 +44,10 @@
  },
  "cc0_murdered_con_rol_superviviente": [
   "wd-Q94977151"
- ]
+ ],
+ "correcciones_auditoria_3": {
+  "wo2-a3b522f2-a1d1-4b3c-b0fe-8f899d45d983": "Se retira el motivo falso «solo anne_frank_stichting como prueba anterior»: pertenece también a its_vught y crowdsourcing_vught y murió preso en Waldheim el 1945-03-15. Rige la regla general.",
+  "Q1120847": "Se retira la exclusión manual «descripción: muerta en 1970»: solo una descripción asturiana dice 1970; Wikidata y las demás descripciones dan muerte en Auschwitz en 1944 (P20=Q7341).",
+  "Q95127038": "La lámpara de Q104219603 pasa al ID de destino de la redirección."
+ }
 }

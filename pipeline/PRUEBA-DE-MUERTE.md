@@ -60,3 +60,12 @@ Vienen de `wikidata_holocaust_victims` con base `wikidata_manner_of_death`. El b
 - Lámparas de Wikidata: 111.828 → 112.116. Con prueba: 109.287 → 108.679. `unknown`: 2.541 → 3.437. Ciudades: 4.159 → 4.160.
 - Lámparas de WO2: 106.212 → 106.208. Con prueba: 106.201 → 105.871. `unknown`: 11 → 337.
 - Retiradas: 330 → 332. Cuarentena: 1.157 → 871. Restauradas acumuladas: 72 → 380.
+
+## Ajustes tras la tercera auditoría (frente a ce50a1613)
+
+Solo datos, sin cambiar reglas. Las decisiones manuales van en `decisiones.json` → `manual` y por eso figuran en la categoría `indicio_posguerra`; el motivo real está en `reason`. Las correcciones constan en `correcciones_auditoria_3`.
+
+- Lámparas de Wikidata: 112.116 → 112.112. Con prueba: 108.679 → 108.675. `unknown`: 3.437. Ciudades: 4.160 → 4.158.
+- Lámparas de WO2: 106.208. Con prueba: 105.871 → 105.872. `unknown`: 337 → 336.
+- Retiradas: 332 → 333 (Q104219603, duplicado; su lámpara pasa a Q95127038). Cuarentena: 871 → 875.
+- Q1120847 vuelve al mapa. No se suma a `lamparas_restauradas.json` (380), porque el generador solo registra ahí los grupos previstos.

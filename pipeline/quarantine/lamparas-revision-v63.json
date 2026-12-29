@@ -1,9 +1,9 @@
 {
  "version": "v63",
  "criterion": "Revisión manual (pipeline/prueba_muerte): muerte posterior al 1945-05-08 sin prueba fuerte, supervivencia contradictoria, afiliación o colaboración ambigua, indicios de posguerra o redirección duplicada. Fuera del mapa y de api/v1.",
- "count": 290,
+ "count": 294,
  "by_category": {
-  "indicio_posguerra": 74,
+  "indicio_posguerra": 78,
   "muerte_posterior_1945-05-08": 75,
   "superviviente_contradictorio": 101,
   "afiliacion_ambigua": 32,
@@ -3185,23 +3185,6 @@
    }
   },
   {
-   "id": "wd-Q1120847",
-   "qid": "Q1120847",
-   "city_key": "posen",
-   "category": "indicio_posguerra",
-   "reason": "descripción: muerta en 1970",
-   "lamp": {
-    "id": "Q1120847",
-    "n": "Jane Bess",
-    "b": "1891-11-28",
-    "d": "1944",
-    "la": 52.4089194,
-    "lo": 16.9344087,
-    "h": 100.0,
-    "t": "n"
-   }
-  },
-  {
    "id": "wd-Q112860549",
    "qid": "Q112860549",
    "city_key": "brandys-nad-orlici",
@@ -3710,6 +3693,22 @@
    }
   },
   {
+   "id": "wd-Q121067657",
+   "qid": "Q121067657",
+   "city_key": "muenchen",
+   "category": "indicio_posguerra",
+   "reason": "revisión manual: muerte por cáncer, causas naturales (P1196=Q3739104), en Múnich en 1940",
+   "lamp": {
+    "id": "Q121067657",
+    "n": "Nathan Bergmann",
+    "b": "1857-03-10",
+    "d": "1940-05-20",
+    "la": 48.1381453,
+    "lo": 11.5749935,
+    "h": 100.0
+   }
+  },
+  {
    "id": "wd-Q12173306",
    "qid": "Q12173306",
    "city_key": "strilkiw",
@@ -4148,6 +4147,23 @@
    }
   },
   {
+   "id": "wd-Q22691394",
+   "qid": "Q22691394",
+   "city_key": "dortmund",
+   "category": "indicio_posguerra",
+   "reason": "revisión manual: preso funcionario y kapo en Auschwitz (P106); testimonios sobre participación en asesinatos con fenol",
+   "lamp": {
+    "id": "Q22691394",
+    "n": "Hans Bock",
+    "b": "1901-11-21",
+    "d": "",
+    "la": 51.5112495,
+    "lo": 7.4645138,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
    "id": "wd-Q22692139",
    "qid": "Q22692139",
    "city_key": "schweinfurt",
@@ -4489,6 +4505,23 @@
    }
   },
   {
+   "id": "wd-Q6202160",
+   "qid": "Q6202160",
+   "city_key": "nemysl",
+   "category": "indicio_posguerra",
+   "reason": "revisión manual: murió en La Habana en 1941 después de ser liberado de Buchenwald",
+   "lamp": {
+    "id": "Q6202160",
+    "n": "Jindřich Waldes",
+    "b": "1876-07-02",
+    "d": "1941-07-01",
+    "la": 49.5141202,
+    "lo": 14.6924463,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
    "id": "wd-Q712242",
    "qid": "Q712242",
    "city_key": "wien",
@@ -4535,6 +4568,23 @@
     "d": "1945-06-19",
     "la": 52.2292896,
     "lo": 21.0109334,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q781168",
+   "qid": "Q781168",
+   "city_key": "st-oswald-bei-freistadt",
+   "category": "indicio_posguerra",
+   "reason": "revisión manual: general del ejército eslovaco aliado del Eje, condecorado con la Cruz de Caballero (P166)",
+   "lamp": {
+    "id": "Q781168",
+    "n": "Augustín Malár",
+    "b": "1894-07-18",
+    "d": "1945-02-28",
+    "la": 48.5003593,
+    "lo": 14.583333,
     "h": 100.0,
     "t": "n"
    }
@@ -4637,6 +4687,23 @@
     "d": "",
     "la": 49.5892483,
     "lo": 19.077222,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q9263769",
+   "qid": "Q9263769",
+   "city_key": "schweinfurt",
+   "category": "indicio_posguerra",
+   "reason": "revisión manual: muerte en un bombardeo (P509=Q678146) en mayo de 1940",
+   "lamp": {
+    "id": "Q9263769",
+    "n": "Frieda Strohmberg",
+    "b": "1885-11-13",
+    "d": "1940-05",
+    "la": 50.0453919,
+    "lo": 10.2363248,
     "h": 100.0,
     "t": "n"
    }

@@ -27,7 +27,7 @@
     "wikidata_nuevos": 4269,
     "wikidata_v59": 31396,
     "ciudades_fusionadas": 30,
-    "excl_retirada_cuarentena": 501
+    "excl_retirada_cuarentena": 505
   },
   "ciudades": {
     "prag": {
@@ -225,10 +225,10 @@
     "muenchen": {
       "qid": "Q1726",
       "ciudad": "München",
-      "lamparas": 962,
-      "residencia": 935,
+      "lamparas": 961,
+      "residencia": 934,
       "nacimiento": 27,
-      "ids_unicos": 962,
+      "ids_unicos": 961,
       "huecos_saltados": 1,
       "min_a_placa_m": 317.81,
       "r_max_m": 240.0,
@@ -401,10 +401,10 @@
     "dortmund": {
       "qid": "Q1295",
       "ciudad": "Dortmund",
-      "lamparas": 327,
+      "lamparas": 326,
       "residencia": 307,
-      "nacimiento": 20,
-      "ids_unicos": 327,
+      "nacimiento": 19,
+      "ids_unicos": 326,
       "huecos_saltados": 288,
       "min_a_placa_m": 61.04,
       "r_max_m": 208.0,
@@ -865,10 +865,10 @@
     "posen": {
       "qid": "Q268",
       "ciudad": "Poznań (Posen)",
-      "lamparas": 152,
+      "lamparas": 153,
       "residencia": 0,
-      "nacimiento": 152,
-      "ids_unicos": 152,
+      "nacimiento": 153,
+      "ids_unicos": 153,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 192.0,
@@ -1905,10 +1905,10 @@
     "schweinfurt": {
       "qid": "Q4126",
       "ciudad": "Schweinfurt",
-      "lamparas": 60,
+      "lamparas": 59,
       "residencia": 56,
-      "nacimiento": 4,
-      "ids_unicos": 60,
+      "nacimiento": 3,
+      "ids_unicos": 59,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 144.0,
@@ -42782,22 +42782,6 @@
       "wikidata_nacimiento": 0,
       "excl_dup_placa": 0
     },
-    "nemysl": {
-      "qid": "Q1916243",
-      "ciudad": "Nemyšl",
-      "lamparas": 1,
-      "residencia": 0,
-      "nacimiento": 1,
-      "ids_unicos": 1,
-      "huecos_saltados": 0,
-      "min_a_placa_m": 1000000000.0,
-      "r_max_m": 40.0,
-      "anillos": 1,
-      "ancla": "wikidata",
-      "wikidata_residencia": 0,
-      "wikidata_nacimiento": 1,
-      "excl_dup_placa": 0
-    },
     "kolesov": {
       "qid": "Q1920506",
       "ciudad": "Kolešov",
@@ -60110,22 +60094,6 @@
       "wikidata_nacimiento": 1,
       "excl_dup_placa": 0
     },
-    "st-oswald-bei-freistadt": {
-      "qid": "Q685016",
-      "ciudad": "St. Oswald bei Freistadt",
-      "lamparas": 1,
-      "residencia": 0,
-      "nacimiento": 1,
-      "ids_unicos": 1,
-      "huecos_saltados": 0,
-      "min_a_placa_m": 1000000000.0,
-      "r_max_m": 40.0,
-      "anillos": 1,
-      "ancla": "wikidata",
-      "wikidata_residencia": 0,
-      "wikidata_nacimiento": 1,
-      "excl_dup_placa": 0
-    },
     "milejow": {
       "qid": "Q6851224",
       "ciudad": "Milejów",
@@ -66591,8 +66559,8 @@
       "excl_dup_placa": 0
     }
   },
-  "total_lamparas": 112116,
-  "ciudades_n": 4160,
+  "total_lamparas": 112112,
+  "ciudades_n": 4158,
   "detalle": {
     "excl_campo": [
       [
@@ -170263,10 +170231,6 @@
         "prag"
       ],
       [
-        "Q1120847",
-        "posen"
-      ],
-      [
         "Q112710192",
         "opava"
       ],
@@ -170417,6 +170381,10 @@
       [
         "Q12043308",
         "slatina"
+      ],
+      [
+        "Q121067657",
+        "muenchen"
       ],
       [
         "Q12173306",
@@ -170615,6 +170583,10 @@
         "bruenn"
       ],
       [
+        "Q22691394",
+        "dortmund"
+      ],
+      [
         "Q22692139",
         "schweinfurt"
       ],
@@ -170699,6 +170671,10 @@
         "pilsen"
       ],
       [
+        "Q6202160",
+        "nemysl"
+      ],
+      [
         "Q65659371",
         "wien"
       ],
@@ -170721,6 +170697,10 @@
       [
         "Q77871847",
         "bruenn"
+      ],
+      [
+        "Q781168",
+        "st-oswald-bei-freistadt"
       ],
       [
         "Q7938797",
@@ -170753,6 +170733,10 @@
       [
         "Q9263106",
         "kamesznica"
+      ],
+      [
+        "Q9263769",
+        "schweinfurt"
       ],
       [
         "Q94760958",

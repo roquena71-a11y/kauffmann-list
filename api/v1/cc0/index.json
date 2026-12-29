@@ -1,4 +1,4 @@
-{"count_people":141107,
+{"count_people":141102,
 "endpoints":{"find_city":"cc0/find/city/{country}/{slug}.json","find_city_index":"cc0/find/city/index.json","find_index":"cc0/find/index.json","find_name":"cc0/find/name/{prefix}.json","find_year":"cc0/find/year/{birth|death}/{year}.json","ids":"cc0/ids/{scheme}.json","people":"cc0/people/by-surname/{prefix}.json","person_lookup":"cc0/person/{shard}.json","place":"cc0/places/{country}/{slug}.json","places_index":"cc0/places/index.json","search":"cc0/search/index-{prefix}.json","stats":"cc0/stats.json"},
 "family":"cc0",
 "find":{"birth_years":108,"cities":654,"death_years":85,"example":{"city":{"count":30870,"country":"cz","key":"konzentrationslagertheresienstadt","label":"Konzentrationslager Theresienstadt","slug":"konzentrationslager-theresienstadt"},"name":{"prefix":"aa","row":["aa","wd-Q142267750","Betje Aa-van der Kar",1874,1944,null,"kar"]},"year":{"count":3583,"kind":"birth","year":1873}},"index":"cc0/find/index.json","name_prefixes":930},

@@ -1,6 +1,6 @@
 {
  "_comment": "Motivos de las retiradas añadidas en v63 (pipeline/prueba_muerte). Archivo interno: pipeline/suppressed.json solo guarda ids.",
- "count": 289,
+ "count": 290,
  "reasons": {
   "wd-Q102074871": "Superviviente: descripción: «Polish Holocaust survivor»",
   "wd-Q102076070": "Superviviente: P2868=Q12409870 (Holocaust survivor)",
@@ -15,6 +15,7 @@
   "wd-Q103427889": "Superviviente: P2868=Q12409870 (Holocaust survivor)",
   "wd-Q103995490": "Superviviente: P2868=Q12409870 (Holocaust survivor)",
   "wd-Q104051231": "Superviviente: descripción: «Soviet Jewish journalist and Holocaust survivor»",
+  "wd-Q104219603": "Duplicado: redirige a Q95127038; la lámpara y la ficha se conservan con el ID de destino",
   "wd-Q104731341": "Superviviente: P2868=Q12409870 (Holocaust survivor)",
   "wd-Q104731622": "Superviviente: P2868=Q12409870 (Holocaust survivor)",
   "wd-Q104732386": "Superviviente: P2868=Q12409870 (Holocaust survivor)",
