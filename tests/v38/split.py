@@ -62,6 +62,21 @@ SOURCE_LICENSES = {
     "penzberg": "CC-BY-4.0 AND ODbL-1.0",
 }
 
+MAP_ONLY_LICENSE = "LicenseRef-permiso-escrito-solo-mapa"
+
+def map_only_index(items, core_tile, prov):
+    """Índice (sin datos de placas) para que loadFull() y el mapa 2D lean las placas con permiso escrito de las teselas v38:
+    ranges[fuente] = [primer ix, número de placas]; tiles = teselas cuyo núcleo las contiene."""
+    ranges, tiles = {}, set()
+    for i, (s, added) in enumerate(items):
+        key, lic = prov[str(s['id'])]
+        if not added or lic != MAP_ONLY_LICENSE: continue
+        r = ranges.setdefault(key, [i, 0])
+        assert r[0] + r[1] == i, 'fuente no contigua ' + key
+        r[1] += 1
+        tiles.add(core_tile[i])
+    return {'lic': MAP_ONLY_LICENSE, 'ranges': ranges, 'tiles': sorted(tiles)}
+
 def dumps(o):
     return json.dumps(o, ensure_ascii=False, separators=(',', ':'))
 
@@ -191,7 +206,7 @@ def build_ref_parts(ref, items, align, index, core_tile, src, prov, attrs):
     lite = {'v': 38, 'meta': meta, 'n': ref['nvis'], 'ndata': ref['ndata'], 'q': S,
             'countries': [[c['cc'], c['n'], c['w'], c['s'], c['e'], c['nn']] for c in ref['countries']],
             'cities': ref['cities'], 'a0': ref['a0'], 'tiles': index, 'align_step': align['step'],
-            'nshard': NSHARD, 'src': src}
+            'nshard': NSHARD, 'src': src, 'map_only': map_only_index(items, core_tile, prov)}
     points = {'v': 38, 'q': S, 'n': ref['nvis'], 'pts': pts, 'px': px, 'lights': lights}
     out = {'points.json': dumps(points), 'search.json': dumps(search)}
     return lite, out
@@ -234,6 +249,8 @@ def cmd_refresh_meta():
     search['lic'] = [prov[sid][1] for sid in search['id']]
     lite['meta']['license'] = MIXED_LICENSE
     lite['meta']['attribution'] = attrs
+    lite.pop('offline_mb', None)
+    lite['map_only'] = map_only_index(items, core_tile, prov)
     top = {'points.json': points_txt, 'search.json': dumps(search)}
     top = finish_lite(lite, top, files, ids)
     for fn in ('lite.json', 'search.json'):
@@ -258,6 +275,7 @@ def cmd_check():
         for f, txt in group.items():
             p = os.path.join(out, sub, f)
             if os.path.exists(p) and open(p, encoding='utf-8').read() != txt: err.append(f'{sub}/{f} distinto del regenerado')
+    if lite.get('map_only') != map_only_index(items, core_tile, prov): err.append('lite.json: índice map_only ausente o distinto del regenerado')
     if lite['tiles'] != index: err.append('índice de teselas distinto del regenerado')
     if lite['ndata'] != len(items): err.append('ndata')
     if sum(c[1] for c in lite['countries']) != len(items): err.append('suma de países != placas')

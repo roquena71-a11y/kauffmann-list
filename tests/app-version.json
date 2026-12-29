@@ -2,9 +2,9 @@
  "version": 62,
  "note": "Fuente \u00fanica de la versi\u00f3n. Cambiar solo con tests/bump-version.py",
  "hashes": {
-  "2d/app.js": "f9e52fcb92bf8eee",
+  "2d/app.js": "09884bdd0c7c0a6f",
   "2d/style.css": "40a93c53e2989308",
-  "app3d.js": "f68db42c241a7249",
+  "app3d.js": "e57dbb0db6ad3a16",
   "columns.js": "69252dcd01186668",
   "counter.js": "782dba7a77e0b611",
   "dedupe.js": "7d9e6c8c5fc79a4c",

@@ -95,6 +95,36 @@ function search(){
 $('#q').addEventListener('input', () => { clearTimeout(search._t); search._t = setTimeout(search, 160); });
 $('#results').addEventListener('click', e => { const b = e.target.closest('button'); if (b) show(byId.get(b.dataset.id)); });
 
+// Fase 0: las placas con permiso escrito (solo para verse en este mapa) se leen de las teselas de ../data/v38, no de su archivo de origen.
+const MAP_ONLY_FILES = {'../data/muenchen-added-20261213.json':'muenchen', '../data/wiensde-added-20261213.json':'wien_sde',
+  '../data/leipzigab-added-20261213.json':'leipzig_ab', '../data/hamburg-added-20261220.json':'hamburg'};
+const mapOnlyJson = u => fetch(u).then(r => { if (!r.ok) throw new Error(u + ' ' + r.status); return r.json(); });
+async function mapOnlyStones(){
+  const ov = await mapOnlyJson('../data/v38/lite.json');
+  const ix = ov && ov.map_only;
+  if (!ix || !ix.ranges || !Array.isArray(ix.tiles)) throw new Error('data/v38/lite.json: falta map_only');
+  const tiles = await Promise.all(ix.tiles.map(i => mapOnlyJson('../data/v38/tiles/t' + String(i).padStart(4, '0') + '.json')));
+  const found = new Map();
+  for (const t of tiles){ const k = t.stones.length; t.added.forEach((s, i) => found.set(t.ix[k + i], s)); }
+  const lists = {};
+  for (const key of Object.keys(ix.ranges)){
+    const [a, n] = ix.ranges[key], list = [];
+    for (let i = a; i < a + n; i++){
+      const s = found.get(i);
+      if (!s || s.src !== key) throw new Error('data/v38: faltan placas de ' + key);
+      list.push(s);
+    }
+    lists[key] = list;
+  }
+  return {ov, lists};
+}
+function mapOnlyList(m, key){
+  if (!m.lists[key]) throw new Error('data/v38: falta la fuente ' + key);
+  return {stones: m.lists[key], meta: null};
+}
+const mapOnlyP = mapOnlyStones();
+mapOnlyP.catch(() => {});
+
 Promise.all([
   '../data/stones.json',
   '../data/berlin-added-20261121.json',
@@ -127,7 +157,7 @@ Promise.all([
   '../data/wesel-added-20261216.json',
   '../data/hamburg-added-20261220.json',
   '../data/penzberg-added-20261221.json'
-].map(u => fetch(u).then(r => (r.status === 404 && /\/(muenchen|wiensde|leipzigab|hamburg)-added-\d+\.json$/.test(u)) ? {stones:[]} : r.json()))).then(parts => {
+].map(u => MAP_ONLY_FILES[u] ? mapOnlyP.then(m => mapOnlyList(m, MAP_ONLY_FILES[u])) : fetch(u).then(r => r.json()))).then(parts => {
   DATA = parts.reduce((acc, p) => acc.concat((p && p.stones) || []), []);
   for (const s of DATA) {
     s._t = norm([s.n, s.a, s.c, s.cd].join(' ')).split(' ');

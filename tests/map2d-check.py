@@ -23,6 +23,9 @@ async def main():
         # v21: el mapa 2D también carga las listas municipales; en este fixture no hacen falta (solo IE/SE/JE/FI/RO).
         empty_added = json.dumps({'meta': {}, 'stones': []})
         await pg.route('**/data/*-added-*.json', lambda r: r.fulfill(status=200, content_type='application/json', body=empty_added))
+        # Fase 0: las listas con permiso escrito llegan por data/v38; en este fixture también van vacías.
+        empty_v38 = json.dumps({'map_only': {'ranges': {k: [0, 0] for k in ('muenchen', 'wien_sde', 'leipzig_ab', 'hamburg')}, 'tiles': []}})
+        await pg.route('**/data/v38/lite.json', lambda r: r.fulfill(status=200, content_type='application/json', body=empty_v38))
         await pg.route('**/tile.openstreetmap.org/**', lambda r: r.abort())
         await pg.route('**/*.workers.dev/**', lambda r: r.abort())
         await pg.goto(BASE + '2d/index.html', wait_until='load')

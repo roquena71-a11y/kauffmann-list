@@ -1211,6 +1211,37 @@ function ingestTiles(list){
   KLAlign.ready = true; document.dispatchEvent(new CustomEvent('kl:align'));
 }
 
+// Fase 0: las placas con permiso escrito (solo para verse en este mapa) no se publican como archivo masivo. La carga completa las lee
+// de las teselas de data/v38 (índice map_only de lite.json), en el mismo orden original, y falla si falta alguna.
+const MAP_ONLY_SRCS = new Set(['muenchen', 'wien_sde', 'leipzig_ab', 'hamburg']);
+const MAP_ONLY_ID_RE = /^(mu-|sde-|abl-|hh-)/;
+let DL_LICENSE = null;
+const isMapOnly = s => MAP_ONLY_SRCS.has(s.src) || s.lic === 'permiso-escrito' || MAP_ONLY_ID_RE.test(String(s.id));
+const downloadable = () => DATA.filter(s => !isMapOnly(s));   // las descargas GeoJSON/KML no incluyen placas de socios
+async function mapOnlyStones(){
+  const ov = await v38Json('data/v38/lite.json');
+  const ix = ov && ov.map_only;
+  if (!ix || !ix.ranges || !Array.isArray(ix.tiles)) throw new Error('data/v38/lite.json: falta map_only');
+  const tiles = await Promise.all(ix.tiles.map(i => v38Json('data/v38/tiles/t' + String(i).padStart(4, '0') + '.json')));
+  const found = new Map();
+  for (const t of tiles){ const k = t.stones.length; t.added.forEach((s, i) => found.set(t.ix[k + i], s)); }
+  const lists = {};
+  for (const key of Object.keys(ix.ranges)){
+    const [a, n] = ix.ranges[key], list = [];
+    for (let i = a; i < a + n; i++){
+      const s = found.get(i);
+      if (!s || s.src !== key) throw new Error('data/v38: faltan placas de ' + key);
+      list.push(s);
+    }
+    lists[key] = list;
+  }
+  return {ov, lists};
+}
+function mapOnlyList(m, key){
+  if (!m.lists[key]) throw new Error('data/v38: falta la fuente ' + key);
+  return {stones: m.lists[key], meta: null};
+}
+
 async function loadFull(){
   // v38: si veníamos del modo por teselas, se pasa a la carga completa (búsqueda, «Recordar a todos», descargas, enlaces a una placa)
   TILEMODE = false; window.KL_OV = null; RAW.clear(); ALIGN_E.clear(); searchIndexed = false; citiesBuilt = false;
@@ -1249,13 +1280,17 @@ async function loadFull(){
     ['penzberg', 'data/penzberg-added-20261221.json']
   ];
   const pre = (typeof window !== 'undefined' && window.__klPre) || {};
-  const partnerOnly = /\/(muenchen|wiensde|leipzigab|hamburg)-added-\d+\.json$/;
-  const fetchJson = u => fetch(u).then(r => { if (r.status === 404 && partnerOnly.test(u)) return {stones:[], meta:null}; if (!r.ok) throw new Error(u+' '+r.status); return r.json(); });
+  const fetchJson = u => fetch(u).then(r => { if (!r.ok) throw new Error(u+' '+r.status); return r.json(); });
   const getJson = u => pre[u] ? Promise.resolve(pre[u]).catch(() => fetchJson(u)) : fetchJson(u);
   // v34: los sidecars (fechas en conflicto, fotos añadidas) se piden en paralelo pero NO retrasan el mapa; la ficha y la búsqueda los esperan.
   sidecarsStart();
-  const [j, ...added] = await Promise.all([getJson('data/stones.json'), ...addedFiles.map(([, u]) => getJson(u))]);
+  const mapOnlyP = mapOnlyStones();
+  const [j, mapOnly, ...added] = await Promise.all([getJson('data/stones.json'), mapOnlyP,
+    ...addedFiles.map(([key, u]) => MAP_ONLY_SRCS.has(key) ? mapOnlyP.then(m => mapOnlyList(m, key)) : getJson(u))]);
   META = j.meta; DATA = j.stones;
+  // misma licencia y atribución de colección mixta que la carga por teselas; la descarga conserva la de data/stones.json
+  DL_LICENSE = META.license;
+  META.license = mapOnly.ov.meta.license; META.attribution = mapOnly.ov.meta.attribution;
   const odblLen = j.stones.length;
   const addedCounts = {}, addedMeta = {};
   added.forEach((part, idx) => {
@@ -1969,8 +2004,8 @@ $('#offSave').onclick = async () => {
 $('#dlGeo').onclick = function dlGeoClick(){
   if (TILEMODE){ ensureFull().then(dlGeoClick); return; }
   if (!DATA.length) return;
-  const fc = {type:'FeatureCollection', name:'stolpersteine_germany', license: META.license,
-    features: DATA.map(s => ({type:'Feature', geometry:{type:'Point', coordinates:[s.slo ?? s.lo, s.sla ?? s.la]}, properties:stoneProps(s)}))};
+  const fc = {type:'FeatureCollection', name:'stolpersteine_germany', license: DL_LICENSE || META.license,
+    features: downloadable().map(s => ({type:'Feature', geometry:{type:'Point', coordinates:[s.slo ?? s.lo, s.sla ?? s.la]}, properties:stoneProps(s)}))};
   downloadText('stolpersteine_germany.geojson', 'application/geo+json', JSON.stringify(fc));
 };
 $('#dlKml').onclick = function dlKmlClick(){
@@ -1978,7 +2013,7 @@ $('#dlKml').onclick = function dlKmlClick(){
   if (!DATA.length) return;
   const xe = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const parts = ['<?xml version="1.0" encoding="UTF-8"?>','<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Stolpersteine in Europa (Deutschland, Niederlande, Frankreich, Österreich, Norwegen, Tschechien, Italien, Spanien, Belgien, Luxemburg, Ungarn, Litauen, Schweiz, Polen, Slowakei, Jersey, Kroatien, Dänemark, Guernsey, Finnland, Andorra, Irland, Schweden, Lettland, Rumänien, Vereinigtes Königreich und Liechtenstein)</name>'];
-  for (const s of DATA) {
+  for (const s of downloadable()) {
     const p = stoneProps(s);
     const desc = [p.address, p.city, p.birth && ('* '+p.birth), p.death && ('† '+p.death), p.inscription].filter(Boolean).join(' · ');
     parts.push('<Placemark><name>'+xe(p.name)+'</name><description>'+xe(desc)+'</description><Point><coordinates>'+(s.slo ?? s.lo)+','+(s.sla ?? s.la)+',0</coordinates></Point></Placemark>');
