@@ -29,6 +29,7 @@
 ["tichaur","wd-Q98533876","Ernst Tichauer",1888,null,null,"ti"],
 ["tichaur","wd-Q113384058","Heinz Tichauer",1911,1941,null,"ti"],
 ["tichaur","wd-Q105464209","Helene Tichauer",1865,1944,"Ghetto Theresienstadt","wolff"],
+["tichaur","wd-Q106593140","Helga Cohn-Tichauer",1925,null,null,"cohn"],
 ["tichaur","wd-Q105460014","Hermann Tichauer",1852,1942,"Konzentrationslager Theresienstadt","ti"],
 ["tichaur","wd-Q105460015","Horst Walter Jacques Tichauer",1922,null,null,"ti"],
 ["tichaur","wd-Q105460016","Jenny Tichauer",1866,1944,"Konzentrationslager Theresienstadt","ki"],
@@ -93,7 +94,6 @@
 ["tiederova","wd-Q105615073","Arnoštka Tiederová",1881,null,null,"ti"],
 ["tiederova","wd-Q105615075","Gertruda Tiederová",1911,null,null,"ti"],
 ["tiederova","wd-Q105615078","Jana Tiederová",1891,null,null,"ti"],
-["tiefenbacher","wd-Q123034652","Albert Tiefenbacher",1911,null,null,"ti"],
 ["tieger","wd-Q105506667","Julie Tieger",1848,1942,"Konzentrationslager Theresienstadt","ti"],
 ["tieger","wd-Q105460023","Margarethe Tieger",1878,1943,"Konzentrationslager Theresienstadt","ti"],
 ["tiemendorfer","wd-Q105460029","Albert Arthur Tiemendorfer",1875,1943,"Konzentrationslager Theresienstadt","ti"],
@@ -219,6 +219,5 @@
 ["titia","wd-Q105656125","Titia Werner-Cossen",1907,1944,"KZ Auschwitz","wer"],
 ["tittinger","wd-Q105514341","Regine Rifka Tittinger",1873,null,null,"ti"],
 ["titz","wd-Q105506798","Silvia Titz",1902,null,null,"ti"],
-["titzl","wd-Q112970181","Jaroslav Titzl",1895,null,null,"ti"],
-["tivadar","wd-Q25465752","Tivadar Kiss",1891,1945,null,"ki"]
+["titzl","wd-Q112970181","Jaroslav Titzl",1895,null,null,"ti"]
 ]}

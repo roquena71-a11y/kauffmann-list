@@ -19,6 +19,8 @@ nacimiento juntos), ningún hueco a < 60 m (en planta) de cualquier placa ni a <
 Salida: data/lamparas/index.json, data/lamparas/c/<ciudad>.json, data/lamparas/buscar/<letra>.json (fila: [id, n, ciudad, b, d] y
 un 1 al final si es lámpara de nacimiento) y _v52/lamparas-informe.json.
 Uso: python3 tools/lamparas_v52.py [--anclas]   (--anclas: pide a Overpass los ayuntamientos que faltan en _v52/anclas-osm.json)
+     python3 tools/lamparas_v52.py --depurar    (aplica retiradas, cuarentena y restauraciones sobre los datos actuales sin mover lámparas)
+Ningún modo publica ids de pipeline/suppressed.json ni de pipeline/quarantine/.
 """
 import csv
 import glob
@@ -317,7 +319,96 @@ def year_of(d):
     return int(m.group(1)) if m else None
 
 
+def write_search(index):
+    """Índice de búsqueda por inicial de palabra (normalización de lamparas.js)."""
+    shards = {}
+    for i, e in enumerate(index):
+        for p in json.load(open(f'{OUTD}/c/{e["k"]}.json', encoding='utf-8'))['lamps']:
+            row = [p['id'], p['n'], i, p['b'], p['d']] + ([1] if p.get('t') == 'n' else [])
+            for ch in sorted({w[0] for w in nrm_js(p['n']).split()}):
+                shards.setdefault(ch if ch.isalpha() else '0', []).append(row)
+    for f in glob.glob(f'{OUTD}/buscar/*.json'):
+        if os.path.basename(f)[:-5] not in shards:
+            os.remove(f)
+    for ch, rows in shards.items():
+        json.dump({'v': VERSION, 'p': rows}, open(f'{OUTD}/buscar/{ch}.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    return shards
+
+
+def depurar():
+    """Quita retiradas y cuarentena, devuelve las restauradas con prueba y recalcula todos los recuentos."""
+    blocked = V50.blocked_ids()
+    ix = json.load(open(f'{OUTD}/index.json', encoding='utf-8'))
+    inf_p = f'{REPO}/_v52/lamparas-informe.json'
+    inf = json.load(open(inf_p, encoding='utf-8'))
+    rest = json.load(open(f'{REPO}/pipeline/lamparas_restauradas.json', encoding='utf-8'))
+    index = ix['ciudades']
+    docs = {e['k']: json.load(open(f'{OUTD}/c/{e["k"]}.json', encoding='utf-8')) for e in index}
+    for k, c in rest['cities'].items():
+        if k not in docs:
+            docs[k] = {'meta': c['meta'], 'lamps': []}
+            pos = next(i for i, e in enumerate(index) if e['k'] == c['after'])
+            index.insert(pos + 1, dict(c['index']))
+            inf['ciudades'][k] = c['informe']
+    have = {p['id'] for d in docs.values() for p in d['lamps']}
+    for r in rest['records']:
+        if r['qid'] not in have and r['qid'] not in blocked:
+            docs[r['city_key']]['lamps'].append(r['lamp'])
+    gone = {x[0]: x for x in inf['detalle'].get('excl_retirada_cuarentena', [])}
+    keep = []
+    for e in index:
+        d = docs[e['k']]
+        out = []
+        for p in d['lamps']:
+            if p['id'] in blocked:
+                gone[p['id']] = [p['id'], e['k']]
+            else:
+                out.append(p)
+        path = f'{OUTD}/c/{e["k"]}.json'
+        if not out:
+            if os.path.exists(path):
+                os.remove(path)
+            inf['ciudades'].pop(e['k'], None)
+            continue
+        n, nn = len(out), sum(1 for p in out if p.get('t') == 'n')
+        d['lamps'] = out
+        m = d['meta']
+        cos0 = math.cos(math.radians(m['lat']))
+        rmax = round(max(math.hypot((p['lo'] - m['lon']) * M_LAT * cos0, (p['la'] - m['lat']) * M_LAT) for p in out), 1)
+        if rmax > m['r_max']:
+            m['r_max'] = e['r'] = inf['ciudades'][e['k']]['r_max_m'] = rmax
+        d['meta'].update(n=n, nv=n - nn, nn=nn)
+        json.dump(d, open(path, 'w'), ensure_ascii=False, separators=(',', ':'))
+        e['n'] = n
+        if nn:
+            e['nn'] = nn
+        else:
+            e.pop('nn', None)
+        c = inf['ciudades'][e['k']]
+        c.pop('n', None)
+        c.update(lamparas=n, residencia=n - nn, nacimiento=nn, ids_unicos=n)
+        keep.append(e)
+    total = sum(e['n'] for e in keep)
+    ix.update(generado='2026-12-29', n=total, ciudades_n=len(keep), buscar=sorted(write_search(keep)), ciudades=keep)
+    json.dump(ix, open(f'{OUTD}/index.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    inf['detalle']['excl_retirada_cuarentena'] = [gone[q] for q in sorted(gone) if q in blocked]
+    inf['global']['excl_retirada_cuarentena'] = len(inf['detalle']['excl_retirada_cuarentena'])
+    inf.update(total_lamparas=total, ciudades_n=len(keep))
+    json.dump(inf, open(inf_p, 'w'), ensure_ascii=False, indent=2)
+    lic_p = f'{REPO}/LICENCIAS.md'
+    lic = open(lic_p, encoding='utf-8').read()
+    fmt = lambda x: f'{x:,}'.replace(',', '.')  # noqa: E731
+    lic, hits = re.subn(r'\((v59|v63): [\d.]+ personas CC0 en [\d.]+ ciudades\)', f'(v63: {fmt(total)} personas CC0 en {fmt(len(keep))} ciudades)', lic)
+    if hits != 1:
+        raise SystemExit('LICENCIAS.md: no encuentro la cifra de lámparas CC0')
+    open(lic_p, 'w', encoding='utf-8').write(lic)
+    print(f'{total} lámparas en {len(keep)} ciudades; {inf["global"]["excl_retirada_cuarentena"]} fuera por retirada o cuarentena')
+
+
 def main():
+    if '--depurar' in sys.argv:
+        return depurar()
+    blocked = V50.blocked_ids()
     t0 = time.time()
     recs, srch, pos, n_live = V50.load_plaques()
     by_id = {r.get('id'): r for r in recs if r.get('id')}
@@ -356,7 +447,7 @@ def main():
     cityres = {}
     rep_glob = dict(wikidata_residencia=0, excl_campo=[], excl_incierto=[], excl_dup_placa=[], excl_dup_qid=[], excl_sin_coord=[], varias_ciudades=0,
                     wikidata_nacimiento=0, excl_nac_campo=[], excl_nac_sin_lugar=[], excl_nac_westerbork=[], excl_muerte_1946=[], excl_ya_en_lista=[],
-                    excl_sin_nombre=[], excl_no_humano=[], excl_dup_nombre_lampara=[], excl_dup_interno=[], excl_nac_fuera_europa=[], excl_res_fuera_europa=[], excl_dup_cdec=[], wikidata_nuevos=0, wikidata_v59=0)
+                    excl_sin_nombre=[], excl_no_humano=[], excl_dup_nombre_lampara=[], excl_dup_interno=[], excl_nac_fuera_europa=[], excl_res_fuera_europa=[], excl_dup_cdec=[], excl_retirada_cuarentena=[], wikidata_nuevos=0, wikidata_v59=0)
     ya = set()
     if os.path.exists(YA):
         with open(YA, newline='') as fh:
@@ -457,6 +548,9 @@ def main():
                 continue
         if q in inc or q in pdup:
             rep_glob['excl_incierto'].append([q, person['n'], cq])
+            continue
+        if q in blocked:
+            rep_glob['excl_retirada_cuarentena'].append([q, cq])
             continue
         if q in plaque_qids:
             rep_glob['excl_dup_qid'].append([q, person['n'], cq])

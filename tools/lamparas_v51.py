@@ -265,6 +265,7 @@ def pick_anchor(qid, la, lo, cands):
 
 
 def main():
+    blocked = V50.blocked_ids()
     t0 = time.time()
     recs, srch, pos, n_live = V50.load_plaques()
     by_id = {r.get('id'): r for r in recs if r.get('id')}
@@ -325,6 +326,9 @@ def main():
         res0 = next(x for x in cl if PL.city_of(x) == cq)
         if q in inc or q in pdup:
             rep_glob['excl_incierto'].append([q, person['n'], cq])
+            continue
+        if q in blocked:
+            rep_glob.setdefault('excl_retirada_cuarentena', []).append([q, cq])
             continue
         if q in plaque_qids:
             rep_glob['excl_dup_qid'].append([q, person['n'], cq])

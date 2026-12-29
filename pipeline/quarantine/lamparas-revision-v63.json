@@ -1,0 +1,6557 @@
+{
+ "version": "v63",
+ "criterion": "Revisión manual (2026-12-29): muerte posterior al 1945-05-08, señales contradictorias de supervivencia, afiliación nazi/fascista ambigua o indicios de vida en posguerra. Fuera del mapa y de api/v1.",
+ "count": 388,
+ "by_category": {
+  "indicio_posguerra": 66,
+  "muerte_posterior_1945-05-08": 200,
+  "superviviente_contradictorio": 101,
+  "afiliacion_ambigua": 20,
+  "muerte_anterior_1933": 1
+ },
+ "records": [
+  {
+   "id": "wd-Q100154401",
+   "qid": "Q100154401",
+   "city_key": "innsbruck",
+   "category": "indicio_posguerra",
+   "reason": "evento de posguerra o rescate: Pohl Trial",
+   "lamp": {
+    "id": "Q100154401",
+    "n": "August Skladal",
+    "b": "1900-06-24",
+    "d": "",
+    "la": 47.2661998,
+    "lo": 11.3937178,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q100982",
+   "qid": "Q100982",
+   "city_key": "bagrationowsk",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-09-22",
+   "lamp": {
+    "id": "Q100982",
+    "n": "Hugo Falkenheim",
+    "b": "1856-09-04",
+    "d": "1945-09-22",
+    "la": 54.3836923,
+    "lo": 20.633333,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104207640",
+   "qid": "Q104207640",
+   "city_key": "borgentreich",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104207640",
+    "n": "Hilde Abraham-Vorreuter",
+    "b": "1907-07-12",
+    "d": "",
+    "la": 51.5735686,
+    "lo": 9.2408582,
+    "h": 100.0,
+    "r": "Natzungen",
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104207817",
+   "qid": "Q104207817",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1979-11-23",
+   "lamp": {
+    "id": "Q104207817",
+    "n": "Raphael Acohen",
+    "b": "1911-05-27",
+    "d": "",
+    "la": 52.3662417,
+    "lo": 4.8834527,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104207905",
+   "qid": "Q104207905",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104207905",
+    "n": "Elsa Adelbergová",
+    "b": "1915-05-27",
+    "d": "",
+    "la": 50.0867578,
+    "lo": 14.4191492,
+    "h": 100.0,
+    "r": "Praha-Troja"
+   }
+  },
+  {
+   "id": "wd-Q104210592",
+   "qid": "Q104210592",
+   "city_key": "litomysl",
+   "category": "superviviente_contradictorio",
+   "reason": "descripción: «ניצול שואה, שנולד ב-1879-12-25»; también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104210592",
+    "n": "Zikmund Aschermann",
+    "b": "1879-12-24",
+    "d": "",
+    "la": 49.8696806,
+    "lo": 16.3087063,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104219015",
+   "qid": "Q104219015",
+   "city_key": "ostrava",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104219015",
+    "n": "Greta Barberová",
+    "b": "1905-04-29",
+    "d": "",
+    "la": 49.8414099,
+    "lo": 18.2924351,
+    "h": 100.0,
+    "r": "Moravská Ostrava"
+   }
+  },
+  {
+   "id": "wd-Q104248405",
+   "qid": "Q104248405",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q104248405",
+    "n": "Abraham Beetz",
+    "b": "1929-01-04",
+    "d": "1945-05-31",
+    "la": 52.3660929,
+    "lo": 4.8833925,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104249475",
+   "qid": "Q104249475",
+   "city_key": "wien",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104249475",
+    "n": "Anna Berger",
+    "b": "1899-03-01",
+    "d": "",
+    "la": 48.2099632,
+    "lo": 16.3554317,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104250471",
+   "qid": "Q104250471",
+   "city_key": "policka",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104250471",
+    "n": "Hilda Bergmannová",
+    "b": "1916-09-21",
+    "d": "",
+    "la": 49.715278,
+    "lo": 16.2661348,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104252209",
+   "qid": "Q104252209",
+   "city_key": "wien",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104252209",
+    "n": "Josefine Bild",
+    "b": "1878-10-03",
+    "d": "",
+    "la": 48.209727,
+    "lo": 16.3575974,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104409042",
+   "qid": "Q104409042",
+   "city_key": "den-haag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q104409042",
+    "n": "Simon Boekbinder",
+    "b": "1915-08-23",
+    "d": "1945-05-31",
+    "la": 52.0775298,
+    "lo": 4.3173869,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104409068",
+   "qid": "Q104409068",
+   "city_key": "krakau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1985-01-22",
+   "lamp": {
+    "id": "Q104409068",
+    "n": "Josef Borensztajn",
+    "b": "1898-09-01",
+    "d": "",
+    "la": 50.059312,
+    "lo": 19.9371598,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104409699",
+   "qid": "Q104409699",
+   "city_key": "zychlin",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104409699",
+    "n": "Fajwel Borensztein",
+    "b": "1924-03-24",
+    "d": "1945-06-07",
+    "la": 52.2469241,
+    "lo": 19.6217333,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104409991",
+   "qid": "Q104409991",
+   "city_key": "hamburg",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104409991",
+    "n": "Charlotte Brauer",
+    "b": "1921-07-13",
+    "d": "",
+    "la": 53.5498254,
+    "lo": 9.9918986,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104410150",
+   "qid": "Q104410150",
+   "city_key": "lodz",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104410150",
+    "n": "Hersz Breitbart",
+    "b": "1910-09-20",
+    "d": "1945-05-28",
+    "la": 51.7582029,
+    "lo": 19.4587202,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104419723",
+   "qid": "Q104419723",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-20",
+   "lamp": {
+    "id": "Q104419723",
+    "n": "Jana Derblichová",
+    "b": "1902-08-10",
+    "d": "1945-06-20",
+    "la": 50.0845571,
+    "lo": 14.4208929,
+    "h": 100.0,
+    "r": "Praha I"
+   }
+  },
+  {
+   "id": "wd-Q104419800",
+   "qid": "Q104419800",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104419800",
+    "n": "Anna Dawidovitschová",
+    "b": "1898-07-09",
+    "d": "",
+    "la": 50.0863288,
+    "lo": 14.4230503,
+    "h": 100.0,
+    "r": "Praha XIX"
+   }
+  },
+  {
+   "id": "wd-Q104419946",
+   "qid": "Q104419946",
+   "city_key": "neuwied",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-04",
+   "lamp": {
+    "id": "Q104419946",
+    "n": "Walter Cremer",
+    "b": "1923-05-08",
+    "d": "1945-06-04",
+    "la": 50.431497,
+    "lo": 7.4609854,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104420026",
+   "qid": "Q104420026",
+   "city_key": "amsterdam",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104420026",
+    "n": "Debora Canes",
+    "b": "1918-01-22",
+    "d": "",
+    "la": 52.367377,
+    "lo": 4.8835116,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104422296",
+   "qid": "Q104422296",
+   "city_key": "budyne",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104422296",
+    "n": "Berta Brumlíková",
+    "b": "1890-09-15",
+    "d": "",
+    "la": 49.1453927,
+    "lo": 14.0707589,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104422455",
+   "qid": "Q104422455",
+   "city_key": "tremosnice",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104422455",
+    "n": "Marta Březinová",
+    "b": "1903-11-30",
+    "d": "",
+    "la": 49.8697395,
+    "lo": 15.5808422,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104423743",
+   "qid": "Q104423743",
+   "city_key": "berlin",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104423743",
+    "n": "Carola Cohn",
+    "b": "1927-06-13",
+    "d": "",
+    "la": 52.5176944,
+    "lo": 13.4100485,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104446376",
+   "qid": "Q104446376",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104446376",
+    "n": "Bedřich Dubský",
+    "b": "1909-11-07",
+    "d": "",
+    "la": 50.0898813,
+    "lo": 14.4212889,
+    "h": 100.0,
+    "r": "Praha XIV"
+   }
+  },
+  {
+   "id": "wd-Q104446722",
+   "qid": "Q104446722",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q104446722",
+    "n": "Marie Emden-Neter",
+    "b": "1917-09-22",
+    "d": "1945-05-31",
+    "la": 52.3674267,
+    "lo": 4.884223,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104446826",
+   "qid": "Q104446826",
+   "city_key": "berlin",
+   "category": "afiliacion_ambigua",
+   "reason": "afiliación nazi/fascista/Wehrmacht junto a señales de víctima o prisión en campo",
+   "lamp": {
+    "id": "Q104446826",
+    "n": "Walter Julius Engelmann",
+    "b": "1889-03-28",
+    "d": "1944-05-24",
+    "la": 52.5169808,
+    "lo": 13.4085553,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104447644",
+   "qid": "Q104447644",
+   "city_key": "hodonin",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104447644",
+    "n": "Ladislav Deutsch",
+    "b": "1894-08-22",
+    "d": "",
+    "la": 48.8487497,
+    "lo": 17.1284181,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104447754",
+   "qid": "Q104447754",
+   "city_key": "celakovice",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104447754",
+    "n": "Irma Diamantová",
+    "b": "1896-03-31",
+    "d": "",
+    "la": 50.1637449,
+    "lo": 14.7503114,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104448140",
+   "qid": "Q104448140",
+   "city_key": "rakovnik",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104448140",
+    "n": "Zdenka Druckerová",
+    "b": "1924-02-27",
+    "d": "",
+    "la": 50.1045243,
+    "lo": 13.72944,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104450003",
+   "qid": "Q104450003",
+   "city_key": "bedzin",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-06",
+   "lamp": {
+    "id": "Q104450003",
+    "n": "Wolf Ehrlich",
+    "b": "1918-08-28",
+    "d": "1945-06-06",
+    "la": 50.3238432,
+    "lo": 19.1287197,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104543800",
+   "qid": "Q104543800",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104543800",
+    "n": "Herta Fiedlerová",
+    "b": "1921-12-18",
+    "d": "",
+    "la": 50.0835292,
+    "lo": 14.4199322,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104546813",
+   "qid": "Q104546813",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-17",
+   "lamp": {
+    "id": "Q104546813",
+    "n": "Jiří Felix",
+    "b": "1910-08-25",
+    "d": "1945-05-17",
+    "la": 50.0898191,
+    "lo": 14.4142589,
+    "h": 100.0,
+    "r": "Ďáblice"
+   }
+  },
+  {
+   "id": "wd-Q104547360",
+   "qid": "Q104547360",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06",
+   "lamp": {
+    "id": "Q104547360",
+    "n": "František Fischer",
+    "b": "1903-04-06",
+    "d": "1945-06",
+    "la": 50.0896865,
+    "lo": 14.4230995,
+    "h": 100.0,
+    "r": "Praha XI"
+   }
+  },
+  {
+   "id": "wd-Q104548601",
+   "qid": "Q104548601",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104548601",
+    "n": "Zděnka Fränklová",
+    "b": "1883-07-27",
+    "d": "",
+    "la": 50.0896709,
+    "lo": 14.4236854,
+    "h": 100.0,
+    "r": "Praha II"
+   }
+  },
+  {
+   "id": "wd-Q104602849",
+   "qid": "Q104602849",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-12",
+   "lamp": {
+    "id": "Q104602849",
+    "n": "Bohumil Kobes",
+    "b": "1910-07-16",
+    "d": "1945-05-12",
+    "la": 50.0820442,
+    "lo": 14.4228414,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104652219",
+   "qid": "Q104652219",
+   "city_key": "ibrany",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104652219",
+    "n": "Zoltán Friedmann",
+    "b": "1918-12-24",
+    "d": "1945-05-24",
+    "la": 48.1286321,
+    "lo": 21.7139287,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104652585",
+   "qid": "Q104652585",
+   "city_key": "westerburg",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104652585",
+    "n": "Joseph Fuld",
+    "b": "1877-09-27",
+    "d": "1942-09-21",
+    "la": 50.5658706,
+    "lo": 7.9734015,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104653398",
+   "qid": "Q104653398",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104653398",
+    "n": "Ida Friedová",
+    "b": "1906-10-10",
+    "d": "",
+    "la": 50.0881796,
+    "lo": 14.4118864,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104653642",
+   "qid": "Q104653642",
+   "city_key": "moenchengladbach",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104653642",
+    "n": "Johanna Freund",
+    "b": "1895-01-22",
+    "d": "",
+    "la": 51.1934256,
+    "lo": 6.4311398,
+    "h": 100.0,
+    "r": "Rheydt",
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104653662",
+   "qid": "Q104653662",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-09",
+   "lamp": {
+    "id": "Q104653662",
+    "n": "Rebecca Fuente",
+    "b": "1915-09-22",
+    "d": "1945-05-09",
+    "la": 52.3666848,
+    "lo": 4.8849808,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104657053",
+   "qid": "Q104657053",
+   "city_key": "prostejov",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-15",
+   "lamp": {
+    "id": "Q104657053",
+    "n": "Kateřina Fuchsová",
+    "b": "1905-01-31",
+    "d": "1945-05-15",
+    "la": 49.4727698,
+    "lo": 17.1075635,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104658252",
+   "qid": "Q104658252",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104658252",
+    "n": "Marie Glaserová",
+    "b": "1896-12-27",
+    "d": "",
+    "la": 50.0838751,
+    "lo": 14.4233647,
+    "h": 100.0,
+    "r": "Praha XII"
+   }
+  },
+  {
+   "id": "wd-Q104673503",
+   "qid": "Q104673503",
+   "city_key": "warschau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-30",
+   "lamp": {
+    "id": "Q104673503",
+    "n": "Józef Gostkorzcewicz",
+    "b": "1929-11-25",
+    "d": "1945-06-30",
+    "la": 52.2291572,
+    "lo": 21.0120082,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104673849",
+   "qid": "Q104673849",
+   "city_key": "ostrowiec-swietokrzyski",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-07",
+   "lamp": {
+    "id": "Q104673849",
+    "n": "Chil Grocher",
+    "b": "1915-08-13",
+    "d": "1945-06-07",
+    "la": 50.9409373,
+    "lo": 21.3900001,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104674149",
+   "qid": "Q104674149",
+   "city_key": "schiedam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q104674149",
+    "n": "Izaak Gokkes",
+    "b": "1918-02-22",
+    "d": "1945-05-31",
+    "la": 51.9185069,
+    "lo": 4.4037332,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104674381",
+   "qid": "Q104674381",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-08-17",
+   "lamp": {
+    "id": "Q104674381",
+    "n": "Henri Goudstikker",
+    "b": "1927-09-16",
+    "d": "1945-08-17",
+    "la": 52.3660272,
+    "lo": 4.8847546,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104676695",
+   "qid": "Q104676695",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-11-01",
+   "lamp": {
+    "id": "Q104676695",
+    "n": "Kurt Golbach",
+    "b": "1921-04-24",
+    "d": "1945-11-01",
+    "la": 50.0896686,
+    "lo": 14.4123732,
+    "h": 100.0,
+    "r": "Praha VIII"
+   }
+  },
+  {
+   "id": "wd-Q104677374",
+   "qid": "Q104677374",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104677374",
+    "n": "Marielena Goldschmidtová",
+    "b": "1928-03-27",
+    "d": "",
+    "la": 50.0827424,
+    "lo": 14.4205364,
+    "h": 100.0,
+    "r": "Praha II"
+   }
+  },
+  {
+   "id": "wd-Q104685878",
+   "qid": "Q104685878",
+   "city_key": "berlin",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104685878",
+    "n": "Eva Grünspach-Jaffe",
+    "b": "1911-06-07",
+    "d": "1945-07-03",
+    "la": 52.5173923,
+    "lo": 13.4107115,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104685908",
+   "qid": "Q104685908",
+   "city_key": "berlin",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104685908",
+    "n": "Irene Gutmann",
+    "b": "1930-07-23",
+    "d": "1945-05-21",
+    "la": 52.5168706,
+    "lo": 13.40736,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104686861",
+   "qid": "Q104686861",
+   "city_key": "wien",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104686861",
+    "n": "Anna Grünhut",
+    "b": "1897-07-22",
+    "d": "",
+    "la": 48.2135607,
+    "lo": 16.3552449,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104687387",
+   "qid": "Q104687387",
+   "city_key": "wien",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104687387",
+    "n": "Rudolf Hahn",
+    "b": "1902-12-09",
+    "d": "1945-04-09",
+    "la": 48.2078211,
+    "lo": 16.357005,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104704911",
+   "qid": "Q104704911",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104704911",
+    "n": "Ruth Hammerová",
+    "b": "1920-10-03",
+    "d": "",
+    "la": 50.0910646,
+    "lo": 14.4135648,
+    "h": 100.0,
+    "r": "Praha II"
+   }
+  },
+  {
+   "id": "wd-Q104731248",
+   "qid": "Q104731248",
+   "city_key": "hvozdany",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q104716377)",
+   "lamp": {
+    "id": "Q104731248",
+    "n": "Alois Bálek",
+    "b": "1905-10-15",
+    "d": "",
+    "la": 49.5286983,
+    "lo": 13.80515,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104731389",
+   "qid": "Q104731389",
+   "city_key": "ratbor",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q12761960)",
+   "lamp": {
+    "id": "Q104731389",
+    "n": "Jaroslav Beran",
+    "b": "1911-09-08",
+    "d": "",
+    "la": 49.9782031,
+    "lo": 15.1591765,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104732730",
+   "qid": "Q104732730",
+   "city_key": "opava",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q12761960)",
+   "lamp": {
+    "id": "Q104732730",
+    "n": "Antonín Krmášek",
+    "b": "1915-05-29",
+    "d": "",
+    "la": 49.939636,
+    "lo": 17.9031423,
+    "h": 100.0,
+    "r": "Suché Lazce",
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104732741",
+   "qid": "Q104732741",
+   "city_key": "prag",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q104716467)",
+   "lamp": {
+    "id": "Q104732741",
+    "n": "Marie Krtilová",
+    "b": "1914-04-09",
+    "d": "",
+    "la": 50.0915978,
+    "lo": 14.425386,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104732896",
+   "qid": "Q104732896",
+   "city_key": "pilsen",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q12761960)",
+   "lamp": {
+    "id": "Q104732896",
+    "n": "Štěpán Lev",
+    "b": "1912-05-18",
+    "d": "",
+    "la": 49.7474176,
+    "lo": 13.3807505,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104732918",
+   "qid": "Q104732918",
+   "city_key": "prag",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q104723447)",
+   "lamp": {
+    "id": "Q104732918",
+    "n": "Otakar Lochman",
+    "b": "1913-05-14",
+    "d": "",
+    "la": 50.0927897,
+    "lo": 14.4237655,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104732994",
+   "qid": "Q104732994",
+   "city_key": "policka",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q104716963)",
+   "lamp": {
+    "id": "Q104732994",
+    "n": "Oldřich Mach",
+    "b": "1910-01-31",
+    "d": "",
+    "la": 49.7156042,
+    "lo": 16.2657878,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104733065",
+   "qid": "Q104733065",
+   "city_key": "prag",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q12761960)",
+   "lamp": {
+    "id": "Q104733065",
+    "n": "Ilsa Maršálková",
+    "b": "1915-11-22",
+    "d": "",
+    "la": 50.0824767,
+    "lo": 14.4109324,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104733124",
+   "qid": "Q104733124",
+   "city_key": "budweis",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q104716377)",
+   "lamp": {
+    "id": "Q104733124",
+    "n": "František Matouš",
+    "b": "1913-03-21",
+    "d": "",
+    "la": 48.9760512,
+    "lo": 14.4767507,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104733172",
+   "qid": "Q104733172",
+   "city_key": "prag",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q104723447)",
+   "lamp": {
+    "id": "Q104733172",
+    "n": "František Míka",
+    "b": "1914-06-05",
+    "d": "",
+    "la": 50.080986,
+    "lo": 14.4140812,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104733271",
+   "qid": "Q104733271",
+   "city_key": "tyn-nad-vltavou",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q13419527)",
+   "lamp": {
+    "id": "Q104733271",
+    "n": "František Němec",
+    "b": "1908-11-27",
+    "d": "",
+    "la": 49.2240439,
+    "lo": 14.4205574,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104733299",
+   "qid": "Q104733299",
+   "city_key": "cercany",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q104716377)",
+   "lamp": {
+    "id": "Q104733299",
+    "n": "Ladislav Nosek",
+    "b": "1910-08-02",
+    "d": "",
+    "la": 49.8497368,
+    "lo": 14.7044774,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104778756",
+   "qid": "Q104778756",
+   "city_key": "bruenn",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q104723202)",
+   "lamp": {
+    "id": "Q104778756",
+    "n": "Zdeněk Píšek",
+    "b": "1915-02-07",
+    "d": "",
+    "la": 49.1901267,
+    "lo": 16.6057385,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104778820",
+   "qid": "Q104778820",
+   "city_key": "vyskov",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q104723202)",
+   "lamp": {
+    "id": "Q104778820",
+    "n": "Karel Prášil",
+    "b": "1905-01-22",
+    "d": "1945-01-10",
+    "la": 49.278063,
+    "lo": 16.9987103,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104779040",
+   "qid": "Q104779040",
+   "city_key": "mcely",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q12761960)",
+   "lamp": {
+    "id": "Q104779040",
+    "n": "Zdeněk Schneeberg",
+    "b": "1908-09-15",
+    "d": "",
+    "la": 50.2950202,
+    "lo": 15.0751219,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104779054",
+   "qid": "Q104779054",
+   "city_key": "jicin",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q12761960)",
+   "lamp": {
+    "id": "Q104779054",
+    "n": "Bohumil Siebert",
+    "b": "1909-04-16",
+    "d": "",
+    "la": 50.4382025,
+    "lo": 15.3546852,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104779193",
+   "qid": "Q104779193",
+   "city_key": "nitra",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q13419527)",
+   "lamp": {
+    "id": "Q104779193",
+    "n": "Julius Strasser",
+    "b": "1914-09-27",
+    "d": "",
+    "la": 48.3065633,
+    "lo": 18.0838797,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104779215",
+   "qid": "Q104779215",
+   "city_key": "kolin",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q13419527)",
+   "lamp": {
+    "id": "Q104779215",
+    "n": "František Svátek",
+    "b": "1914-05-07",
+    "d": "",
+    "la": 50.0296066,
+    "lo": 15.2030319,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104779520",
+   "qid": "Q104779520",
+   "city_key": "prag",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q12761960)",
+   "lamp": {
+    "id": "Q104779520",
+    "n": "Josef Urban",
+    "b": "1908-09-20",
+    "d": "",
+    "la": 50.0914599,
+    "lo": 14.4300073,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104779712",
+   "qid": "Q104779712",
+   "city_key": "prag",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q12761960)",
+   "lamp": {
+    "id": "Q104779712",
+    "n": "Božena Vrkočová",
+    "b": "1911-11-19",
+    "d": "",
+    "la": 50.0786588,
+    "lo": 14.4167585,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104779713",
+   "qid": "Q104779713",
+   "city_key": "nehvizdy",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q104716963)",
+   "lamp": {
+    "id": "Q104779713",
+    "n": "Václav Vrkoslav",
+    "b": "1911-05-11",
+    "d": "",
+    "la": 50.1314158,
+    "lo": 14.728929,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104779723",
+   "qid": "Q104779723",
+   "city_key": "prag",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q12761960)",
+   "lamp": {
+    "id": "Q104779723",
+    "n": "Karel Vycpálek",
+    "b": "1915-08-20",
+    "d": "",
+    "la": 50.0787111,
+    "lo": 14.4162038,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104805294",
+   "qid": "Q104805294",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104805294",
+    "n": "Pavla Justhová",
+    "b": "1913-03-10",
+    "d": "",
+    "la": 50.0898246,
+    "lo": 14.4108312,
+    "h": 100.0,
+    "r": "Praha XII"
+   }
+  },
+  {
+   "id": "wd-Q104805505",
+   "qid": "Q104805505",
+   "city_key": "berlin",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1984-07-12",
+   "lamp": {
+    "id": "Q104805505",
+    "n": "Hellmut Horowicz",
+    "b": "1905-06-04",
+    "d": "",
+    "la": 52.5184187,
+    "lo": 13.4057308,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104805507",
+   "qid": "Q104805507",
+   "city_key": "dortmund",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104805507",
+    "n": "Edith Houben-Meyers",
+    "b": "1911-09-30",
+    "d": "",
+    "la": 51.5104809,
+    "lo": 7.4650752,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104805513",
+   "qid": "Q104805513",
+   "city_key": "frankfurt-am-main",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q104805513",
+    "n": "Fanny Ichenhäuser",
+    "b": "1923-06-23",
+    "d": "1945-05-31",
+    "la": 50.1117575,
+    "lo": 8.6818267,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104805529",
+   "qid": "Q104805529",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q104805529",
+    "n": "Alexander Jacobs",
+    "b": "1917-11-18",
+    "d": "1945-05-31",
+    "la": 52.3678884,
+    "lo": 4.8833333,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104805535",
+   "qid": "Q104805535",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q104805535",
+    "n": "Michel Jacobs",
+    "b": "1919-09-10",
+    "d": "1945-05-31",
+    "la": 52.3678798,
+    "lo": 4.88357,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104805591",
+   "qid": "Q104805591",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q104805591",
+    "n": "Margaretha Kahlenberg-Kok",
+    "b": "1915-03-24",
+    "d": "1945-05-31",
+    "la": 52.3679358,
+    "lo": 4.883743,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104805608",
+   "qid": "Q104805608",
+   "city_key": "gorinchem",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1982-03-29",
+   "lamp": {
+    "id": "Q104805608",
+    "n": "Roosje Kalker",
+    "b": "1901-02-14",
+    "d": "",
+    "la": 51.8327526,
+    "lo": 4.9645314,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104805618",
+   "qid": "Q104805618",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q104805618",
+    "n": "Maurits Kan",
+    "b": "1917-10-06",
+    "d": "1945-05-31",
+    "la": 52.3678767,
+    "lo": 4.8840824,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104806050",
+   "qid": "Q104806050",
+   "city_key": "budapest",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104806050",
+    "n": "Dezső Hunvod",
+    "b": "1896-02-20",
+    "d": "1945-05-25",
+    "la": 47.5052507,
+    "lo": 19.0291776,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104806093",
+   "qid": "Q104806093",
+   "city_key": "lodz",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-07",
+   "lamp": {
+    "id": "Q104806093",
+    "n": "Zdzisław Igrik",
+    "b": "1925-05-23",
+    "d": "1945-06-07",
+    "la": 51.7588866,
+    "lo": 19.4581542,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104807517",
+   "qid": "Q104807517",
+   "city_key": "mukatschewo",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104807517",
+    "n": "Charlotte Hanna Kahn",
+    "b": "1922-02-26",
+    "d": "1945-05-24",
+    "la": 48.4424789,
+    "lo": 22.7180965,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104808776",
+   "qid": "Q104808776",
+   "city_key": "lodz",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-08-20",
+   "lamp": {
+    "id": "Q104808776",
+    "n": "Mendel Josefowicz",
+    "b": "1923-10-06",
+    "d": "1945-08-20",
+    "la": 51.7589567,
+    "lo": 19.4582118,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104809805",
+   "qid": "Q104809805",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104809805",
+    "n": "Johana Hofferová",
+    "b": "1922-01-26",
+    "d": "",
+    "la": 50.0919327,
+    "lo": 14.41486,
+    "h": 100.0,
+    "r": "Praha XII"
+   }
+  },
+  {
+   "id": "wd-Q104811358",
+   "qid": "Q104811358",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q104811358",
+    "n": "Bedřiška Jachzelová",
+    "b": "1897-07-20",
+    "d": "",
+    "la": 50.0927445,
+    "lo": 14.4187729,
+    "h": 100.0,
+    "r": "Praha I"
+   }
+  },
+  {
+   "id": "wd-Q105353909",
+   "qid": "Q105353909",
+   "city_key": "breslau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-12-16",
+   "lamp": {
+    "id": "Q105353909",
+    "n": "Arthur Julius Prinz",
+    "b": "1874-06-26",
+    "d": "1945-12-16",
+    "la": 51.1085077,
+    "lo": 17.0327864,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105360116",
+   "qid": "Q105360116",
+   "city_key": "berlin",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-07",
+   "lamp": {
+    "id": "Q105360116",
+    "n": "Fanny Krüger",
+    "b": "1873-07-15",
+    "d": "1945-06-07",
+    "la": 52.5171962,
+    "lo": 13.4113473,
+    "h": 100.0,
+    "r": "Bezirk Schöneberg"
+   }
+  },
+  {
+   "id": "wd-Q105387741",
+   "qid": "Q105387741",
+   "city_key": "koeln",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105387741",
+    "n": "Ruth Rosenbaum",
+    "b": "1924-06-21",
+    "d": "",
+    "la": 50.9387578,
+    "lo": 6.9625966,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105454726",
+   "qid": "Q105454726",
+   "city_key": "hamburg",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105454726",
+    "n": "Margarethe Norden",
+    "b": "1917-02-14",
+    "d": "",
+    "la": 53.5513781,
+    "lo": 9.9949164,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105456288",
+   "qid": "Q105456288",
+   "city_key": "breslau",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105456288",
+    "n": "Ilse Pulvermacher",
+    "b": "1917-08-03",
+    "d": "",
+    "la": 51.1083023,
+    "lo": 17.0313438,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105457141",
+   "qid": "Q105457141",
+   "city_key": "berlin",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105457141",
+    "n": "Marianne Rojiczek",
+    "b": "1926-08-24",
+    "d": "",
+    "la": 52.5167232,
+    "lo": 13.4121043,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105459561",
+   "qid": "Q105459561",
+   "city_key": "hamburg",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105459561",
+    "n": "Elsa Struchholz",
+    "b": "1903-03-25",
+    "d": "",
+    "la": 53.5522812,
+    "lo": 9.990574,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105460199",
+   "qid": "Q105460199",
+   "city_key": "berlin",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-18",
+   "lamp": {
+    "id": "Q105460199",
+    "n": "Gertrud Tworoger",
+    "b": "1898-04-03",
+    "d": "1945-05-18",
+    "la": 52.5199207,
+    "lo": 13.4125711,
+    "h": 100.0,
+    "r": "Wilmersdorf"
+   }
+  },
+  {
+   "id": "wd-Q105461707",
+   "qid": "Q105461707",
+   "city_key": "dortmund",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105461707",
+    "n": "Inge Wirth",
+    "b": "1924-12-05",
+    "d": "",
+    "la": 51.5129615,
+    "lo": 7.4666839,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105464328",
+   "qid": "Q105464328",
+   "city_key": "wien",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105464328",
+    "n": "Valerie Liebel",
+    "b": "1886-10-10",
+    "d": "",
+    "la": 48.2099863,
+    "lo": 16.3623688,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105465552",
+   "qid": "Q105465552",
+   "city_key": "wien",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105465552",
+    "n": "Friederike Kohn",
+    "b": "1882-12-12",
+    "d": "",
+    "la": 48.2077783,
+    "lo": 16.3535172,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105465553",
+   "qid": "Q105465553",
+   "city_key": "wien",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105465553",
+    "n": "Friedrich Kohn",
+    "b": "1880-04-02",
+    "d": "",
+    "la": 48.2078188,
+    "lo": 16.353428,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105469883",
+   "qid": "Q105469883",
+   "city_key": "wien",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105469883",
+    "n": "Rudolf Müller",
+    "b": "1884-07-06",
+    "d": "",
+    "la": 48.2067258,
+    "lo": 16.3577003,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105512506",
+   "qid": "Q105512506",
+   "city_key": "budapest",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-09",
+   "lamp": {
+    "id": "Q105512506",
+    "n": "Agnes Keleti",
+    "b": "1929-03-30",
+    "d": "1945-05-09",
+    "la": 47.5053842,
+    "lo": 19.0289284,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105512520",
+   "qid": "Q105512520",
+   "city_key": "krakau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-07-26",
+   "lamp": {
+    "id": "Q105512520",
+    "n": "Mojsze Klafter",
+    "b": "1930-01-24",
+    "d": "1945-07-26",
+    "la": 50.0600372,
+    "lo": 19.936896,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105513196",
+   "qid": "Q105513196",
+   "city_key": "czestochowa",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-21",
+   "lamp": {
+    "id": "Q105513196",
+    "n": "Josef Siegas",
+    "b": "",
+    "d": "1945-05-21",
+    "la": 50.8110061,
+    "lo": 19.1159129,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105513407",
+   "qid": "Q105513407",
+   "city_key": "vreden",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-12-10",
+   "lamp": {
+    "id": "Q105513407",
+    "n": "Therese Wolff",
+    "b": "1863-05-28",
+    "d": "1945-12-10",
+    "la": 52.0384738,
+    "lo": 6.8254904,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105513409",
+   "qid": "Q105513409",
+   "city_key": "bremen",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105513409",
+    "n": "Emilie Wolff",
+    "b": "1867-06-12",
+    "d": "",
+    "la": 53.0772974,
+    "lo": 8.8086336,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105521276",
+   "qid": "Q105521276",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-28",
+   "lamp": {
+    "id": "Q105521276",
+    "n": "Sali Kleinová",
+    "b": "1911-10-31",
+    "d": "1945-05-28",
+    "la": 50.0853753,
+    "lo": 14.4098291,
+    "h": 100.0,
+    "r": "Praha I"
+   }
+  },
+  {
+   "id": "wd-Q105527184",
+   "qid": "Q105527184",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-22",
+   "lamp": {
+    "id": "Q105527184",
+    "n": "Edgar Kraus",
+    "b": "1919-03-04",
+    "d": "1945-05-22",
+    "la": 50.0929319,
+    "lo": 14.4220967,
+    "h": 100.0,
+    "r": "Praha XIX"
+   }
+  },
+  {
+   "id": "wd-Q105527497",
+   "qid": "Q105527497",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105527497",
+    "n": "Marie Krausová",
+    "b": "1899-01-18",
+    "d": "",
+    "la": 50.0871072,
+    "lo": 14.4088054,
+    "h": 100.0,
+    "r": "Praha XIII"
+   }
+  },
+  {
+   "id": "wd-Q105556941",
+   "qid": "Q105556941",
+   "city_key": "bruenn",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105556941",
+    "n": "Liselotte Liegertová",
+    "b": "1926-08-30",
+    "d": "",
+    "la": 49.1964158,
+    "lo": 16.6029578,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105557032",
+   "qid": "Q105557032",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105557032",
+    "n": "Kurt Lichtenstern",
+    "b": "1930-03-10",
+    "d": "1945-03-15",
+    "la": 50.0820037,
+    "lo": 14.4244068,
+    "h": 100.0,
+    "r": "Praha XII"
+   }
+  },
+  {
+   "id": "wd-Q105557201",
+   "qid": "Q105557201",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-04",
+   "lamp": {
+    "id": "Q105557201",
+    "n": "Leo Lípa",
+    "b": "1897-04-09",
+    "d": "1945-06-04",
+    "la": 50.0878435,
+    "lo": 14.4084036,
+    "h": 100.0,
+    "r": "Velká Chuchle"
+   }
+  },
+  {
+   "id": "wd-Q105558059",
+   "qid": "Q105558059",
+   "city_key": "ostrava",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105558059",
+    "n": "Pavel Löwinger",
+    "b": "1927-08-26",
+    "d": "",
+    "la": 49.8435178,
+    "lo": 18.2905625,
+    "h": 100.0,
+    "r": "Moravská Ostrava"
+   }
+  },
+  {
+   "id": "wd-Q105560573",
+   "qid": "Q105560573",
+   "city_key": "bruenn",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105560573",
+    "n": "Lily Lamplová",
+    "b": "1912-06-11",
+    "d": "",
+    "la": 49.1948178,
+    "lo": 16.6105412,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105564216",
+   "qid": "Q105564216",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105564216",
+    "n": "Jan Meisel",
+    "b": "1911-10-30",
+    "d": "1945-05-05",
+    "la": 50.0939359,
+    "lo": 14.417373,
+    "h": 100.0,
+    "r": "Praha XII"
+   }
+  },
+  {
+   "id": "wd-Q105564457",
+   "qid": "Q105564457",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105564457",
+    "n": "Berta Menczerová",
+    "b": "1894-04-11",
+    "d": "",
+    "la": 50.0886439,
+    "lo": 14.4288413,
+    "h": 100.0,
+    "r": "Praha XII"
+   }
+  },
+  {
+   "id": "wd-Q105566071",
+   "qid": "Q105566071",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105566071",
+    "n": "Emilie Nathanová",
+    "b": "1929-04-09",
+    "d": "",
+    "la": 50.0923495,
+    "lo": 14.425785,
+    "h": 100.0,
+    "r": "Praha X"
+   }
+  },
+  {
+   "id": "wd-Q105570306",
+   "qid": "Q105570306",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "descripción: «förintelseöverlevare»; también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105570306",
+    "n": "Erna Parkusová",
+    "b": "1904-06-09",
+    "d": "",
+    "la": 50.0890982,
+    "lo": 14.4292455,
+    "h": 100.0,
+    "r": "Praha I"
+   }
+  },
+  {
+   "id": "wd-Q105572077",
+   "qid": "Q105572077",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105572077",
+    "n": "Lilly Pekárková",
+    "b": "1912-04-03",
+    "d": "",
+    "la": 50.0812648,
+    "lo": 14.4247172,
+    "h": 100.0,
+    "r": "Praha XIII"
+   }
+  },
+  {
+   "id": "wd-Q105573007",
+   "qid": "Q105573007",
+   "city_key": "telc",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105573007",
+    "n": "Marie Picková",
+    "b": "1924-08-08",
+    "d": "",
+    "la": 49.1855434,
+    "lo": 15.4533512,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105577741",
+   "qid": "Q105577741",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105577741",
+    "n": "Anna Propperová",
+    "b": "1908-12-30",
+    "d": "",
+    "la": 50.0910911,
+    "lo": 14.4086079,
+    "h": 100.0,
+    "r": "Praha I"
+   }
+  },
+  {
+   "id": "wd-Q105577916",
+   "qid": "Q105577916",
+   "city_key": "louny",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105577916",
+    "n": "Růžena Marie Pyritzová",
+    "b": "1923-05-02",
+    "d": "",
+    "la": 50.3703987,
+    "lo": 13.7952247,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105578227",
+   "qid": "Q105578227",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-09",
+   "lamp": {
+    "id": "Q105578227",
+    "n": "Kurt Reach",
+    "b": "1911-10-04",
+    "d": "1945-05-09",
+    "la": 50.0838649,
+    "lo": 14.4289743,
+    "h": 100.0,
+    "r": "Praha XIV"
+   }
+  },
+  {
+   "id": "wd-Q105579307",
+   "qid": "Q105579307",
+   "city_key": "bruenn",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105579307",
+    "n": "Edita Reisová",
+    "b": "1919-11-14",
+    "d": "",
+    "la": 49.1899908,
+    "lo": 16.6070509,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105595979",
+   "qid": "Q105595979",
+   "city_key": "trebichovice",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105595979",
+    "n": "Marie Salusová",
+    "b": "1897-06-18",
+    "d": "",
+    "la": 50.1896452,
+    "lo": 14.0749018,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105598405",
+   "qid": "Q105598405",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105598405",
+    "n": "Hana Schlesingerová",
+    "b": "1916-12-31",
+    "d": "",
+    "la": 50.079853,
+    "lo": 14.422924,
+    "h": 100.0,
+    "r": "Praha XIV"
+   }
+  },
+  {
+   "id": "wd-Q105598996",
+   "qid": "Q105598996",
+   "city_key": "prag",
+   "category": "afiliacion_ambigua",
+   "reason": "afiliación nazi/fascista/Wehrmacht junto a señales de víctima o prisión en campo",
+   "lamp": {
+    "id": "Q105598996",
+    "n": "Richard Schneider",
+    "b": "1897-06-01",
+    "d": "",
+    "la": 50.083955,
+    "lo": 14.4072123,
+    "h": 100.0,
+    "r": "Praha XII"
+   }
+  },
+  {
+   "id": "wd-Q105599627",
+   "qid": "Q105599627",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-27",
+   "lamp": {
+    "id": "Q105599627",
+    "n": "Anna Schreiberová",
+    "b": "1907-03-06",
+    "d": "1945-05-27",
+    "la": 50.0950628,
+    "lo": 14.4206658,
+    "h": 100.0,
+    "r": "Praha V"
+   }
+  },
+  {
+   "id": "wd-Q105602751",
+   "qid": "Q105602751",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105602751",
+    "n": "Vítězslav Silbiger",
+    "b": "1908-09-18",
+    "d": "1945-05-23",
+    "la": 50.0792702,
+    "lo": 14.4204459,
+    "h": 100.0,
+    "r": "Praha I"
+   }
+  },
+  {
+   "id": "wd-Q105603684",
+   "qid": "Q105603684",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105603684",
+    "n": "Hanuš Smetana",
+    "b": "1899-08-20",
+    "d": "1945-05-27",
+    "la": 50.0952632,
+    "lo": 14.4182682,
+    "h": 100.0,
+    "r": "Praha XIII"
+   }
+  },
+  {
+   "id": "wd-Q105606778",
+   "qid": "Q105606778",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-10",
+   "lamp": {
+    "id": "Q105606778",
+    "n": "Josef Stein",
+    "b": "1909-03-29",
+    "d": "1945-05-10",
+    "la": 50.0952623,
+    "lo": 14.4208312,
+    "h": 100.0,
+    "r": "Praha XII"
+   }
+  },
+  {
+   "id": "wd-Q105607982",
+   "qid": "Q105607982",
+   "city_key": "bruenn",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-01",
+   "lamp": {
+    "id": "Q105607982",
+    "n": "Jiří Steiner",
+    "b": "1927-12-10",
+    "d": "1945-06-01",
+    "la": 49.197621,
+    "lo": 16.6033317,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105610821",
+   "qid": "Q105610821",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105610821",
+    "n": "Viktor Strauss",
+    "b": "1909-04-15",
+    "d": "1945-05-11",
+    "la": 50.0937369,
+    "lo": 14.410525,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105614605",
+   "qid": "Q105614605",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105614605",
+    "n": "Šarlota Taussigová",
+    "b": "1922-12-17",
+    "d": "",
+    "la": 50.0812001,
+    "lo": 14.4092796,
+    "h": 100.0,
+    "r": "Praha XVIII"
+   }
+  },
+  {
+   "id": "wd-Q105615021",
+   "qid": "Q105615021",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105615021",
+    "n": "Karolina Thierfeldová",
+    "b": "1920-11-27",
+    "d": "",
+    "la": 50.0929997,
+    "lo": 14.4089258,
+    "h": 100.0,
+    "r": "Praha II"
+   }
+  },
+  {
+   "id": "wd-Q105618472",
+   "qid": "Q105618472",
+   "city_key": "podebrady",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105618472",
+    "n": "Josef Weil",
+    "b": "1890-12-04",
+    "d": "",
+    "la": 50.1445667,
+    "lo": 15.1176475,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105618504",
+   "qid": "Q105618504",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105618504",
+    "n": "Kornelie Weilová",
+    "b": "1920-10-27",
+    "d": "",
+    "la": 50.0876463,
+    "lo": 14.4049004,
+    "h": 100.0,
+    "r": "Praha XII"
+   }
+  },
+  {
+   "id": "wd-Q105619320",
+   "qid": "Q105619320",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105619320",
+    "n": "Edita Weisová",
+    "b": "1924-09-11",
+    "d": "",
+    "la": 50.0869275,
+    "lo": 14.4320937,
+    "h": 100.0,
+    "r": "Praha II"
+   }
+  },
+  {
+   "id": "wd-Q105619491",
+   "qid": "Q105619491",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105619491",
+    "n": "Annaliesa Weissová",
+    "b": "1927-08-20",
+    "d": "",
+    "la": 50.0830722,
+    "lo": 14.4063935,
+    "h": 100.0,
+    "r": "Praha XII"
+   }
+  },
+  {
+   "id": "wd-Q105637828",
+   "qid": "Q105637828",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105637828",
+    "n": "Marie Weissensteinová",
+    "b": "1903-09-15",
+    "d": "",
+    "la": 50.0792481,
+    "lo": 14.4127321,
+    "h": 100.0,
+    "r": "Praha XII"
+   }
+  },
+  {
+   "id": "wd-Q105638573",
+   "qid": "Q105638573",
+   "city_key": "bruenn",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q105638573",
+    "n": "Bedřich Wesselý",
+    "b": "1908-11-02",
+    "d": "1945-05-08",
+    "la": 49.195675,
+    "lo": 16.6122692,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105638674",
+   "qid": "Q105638674",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105638674",
+    "n": "Markéta Wienová",
+    "b": "1895-03-20",
+    "d": "",
+    "la": 50.0899055,
+    "lo": 14.4315594,
+    "h": 100.0,
+    "r": "Praha II"
+   }
+  },
+  {
+   "id": "wd-Q105638695",
+   "qid": "Q105638695",
+   "city_key": "bruenn",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105638695",
+    "n": "Arnošt Wiener",
+    "b": "1898-08-20",
+    "d": "1945-05-18",
+    "la": 49.1933604,
+    "lo": 16.6128557,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105641972",
+   "qid": "Q105641972",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105641972",
+    "n": "Ida Kafková",
+    "b": "1883-11-02",
+    "d": "",
+    "la": 50.0840971,
+    "lo": 14.4256966,
+    "h": 100.0,
+    "r": "Praha I"
+   }
+  },
+  {
+   "id": "wd-Q105642124",
+   "qid": "Q105642124",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105642124",
+    "n": "Klára Süsskind",
+    "b": "1921-06-17",
+    "d": "",
+    "la": 50.0884694,
+    "lo": 14.4312811,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105642163",
+   "qid": "Q105642163",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105642163",
+    "n": "Klára Sternová",
+    "b": "1898-04-13",
+    "d": "",
+    "la": 50.0817784,
+    "lo": 14.4281375,
+    "h": 100.0,
+    "r": "Praha V"
+   }
+  },
+  {
+   "id": "wd-Q105642210",
+   "qid": "Q105642210",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105642210",
+    "n": "Růžena Müllerová",
+    "b": "1919-06-17",
+    "d": "",
+    "la": 50.0910312,
+    "lo": 14.4273942,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105642368",
+   "qid": "Q105642368",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105642368",
+    "n": "Gertruda Picková",
+    "b": "1906-07-09",
+    "d": "",
+    "la": 50.0856802,
+    "lo": 14.4294931,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105642480",
+   "qid": "Q105642480",
+   "city_key": "strakonice",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105642480",
+    "n": "Irma Popperová",
+    "b": "1910-03-10",
+    "d": "",
+    "la": 49.2623653,
+    "lo": 13.9021225,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105642900",
+   "qid": "Q105642900",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-14",
+   "lamp": {
+    "id": "Q105642900",
+    "n": "Otto Müller",
+    "b": "1911-10-17",
+    "d": "1945-05-14",
+    "la": 50.0940804,
+    "lo": 14.419499,
+    "h": 100.0,
+    "r": "Praha X"
+   }
+  },
+  {
+   "id": "wd-Q105643089",
+   "qid": "Q105643089",
+   "city_key": "prag",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105643089",
+    "n": "Hana Singerová",
+    "b": "1921-09-03",
+    "d": "",
+    "la": 50.0859435,
+    "lo": 14.4060493,
+    "h": 100.0,
+    "r": "Praha II"
+   }
+  },
+  {
+   "id": "wd-Q105643217",
+   "qid": "Q105643217",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-30",
+   "lamp": {
+    "id": "Q105643217",
+    "n": "Josef Türk",
+    "b": "1912-07-25",
+    "d": "1945-05-30",
+    "la": 50.0920619,
+    "lo": 14.4292815,
+    "h": 100.0,
+    "r": "Praha II"
+   }
+  },
+  {
+   "id": "wd-Q105643666",
+   "qid": "Q105643666",
+   "city_key": "roztoky",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105643666",
+    "n": "Markéta Singerová",
+    "b": "1894-11-07",
+    "d": "",
+    "la": 50.1635421,
+    "lo": 14.3968776,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105643678",
+   "qid": "Q105643678",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q105643678",
+    "n": "Leo Stein",
+    "b": "1898-04-19",
+    "d": "1945-05-31",
+    "la": 50.094991,
+    "lo": 14.4224566,
+    "h": 100.0,
+    "r": "Praha XIII"
+   }
+  },
+  {
+   "id": "wd-Q105652854",
+   "qid": "Q105652854",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q105652854",
+    "n": "Esther Voorzanger",
+    "b": "1896-10-10",
+    "d": "",
+    "la": 52.3677294,
+    "lo": 4.8862694,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105654373",
+   "qid": "Q105654373",
+   "city_key": "berlin",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105654373",
+    "n": "Ruth Kramer-Wagner",
+    "b": "1907-11-16",
+    "d": "",
+    "la": 52.5196119,
+    "lo": 13.4110259,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105654461",
+   "qid": "Q105654461",
+   "city_key": "rotterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 2006-12-12",
+   "lamp": {
+    "id": "Q105654461",
+    "n": "Max Leeuw",
+    "b": "1916-06-23",
+    "d": "",
+    "la": 51.9238119,
+    "lo": 4.479259,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105654473",
+   "qid": "Q105654473",
+   "city_key": "breslau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-07-07",
+   "lamp": {
+    "id": "Q105654473",
+    "n": "Hans Leiser",
+    "b": "1922-08-02",
+    "d": "1945-07-07",
+    "la": 51.1100266,
+    "lo": 17.0340114,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105654488",
+   "qid": "Q105654488",
+   "city_key": "groningen",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-20",
+   "lamp": {
+    "id": "Q105654488",
+    "n": "Dineke Leve-Cohen",
+    "b": "1919-10-16",
+    "d": "1945-05-20",
+    "la": 53.2196374,
+    "lo": 6.5674361,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105654514",
+   "qid": "Q105654514",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1969-06-09",
+   "lamp": {
+    "id": "Q105654514",
+    "n": "Gerard Levy",
+    "b": "1909-05-13",
+    "d": "",
+    "la": 52.3667207,
+    "lo": 4.8855678,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105654543",
+   "qid": "Q105654543",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q105654543",
+    "n": "David Limburg",
+    "b": "1927-03-04",
+    "d": "1945-05-31",
+    "la": 52.366293,
+    "lo": 4.8854842,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105654654",
+   "qid": "Q105654654",
+   "city_key": "berlin",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 2002-05-21",
+   "lamp": {
+    "id": "Q105654654",
+    "n": "Gerhard Luft",
+    "b": "1908-11-30",
+    "d": "",
+    "la": 52.520051,
+    "lo": 13.4107644,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105654754",
+   "qid": "Q105654754",
+   "city_key": "leiden",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q105654754",
+    "n": "Judith Mendes Costa-Palache",
+    "b": "1921-02-25",
+    "d": "1945-05-31",
+    "la": 52.1585446,
+    "lo": 4.491333,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105654803",
+   "qid": "Q105654803",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-07-12",
+   "lamp": {
+    "id": "Q105654803",
+    "n": "Roza Dina Mok",
+    "b": "1924-09-02",
+    "d": "1945-07-12",
+    "la": 52.3655708,
+    "lo": 4.8848564,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105654944",
+   "qid": "Q105654944",
+   "city_key": "wierden",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-01",
+   "lamp": {
+    "id": "Q105654944",
+    "n": "Isaac Nathans",
+    "b": "1919-01-06",
+    "d": "1945-06-01",
+    "la": 52.3561007,
+    "lo": 6.5929002,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105655016",
+   "qid": "Q105655016",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-14",
+   "lamp": {
+    "id": "Q105655016",
+    "n": "Leendert Pach",
+    "b": "1909-04-23",
+    "d": "",
+    "la": 52.3683054,
+    "lo": 4.8836867,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105655173",
+   "qid": "Q105655173",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1997-12-13",
+   "lamp": {
+    "id": "Q105655173",
+    "n": "Issak Querido",
+    "b": "1904-09-16",
+    "d": "",
+    "la": 52.3683729,
+    "lo": 4.883746,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105655196",
+   "qid": "Q105655196",
+   "city_key": "beerfelden",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q105655196",
+    "n": "Salomon Reinheimer",
+    "b": "1925-09-27",
+    "d": "1945-05-31",
+    "la": 49.5681266,
+    "lo": 8.973697,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105655338",
+   "qid": "Q105655338",
+   "city_key": "czluchow",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q105655338",
+    "n": "Ernst Rosendorff",
+    "b": "1921-04-18",
+    "d": "1945-05-06",
+    "la": 53.668922,
+    "lo": 17.359759,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105655560",
+   "qid": "Q105655560",
+   "city_key": "bleicherode",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-12",
+   "lamp": {
+    "id": "Q105655560",
+    "n": "Gerd Selig",
+    "b": "1928-10-27",
+    "d": "1945-06-12",
+    "la": 51.4390312,
+    "lo": 10.5690115,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105655562",
+   "qid": "Q105655562",
+   "city_key": "berlin",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-29",
+   "lamp": {
+    "id": "Q105655562",
+    "n": "Otto Seligsohn",
+    "b": "1899-10-27",
+    "d": "1945-05-29",
+    "la": 52.518863,
+    "lo": 13.4130585,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105655598",
+   "qid": "Q105655598",
+   "city_key": "amsterdam",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105655598",
+    "n": "Hanneke Smalhout-Soester",
+    "b": "1922-10-02",
+    "d": "",
+    "la": 52.3651019,
+    "lo": 4.8850057,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105655733",
+   "qid": "Q105655733",
+   "city_key": "burghaun",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q105655733",
+    "n": "Herta Tombowsky-Stern",
+    "b": "1922-06-01",
+    "d": "1945-05-31",
+    "la": 50.7004296,
+    "lo": 9.7167244,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105655951",
+   "qid": "Q105655951",
+   "city_key": "oswiecim",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q105655951",
+    "n": "Benjamin Waldinger",
+    "b": "1914-01-08",
+    "d": "1945-05-31",
+    "la": 50.0390359,
+    "lo": 19.2224624,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105656295",
+   "qid": "Q105656295",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-02",
+   "lamp": {
+    "id": "Q105656295",
+    "n": "Johanna Wolff",
+    "b": "1921-01-16",
+    "d": "1945-06-02",
+    "la": 52.3678569,
+    "lo": 4.8862773,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105656384",
+   "qid": "Q105656384",
+   "city_key": "frankfurt-am-main",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q105656384",
+    "n": "Max Zons",
+    "b": "1926-11-10",
+    "d": "1945-05-31",
+    "la": 50.1130353,
+    "lo": 8.6821621,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105656403",
+   "qid": "Q105656403",
+   "city_key": "hoogeveen",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q105656403",
+    "n": "Hendrika Zwecher-Trompetter",
+    "b": "1919-07-05",
+    "d": "",
+    "la": 52.7172405,
+    "lo": 6.4667263,
+    "h": 100.0,
+    "r": "Hoogeveen",
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105657719",
+   "qid": "Q105657719",
+   "city_key": "fuerstenwalde",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-22",
+   "lamp": {
+    "id": "Q105657719",
+    "n": "Jan Krampe",
+    "b": "1880",
+    "d": "1945-05-22",
+    "la": 52.3672832,
+    "lo": 14.0618608,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105657818",
+   "qid": "Q105657818",
+   "city_key": "litomerice",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-10",
+   "lamp": {
+    "id": "Q105657818",
+    "n": "Josef Steiner",
+    "b": "1912-10-25",
+    "d": "1945-06-10",
+    "la": 50.5342921,
+    "lo": 14.1315202,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106037910",
+   "qid": "Q106037910",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-05",
+   "lamp": {
+    "id": "Q106037910",
+    "n": "Mojmír Eliáš",
+    "b": "1901-05-23",
+    "d": "1945-06-05",
+    "la": 50.0862731,
+    "lo": 14.4132645,
+    "h": 100.0,
+    "r": "Nové Město",
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106469457",
+   "qid": "Q106469457",
+   "city_key": "budapest",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-10",
+   "lamp": {
+    "id": "Q106469457",
+    "n": "Bela Farkas",
+    "b": "1895-03-21",
+    "d": "1945-05-10",
+    "la": 47.5051713,
+    "lo": 19.0288761,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106470472",
+   "qid": "Q106470472",
+   "city_key": "nuernberg",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q106470472",
+    "n": "Hanna Lauinger",
+    "b": "1923-01-25",
+    "d": "1945-05-31",
+    "la": 49.4563717,
+    "lo": 11.0783157,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106470935",
+   "qid": "Q106470935",
+   "city_key": "berlin",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-12-25",
+   "lamp": {
+    "id": "Q106470935",
+    "n": "Heinrich Neustadt",
+    "b": "1866-06-02",
+    "d": "1945-12-25",
+    "la": 52.5169001,
+    "lo": 13.4118754,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106471820",
+   "qid": "Q106471820",
+   "city_key": "berlin",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-10",
+   "lamp": {
+    "id": "Q106471820",
+    "n": "Helmuth Teppich",
+    "b": "1923-03-12",
+    "d": "1945-05-10",
+    "la": 52.5211498,
+    "lo": 13.4096121,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106529429",
+   "qid": "Q106529429",
+   "city_key": "jedomelice",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-30",
+   "lamp": {
+    "id": "Q106529429",
+    "n": "Rudolf Petržíla",
+    "b": "1895-04-12",
+    "d": "1945-05-30",
+    "la": 50.2334676,
+    "lo": 13.9724362,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106593258",
+   "qid": "Q106593258",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-09",
+   "lamp": {
+    "id": "Q106593258",
+    "n": "Greta de la Fuente",
+    "b": "1917-11-27",
+    "d": "1945-05-09",
+    "la": 52.3667574,
+    "lo": 4.8849743,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106593405",
+   "qid": "Q106593405",
+   "city_key": "warschau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-07-10",
+   "lamp": {
+    "id": "Q106593405",
+    "n": "Izaak Ipszengarber (Ibsengärber)",
+    "b": "1924-12-06",
+    "d": "1945-07-10",
+    "la": 52.2302949,
+    "lo": 21.0114463,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106593477",
+   "qid": "Q106593477",
+   "city_key": "aachen",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-24",
+   "lamp": {
+    "id": "Q106593477",
+    "n": "Alfred Kaufmann",
+    "b": "1897-06-30",
+    "d": "1945-05-24",
+    "la": 50.7770249,
+    "lo": 6.0842787,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106820522",
+   "qid": "Q106820522",
+   "city_key": "zdounky",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q106820522",
+    "n": "Rudolf Herzka",
+    "b": "1908-07-09",
+    "d": "1945-05-17",
+    "la": 49.228611,
+    "lo": 17.3202202,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106821184",
+   "qid": "Q106821184",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-20",
+   "lamp": {
+    "id": "Q106821184",
+    "n": "Rudolf Löwenfeld",
+    "b": "1891-10-09",
+    "d": "1945-05-20",
+    "la": 50.0808928,
+    "lo": 14.4210428,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106821830",
+   "qid": "Q106821830",
+   "city_key": "kromeriz",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-09",
+   "lamp": {
+    "id": "Q106821830",
+    "n": "Mira Schreiber",
+    "b": "1908-02-24",
+    "d": "1945-05-09",
+    "la": 49.2992557,
+    "lo": 17.3939339,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106821957",
+   "qid": "Q106821957",
+   "city_key": "koeln",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-11-23",
+   "lamp": {
+    "id": "Q106821957",
+    "n": "Leopold Stauberg",
+    "b": "1875-06-19",
+    "d": "1945-11-23",
+    "la": 50.9395694,
+    "lo": 6.9565748,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106821968",
+   "qid": "Q106821968",
+   "city_key": "hluboka-nad-vltavou",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-14",
+   "lamp": {
+    "id": "Q106821968",
+    "n": "Franz Stein",
+    "b": "1909-10-11",
+    "d": "1945-05-14",
+    "la": 49.0522883,
+    "lo": 14.4361592,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106855909",
+   "qid": "Q106855909",
+   "city_key": "den-haag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1962",
+   "lamp": {
+    "id": "Q106855909",
+    "n": "Emanuel van Oven",
+    "b": "1888-09-06",
+    "d": "1943-06-15",
+    "la": 52.0791069,
+    "lo": 4.3175638,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106871093",
+   "qid": "Q106871093",
+   "city_key": "wien",
+   "category": "indicio_posguerra",
+   "reason": "testigo en el proceso Globke (1963)",
+   "lamp": {
+    "id": "Q106871093",
+    "n": "Bernhard Kohn",
+    "b": "1883-11-17",
+    "d": "",
+    "la": 48.2071613,
+    "lo": 16.3566808,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106871331",
+   "qid": "Q106871331",
+   "city_key": "prag",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q106871331",
+    "n": "Rudolf Müller",
+    "b": "1909-02-14",
+    "d": "",
+    "la": 50.0940355,
+    "lo": 14.4200548,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106871362",
+   "qid": "Q106871362",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-15",
+   "lamp": {
+    "id": "Q106871362",
+    "n": "Otto Neumann",
+    "b": "1903-12-13",
+    "d": "1945-05-15",
+    "la": 50.0841098,
+    "lo": 14.4087094,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106871658",
+   "qid": "Q106871658",
+   "city_key": "hodonin",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q106871658",
+    "n": "Fritz Schlesinger",
+    "b": "1904-02-09",
+    "d": "",
+    "la": 48.8494381,
+    "lo": 17.1291109,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106872011",
+   "qid": "Q106872011",
+   "city_key": "hannover",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q106872011",
+    "n": "Hans Weisskopf",
+    "b": "1915-06-03",
+    "d": "",
+    "la": 52.3682191,
+    "lo": 9.7400984,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q107505734",
+   "qid": "Q107505734",
+   "city_key": "plasy",
+   "category": "indicio_posguerra",
+   "reason": "resistencia contra el comunismo (posguerra)",
+   "lamp": {
+    "id": "Q107505734",
+    "n": "Karel Mazanec",
+    "b": "1897-10-01",
+    "d": "",
+    "la": 49.9327939,
+    "lo": 13.3851436,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q107506164",
+   "qid": "Q107506164",
+   "city_key": "moravske-budejovice",
+   "category": "indicio_posguerra",
+   "reason": "resistencia contra el comunismo (posguerra)",
+   "lamp": {
+    "id": "Q107506164",
+    "n": "Marie Prosecká",
+    "b": "1900-08-27",
+    "d": "",
+    "la": 49.0524215,
+    "lo": 15.8105725,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q107573005",
+   "qid": "Q107573005",
+   "city_key": "bustehrad",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-09",
+   "lamp": {
+    "id": "Q107573005",
+    "n": "Zdenek Babyka",
+    "b": "1920-09-30",
+    "d": "1945-05-09",
+    "la": 50.1554079,
+    "lo": 14.1911003,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q108698761",
+   "qid": "Q108698761",
+   "city_key": "eichen",
+   "category": "afiliacion_ambigua",
+   "reason": "afiliación nazi/fascista/Wehrmacht junto a señales de víctima o prisión en campo",
+   "lamp": {
+    "id": "Q108698761",
+    "n": "Heinrich Klein",
+    "b": "1893-09-26",
+    "d": "1943-10-09",
+    "la": 50.6353593,
+    "lo": 7.531944,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q108900120",
+   "qid": "Q108900120",
+   "city_key": "zatec",
+   "category": "indicio_posguerra",
+   "reason": "preso del campo de internamiento de posguerra de Terezín",
+   "lamp": {
+    "id": "Q108900120",
+    "n": "Ernst Kheml",
+    "b": "1895-07-07",
+    "d": "",
+    "la": 50.3307059,
+    "lo": 13.5441934,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q109593384",
+   "qid": "Q109593384",
+   "city_key": "berlin",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-24",
+   "lamp": {
+    "id": "Q109593384",
+    "n": "Selma Wallmann",
+    "b": "1881-04-01",
+    "d": "1945-05-24",
+    "la": 52.5210306,
+    "lo": 13.4111021,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q110081747",
+   "qid": "Q110081747",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-26",
+   "lamp": {
+    "id": "Q110081747",
+    "n": "Henri Fuldauer",
+    "b": "1867-01-08",
+    "d": "1945-05-26",
+    "la": 52.3666122,
+    "lo": 4.8849786,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q110083569",
+   "qid": "Q110083569",
+   "city_key": "amsterdam",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q110083569",
+    "n": "Jan Asser",
+    "b": "1882-04-16",
+    "d": "1945-05-09",
+    "la": 52.3670963,
+    "lo": 4.8832734,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111010025",
+   "qid": "Q111010025",
+   "city_key": "dabrowa-gornicza",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q111010025",
+    "n": "Zenon Kazimierz Wysocki",
+    "b": "1903-07-09",
+    "d": "",
+    "la": 50.3314096,
+    "lo": 19.2063735,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111568932",
+   "qid": "Q111568932",
+   "city_key": "wien",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-08-30",
+   "lamp": {
+    "id": "Q111568932",
+    "n": "Franz Bernert",
+    "b": "1895-06-26",
+    "d": "1945-08-30",
+    "la": 48.2111477,
+    "lo": 16.3548043,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111721938",
+   "qid": "Q111721938",
+   "city_key": "polnicka",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q111721938",
+    "n": "Rudolf Eckstein",
+    "b": "1898-11-23",
+    "d": "1945-05-21",
+    "la": 49.6065381,
+    "lo": 15.914042,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111722012",
+   "qid": "Q111722012",
+   "city_key": "sobeslav",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q111722012",
+    "n": "Karel Kreissl",
+    "b": "1898-02-27",
+    "d": "1945-05-01",
+    "la": 49.2604757,
+    "lo": 14.7184442,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111722059",
+   "qid": "Q111722059",
+   "city_key": "budapest",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q111722059",
+    "n": "Arpad Schönfeld",
+    "b": "1901-09-01",
+    "d": "1945-04-30",
+    "la": 47.5058382,
+    "lo": 19.0292927,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111731807",
+   "qid": "Q111731807",
+   "city_key": "ruzomberok",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q111731807",
+    "n": "Ernst Fisch",
+    "b": "1902-03-15",
+    "d": "",
+    "la": 49.0818716,
+    "lo": 19.3034404,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111731814",
+   "qid": "Q111731814",
+   "city_key": "lwiw",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q111731814",
+    "n": "Josef Goldwasser",
+    "b": "1914-04-18",
+    "d": "",
+    "la": 49.842598,
+    "lo": 24.0321142,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111731832",
+   "qid": "Q111731832",
+   "city_key": "bohumin",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q111731832",
+    "n": "Walter Kruh",
+    "b": "1907-05-30",
+    "d": "",
+    "la": 49.9045265,
+    "lo": 18.3581766,
+    "h": 100.0,
+    "r": "Nový Bohumín",
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111731836",
+   "qid": "Q111731836",
+   "city_key": "drunce",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q111731836",
+    "n": "František Loudin",
+    "b": "1906-02-15",
+    "d": "",
+    "la": 49.2972713,
+    "lo": 14.936485,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111731837",
+   "qid": "Q111731837",
+   "city_key": "budweis",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q111731837",
+    "n": "Vladimír Matzner",
+    "b": "1909-01-22",
+    "d": "",
+    "la": 48.9759497,
+    "lo": 14.4771598,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111731861",
+   "qid": "Q111731861",
+   "city_key": "prag",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q111731861",
+    "n": "Bernhard Pollak",
+    "b": "1913-02-18",
+    "d": "",
+    "la": 50.0803505,
+    "lo": 14.4224432,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111731867",
+   "qid": "Q111731867",
+   "city_key": "nachod",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q111731867",
+    "n": "Antonín Procházka",
+    "b": "1901-03-04",
+    "d": "",
+    "la": 50.4162543,
+    "lo": 16.1657724,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111732169",
+   "qid": "Q111732169",
+   "city_key": "zbiroh",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q111732169",
+    "n": "Miloš Stránský",
+    "b": "1911-12-21",
+    "d": "",
+    "la": 49.8607621,
+    "lo": 13.7725091,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111736972",
+   "qid": "Q111736972",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-09-18",
+   "lamp": {
+    "id": "Q111736972",
+    "n": "Jarmil Krejčí",
+    "b": "1903-07-17",
+    "d": "1945-09-18",
+    "la": 50.0931254,
+    "lo": 14.4156201,
+    "h": 100.0,
+    "r": "Žižkov",
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111962016",
+   "qid": "Q111962016",
+   "city_key": "prag",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q111962016",
+    "n": "Jaroslav Bažant",
+    "b": "1891-08-01",
+    "d": "",
+    "la": 50.086595,
+    "lo": 14.4213019,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q111962029",
+   "qid": "Q111962029",
+   "city_key": "susice",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q111962029",
+    "n": "Václav Bílek",
+    "b": "1904-09-28",
+    "d": "",
+    "la": 49.2306269,
+    "lo": 13.5207724,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111962077",
+   "qid": "Q111962077",
+   "city_key": "kralovice",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q111962077",
+    "n": "Jaroslav Donát",
+    "b": "1911-12-21",
+    "d": "",
+    "la": 49.9802316,
+    "lo": 13.4856844,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111962255",
+   "qid": "Q111962255",
+   "city_key": "braunau-am-inn",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q111962255",
+    "n": "Leo Kraus",
+    "b": "1907-10-08",
+    "d": "",
+    "la": 48.2586923,
+    "lo": 13.033333,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111962336",
+   "qid": "Q111962336",
+   "city_key": "ostrava",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q111962336",
+    "n": "Josef Naivirt",
+    "b": "1909-03-20",
+    "d": "",
+    "la": 49.8438306,
+    "lo": 18.2920525,
+    "h": 100.0,
+    "r": "Moravská Ostrava",
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111962353",
+   "qid": "Q111962353",
+   "city_key": "breznik",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q111962353",
+    "n": "Emil Nováček",
+    "b": "1895-10-09",
+    "d": "",
+    "la": 49.1724503,
+    "lo": 16.194115,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111962383",
+   "qid": "Q111962383",
+   "city_key": "puclice",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q111962383",
+    "n": "Jan Pilný",
+    "b": "1902-06-26",
+    "d": "",
+    "la": 49.5547791,
+    "lo": 13.0207763,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111962399",
+   "qid": "Q111962399",
+   "city_key": "modra-hurka",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q111962399",
+    "n": "Jan Pour",
+    "b": "1892-01-07",
+    "d": "",
+    "la": 49.1802032,
+    "lo": 14.5264343,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111966689",
+   "qid": "Q111966689",
+   "city_key": "cesky-dub",
+   "category": "indicio_posguerra",
+   "reason": "preso del campo de internamiento de posguerra de Terezín",
+   "lamp": {
+    "id": "Q111966689",
+    "n": "Alfred Böhm",
+    "b": "1885-07-10",
+    "d": "",
+    "la": 50.6609595,
+    "lo": 14.9962739,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111966723",
+   "qid": "Q111966723",
+   "city_key": "sloup-v-cechach",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-29",
+   "lamp": {
+    "id": "Q111966723",
+    "n": "Hugo Knobloch",
+    "b": "1883-01-04",
+    "d": "1945-06-29",
+    "la": 50.7393633,
+    "lo": 14.588919,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111966729",
+   "qid": "Q111966729",
+   "city_key": "sonneberg",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-11-28",
+   "lamp": {
+    "id": "Q111966729",
+    "n": "Edmund Laufke",
+    "b": "1887-03-03",
+    "d": "1945-11-28",
+    "la": 50.3570241,
+    "lo": 11.1690902,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111966734",
+   "qid": "Q111966734",
+   "city_key": "cesky-krumlov",
+   "category": "indicio_posguerra",
+   "reason": "preso del campo de internamiento de posguerra de Terezín",
+   "lamp": {
+    "id": "Q111966734",
+    "n": "August Niemetz",
+    "b": "1893-08-28",
+    "d": "",
+    "la": 48.8114717,
+    "lo": 14.3152293,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111966743",
+   "qid": "Q111966743",
+   "city_key": "techonin",
+   "category": "indicio_posguerra",
+   "reason": "preso del campo de internamiento de posguerra de Terezín",
+   "lamp": {
+    "id": "Q111966743",
+    "n": "Alois Barnet",
+    "b": "1896-08-30",
+    "d": "",
+    "la": 50.0653168,
+    "lo": 16.6179746,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111966869",
+   "qid": "Q111966869",
+   "city_key": "litomerice",
+   "category": "indicio_posguerra",
+   "reason": "preso del campo de internamiento de posguerra de Terezín",
+   "lamp": {
+    "id": "Q111966869",
+    "n": "Bruno Reimer",
+    "b": "1899-08-09",
+    "d": "",
+    "la": 50.5342171,
+    "lo": 14.1315768,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111966872",
+   "qid": "Q111966872",
+   "city_key": "prag",
+   "category": "indicio_posguerra",
+   "reason": "preso del campo de internamiento de posguerra de Terezín",
+   "lamp": {
+    "id": "Q111966872",
+    "n": "Franz Saudny",
+    "b": "1885-09-11",
+    "d": "",
+    "la": 50.0793937,
+    "lo": 14.4191089,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111966875",
+   "qid": "Q111966875",
+   "city_key": "bruenn",
+   "category": "indicio_posguerra",
+   "reason": "preso del campo de internamiento de posguerra de Terezín",
+   "lamp": {
+    "id": "Q111966875",
+    "n": "Margarete Weiss",
+    "b": "1913-04-14",
+    "d": "",
+    "la": 49.1920211,
+    "lo": 16.5994719,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111978275",
+   "qid": "Q111978275",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-08-10",
+   "lamp": {
+    "id": "Q111978275",
+    "n": "Emil Karel Lány",
+    "b": "1907-09-26",
+    "d": "1945-08-10",
+    "la": 50.0821978,
+    "lo": 14.4124362,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111978352",
+   "qid": "Q111978352",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-02",
+   "lamp": {
+    "id": "Q111978352",
+    "n": "Bernard Malík",
+    "b": "1892-10-11",
+    "d": "1945-06-02",
+    "la": 50.089608,
+    "lo": 14.4282822,
+    "h": 100.0,
+    "r": "Modřany",
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111984861",
+   "qid": "Q111984861",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-10",
+   "lamp": {
+    "id": "Q111984861",
+    "n": "Rudolf Marek",
+    "b": "1917-08-12",
+    "d": "1945-06-10",
+    "la": 50.080476,
+    "lo": 14.4191646,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111985137",
+   "qid": "Q111985137",
+   "city_key": "kutna-hora",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-29",
+   "lamp": {
+    "id": "Q111985137",
+    "n": "Ferdinand Prokš",
+    "b": "1900-09-29",
+    "d": "1945-05-29",
+    "la": 49.9480453,
+    "lo": 15.2697766,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111985579",
+   "qid": "Q111985579",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-10",
+   "lamp": {
+    "id": "Q111985579",
+    "n": "Antonín Zlatník",
+    "b": "1897-11-16",
+    "d": "1945-05-10",
+    "la": 50.0782482,
+    "lo": 14.4192764,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111986180",
+   "qid": "Q111986180",
+   "city_key": "roth",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q111986180",
+    "n": "Aron Aschenbrand",
+    "b": "1870-11-17",
+    "d": "1945-05-26",
+    "la": 49.2461882,
+    "lo": 11.0911477,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111986318",
+   "qid": "Q111986318",
+   "city_key": "hradec-kralove-koeniggraetz",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-26",
+   "lamp": {
+    "id": "Q111986318",
+    "n": "Alois Mucha",
+    "b": "1885-01-08",
+    "d": "1945-05-26",
+    "la": 50.2142981,
+    "lo": 15.8298175,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111986359",
+   "qid": "Q111986359",
+   "city_key": "amsterdam",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q111986359",
+    "n": "Nardus Schrijver",
+    "b": "1869-01-12",
+    "d": "1945-05-24",
+    "la": 52.3669001,
+    "lo": 4.8863694,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111986413",
+   "qid": "Q111986413",
+   "city_key": "berlin",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q111986413",
+    "n": "Franz Wasserzug",
+    "b": "1881-11-04",
+    "d": "1945-05-22",
+    "la": 52.5205606,
+    "lo": 13.4121451,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q1120847",
+   "qid": "Q1120847",
+   "city_key": "posen",
+   "category": "indicio_posguerra",
+   "reason": "descripción: muerta en 1970",
+   "lamp": {
+    "id": "Q1120847",
+    "n": "Jane Bess",
+    "b": "1891-11-28",
+    "d": "1944",
+    "la": 52.4089194,
+    "lo": 16.9344087,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q112838751",
+   "qid": "Q112838751",
+   "city_key": "pnovany",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-09",
+   "lamp": {
+    "id": "Q112838751",
+    "n": "Josef Drozda",
+    "b": "1894-03-28",
+    "d": "1945-05-09",
+    "la": 49.7793493,
+    "lo": 13.121809,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q112860549",
+   "qid": "Q112860549",
+   "city_key": "brandys-nad-orlici",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-23",
+   "lamp": {
+    "id": "Q112860549",
+    "n": "Augustin Hrstka",
+    "b": "1892-08-12",
+    "d": "1945-05-23",
+    "la": 50.0023353,
+    "lo": 16.285341,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q112916402",
+   "qid": "Q112916402",
+   "city_key": "muenchen",
+   "category": "afiliacion_ambigua",
+   "reason": "afiliación nazi/fascista/Wehrmacht junto a señales de víctima o prisión en campo",
+   "lamp": {
+    "id": "Q112916402",
+    "n": "Karl Georg Reif",
+    "b": "1910",
+    "d": "",
+    "la": 48.1394284,
+    "lo": 11.576154,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q112916507",
+   "qid": "Q112916507",
+   "city_key": "muenchen",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-16",
+   "lamp": {
+    "id": "Q112916507",
+    "n": "Theodor Schmitz",
+    "b": "1890-08-07",
+    "d": "1945-05-16",
+    "la": 48.1380922,
+    "lo": 11.5780087,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q112944006",
+   "qid": "Q112944006",
+   "city_key": "viden",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-23",
+   "lamp": {
+    "id": "Q112944006",
+    "n": "Antonín Kavan",
+    "b": "1898-06-08",
+    "d": "1945-05-23",
+    "la": 49.3926691,
+    "lo": 16.031654,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q113162865",
+   "qid": "Q113162865",
+   "city_key": "mukatschewo",
+   "category": "superviviente_contradictorio",
+   "reason": "descripción: «Czechoslovak-born Jewish survivor of the Holocaust (b. 1913)»; también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q113162865",
+    "n": "Viktor Herskovics",
+    "b": "1913-07-29",
+    "d": "1942-12-18",
+    "la": 48.4423868,
+    "lo": 22.7182606,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q113802363",
+   "qid": "Q113802363",
+   "city_key": "wien",
+   "category": "afiliacion_ambigua",
+   "reason": "afiliación nazi/fascista/Wehrmacht junto a señales de víctima o prisión en campo",
+   "lamp": {
+    "id": "Q113802363",
+    "n": "Leopold Kahlkopf",
+    "b": "1907-12-24",
+    "d": "1940-04-29",
+    "la": 48.2137448,
+    "lo": 16.3595282,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q113802897",
+   "qid": "Q113802897",
+   "city_key": "karlsbad",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-09",
+   "lamp": {
+    "id": "Q113802897",
+    "n": "Felix Hermann Oestreicher",
+    "b": "1894-05-19",
+    "d": "1945",
+    "la": 50.2291723,
+    "lo": 12.8659375,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q113810404",
+   "qid": "Q113810404",
+   "city_key": "heidelberg",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q113810404",
+    "n": "Gerda Margarethe Oestreicher-Laqueur",
+    "b": "1906-01-09",
+    "d": "1945-05-31",
+    "la": 49.4127897,
+    "lo": 8.7112025,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115738518",
+   "qid": "Q115738518",
+   "city_key": "wien",
+   "category": "afiliacion_ambigua",
+   "reason": "afiliación nazi/fascista/Wehrmacht junto a señales de víctima o prisión en campo",
+   "lamp": {
+    "id": "Q115738518",
+    "n": "Josef Schuster",
+    "b": "1895-02-14",
+    "d": "1945-05-03",
+    "la": 48.2129331,
+    "lo": 16.3633085,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752423",
+   "qid": "Q115752423",
+   "city_key": "szamotuly",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-26",
+   "lamp": {
+    "id": "Q115752423",
+    "n": "Stanisław Ragan",
+    "b": "1904-04-23",
+    "d": "1945-06-26",
+    "la": 52.6076046,
+    "lo": 16.5824148,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752427",
+   "qid": "Q115752427",
+   "city_key": "warschau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-18",
+   "lamp": {
+    "id": "Q115752427",
+    "n": "Henryk Sitarek",
+    "b": "1924-01-01",
+    "d": "1945-05-18",
+    "la": 52.2312178,
+    "lo": 21.0135774,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752430",
+   "qid": "Q115752430",
+   "city_key": "swjahel",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-25",
+   "lamp": {
+    "id": "Q115752430",
+    "n": "Michał Jakubowski",
+    "b": "1917-07-20",
+    "d": "1945-06-25",
+    "la": 50.5836923,
+    "lo": 27.633333,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752431",
+   "qid": "Q115752431",
+   "city_key": "laznow",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-01",
+   "lamp": {
+    "id": "Q115752431",
+    "n": "Józef Judasz",
+    "b": "1887-10-08",
+    "d": "1945-06-01",
+    "la": 51.6336593,
+    "lo": 19.8,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752436",
+   "qid": "Q115752436",
+   "city_key": "kielce",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-28",
+   "lamp": {
+    "id": "Q115752436",
+    "n": "Teodor Stypuła",
+    "b": "1906-02-02",
+    "d": "1945-05-28",
+    "la": 50.8730016,
+    "lo": 20.6309337,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752440",
+   "qid": "Q115752440",
+   "city_key": "lublin",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q115752440",
+    "n": "Czesław Materko",
+    "b": "1918-09-24",
+    "d": "1945-05-31",
+    "la": 51.248702,
+    "lo": 22.5658028,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752444",
+   "qid": "Q115752444",
+   "city_key": "radom",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-19",
+   "lamp": {
+    "id": "Q115752444",
+    "n": "Zygmunt Plaskota",
+    "b": "1920-01-20",
+    "d": "1945-06-19",
+    "la": 51.4176912,
+    "lo": 21.150837,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752457",
+   "qid": "Q115752457",
+   "city_key": "warschau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-15",
+   "lamp": {
+    "id": "Q115752457",
+    "n": "Henryk Miller",
+    "b": "1897-07-02",
+    "d": "1945-05-15",
+    "la": 52.2291042,
+    "lo": 21.013094,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752462",
+   "qid": "Q115752462",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-20",
+   "lamp": {
+    "id": "Q115752462",
+    "n": "František Zahradník",
+    "b": "1919-11-15",
+    "d": "1945-06-20",
+    "la": 50.0961634,
+    "lo": 14.4196675,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752468",
+   "qid": "Q115752468",
+   "city_key": "annobor",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-25",
+   "lamp": {
+    "id": "Q115752468",
+    "n": "Stanisław Kossowski",
+    "b": "1912-05-07",
+    "d": "1945-06-25",
+    "la": 51.433685,
+    "lo": 22.600116,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752472",
+   "qid": "Q115752472",
+   "city_key": "krakau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-18",
+   "lamp": {
+    "id": "Q115752472",
+    "n": "Jan Panek",
+    "b": "1887-10-12",
+    "d": "1945-05-18",
+    "la": 50.0603999,
+    "lo": 19.9368401,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752475",
+   "qid": "Q115752475",
+   "city_key": "konskie",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-16",
+   "lamp": {
+    "id": "Q115752475",
+    "n": "Antoni Kominek",
+    "b": "1922-02-13",
+    "d": "1945-06-16",
+    "la": 51.1882128,
+    "lo": 20.4152003,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752484",
+   "qid": "Q115752484",
+   "city_key": "radom",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-03",
+   "lamp": {
+    "id": "Q115752484",
+    "n": "Jerzy Rybicki",
+    "b": "1922-07-03",
+    "d": "1945-06-03",
+    "la": 51.4178798,
+    "lo": 21.1502317,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752494",
+   "qid": "Q115752494",
+   "city_key": "miekisz-stary",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-23",
+   "lamp": {
+    "id": "Q115752494",
+    "n": "Józef Zaremba",
+    "b": "1908-07-22",
+    "d": "1945-05-23",
+    "la": 50.0170263,
+    "lo": 22.95,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752497",
+   "qid": "Q115752497",
+   "city_key": "warschau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-04",
+   "lamp": {
+    "id": "Q115752497",
+    "n": "Tadeusz Cieślak",
+    "b": "1909-02-01",
+    "d": "1945-06-04",
+    "la": 52.2300727,
+    "lo": 21.0122784,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116171704",
+   "qid": "Q116171704",
+   "city_key": "wien",
+   "category": "afiliacion_ambigua",
+   "reason": "afiliación nazi/fascista/Wehrmacht junto a señales de víctima o prisión en campo",
+   "lamp": {
+    "id": "Q116171704",
+    "n": "Fritz Hartmann",
+    "b": "1901-02-02",
+    "d": "1942-08-23",
+    "la": 48.2136647,
+    "lo": 16.355035,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116194344",
+   "qid": "Q116194344",
+   "city_key": "bruenn",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-29",
+   "lamp": {
+    "id": "Q116194344",
+    "n": "Stanislav Porhajm",
+    "b": "1909-04-23",
+    "d": "1945-05-29",
+    "la": 49.1973626,
+    "lo": 16.6075316,
+    "h": 100.0,
+    "r": "Židenice",
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116194879",
+   "qid": "Q116194879",
+   "city_key": "bystrice-pod-hostynem",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-08-08",
+   "lamp": {
+    "id": "Q116194879",
+    "n": "Josef Novák",
+    "b": "1911-02-17",
+    "d": "1945-08-08",
+    "la": 49.4007596,
+    "lo": 17.6722226,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116200000",
+   "qid": "Q116200000",
+   "city_key": "trebic",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-17",
+   "lamp": {
+    "id": "Q116200000",
+    "n": "Bedřich Dauber",
+    "b": "1901-01-20",
+    "d": "1945-05-17",
+    "la": 49.2149933,
+    "lo": 15.8809763,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116257188",
+   "qid": "Q116257188",
+   "city_key": "wien",
+   "category": "afiliacion_ambigua",
+   "reason": "afiliación nazi/fascista/Wehrmacht junto a señales de víctima o prisión en campo",
+   "lamp": {
+    "id": "Q116257188",
+    "n": "Julius Wald",
+    "b": "1893-03-23",
+    "d": "1943-05-24",
+    "la": 48.2140389,
+    "lo": 16.3632003,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116469942",
+   "qid": "Q116469942",
+   "city_key": "celakovice",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-29",
+   "lamp": {
+    "id": "Q116469942",
+    "n": "Maxmilian Passer",
+    "b": "1894-11-04",
+    "d": "1945-05-29",
+    "la": 50.1641181,
+    "lo": 14.7501418,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698676",
+   "qid": "Q116698676",
+   "city_key": "plock",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-15",
+   "lamp": {
+    "id": "Q116698676",
+    "n": "Wiktor Chabowski",
+    "b": "1899-03-06",
+    "d": "1945-05-15",
+    "la": 52.5456917,
+    "lo": 19.6845738,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698678",
+   "qid": "Q116698678",
+   "city_key": "kozenin",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-19",
+   "lamp": {
+    "id": "Q116698678",
+    "n": "Jan Chmal",
+    "b": "1897-05-15",
+    "d": "1945-05-19",
+    "la": 51.3670593,
+    "lo": 20.1167,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698734",
+   "qid": "Q116698734",
+   "city_key": "warschau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-26",
+   "lamp": {
+    "id": "Q116698734",
+    "n": "Marian Grodecki",
+    "b": "1892-11-30",
+    "d": "1945-05-26",
+    "la": 52.2289965,
+    "lo": 21.0109926,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698789",
+   "qid": "Q116698789",
+   "city_key": "warschau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-15",
+   "lamp": {
+    "id": "Q116698789",
+    "n": "Kazimierz Kędzierski",
+    "b": "1924-01-02",
+    "d": "1945-05-15",
+    "la": 52.229982,
+    "lo": 21.0132229,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698793",
+   "qid": "Q116698793",
+   "city_key": "posen",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-15",
+   "lamp": {
+    "id": "Q116698793",
+    "n": "Edward Klawitter",
+    "b": "1909-10-14",
+    "d": "1945-05-15",
+    "la": 52.4094897,
+    "lo": 16.9349134,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698815",
+   "qid": "Q116698815",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-10",
+   "lamp": {
+    "id": "Q116698815",
+    "n": "Simon Korper",
+    "b": "1895-01-08",
+    "d": "1945-05-10",
+    "la": 52.365568,
+    "lo": 4.8844515,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698827",
+   "qid": "Q116698827",
+   "city_key": "warschau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-18",
+   "lamp": {
+    "id": "Q116698827",
+    "n": "Jan Kruszyński",
+    "b": "1926-12-01",
+    "d": "1945-05-18",
+    "la": 52.231038,
+    "lo": 21.0098508,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698829",
+   "qid": "Q116698829",
+   "city_key": "lwiw",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-10",
+   "lamp": {
+    "id": "Q116698829",
+    "n": "Jan Krzysztofowicz",
+    "b": "1908-11-22",
+    "d": "1945-05-10",
+    "la": 49.8428804,
+    "lo": 24.0322278,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698834",
+   "qid": "Q116698834",
+   "city_key": "krakau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-12",
+   "lamp": {
+    "id": "Q116698834",
+    "n": "Tadeusz Kuśmierkiewicz",
+    "b": "1902-10-17",
+    "d": "1945-05-12",
+    "la": 50.0597056,
+    "lo": 19.9379938,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698841",
+   "qid": "Q116698841",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-10",
+   "lamp": {
+    "id": "Q116698841",
+    "n": "Mozes Lap",
+    "b": "1918-03-31",
+    "d": "1945-05-10",
+    "la": 52.3678462,
+    "lo": 4.8844599,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698858",
+   "qid": "Q116698858",
+   "city_key": "lublin",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q116698858",
+    "n": "Henryk Majewicz",
+    "b": "1904-02-08",
+    "d": "1945-05-31",
+    "la": 51.2487132,
+    "lo": 22.5655722,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698878",
+   "qid": "Q116698878",
+   "city_key": "kanczuga",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-07-25",
+   "lamp": {
+    "id": "Q116698878",
+    "n": "Simche Minzer",
+    "b": "1904-09-06",
+    "d": "1945-04-25",
+    "la": 49.9836927,
+    "lo": 22.4166667,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698879",
+   "qid": "Q116698879",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-10",
+   "lamp": {
+    "id": "Q116698879",
+    "n": "Benjamin Mok",
+    "b": "1911-01-07",
+    "d": "1945-05-10",
+    "la": 52.3657786,
+    "lo": 4.8851842,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698900",
+   "qid": "Q116698900",
+   "city_key": "warschau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-10",
+   "lamp": {
+    "id": "Q116698900",
+    "n": "Roman Palmowski",
+    "b": "1904-07-18",
+    "d": "1945-05-10",
+    "la": 52.2315285,
+    "lo": 21.0124157,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698916",
+   "qid": "Q116698916",
+   "city_key": "wien",
+   "category": "afiliacion_ambigua",
+   "reason": "afiliación nazi/fascista/Wehrmacht junto a señales de víctima o prisión en campo",
+   "lamp": {
+    "id": "Q116698916",
+    "n": "Josef Israel Pollak",
+    "b": "1885-10-25",
+    "d": "1943-10-12",
+    "la": 48.2149087,
+    "lo": 16.3592495,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698920",
+   "qid": "Q116698920",
+   "city_key": "zyrardow",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-30",
+   "lamp": {
+    "id": "Q116698920",
+    "n": "Kazimierz Prośniewski",
+    "b": "1890-01-18",
+    "d": "1945-05-30",
+    "la": 52.0506957,
+    "lo": 20.4336259,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698998",
+   "qid": "Q116698998",
+   "city_key": "warschau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-10",
+   "lamp": {
+    "id": "Q116698998",
+    "n": "Czesław Szachowski",
+    "b": "1907-06-25",
+    "d": "1945-05-10",
+    "la": 52.2281001,
+    "lo": 21.0117544,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116699005",
+   "qid": "Q116699005",
+   "city_key": "zyrardow",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-18",
+   "lamp": {
+    "id": "Q116699005",
+    "n": "Karol Szymański",
+    "b": "1888-10-30",
+    "d": "1945-05-18",
+    "la": 52.0507612,
+    "lo": 20.4336798,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116699022",
+   "qid": "Q116699022",
+   "city_key": "warschau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-14",
+   "lamp": {
+    "id": "Q116699022",
+    "n": "Lucjan Tymiński",
+    "b": "1901-12-13",
+    "d": "1945-05-14",
+    "la": 52.2314913,
+    "lo": 21.0133167,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116699025",
+   "qid": "Q116699025",
+   "city_key": "posen",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-17",
+   "lamp": {
+    "id": "Q116699025",
+    "n": "Karol Unruh",
+    "b": "1890-09-08",
+    "d": "1945-06-17",
+    "la": 52.4102151,
+    "lo": 16.9340129,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116699036",
+   "qid": "Q116699036",
+   "city_key": "warschau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-17",
+   "lamp": {
+    "id": "Q116699036",
+    "n": "Janusz Wasyluk",
+    "b": "1929-08-20",
+    "d": "1945-06-17",
+    "la": 52.23197,
+    "lo": 21.0128095,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116699049",
+   "qid": "Q116699049",
+   "city_key": "warschau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-11",
+   "lamp": {
+    "id": "Q116699049",
+    "n": "Jan Wróbel",
+    "b": "1925-12-06",
+    "d": "1945-05-11",
+    "la": 52.2293944,
+    "lo": 21.0146114,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116699056",
+   "qid": "Q116699056",
+   "city_key": "warschau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-08",
+   "lamp": {
+    "id": "Q116699056",
+    "n": "Eugeniusz Zawadzki",
+    "b": "1906-09-03",
+    "d": "1945-06-08",
+    "la": 52.2321527,
+    "lo": 21.012432,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116699098",
+   "qid": "Q116699098",
+   "city_key": "warschau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-13",
+   "lamp": {
+    "id": "Q116699098",
+    "n": "Ryszard Nowak",
+    "b": "1925-05-02",
+    "d": "1945-05-13",
+    "la": 52.2312034,
+    "lo": 21.0127853,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116717848",
+   "qid": "Q116717848",
+   "city_key": "wien",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-14",
+   "lamp": {
+    "id": "Q116717848",
+    "n": "Georg Alten",
+    "b": "1923-08-06",
+    "d": "1945-05-14",
+    "la": 48.2113459,
+    "lo": 16.3562055,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116717855",
+   "qid": "Q116717855",
+   "city_key": "wien",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-18",
+   "lamp": {
+    "id": "Q116717855",
+    "n": "Artur Spielberger",
+    "b": "1887-07-26",
+    "d": "1945-05-18",
+    "la": 48.2110596,
+    "lo": 16.349032,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q11779864",
+   "qid": "Q11779864",
+   "city_key": "kyrnassiwka",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-09",
+   "lamp": {
+    "id": "Q11779864",
+    "n": "Mieczysław Mak-Piątkowski",
+    "b": "1881-03-18",
+    "d": "1945-05-09",
+    "la": 48.5917483,
+    "lo": 28.98,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q11885220",
+   "qid": "Q11885220",
+   "city_key": "petrohrad",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-11-12",
+   "lamp": {
+    "id": "Q11885220",
+    "n": "Eugen Ledebur-Wicheln",
+    "b": "1873-11-14",
+    "d": "1945-11-12",
+    "la": 50.1280456,
+    "lo": 13.446546,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q12016916",
+   "qid": "Q12016916",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-09",
+   "lamp": {
+    "id": "Q12016916",
+    "n": "František Bidlo",
+    "b": "1895-09-03",
+    "d": "1945-05-09",
+    "la": 50.0858475,
+    "lo": 14.4214561,
+    "h": 100.0,
+    "r": "Vinohrady",
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q12016921",
+   "qid": "Q12016921",
+   "city_key": "podebrady",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-21",
+   "lamp": {
+    "id": "Q12016921",
+    "n": "František Bláha",
+    "b": "1886-02-26",
+    "d": "1945-05-21",
+    "la": 50.1424805,
+    "lo": 15.1168101,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q12017371",
+   "qid": "Q12017371",
+   "city_key": "chrast-q1088954",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q12017371",
+    "n": "František Nový",
+    "b": "1895-10-23",
+    "d": "",
+    "la": 49.7936553,
+    "lo": 13.493636,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q12043308",
+   "qid": "Q12043308",
+   "city_key": "slatina",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-12-05",
+   "lamp": {
+    "id": "Q12043308",
+    "n": "Otto Lev Stanovský",
+    "b": "1882-11-08",
+    "d": "1945-12-05",
+    "la": 49.7910603,
+    "lo": 17.979915,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q12173306",
+   "qid": "Q12173306",
+   "city_key": "strilkiw",
+   "category": "afiliacion_ambigua",
+   "reason": "afiliación nazi/fascista/Wehrmacht junto a señales de víctima o prisión en campo",
+   "lamp": {
+    "id": "Q12173306",
+    "n": "Яворів Григорій Петрович",
+    "b": "1914-02-11",
+    "d": "1942",
+    "la": 49.2264703,
+    "lo": 23.881111,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q123034652",
+   "qid": "Q123034652",
+   "city_key": "salzburg",
+   "category": "indicio_posguerra",
+   "reason": "evento de posguerra o rescate: International Military Tribunal",
+   "lamp": {
+    "id": "Q123034652",
+    "n": "Albert Tiefenbacher",
+    "b": "1911-04-21",
+    "d": "",
+    "la": 47.8004715,
+    "lo": 13.0452158,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q123034745",
+   "qid": "Q123034745",
+   "city_key": "linz",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q123034745",
+    "n": "Johann Kanduth",
+    "b": "1908-12-21",
+    "d": "",
+    "la": 48.3066398,
+    "lo": 14.2873187,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q123177929",
+   "qid": "Q123177929",
+   "city_key": "berlin",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-19",
+   "lamp": {
+    "id": "Q123177929",
+    "n": "Hans Freudenberg",
+    "b": "1895-04-23",
+    "d": "1945-05-19",
+    "la": 52.5190682,
+    "lo": 13.4067296,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q124970026",
+   "qid": "Q124970026",
+   "city_key": "berlin",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-21",
+   "lamp": {
+    "id": "Q124970026",
+    "n": "Helene Freudenberg",
+    "b": "1895-10-02",
+    "d": "1945-05-21",
+    "la": 52.5191257,
+    "lo": 13.4068009,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q125390207",
+   "qid": "Q125390207",
+   "city_key": "wien",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-10",
+   "lamp": {
+    "id": "Q125390207",
+    "n": "Heinz Geiringer",
+    "b": "1926-07-12",
+    "d": "1945-04-26",
+    "la": 48.2088953,
+    "lo": 16.3593168,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q1286340",
+   "qid": "Q1286340",
+   "city_key": "prerov",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-08-19",
+   "lamp": {
+    "id": "Q1286340",
+    "n": "Edmund Groag",
+    "b": "1873-02-02",
+    "d": "1945-08-19",
+    "la": 49.4557707,
+    "lo": 17.4498166,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q130255076",
+   "qid": "Q130255076",
+   "city_key": "hohenreuth",
+   "category": "afiliacion_ambigua",
+   "reason": "afiliación nazi/fascista/Wehrmacht junto a señales de víctima o prisión en campo",
+   "lamp": {
+    "id": "Q130255076",
+    "n": "Georg Berger",
+    "b": "1921-02-15",
+    "d": "1943-09-01",
+    "la": 50.1708593,
+    "lo": 11.60983,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q130288493",
+   "qid": "Q130288493",
+   "city_key": "moenchengladbach",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q130288493",
+    "n": "Anton Breuer",
+    "b": "1905-07-02",
+    "d": "1945-04-15",
+    "la": 51.1930778,
+    "lo": 6.4313517,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q130323025",
+   "qid": "Q130323025",
+   "city_key": "bratislava",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q130323025",
+    "n": "Anton Helonius",
+    "b": "1899-01-26",
+    "d": "",
+    "la": 48.1450127,
+    "lo": 17.1096156,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q130323103",
+   "qid": "Q130323103",
+   "city_key": "hamburg",
+   "category": "afiliacion_ambigua",
+   "reason": "afiliación nazi/fascista/Wehrmacht junto a señales de víctima o prisión en campo",
+   "lamp": {
+    "id": "Q130323103",
+    "n": "Erwin Janke",
+    "b": "1911-07-11",
+    "d": "",
+    "la": 53.5510167,
+    "lo": 9.9944282,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q130336018",
+   "qid": "Q130336018",
+   "city_key": "rudolstadt",
+   "category": "afiliacion_ambigua",
+   "reason": "afiliación nazi/fascista/Wehrmacht junto a señales de víctima o prisión en campo",
+   "lamp": {
+    "id": "Q130336018",
+    "n": "Otto Albert Bernhard Keßler",
+    "b": "1909-06-30",
+    "d": "",
+    "la": 50.7211342,
+    "lo": 11.3401416,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q130336063",
+   "qid": "Q130336063",
+   "city_key": "breslau",
+   "category": "afiliacion_ambigua",
+   "reason": "afiliación nazi/fascista/Wehrmacht junto a señales de víctima o prisión en campo",
+   "lamp": {
+    "id": "Q130336063",
+    "n": "Egbert Kipke",
+    "b": "1910-08-05",
+    "d": "",
+    "la": 51.109956,
+    "lo": 17.0338778,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q130366527",
+   "qid": "Q130366527",
+   "city_key": "dresden",
+   "category": "afiliacion_ambigua",
+   "reason": "afiliación nazi/fascista/Wehrmacht junto a señales de víctima o prisión en campo",
+   "lamp": {
+    "id": "Q130366527",
+    "n": "Gerhard Johann Müller",
+    "b": "1912-03-07",
+    "d": "",
+    "la": 51.0481525,
+    "lo": 13.7424873,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q130385317",
+   "qid": "Q130385317",
+   "city_key": "ellmendingen",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q130385317",
+    "n": "Theodor Schneider",
+    "b": "1905-05-16",
+    "d": "",
+    "la": 48.9022404,
+    "lo": 8.5782787,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q1304691",
+   "qid": "Q1304691",
+   "city_key": "kostelec-nad-orlici",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-04",
+   "lamp": {
+    "id": "Q1304691",
+    "n": "Karel Feierabend",
+    "b": "1861-11-04",
+    "d": "1945-06-04",
+    "la": 50.1240168,
+    "lo": 16.2111474,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q130492973",
+   "qid": "Q130492973",
+   "city_key": "stuttgart",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q130492973",
+    "n": "Karl Zeh",
+    "b": "1904-05-10",
+    "d": "",
+    "la": 48.7765318,
+    "lo": 9.1780055,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q131795946",
+   "qid": "Q131795946",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-16",
+   "lamp": {
+    "id": "Q131795946",
+    "n": "Meijer Henri Max Bolle",
+    "b": "1910-12-07",
+    "d": "1945-05-08",
+    "la": 52.3662634,
+    "lo": 4.8841615,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q1365479",
+   "qid": "Q1365479",
+   "city_key": "bonn",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-13",
+   "lamp": {
+    "id": "Q1365479",
+    "n": "Randolph von Breidbach-Bürresheim",
+    "b": "1912-08-10",
+    "d": "1945-06-13",
+    "la": 50.7354497,
+    "lo": 7.103383,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q13749183",
+   "qid": "Q13749183",
+   "city_key": "antwerpen",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-12",
+   "lamp": {
+    "id": "Q13749183",
+    "n": "Leo Kok",
+    "b": "1923-01-07",
+    "d": "1945-05-12",
+    "la": 51.2220258,
+    "lo": 4.3992139,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q1375019",
+   "qid": "Q1375019",
+   "city_key": "wien",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-25",
+   "lamp": {
+    "id": "Q1375019",
+    "n": "Otto Abeles",
+    "b": "1879-05-01",
+    "d": "1945-05-25",
+    "la": 48.2108805,
+    "lo": 16.3572146,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q138547380",
+   "qid": "Q138547380",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q138547380",
+    "n": "Max Lissauer",
+    "b": "1926-10-27",
+    "d": "1945-05-31",
+    "la": 52.3659632,
+    "lo": 4.88525,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q141180710",
+   "qid": "Q141180710",
+   "city_key": "charente-maritime",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-16",
+   "lamp": {
+    "id": "Q141180710",
+    "n": "Adrien Boudard",
+    "b": "1920-05-09",
+    "d": "1945-05-16",
+    "la": 45.9503593,
+    "lo": -0.9666667,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q141863235",
+   "qid": "Q141863235",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-16",
+   "lamp": {
+    "id": "Q141863235",
+    "n": "Josef Götz",
+    "b": "1904-08-18",
+    "d": "1945-05-16",
+    "la": 50.089855,
+    "lo": 14.4124301,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q142267610",
+   "qid": "Q142267610",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q142267610",
+    "n": "Jacob Bertus de Leeuw",
+    "b": "1912-08-28",
+    "d": "1945-05-31",
+    "la": 52.3674007,
+    "lo": 4.8852189,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q142267787",
+   "qid": "Q142267787",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-07",
+   "lamp": {
+    "id": "Q142267787",
+    "n": "Mozes Gajim de Miranda",
+    "b": "1875-03-12",
+    "d": "1945-06-07",
+    "la": 52.3660222,
+    "lo": 4.8854373,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q142271931",
+   "qid": "Q142271931",
+   "city_key": "utrecht",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-07-21",
+   "lamp": {
+    "id": "Q142271931",
+    "n": "Henriette Sophia Carolina Clarisse Enthoven-van Lier",
+    "b": "1875-06-17",
+    "d": "1945-07-21",
+    "la": 52.0901987,
+    "lo": 5.1082938,
+    "h": 100.0,
+    "r": "Utrecht",
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q142272430",
+   "qid": "Q142272430",
+   "city_key": "london",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-30",
+   "lamp": {
+    "id": "Q142272430",
+    "n": "Simon Granaat",
+    "b": "1905-09-13",
+    "d": "1945-05-30",
+    "la": 51.4980257,
+    "lo": -0.1372783,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q142272439",
+   "qid": "Q142272439",
+   "city_key": "hoya",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-08",
+   "lamp": {
+    "id": "Q142272439",
+    "n": "Walther Feist Blumenthal",
+    "b": "1896-11-19",
+    "d": "1945-06-08",
+    "la": 52.8069935,
+    "lo": 9.1467894,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q170095",
+   "qid": "Q170095",
+   "city_key": "paris",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q170095",
+    "n": "Robert Desnos",
+    "b": "1900-07-04",
+    "d": "1945-06-08",
+    "la": 48.8570003,
+    "lo": 2.3525819,
+    "h": 100.0,
+    "r": "11. Arrondissement von Paris",
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q1896897",
+   "qid": "Q1896897",
+   "city_key": "berchtesgaden",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-09",
+   "lamp": {
+    "id": "Q1896897",
+    "n": "Marianne Schmidl",
+    "b": "1890-08-03",
+    "d": "1942",
+    "la": 47.6348062,
+    "lo": 13.0036863,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q2040471",
+   "qid": "Q2040471",
+   "city_key": "berlin",
+   "category": "afiliacion_ambigua",
+   "reason": "afiliación nazi/fascista/Wehrmacht junto a señales de víctima o prisión en campo",
+   "lamp": {
+    "id": "Q2040471",
+    "n": "Otto Schmidt",
+    "b": "1906-08-16",
+    "d": "1942-10-19",
+    "la": 52.5188469,
+    "lo": 13.4041672,
+    "h": 100.0,
+    "r": "Berlin-Neukölln",
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q21664809",
+   "qid": "Q21664809",
+   "city_key": "bruenn",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-11-20",
+   "lamp": {
+    "id": "Q21664809",
+    "n": "Albin Oppenheim",
+    "b": "1875-01-08",
+    "d": "1945-11-20",
+    "la": 49.1962676,
+    "lo": 16.6098326,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q22692139",
+   "qid": "Q22692139",
+   "city_key": "schweinfurt",
+   "category": "afiliacion_ambigua",
+   "reason": "afiliación nazi/fascista/Wehrmacht junto a señales de víctima o prisión en campo",
+   "lamp": {
+    "id": "Q22692139",
+    "n": "Heinrich Grunow",
+    "b": "1900-08-15",
+    "d": "1945-03-27",
+    "la": 50.0451726,
+    "lo": 10.2353897,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q25465752",
+   "qid": "Q25465752",
+   "city_key": "budapest",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q25465752",
+    "n": "Tivadar Kiss",
+    "b": "1891-04-02",
+    "d": "1945-06-02",
+    "la": 47.5053425,
+    "lo": 19.0291329,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q2808054",
+   "qid": "Q2808054",
+   "city_key": "hannover",
+   "category": "afiliacion_ambigua",
+   "reason": "afiliación nazi/fascista/Wehrmacht junto a señales de víctima o prisión en campo",
+   "lamp": {
+    "id": "Q2808054",
+    "n": "Günther Fleischel",
+    "b": "1903-06-01",
+    "d": "1943-09-05",
+    "la": 52.3679485,
+    "lo": 9.7379256,
+    "h": 100.0,
+    "r": "Herrenstraße"
+   }
+  },
+  {
+   "id": "wd-Q3157569",
+   "qid": "Q3157569",
+   "city_key": "lodz",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-10",
+   "lamp": {
+    "id": "Q3157569",
+    "n": "Jacob Macznik",
+    "b": "1905-12-04",
+    "d": "1945-05-10",
+    "la": 51.7591742,
+    "lo": 19.4581536,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q315805",
+   "qid": "Q315805",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-08-16",
+   "lamp": {
+    "id": "Q315805",
+    "n": "Nico Richter",
+    "b": "1915-12-02",
+    "d": "1945-08-16",
+    "la": 52.3679684,
+    "lo": 4.8853612,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q3622841",
+   "qid": "Q3622841",
+   "city_key": "stare-zukowice",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-08-11",
+   "lamp": {
+    "id": "Q3622841",
+    "n": "Stefan Jaracz",
+    "b": "1883-12-24",
+    "d": "1945-08-11",
+    "la": 50.0876593,
+    "lo": 21.1063,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q42844775",
+   "qid": "Q42844775",
+   "city_key": "amsterdam",
+   "category": "superviviente_contradictorio",
+   "reason": "P2868=Q12409870 (Holocaust survivor); también consta como víctima mortal o muerte ≤ 1945-05-08",
+   "lamp": {
+    "id": "Q42844775",
+    "n": "Mathilde Cohen-Tervaert-Israëls",
+    "b": "1864-02-14",
+    "d": "1945-02-18",
+    "la": 52.3663179,
+    "lo": 4.8823043,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q4653696",
+   "qid": "Q4653696",
+   "city_key": "rotterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-31",
+   "lamp": {
+    "id": "Q4653696",
+    "n": "Peter Schiff",
+    "b": "1926-09-09",
+    "d": "1945-05-31",
+    "la": 51.9241346,
+    "lo": 4.4797817,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q48880042",
+   "qid": "Q48880042",
+   "city_key": "slavicin",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-09",
+   "lamp": {
+    "id": "Q48880042",
+    "n": "Alois Bučánek",
+    "b": "1897-09-06",
+    "d": "1945-05-09",
+    "la": 49.0890438,
+    "lo": 17.8788824,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q55065987",
+   "qid": "Q55065987",
+   "city_key": "susice",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-28",
+   "lamp": {
+    "id": "Q55065987",
+    "n": "Václav Maule",
+    "b": "1884-11-13",
+    "d": "1945-05-28",
+    "la": 49.2320901,
+    "lo": 13.5216439,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q55199816",
+   "qid": "Q55199816",
+   "city_key": "krakau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-07-25",
+   "lamp": {
+    "id": "Q55199816",
+    "n": "Włodzimierz Długoszewski",
+    "b": "1905-04-06",
+    "d": "1945-07-25",
+    "la": 50.059503,
+    "lo": 19.9370601,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q55683349",
+   "qid": "Q55683349",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-07-20",
+   "lamp": {
+    "id": "Q55683349",
+    "n": "Jaroslav Čecháček",
+    "b": "1901-08-03",
+    "d": "1945-07-20",
+    "la": 50.0869451,
+    "lo": 14.4231218,
+    "h": 100.0,
+    "r": "Žižkov",
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q55847832",
+   "qid": "Q55847832",
+   "city_key": "berlin",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-26",
+   "lamp": {
+    "id": "Q55847832",
+    "n": "Werner Levie",
+    "b": "1903-03-27",
+    "d": "1945-05-26",
+    "la": 52.5183104,
+    "lo": 13.4051309,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q58213328",
+   "qid": "Q58213328",
+   "city_key": "bremen",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-26",
+   "lamp": {
+    "id": "Q58213328",
+    "n": "Moses Freudenberg",
+    "b": "1860-02-23",
+    "d": "1945-05-26",
+    "la": 53.0766286,
+    "lo": 8.8081646,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q59284980",
+   "qid": "Q59284980",
+   "city_key": "berlin",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-08-17",
+   "lamp": {
+    "id": "Q59284980",
+    "n": "Charlotte Gutmann",
+    "b": "1908-03-06",
+    "d": "1945-08-17",
+    "la": 52.5167264,
+    "lo": 13.4080267,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q60252405",
+   "qid": "Q60252405",
+   "city_key": "amsterdam",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-09",
+   "lamp": {
+    "id": "Q60252405",
+    "n": "Joseph Schuitevoerder",
+    "b": "1889-02-07",
+    "d": "1945-05-09",
+    "la": 52.3666127,
+    "lo": 4.8863921,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q60525730",
+   "qid": "Q60525730",
+   "city_key": "pilsen",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-27",
+   "lamp": {
+    "id": "Q60525730",
+    "n": "Jan Týml",
+    "b": "1905-04-10",
+    "d": "1945-05-27",
+    "la": 49.7482318,
+    "lo": 13.3821924,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q60544126",
+   "qid": "Q60544126",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1948-12-02",
+   "lamp": {
+    "id": "Q60544126",
+    "n": "Walter Altschul",
+    "b": "1883-08-06",
+    "d": "1942-12-23",
+    "la": 50.0861332,
+    "lo": 14.4178294,
+    "h": 100.0,
+    "r": "Praha II"
+   }
+  },
+  {
+   "id": "wd-Q60739462",
+   "qid": "Q60739462",
+   "city_key": "pilsen",
+   "category": "afiliacion_ambigua",
+   "reason": "afiliación nazi/fascista/Wehrmacht junto a señales de víctima o prisión en campo",
+   "lamp": {
+    "id": "Q60739462",
+    "n": "Anna Ziegloserová",
+    "b": "1883-03-07",
+    "d": "1942-07-03",
+    "la": 49.7511485,
+    "lo": 13.3800485,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q712242",
+   "qid": "Q712242",
+   "city_key": "wien",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-12-17",
+   "lamp": {
+    "id": "Q712242",
+    "n": "Arthur von Rosthorn",
+    "b": "1862-04-16",
+    "d": "1945-12-17",
+    "la": 48.2099674,
+    "lo": 16.3496824,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q73104",
+   "qid": "Q73104",
+   "city_key": "neuhausen-erzgeb",
+   "category": "afiliacion_ambigua",
+   "reason": "afiliación nazi/fascista/Wehrmacht junto a señales de víctima o prisión en campo",
+   "lamp": {
+    "id": "Q73104",
+    "n": "Paul Thümmel",
+    "b": "1902-01-15",
+    "d": "1945-04-20",
+    "la": 50.6753393,
+    "lo": 13.46671,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q7458254",
+   "qid": "Q7458254",
+   "city_key": "warschau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-19",
+   "lamp": {
+    "id": "Q7458254",
+    "n": "Seweryn Czetwertyński",
+    "b": "1873-04-18",
+    "d": "1945-06-19",
+    "la": 52.2292896,
+    "lo": 21.0109334,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q7938797",
+   "qid": "Q7938797",
+   "city_key": "planice",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-18",
+   "lamp": {
+    "id": "Q7938797",
+    "n": "Vladimír Helfert",
+    "b": "1886-03-24",
+    "d": "1945-05-18",
+    "la": 49.3898113,
+    "lo": 13.4747058,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q87020",
+   "qid": "Q87020",
+   "city_key": "pilsen",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-08-16",
+   "lamp": {
+    "id": "Q87020",
+    "n": "Kamil Krofta",
+    "b": "1876-07-17",
+    "d": "1945-08-16",
+    "la": 49.7486802,
+    "lo": 13.3809344,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q88966",
+   "qid": "Q88966",
+   "city_key": "duesseldorf",
+   "category": "indicio_posguerra",
+   "reason": "descripción: muerto en 2000",
+   "lamp": {
+    "id": "Q88966",
+    "n": "Kurt Lingens",
+    "b": "1912-05-31",
+    "d": "",
+    "la": 51.2266275,
+    "lo": 6.7728918,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q900031",
+   "qid": "Q900031",
+   "city_key": "budapest",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-09",
+   "lamp": {
+    "id": "Q900031",
+    "n": "Miklós Czinczár",
+    "b": "1893-05-04",
+    "d": "1945-05-09",
+    "la": 47.5050438,
+    "lo": 19.028663,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q94760958",
+   "qid": "Q94760958",
+   "city_key": "prag",
+   "category": "muerte_anterior_1933",
+   "reason": "muerte 1928",
+   "lamp": {
+    "id": "Q94760958",
+    "n": "Franziska Bloch-Mahler",
+    "b": "1884-05-27",
+    "d": "1942-04-05",
+    "la": 50.0895821,
+    "lo": 14.4174915,
+    "h": 100.0,
+    "r": "Praha I"
+   }
+  },
+  {
+   "id": "wd-Q95071667",
+   "qid": "Q95071667",
+   "city_key": "mysletin",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-15",
+   "lamp": {
+    "id": "Q95071667",
+    "n": "Jaroslav Koten",
+    "b": "1896-11-20",
+    "d": "1945-05-15",
+    "la": 49.4771553,
+    "lo": 15.3682838,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q95071732",
+   "qid": "Q95071732",
+   "city_key": "hradec-kralove-koeniggraetz",
+   "category": "indicio_posguerra",
+   "reason": "registro StB de posguerra (P2868=Q104723360)",
+   "lamp": {
+    "id": "Q95071732",
+    "n": "Anna Kožíšková",
+    "b": "1906-05-15",
+    "d": "",
+    "la": 50.2135776,
+    "lo": 15.8305005,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q95072279",
+   "qid": "Q95072279",
+   "city_key": "zbuch",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-28",
+   "lamp": {
+    "id": "Q95072279",
+    "n": "Jaroslav Makuš",
+    "b": "1891-11-24",
+    "d": "1945-05-28",
+    "la": 49.6788643,
+    "lo": 13.225695,
+    "h": 100.0,
+    "r": "Červený Újezd",
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q95097224",
+   "qid": "Q95097224",
+   "city_key": "cerekvice-nad-loucnou",
+   "category": "indicio_posguerra",
+   "reason": "presidente de un comité nacional 1945-1949",
+   "lamp": {
+    "id": "Q95097224",
+    "n": "Stanislav Bartoš",
+    "b": "1907-05-03",
+    "d": "",
+    "la": 49.8992863,
+    "lo": 16.215246,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q95098162",
+   "qid": "Q95098162",
+   "city_key": "prag",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-16",
+   "lamp": {
+    "id": "Q95098162",
+    "n": "Rudolf Buchtela",
+    "b": "1895-06-02",
+    "d": "1945-05-16",
+    "la": 50.089754,
+    "lo": 14.4163353,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q95123154",
+   "qid": "Q95123154",
+   "city_key": "pozden",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-14",
+   "lamp": {
+    "id": "Q95123154",
+    "n": "Josef Jirsák",
+    "b": "1890-10-05",
+    "d": "1945-05-14",
+    "la": 50.2424817,
+    "lo": 13.9437428,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q95123993",
+   "qid": "Q95123993",
+   "city_key": "stepanov",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-26",
+   "lamp": {
+    "id": "Q95123993",
+    "n": "Vladimír Kráčmar",
+    "b": "1879-02-28",
+    "d": "1945-05-26",
+    "la": 49.6853416,
+    "lo": 17.2168533,
+    "h": 100.0,
+    "r": "Moravská Huzová",
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q95166136",
+   "qid": "Q95166136",
+   "city_key": "mutejovice",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-11-28",
+   "lamp": {
+    "id": "Q95166136",
+    "n": "Jaroslav Schneider",
+    "b": "1883-04-05",
+    "d": "1945-11-28",
+    "la": 50.1950512,
+    "lo": 13.7090439,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q95177478",
+   "qid": "Q95177478",
+   "city_key": "kostelec-nad-orlici",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-14",
+   "lamp": {
+    "id": "Q95177478",
+    "n": "Josef Jelínek",
+    "b": "1891-03-13",
+    "d": "1945-05-14",
+    "la": 50.1240748,
+    "lo": 16.2113169,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q95212255",
+   "qid": "Q95212255",
+   "city_key": "kardasova-recice",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-12",
+   "lamp": {
+    "id": "Q95212255",
+    "n": "Karel Klaška",
+    "b": "1892-06-26",
+    "d": "1945-05-12",
+    "la": 49.1838055,
+    "lo": 14.8507676,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q95215551",
+   "qid": "Q95215551",
+   "city_key": "wien",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-07-22",
+   "lamp": {
+    "id": "Q95215551",
+    "n": "Gustav Pirchan",
+    "b": "1881-02-03",
+    "d": "1945-07-22",
+    "la": 48.2076568,
+    "lo": 16.3520273,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q95247173",
+   "qid": "Q95247173",
+   "city_key": "volyne",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-06-19",
+   "lamp": {
+    "id": "Q95247173",
+    "n": "Josef Rezek",
+    "b": "1886-10-15",
+    "d": "1945-06-19",
+    "la": 49.1668277,
+    "lo": 13.8868529,
+    "h": 100.0,
+    "r": "Zechovice",
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q95389671",
+   "qid": "Q95389671",
+   "city_key": "liban",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-11",
+   "lamp": {
+    "id": "Q95389671",
+    "n": "Josef Nájemník",
+    "b": "1890-12-06",
+    "d": "1945-05-11",
+    "la": 50.3862295,
+    "lo": 15.2138235,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q95389946",
+   "qid": "Q95389946",
+   "city_key": "pelhrimov",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-05-13",
+   "lamp": {
+    "id": "Q95389946",
+    "n": "Jaroslav Jan Paulík",
+    "b": "1895-02-20",
+    "d": "1945-05-13",
+    "la": 49.4324022,
+    "lo": 15.2234452,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q98379985",
+   "qid": "Q98379985",
+   "city_key": "prag",
+   "category": "indicio_posguerra",
+   "reason": "evento de liberación de un campo",
+   "lamp": {
+    "id": "Q98379985",
+    "n": "Kurt Pany",
+    "b": "1914-11-06",
+    "d": "",
+    "la": 50.0905033,
+    "lo": 14.4283957,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q98385",
+   "qid": "Q98385",
+   "city_key": "breslau",
+   "category": "muerte_posterior_1945-05-08",
+   "reason": "muerte 1945-10",
+   "lamp": {
+    "id": "Q98385",
+    "n": "Ernst Wachler",
+    "b": "1871-02-18",
+    "d": "1945-10",
+    "la": 51.1126854,
+    "lo": 17.0314586,
+    "h": 100.0,
+    "t": "n"
+   }
+  }
+ ]
+}

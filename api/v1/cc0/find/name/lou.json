@@ -3,7 +3,6 @@
 "prefix":"lou",
 "rows":[
 ["louda","wd-Q61686650","Karel Louda",1904,1942,null,"lou"],
-["loudin","wd-Q111731836","František Loudin",1906,null,null,"lou"],
 ["loudova","wd-Q61686622","Marie Loudová",1915,1942,null,"lou"],
 ["louis","wd-Q105366700","Aron Louis Mannheim",1865,null,null,"man"],
 ["louis","wd-Q105366023","Bertha Louis",1869,1943,"Ghetto Theresienstadt","lou"],
@@ -340,7 +339,7 @@
 ["louisa","wd-Q105654267","Louisa Franco-Mendes Costa",1865,1944,"Konzentrationslager Theresienstadt","cos"],
 ["louisa","wd-Q104655722","Louisa Friedová",1903,null,null,"friedo"],
 ["louisa","wd-Q104705579","Louisa Heitlingerová",1884,null,null,"hei"],
-["louisa","wd-Q104706440","Louisa Hellmannová",1872,null,null,"hellm"],
+["louisa","wd-Q104706440","Louisa Hellmannová",1872,null,null,"hell"],
 ["louisa","wd-Q104805563","Louisa Jessurum Oliveira",1888,null,null,"ol"],
 ["louisa","wd-Q104812667","Louisa Kantorová",1891,null,null,"kan"],
 ["louisa","wd-Q105353865","Louisa Klempfnerová",1847,1942,"Konzentrationslager Theresienstadt","klem"],

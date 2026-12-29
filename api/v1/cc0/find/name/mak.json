@@ -2,7 +2,6 @@
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"mak",
 "rows":[
-["mak","wd-Q11779864","Mieczysław Mak-Piątkowski",1881,1945,null,"mak"],
 ["mak","wd-Q115738434","Stanisław Mak",1886,1945,null,"mak"],
 ["makhla","wd-Q95129339","Makhla Bilkis",1883,1942,"Transnistrien","bil"],
 ["makhla","wd-Q94977314","Makhla Perlgerikht",1914,1942,"KZ Auschwitz","perl"],
@@ -21,6 +20,5 @@
 ["maks","wd-Q95115226","Maks Platzker",1889,1942,"Iwano-Frankiwsk","pl"],
 ["maks","wd-Q94976734","Maks Rager",1910,1942,"Iwano-Frankiwsk","rag"],
 ["maksimilian","wd-Q95111304","Maksimilian Sheinfeld",null,1944,"KZ Auschwitz","sh"],
-["maksymilian","wd-Q108592081","Hugo Maksymilian Ripper",1875,1941,null,"rip"],
-["makus","wd-Q95072279","Jaroslav Makuš",1891,1945,null,"mak"]
+["maksymilian","wd-Q108592081","Hugo Maksymilian Ripper",1875,1941,null,"rip"]
 ]}

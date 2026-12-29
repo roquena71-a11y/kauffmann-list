@@ -70,7 +70,9 @@ jobs:
         run: python3 -m pipeline validate
 
       - name: Comprobar propagación de retiradas (suppressed.json)
-        run: python3 tests/suppressed-propagation-check.py
+        run: |
+          python3 tests/suppressed-propagation-check.py
+          python3 tests/prueba-muerte-check.py
 
       # Falla si el JSON para agentes no cuadra: sha256, JSON parseable (todo api/), recuentos, fechas, versión.
       - name: Comprobar el JSON para agentes

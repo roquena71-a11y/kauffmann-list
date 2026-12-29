@@ -18,6 +18,7 @@ import os
 import re
 import shutil
 import sqlite3
+import sys
 import time
 import unicodedata
 
@@ -342,8 +343,15 @@ def main():
             existing_cities.append(c)
             existing_keys.add(c["k"])
 
-    for f in glob.glob(os.path.join(REPO, "data", "lamparas", "c", "*.json")):
-        d = json.load(open(f, encoding="utf-8"))
+    sys.path.append(REPO)
+    from pipeline.quarantine import blocked_ids, quarantined_lamps
+    blocked = blocked_ids()
+    for qid in sorted(x for x in blocked if x.startswith("Q")):
+        wd_lamp_qids.add(qid)
+        wd_lamp_jm_ids.update(wd_to_jm.get(qid, []))
+        wd_lamp_ob_uuids.update(ob.lower() for ob in wd_to_ob.get(qid, []))
+    lamp_docs = [json.load(open(f, encoding="utf-8")) for f in glob.glob(os.path.join(REPO, "data", "lamparas", "c", "*.json"))]
+    for d in lamp_docs + [{"meta": {}, "lamps": quarantined_lamps()}]:
         meta = d.get("meta", {})
         c_nl = norm_city(meta.get("ciudad", ""))
         c_en = norm_city(meta.get("ciudad_en", ""))
@@ -501,6 +509,9 @@ def main():
 
     for (uri, uuid, tier, name, bd, dd, bp_uri, bp_str, dp_str, ds_json, jm_url, jm_id, wd_qid, addr_json) in rows:
         if not name or not name.strip():
+            continue
+        if "wo2-" + uuid.lower() in blocked:
+            stats["excl_retirada_cuarentena"] += 1
             continue
         dy = (dd or "")[:4]
         by = (bd or "")[:4]

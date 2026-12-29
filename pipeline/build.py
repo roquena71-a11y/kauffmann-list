@@ -7,7 +7,9 @@ import sys
 
 from . import agents
 from .adapters import ADAPTERS
+from .adapters.lamparas import after_war
 from .config import load_families, load_sources, load_suppressed
+from .quarantine import load_quarantine
 from .http import HttpError, OfflineCacheMiss
 from .jsonschema_lite import Validator
 from .find import write_find
@@ -366,8 +368,9 @@ def write_plaques(root, plaques, published_ids, generated, fam):
 
 def run(source_ids=None, limit=None, offline=False, out=None, site_root=None, fixtures=None,
         strict=False, sources=None, suppressed=None, generated=None, shard_chars=2, write_site=True,
-        sources_dir=None, reports_dir=None):
+        sources_dir=None, reports_dir=None, quarantine=None):
     out = out or os.path.join(REPO_ROOT, "api", "v1")
+    quarantine = load_quarantine() if quarantine is None else set(quarantine)
     all_sources = sources if sources is not None else load_sources(sources_dir)
     families = load_families(sources=all_sources)
     suppressed = load_suppressed() if suppressed is None else set(suppressed)
@@ -422,6 +425,15 @@ def run(source_ids=None, limit=None, offline=False, out=None, site_root=None, fi
         mreport = {}
         persons = merge_family(by_family[fam_id], priorities, mreport, qid_ids=not fam_id.startswith("partners/"))
         persons = suppress(persons, suppressed, report, "person")
+        persons = suppress(persons, quarantine, report, "quarantine")
+        for p in persons:
+            # Tras el merge la fecha puede venir de otra fuente: una lámpara de Wikidata no afirma muerte en la
+            # persecución con una fecha fuera de 1933 … 1945-05-08.
+            dd = p.get("death_date") or ""
+            if (p.get("fate") == "died_in_persecution" and (p.get("fate_basis") or "").startswith(("wikidata_", "death_date+"))
+                    and dd and (dd < "1933" or after_war(dd))):
+                p["fate"], p["fate_basis"] = "unknown", None
+                (p.get("field_sources") or {}).pop("fate", None)
         dups = possible_duplicates(persons)
         published = []
         fam_policy = {}

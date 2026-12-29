@@ -23,9 +23,12 @@ import math
 import os
 import re
 import sqlite3
+import sys
 import unicodedata
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.append(REPO)
+from pipeline.quarantine import blocked_ids, quarantined_lamps  # noqa: E402,F401  (retiradas y cuarentena: nunca se publican)
 TODO = os.environ.get('KL_WD_TODO', '/workspace/sin-direccion-analisis/todo')
 INV = os.environ.get('KL_INVENTARIO', '/workspace/audits-kl/inventario/inventario-sin-placa.csv')
 M_LAT = 111320.0
@@ -102,6 +105,7 @@ def load_plaques():
 
 
 def main():
+    blocked = blocked_ids()
     recs, srch, pos, n_live = load_plaques()
     by_id = {r.get('id'): r for r in recs if r.get('id')}
     # índice de nombres de placas -> lista de (año de nacimiento, lat, lon, id)
@@ -167,6 +171,9 @@ def main():
                 continue
             if q in inc or q in pdup:
                 R['excl_incierto'].append([q, person['n']])
+                continue
+            if q in blocked:
+                R.setdefault('excl_retirada_cuarentena', []).append(q)
                 continue
             if q in plaque_qids:
                 R['excl_dup_qid'].append([q, person['n']])

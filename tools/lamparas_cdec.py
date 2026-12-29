@@ -380,6 +380,10 @@ def load_plaques_and_cc0():
             for v in norms(x['n']):
                 lamp_names.setdefault(v, []).append((x['id'], y))
             cc0_pts.append((float(x['la']), float(x['lo'])))
+    lamp_q |= {x for x in V50.blocked_ids() if x.startswith('Q')}
+    for x in V50.quarantined_lamps():
+        for v in norms(x['n']):
+            lamp_names.setdefault(v, []).append((x['id'], (x.get('b') or '')[:4]))
     return plaque_q, plaque_names, plaque_pts, lamp_q, lamp_names, cc0_pts
 
 
@@ -575,7 +579,11 @@ def main():
         }
         return k
 
+    blocked = V50.blocked_ids()
     for uri, p in vic['personas'].items():
+        if 'cdec-' + uri.rstrip('/').split('/')[-1] in blocked:
+            excl['retirada_cuarentena'] += 1
+            continue
         if any(str(x).lower() == 'true' for x in p.get('surv') or []):
             excl['survivor_flag'] += 1
             continue

@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":13,
+"count":12,
 "country":"DE",
 "label":"Dachau",
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
@@ -7,7 +7,6 @@
 "pages":1,
 "rows":[
 ["wd-Q95111942","Arie Proveler",1878,1939,"Dachau","pro"],
-["wd-Q111722059","Arpad Schönfeld",1901,1945,"Dachau","schon"],
 ["wd-Q114705728","Franz Gerhard Kohn",1881,1939,"Dachau","kohn_"],
 ["wd-Q29905857","Hilde Kotanyi",1875,1942,"Dachau","pollak"],
 ["wd-Q106871123","Hugo Koretz",1890,1944,"Dachau","kore"],

@@ -2,6 +2,7 @@
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"in",
 "rows":[
+["ina","wd-Q106469993","Ina Hildesheim",1936,null,null,"hil"],
 ["ina","wd-Q104806034","Ina Josephine Hülse",1871,1942,"Konzentrationslager Theresienstadt","hu"],
 ["ina","wd-Q105521924","Ina Knopfová",1930,null,null,"kn"],
 ["ina","wd-Q105362691","Ina Levy",1870,1943,"Konzentrationslager Theresienstadt","levy"],
@@ -40,6 +41,7 @@
 ["inge","wd-Q105640409","Inge P. Zakariasová",1931,null,null,"za"],
 ["inge","wd-Q105572372","Inge Pfefferová",1928,null,null,"pf"],
 ["inge","wd-Q105574729","Inge Pollaková",1931,null,null,"pollak"],
+["inge","wd-Q106593904","Inge-Rosa Strauss",1934,null,null,"strau"],
 ["inge","wd-Q105557250","Inge Ruth Lissauová",1922,null,null,"lis"],
 ["inge","wd-Q105390632","Inge Schindler",1933,null,null,"schin"],
 ["inge","wd-Q105607944","Inge Steinerová",1924,null,null,"steine"],
@@ -47,7 +49,6 @@
 ["inge","wd-Q105655668","Inge Stibbe",1936,1944,"KZ Auschwitz","sti"],
 ["inge","wd-Q105619171","Inge Weinsteinová",1932,null,null,"weins"],
 ["inge","wd-Q105638106","Inge Weiszová",1930,null,null,"weisz"],
-["inge","wd-Q105461707","Inge Wirth",1924,null,null,"wir"],
 ["inge","wd-Q104252647","Marie Inge Bittermannová",1929,null,null,"bit"],
 ["inge","wd-Q105652332","Ruth Inge Schidkowski",1933,null,null,"schid"],
 ["ingeborg","wd-Q104219388","Ingeborg Alice Baschová",1922,null,null,"bas"],

@@ -2,7 +2,8 @@
 
 Solo lectura: no modifica los archivos de origen. No emite coordenadas de anclas OSM en familias CC0.
 Fase 0 (H-01 / A2): eliminado default_fate; exige prueba individual verificada de fallecimiento/persecución
-(fecha de muerte 1933–1945 o respaldo institucional individual en evidence_file) para no anular possibly_living().
+(evidence_file). v63: ni un ID institucional ni una fecha de muerte bastan por sí solos; solo valen las pruebas de
+ALLOWED_BASES (ver pipeline/PRUEBA-DE-MUERTE.md).
 """
 import glob
 import os
@@ -11,6 +12,22 @@ import re
 from ..util import REPO_ROOT, clean_str, date_year, load_json, normalize_date
 
 QID_RE = re.compile(r"^Q[0-9]+$")
+LAST_DAY = "1945-05-08"
+_SIGNAL = r"(P(2868|2632|793|1344)=Q[0-9]+|desc)"
+# Conjuntos de víctimas de WO2 Personen (Shoah y campos nazis); ver pipeline/PRUEBA-DE-MUERTE.md.
+WO2_DATASETS = "joods_monument joodse_raadkleur personen_kamp_westerbork joden_bergenbelsen kazerne_dossin kinderen_loods24 anne_frank_stichting kamp_theresienstadt romaensinti kindertransporten_kampvught razzia_amsterdam transporten_cosel joodse_invalide centraal_israelitisch_weeshuis kamp_amersfoort its_amersfoort kamp_neuengamme its_vught crowdsourcing_vught kamp_sachsenhausen kamp_sachsenhausenreinie kamp_buchenwaldits kzgedenkstatte_buchenwald kzgedenkstatte_dachau kamp_dachau kampdachau_verzetsmuseum kamp_ravensbruck kzgedenkstatte_mittelbaudora gedenkboek_mauthausen doodenboeken_oranjehotel personen_oranjehotel razzia_putten razzia_merwede cap_arcona struikelstenen_achttiensept herdenkingsstenen_amersfoort kamp_erika kamp_schoorl kamp_stmichielsgestel".split()
+# Lista cerrada de pruebas admitidas por fuente.
+ALLOWED_BASES = {
+    "lamparas_cc0": re.compile(
+        r"wikidata_victim_role:P2868=(Q5883980|Q113980000|Q111510085)"
+        r"|wikidata_death_event:P793=(Q105070530|Q5883980)"
+        r"|wikidata_(manner_of_death:P1196|cause_of_death:P509)=Q[0-9]+(\+" + _SIGNAL + r")?"
+        r"|wikidata_place_of_death:P20=Q[0-9]+"
+        r"|wikidata_description_killed:[a-z-]+"
+        r"|death_date\+victim_signal:(" + _SIGNAL + r"|desc-[a-z-]+)"),
+    "cdec_italia": re.compile(r"cdec_non_survivor"),
+    "wo2_personen": re.compile(r"wo2_victim_dataset:(%s)" % "|".join(WO2_DATASETS)),
+}
 
 
 def _load_evidence(inp):
@@ -19,21 +36,38 @@ def _load_evidence(inp):
     if not ev_path:
         return {}
     full = ev_path if os.path.isabs(ev_path) else os.path.join(REPO_ROOT, ev_path)
-    if not os.path.exists(full):
-        return {}
-    data = load_json(full)
-    return (data.get(ev_key) if ev_key else data) or {}
+    data = load_json(full)  # si falta, el build falla
+    groups = data.get(ev_key) if ev_key else data
+    if not groups:
+        raise ValueError("%s: sin pruebas para %s" % (ev_path, ev_key))
+    allowed = ALLOWED_BASES.get(ev_key)
+    out = {}
+    for basis, ids in groups.items():
+        if allowed is None or not allowed.fullmatch(basis):
+            raise ValueError("%s: prueba no admitida para %s: %s" % (ev_path, ev_key, basis))
+        for pid in ids:
+            out[pid] = basis
+    return out
+
+
+def after_war(death_date):
+    """Muerte posterior al 8-5-1945. «1945» y «1945-05» no permiten saberlo."""
+    return bool(death_date) and death_date > LAST_DAY and death_date != "1945-05"
 
 
 def _individual_fate(pid, death_date, evidence):
     """Determina fate y fate_basis únicamente con prueba individual por registro (sin default_fate)."""
-    dy = date_year(death_date)
-    if dy is not None and 1933 <= dy <= 1945:
-        return "died_in_persecution", "death_date"
     basis = evidence.get(pid)
-    if basis:
-        return "died_in_persecution", basis
-    return "unknown", None
+    if not basis or not any(rx.fullmatch(basis) for rx in ALLOWED_BASES.values()):
+        return "unknown", None
+    dy = date_year(death_date)
+    if dy is not None and not 1933 <= dy <= 1945:
+        return "unknown", None
+    if basis.startswith(("death_date+", "wo2_victim_dataset:")) and dy is None:
+        return "unknown", None
+    if basis.startswith(("wikidata_", "death_date+")) and after_war(death_date):
+        return "unknown", None
+    return "died_in_persecution", basis
 
 
 def fetch(cfg, ctx):

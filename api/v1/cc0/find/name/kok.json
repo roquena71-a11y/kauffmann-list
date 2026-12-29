@@ -2,8 +2,6 @@
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"kok",
 "rows":[
-["kok","wd-Q13749183","Leo Kok",1923,1945,"KZ-Außenlager Ebensee","kok"],
-["kok","wd-Q104805591","Margaretha Kahlenberg-Kok",1915,1945,"KZ Bergen-Belsen","kah"],
 ["koka","wd-Q95121595","Koka Farer",1903,1941,"Czernowitz","far"],
 ["koker","wd-Q142272046","Betje Koker-de Beer",1902,1944,null,"bee"],
 ["koker","wd-Q5236099","David Koker",1921,1945,null,"kok"],

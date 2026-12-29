@@ -1,0 +1,1663 @@
+{
+ "_comment": "Lámparas sacadas de la cuarentena v62 solo con prueba explícita de muerte en la persecución (Wikidata, 2026-12-29). Revisadas: las que tienen ID institucional externo o muerte en la década de 1940.",
+ "count": 72,
+ "records": [
+  {
+   "id": "wd-Q106467871",
+   "qid": "Q106467871",
+   "city_key": "berlin",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P4130"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106467871",
+    "n": "Ruth Hirsch",
+    "b": "1920-08-29",
+    "d": "",
+    "la": 52.5179158,
+    "lo": 13.4113278,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106468204",
+   "qid": "Q106468204",
+   "city_key": "wien",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106468204",
+    "n": "Rita Roth",
+    "b": "1933-03-20",
+    "d": "",
+    "la": 48.2132848,
+    "lo": 16.350613,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106469069",
+   "qid": "Q106469069",
+   "city_key": "dortmund",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106469069",
+    "n": "Hans Baum",
+    "b": "1935-04-09",
+    "d": "",
+    "la": 51.5109337,
+    "lo": 7.4654219,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106469108",
+   "qid": "Q106469108",
+   "city_key": "koeln",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571",
+     "P4130"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106469108",
+    "n": "Edith Berliner",
+    "b": "1925-06-09",
+    "d": "",
+    "la": 50.9386046,
+    "lo": 6.9600989,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106469129",
+   "qid": "Q106469129",
+   "city_key": "wien",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106469129",
+    "n": "Edith Bernstein",
+    "b": "1924-03-03",
+    "d": "",
+    "la": 48.2114779,
+    "lo": 16.3550226,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106469184",
+   "qid": "Q106469184",
+   "city_key": "breslau",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106469184",
+    "n": "Oskar Boden",
+    "b": "1927-04-09",
+    "d": "",
+    "la": 51.1096947,
+    "lo": 17.0319493,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106469190",
+   "qid": "Q106469190",
+   "city_key": "wien",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106469190",
+    "n": "Edith Böhm",
+    "b": "1924-09-08",
+    "d": "",
+    "la": 48.2100556,
+    "lo": 16.3583939,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106469249",
+   "qid": "Q106469249",
+   "city_key": "wien",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106469249",
+    "n": "Heinrich Bromberger",
+    "b": "1925-11-22",
+    "d": "",
+    "la": 48.209294,
+    "lo": 16.3559849,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106469277",
+   "qid": "Q106469277",
+   "city_key": "wien",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106469277",
+    "n": "Paul Budlovsky",
+    "b": "1934-03-15",
+    "d": "",
+    "la": 48.2093943,
+    "lo": 16.357813,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106469283",
+   "qid": "Q106469283",
+   "city_key": "wien",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106469283",
+    "n": "Leopold Burstyn",
+    "b": "1926-01-26",
+    "d": "",
+    "la": 48.2098195,
+    "lo": 16.354605,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106469345",
+   "qid": "Q106469345",
+   "city_key": "czluchow",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106469345",
+    "n": "Kurt Danziger",
+    "b": "1931-01-18",
+    "d": "",
+    "la": 53.6686346,
+    "lo": 17.359759,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106469351",
+   "qid": "Q106469351",
+   "city_key": "berlin",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106469351",
+    "n": "Uri Davidsohn",
+    "b": "1943-05-03",
+    "d": "",
+    "la": 52.5185964,
+    "lo": 13.410492,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106469571",
+   "qid": "Q106469571",
+   "city_key": "hamburg",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571",
+     "P4130"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106469571",
+    "n": "Gerhard Friedberger",
+    "b": "1921-07-02",
+    "d": "",
+    "la": 53.5502096,
+    "lo": 9.9940311,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106469614",
+   "qid": "Q106469614",
+   "city_key": "wien",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P4130"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106469614",
+    "n": "Edith Frost",
+    "b": "1922-03-04",
+    "d": "",
+    "la": 48.2099109,
+    "lo": 16.3602043,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106469742",
+   "qid": "Q106469742",
+   "city_key": "wien",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106469742",
+    "n": "Erika Gottesmann",
+    "b": "1922-01-17",
+    "d": "",
+    "la": 48.2081893,
+    "lo": 16.3551456,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106469927",
+   "qid": "Q106469927",
+   "city_key": "kassel",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106469927",
+    "n": "Gerson Heinemann",
+    "b": "1939-10-26",
+    "d": "",
+    "la": 51.3120806,
+    "lo": 9.4942611,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106469993",
+   "qid": "Q106469993",
+   "city_key": "berlin",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106469993",
+    "n": "Ina Hildesheim",
+    "b": "1936-06-04",
+    "d": "",
+    "la": 52.5199686,
+    "lo": 13.4090864,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106470007",
+   "qid": "Q106470007",
+   "city_key": "polanow",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106470007",
+    "n": "Brigitte Hirsch",
+    "b": "1932-02-07",
+    "d": "",
+    "la": 54.1180048,
+    "lo": 16.682639,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106470070",
+   "qid": "Q106470070",
+   "city_key": "koeln",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106470070",
+    "n": "Rolf Jacobs",
+    "b": "1933-10-12",
+    "d": "",
+    "la": 50.9396535,
+    "lo": 6.9596062,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106470133",
+   "qid": "Q106470133",
+   "city_key": "breslau",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106470133",
+    "n": "Wolfgang Kahriger",
+    "b": "1932-05-03",
+    "d": "",
+    "la": 51.1118131,
+    "lo": 17.0316872,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106470253",
+   "qid": "Q106470253",
+   "city_key": "heidelberg",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106470253",
+    "n": "Hildegarda Kleinová",
+    "b": "1921-07-03",
+    "d": "",
+    "la": 49.4125539,
+    "lo": 8.7113902,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106470270",
+   "qid": "Q106470270",
+   "city_key": "lezajsk",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7656",
+     "P9155",
+     "P13306"
+    ],
+    "death_in_1940s": false
+   },
+   "lamp": {
+    "id": "Q106470270",
+    "n": "Eliasz Kofman",
+    "b": "1923-02-19",
+    "d": "",
+    "la": 50.2541229,
+    "lo": 22.4229876,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106470319",
+   "qid": "Q106470319",
+   "city_key": "frankfurt-am-main",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106470319",
+    "n": "Julius Korn",
+    "b": "1935-08-26",
+    "d": "",
+    "la": 50.1089805,
+    "lo": 8.6820519,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106470418",
+   "qid": "Q106470418",
+   "city_key": "witten",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106470418",
+    "n": "Helga Landau",
+    "b": "1928-10-23",
+    "d": "",
+    "la": 51.440633,
+    "lo": 7.3355078,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106470522",
+   "qid": "Q106470522",
+   "city_key": "gelsenkirchen",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106470522",
+    "n": "Gittel Levy",
+    "b": "1942-01-03",
+    "d": "",
+    "la": 51.5118988,
+    "lo": 7.092788,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106470599",
+   "qid": "Q106470599",
+   "city_key": "berlin",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106470599",
+    "n": "Ruth Lewin",
+    "b": "1938-03-08",
+    "d": "",
+    "la": 52.520394,
+    "lo": 13.4092029,
+    "h": 100.0,
+    "r": "Tempelhof-Schöneberg"
+   }
+  },
+  {
+   "id": "wd-Q106470611",
+   "qid": "Q106470611",
+   "city_key": "berlin",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106470611",
+    "n": "Reha Liebrecht",
+    "b": "1942-01-12",
+    "d": "",
+    "la": 52.5165176,
+    "lo": 13.410609,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106470660",
+   "qid": "Q106470660",
+   "city_key": "wien",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106470660",
+    "n": "Alfred Loschitz",
+    "b": "1935-08-09",
+    "d": "",
+    "la": 48.2101275,
+    "lo": 16.3507348,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106470729",
+   "qid": "Q106470729",
+   "city_key": "koeln",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106470729",
+    "n": "Rolf Mange",
+    "b": "1924-04-27",
+    "d": "",
+    "la": 50.9398801,
+    "lo": 6.9594351,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106470779",
+   "qid": "Q106470779",
+   "city_key": "braunschweig",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571",
+     "P4130"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106470779",
+    "n": "Egon Mayer",
+    "b": "1923-10-13",
+    "d": "",
+    "la": 52.2653383,
+    "lo": 10.5252969,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106470813",
+   "qid": "Q106470813",
+   "city_key": "paderborn",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571",
+     "P4130"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106470813",
+    "n": "Ellen Meyer",
+    "b": "1929-04-27",
+    "d": "",
+    "la": 51.7180256,
+    "lo": 8.7541596,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106470864",
+   "qid": "Q106470864",
+   "city_key": "frankfurt-am-main",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106470864",
+    "n": "Manfred Moses",
+    "b": "1930-02-24",
+    "d": "",
+    "la": 50.1087151,
+    "lo": 8.6822704,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106470905",
+   "qid": "Q106470905",
+   "city_key": "opole",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106470905",
+    "n": "Heinz Nebel",
+    "b": "1931-06-15",
+    "d": "",
+    "la": 50.6692728,
+    "lo": 17.9224594,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106470926",
+   "qid": "Q106470926",
+   "city_key": "wien",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106470926",
+    "n": "Klaus Neumann",
+    "b": "1932-01-26",
+    "d": "",
+    "la": 48.2065954,
+    "lo": 16.3561409,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106471016",
+   "qid": "Q106471016",
+   "city_key": "wien",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106471016",
+    "n": "Josef Obselka",
+    "b": "1916-06-06",
+    "d": "",
+    "la": 48.2149938,
+    "lo": 16.3582301,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106471096",
+   "qid": "Q106471096",
+   "city_key": "wien",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106471096",
+    "n": "Berta Pimselstein",
+    "b": "1926-03-30",
+    "d": "",
+    "la": 48.2065829,
+    "lo": 16.354918,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106471104",
+   "qid": "Q106471104",
+   "city_key": "prag",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106471104",
+    "n": "Petr Planer",
+    "b": "1918-10-12",
+    "d": "",
+    "la": 50.0873949,
+    "lo": 14.4071273,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106471307",
+   "qid": "Q106471307",
+   "city_key": "duesseldorf",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P4130",
+     "P7656",
+     "P13306"
+    ],
+    "death_in_1940s": false
+   },
+   "lamp": {
+    "id": "Q106471307",
+    "n": "Irmgard Rosenthal",
+    "b": "1920-02-15",
+    "d": "",
+    "la": 51.2273082,
+    "lo": 6.7726231,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106471377",
+   "qid": "Q106471377",
+   "city_key": "plettenberg",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P4130"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106471377",
+    "n": "Irma Salomon",
+    "b": "1918-06-20",
+    "d": "",
+    "la": 51.212419,
+    "lo": 7.8774078,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106471412",
+   "qid": "Q106471412",
+   "city_key": "stettin",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106471412",
+    "n": "Lea Senft",
+    "b": "1931-03-29",
+    "d": "",
+    "la": 53.4257147,
+    "lo": 14.555984,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106471476",
+   "qid": "Q106471476",
+   "city_key": "giessen",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106471476",
+    "n": "Ilse Schönfeld",
+    "b": "1930-03-05",
+    "d": "",
+    "la": 50.5852495,
+    "lo": 8.6801068,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106471485",
+   "qid": "Q106471485",
+   "city_key": "wien",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106471485",
+    "n": "Hugo Schorr",
+    "b": "1926-09-18",
+    "d": "",
+    "la": 48.2139562,
+    "lo": 16.3509417,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106471513",
+   "qid": "Q106471513",
+   "city_key": "wien",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106471513",
+    "n": "Herbert Schwarz",
+    "b": "1928-05-19",
+    "d": "",
+    "la": 48.208002,
+    "lo": 16.3626896,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106471604",
+   "qid": "Q106471604",
+   "city_key": "wien",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106471604",
+    "n": "Frieda Speiser",
+    "b": "1919-11-30",
+    "d": "",
+    "la": 48.2078195,
+    "lo": 16.35052,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106471659",
+   "qid": "Q106471659",
+   "city_key": "jastrowie",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106471659",
+    "n": "Horst Stein",
+    "b": "1929-08-21",
+    "d": "",
+    "la": 53.4217603,
+    "lo": 16.8157881,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106471872",
+   "qid": "Q106471872",
+   "city_key": "leipzig",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106471872",
+    "n": "Doris Voos",
+    "b": "1938-02-04",
+    "d": "",
+    "la": 51.3381425,
+    "lo": 12.3725964,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106471891",
+   "qid": "Q106471891",
+   "city_key": "frankfurt-am-main",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106471891",
+    "n": "Ruth Waldeck",
+    "b": "1932-07-28",
+    "d": "",
+    "la": 50.1129795,
+    "lo": 8.6818836,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106593021",
+   "qid": "Q106593021",
+   "city_key": "berlin",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106593021",
+    "n": "Ruth Marianne Altmann",
+    "b": "1929-05-11",
+    "d": "",
+    "la": 52.5187946,
+    "lo": 13.4089576,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106593140",
+   "qid": "Q106593140",
+   "city_key": "berlin",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106593140",
+    "n": "Helga Cohn-Tichauer",
+    "b": "1925-11-13",
+    "d": "",
+    "la": 52.5193297,
+    "lo": 13.4093058,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106593150",
+   "qid": "Q106593150",
+   "city_key": "wien",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106593150",
+    "n": "Julius Deutsch",
+    "b": "1930-04-17",
+    "d": "",
+    "la": 48.2119698,
+    "lo": 16.3544941,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106593317",
+   "qid": "Q106593317",
+   "city_key": "frankfurt-am-main",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106593317",
+    "n": "Paul Heinz Gutenstein",
+    "b": "1928-03-21",
+    "d": "",
+    "la": 50.1094501,
+    "lo": 8.6822101,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106593335",
+   "qid": "Q106593335",
+   "city_key": "berlin",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106593335",
+    "n": "Tom Axel Happ",
+    "b": "1933-04-16",
+    "d": "",
+    "la": 52.5184185,
+    "lo": 13.4112613,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106593472",
+   "qid": "Q106593472",
+   "city_key": "dinslaken",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106593472",
+    "n": "Günther Norbert Katz",
+    "b": "1928-07-15",
+    "d": "",
+    "la": 51.5634171,
+    "lo": 6.7320548,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106593681",
+   "qid": "Q106593681",
+   "city_key": "leipzig",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106593681",
+    "n": "Heinz Wolfgang Muscatblatt",
+    "b": "1924-02-18",
+    "d": "",
+    "la": 51.3362564,
+    "lo": 12.3746091,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106593791",
+   "qid": "Q106593791",
+   "city_key": "wien",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106593791",
+    "n": "Gustav Rosenberg",
+    "b": "1935-03-12",
+    "d": "",
+    "la": 48.2083058,
+    "lo": 16.3624751,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106593894",
+   "qid": "Q106593894",
+   "city_key": "koeln",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106593894",
+    "n": "Helmut Julius Stern",
+    "b": "1930-08-05",
+    "d": "",
+    "la": 50.9402805,
+    "lo": 6.9586395,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106593904",
+   "qid": "Q106593904",
+   "city_key": "wiesbaden",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106593904",
+    "n": "Inge-Rosa Strauss",
+    "b": "1934-06-19",
+    "d": "",
+    "la": 50.0805991,
+    "lo": 8.2430064,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106593952",
+   "qid": "Q106593952",
+   "city_key": "berlin",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106593952",
+    "n": "Evelyn Dorit Unger",
+    "b": "1938-04-15",
+    "d": "",
+    "la": 52.5212444,
+    "lo": 13.4094393,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106593956",
+   "qid": "Q106593956",
+   "city_key": "amsterdam",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P4130",
+     "P7656",
+     "P13306"
+    ],
+    "death_in_1940s": false
+   },
+   "lamp": {
+    "id": "Q106593956",
+    "n": "Eduard Henri Vas Nunes",
+    "b": "1921-11-03",
+    "d": "",
+    "la": 52.3680374,
+    "lo": 4.8843674,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106717366",
+   "qid": "Q106717366",
+   "city_key": "somma-lombardo",
+   "proof": "wikidata_place_of_death:P20=Q7341",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106717366",
+    "n": "Carlo Mossolani",
+    "b": "1920-02-23",
+    "d": "",
+    "la": 45.6836923,
+    "lo": 8.7,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106870006",
+   "qid": "Q106870006",
+   "city_key": "tschechisch-teschen",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q106870006",
+    "n": "Berta Luftig",
+    "b": "1917-09-12",
+    "d": "",
+    "la": 49.7469135,
+    "lo": 18.6256607,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q107585447",
+   "qid": "Q107585447",
+   "city_key": "regensburg",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P4130"
+    ],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q107585447",
+    "n": "Anneliese Treumann",
+    "b": "1923-02-07",
+    "d": "",
+    "la": 49.0217206,
+    "lo": 12.0946727,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q137922482",
+   "qid": "Q137922482",
+   "city_key": "rostock",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q137922482",
+    "n": "Chaja Nowak",
+    "b": "1925-11-16",
+    "d": "",
+    "la": 54.0895322,
+    "lo": 12.1414205,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q137922483",
+   "qid": "Q137922483",
+   "city_key": "rostock",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q137922483",
+    "n": "Leib Nowak",
+    "b": "1927-03-18",
+    "d": "",
+    "la": 54.0894648,
+    "lo": 12.1417691,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q137922484",
+   "qid": "Q137922484",
+   "city_key": "rostock",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q137922484",
+    "n": "Fanni Nowak",
+    "b": "1929-10-15",
+    "d": "",
+    "la": 54.089516,
+    "lo": 12.14154,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q137922485",
+   "qid": "Q137922485",
+   "city_key": "rostock",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "reviewed_for": {
+    "institutional_ids": [],
+    "death_in_1940s": true
+   },
+   "lamp": {
+    "id": "Q137922485",
+    "n": "Isaak Nowak",
+    "b": "1934-05-14",
+    "d": "",
+    "la": 54.0894935,
+    "lo": 12.1416565,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q85656555",
+   "qid": "Q85656555",
+   "city_key": "berlin",
+   "proof": "wikidata_manner_of_death:P1196=Q149086+P793=Q2763",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7571",
+     "P7624"
+    ],
+    "death_in_1940s": false
+   },
+   "lamp": {
+    "id": "Q85656555",
+    "n": "Norbert Winter",
+    "b": "1924",
+    "d": "",
+    "la": 52.51536,
+    "lo": 13.4105712,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q85656556",
+   "qid": "Q85656556",
+   "city_key": "berlin",
+   "proof": "wikidata_manner_of_death:P1196=Q149086+P793=Q2763",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7624"
+    ],
+    "death_in_1940s": false
+   },
+   "lamp": {
+    "id": "Q85656556",
+    "n": "Rudolf Winter",
+    "b": "1924",
+    "d": "",
+    "la": 52.5153328,
+    "lo": 13.4104616,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q85656586",
+   "qid": "Q85656586",
+   "city_key": "berlin",
+   "proof": "wikidata_manner_of_death:P1196=Q149086+P793=Q2763",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7624"
+    ],
+    "death_in_1940s": false
+   },
+   "lamp": {
+    "id": "Q85656586",
+    "n": "Johanna Winterfeld",
+    "b": "1920",
+    "d": "",
+    "la": 52.5151371,
+    "lo": 13.4092042,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q85656589",
+   "qid": "Q85656589",
+   "city_key": "berlin",
+   "proof": "wikidata_manner_of_death:P1196=Q149086+P793=Q2763",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7624"
+    ],
+    "death_in_1940s": false
+   },
+   "lamp": {
+    "id": "Q85656589",
+    "n": "Erika Winterfeldt",
+    "b": "1922",
+    "d": "",
+    "la": 52.5151125,
+    "lo": 13.4086144,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q85656590",
+   "qid": "Q85656590",
+   "city_key": "berlin",
+   "proof": "wikidata_manner_of_death:P1196=Q149086+P793=Q2763",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7624"
+    ],
+    "death_in_1940s": false
+   },
+   "lamp": {
+    "id": "Q85656590",
+    "n": "Walter Winterfeldt",
+    "b": "1928",
+    "d": "",
+    "la": 52.5151469,
+    "lo": 13.4077892,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q85656601",
+   "qid": "Q85656601",
+   "city_key": "berlin",
+   "proof": "wikidata_manner_of_death:P1196=Q149086+P793=Q2763",
+   "reviewed_for": {
+    "institutional_ids": [
+     "P7624"
+    ],
+    "death_in_1940s": false
+   },
+   "lamp": {
+    "id": "Q85656601",
+    "n": "Klaus Winterfeldt",
+    "b": "1933",
+    "d": "",
+    "la": 52.5151175,
+    "lo": 13.4082597,
+    "h": 100.0
+   }
+  }
+ ],
+ "cities": {
+  "plettenberg": {
+   "index": {
+    "k": "plettenberg",
+    "q": "Q5542",
+    "c": "Plettenberg",
+    "la": 51.2120597,
+    "lo": 7.8774078,
+    "n": 1,
+    "r": 40.0,
+    "a": "osm",
+    "nn": 1
+   },
+   "after": "loef",
+   "meta": {
+    "ciudad": "Plettenberg",
+    "ciudad_en": "Plettenberg",
+    "ciudad_qid": "Q5542",
+    "lat": 51.2120597,
+    "lon": 7.8774078,
+    "ancla": {
+     "osm": "way/33138661",
+     "name": "Rathaus Plettenberg",
+     "amenity": "townhall",
+     "addr": "Grünestraße 12",
+     "coord_fuente": "OSM way/33138661 (amenity=townhall), © OpenStreetMap contributors (ODbL 1.0); a 418 m de la coordenada de Wikidata"
+    },
+    "fuente": "Wikidata (CC0 1.0): personas sin placa en el mapa, con residencia (P551) = Plettenberg (Q5542) o un barrio o distrito suyo (P131); y 1 personas sin ninguna residencia en Wikidata cuyo lugar de nacimiento (P19) es Plettenberg o un barrio suyo (lámparas «Nació en», t = n). Solo nombre, fechas y Q-id.",
+    "licencia": {
+     "personas": "CC0 1.0 (Wikidata)",
+     "ancla": "© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"
+    },
+    "posicion": "La lámpara marca la ciudad, no la casa: Wikidata no da la calle. 1 anillos cada 8 m alrededor del ayuntamiento, de 40 a 40 m, a 100 m de altura; por apellido; ningún hueco a menos de 60 m de una placa.",
+    "modo": "todos",
+    "sp": 8.0,
+    "h": 100.0,
+    "r_in": 40.0,
+    "r_max": 40.0,
+    "rings": 1,
+    "clear": 60.0,
+    "letras": [
+     {
+      "k": "S",
+      "ring": 0,
+      "r": 40.0
+     }
+    ],
+    "generado": "2026-12-21",
+    "version": 59,
+    "n": 1,
+    "nv": 0,
+    "nn": 1,
+    "key": "plettenberg"
+   },
+   "informe": {
+    "qid": "Q5542",
+    "ciudad": "Plettenberg",
+    "lamparas": 1,
+    "residencia": 0,
+    "nacimiento": 1,
+    "ids_unicos": 1,
+    "huecos_saltados": 0,
+    "min_a_placa_m": 188.3,
+    "r_max_m": 40.0,
+    "anillos": 1,
+    "ancla": "osm",
+    "wikidata_residencia": 1,
+    "wikidata_nacimiento": 1,
+    "excl_dup_placa": 1
+   }
+  },
+  "somma-lombardo": {
+   "index": {
+    "k": "somma-lombardo",
+    "q": "Q40588",
+    "c": "Somma Lombardo",
+    "la": 45.683333,
+    "lo": 8.7,
+    "n": 1,
+    "r": 40.0,
+    "a": "wikidata",
+    "nn": 1
+   },
+   "after": "schwaebisch-gmuend",
+   "meta": {
+    "ciudad": "Somma Lombardo",
+    "ciudad_en": "Somma Lombardo",
+    "ciudad_qid": "Q40588",
+    "lat": 45.683333,
+    "lon": 8.7,
+    "ancla": {
+     "wikidata_coord": "Q40588",
+     "coord_fuente": "Wikidata P625 de Q40588 (CC0): no hay ayuntamiento en OSM a menos de 1500 m"
+    },
+    "fuente": "Wikidata (CC0 1.0): personas sin placa en el mapa, con residencia (P551) = Somma Lombardo (Q40588) o un barrio o distrito suyo (P131); y 1 personas sin ninguna residencia en Wikidata cuyo lugar de nacimiento (P19) es Somma Lombardo o un barrio suyo (lámparas «Nació en», t = n). Solo nombre, fechas y Q-id.",
+    "licencia": {
+     "personas": "CC0 1.0 (Wikidata)",
+     "ancla": "Wikidata P625 (CC0 1.0): sin ayuntamiento en OSM cerca"
+    },
+    "posicion": "La lámpara marca la ciudad, no la casa: Wikidata no da la calle. 1 anillos cada 8 m alrededor del ayuntamiento, de 40 a 40 m, a 100 m de altura; por apellido; ningún hueco a menos de 60 m de una placa.",
+    "modo": "todos",
+    "sp": 8.0,
+    "h": 100.0,
+    "r_in": 40.0,
+    "r_max": 40.0,
+    "rings": 1,
+    "clear": 60.0,
+    "letras": [
+     {
+      "k": "M",
+      "ring": 0,
+      "r": 40.0
+     }
+    ],
+    "generado": "2026-12-21",
+    "version": 59,
+    "n": 1,
+    "nv": 0,
+    "nn": 1,
+    "key": "somma-lombardo"
+   },
+   "informe": {
+    "qid": "Q40588",
+    "ciudad": "Somma Lombardo",
+    "lamparas": 1,
+    "residencia": 0,
+    "nacimiento": 1,
+    "ids_unicos": 1,
+    "huecos_saltados": 0,
+    "min_a_placa_m": 1000000000.0,
+    "r_max_m": 40.0,
+    "anillos": 1,
+    "ancla": "wikidata",
+    "wikidata_residencia": 0,
+    "wikidata_nacimiento": 1,
+    "excl_dup_placa": 0
+   }
+  }
+ }
+}

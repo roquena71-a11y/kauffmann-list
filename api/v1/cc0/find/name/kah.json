@@ -39,12 +39,10 @@
 ["kahlenberg","wd-Q104807476","Adolf Kahlenberg",1870,1943,"Konzentrationslager Theresienstadt","kah"],
 ["kahlenberg","wd-Q104807478","Adolf Kahlenberg",1922,null,null,"kah"],
 ["kahlenberg","wd-Q104805625","Erich Kahlenberg",1907,1944,null,"kah"],
-["kahlenberg","wd-Q104805591","Margaretha Kahlenberg-Kok",1915,1945,"KZ Bergen-Belsen","kah"],
 ["kahlenberg","wd-Q104807479","Rosa Kahlenberg",1896,null,null,"kah"],
 ["kahlenberg","wd-Q104807480","Sara Kahlenberg",1873,1944,"Konzentrationslager Theresienstadt","kah"],
 ["kahler","wd-Q104812411","Julius Kahler",1876,null,null,"kah"],
 ["kahlerova","wd-Q104812410","Ida Kahlerová",1883,null,null,"kah"],
-["kahlkopf","wd-Q113802363","Leopold Kahlkopf",1907,1940,null,"kah"],
 ["kahlova","wd-Q104812408","Berta Kahlová",1888,null,null,"kah"],
 ["kahlova","wd-Q104812409","Karolina Kahlová",1879,null,null,"kah"],
 ["kahn","wd-Q104807481","Adelheid Kahn",1873,null,null,"kah"],
@@ -91,7 +89,6 @@
 ["kahn","wd-Q104807513","Betty Kahn",1868,null,null,"kah"],
 ["kahn","wd-Q104807514","Bina Kahn",1881,1943,"Konzentrationslager Theresienstadt","kah"],
 ["kahn","wd-Q104807515","Blondine Kahn",1864,1943,"Konzentrationslager Theresienstadt","kah"],
-["kahn","wd-Q104807517","Charlotte Hanna Kahn",1922,1945,"Konzentrationslager Theresienstadt","kah"],
 ["kahn","wd-Q104807518","Charlotte Kahn",1877,1944,"Konzentrationslager Theresienstadt","kah"],
 ["kahn","wd-Q104807519","Clara Kahn",1866,null,null,"kah"],
 ["kahn","wd-Q104807521","Dagobert Kahn",1888,null,null,"kah"],
@@ -208,7 +205,6 @@
 ["kahn","wd-Q104807616","Josef Kahn",1877,1943,"Konzentrationslager Theresienstadt","kah"],
 ["kahn","wd-Q104807983","Josef Kahn",1867,1942,"Konzentrationslager Theresienstadt","kah"],
 ["kahn","wd-Q106470131","Josef Kahn",1870,1943,"Konzentrationslager Theresienstadt","kah"],
-["kahn","wd-Q111721987","Josef Kahn",1911,null,null,"kah"],
 ["kahn","wd-Q104808610","Josefa Kahn",1871,1943,"Konzentrationslager Theresienstadt","kah"],
 ["kahn","wd-Q104807618","Julchen Kahn",1865,null,"Konzentrationslager Theresienstadt","kah"],
 ["kahn","wd-Q104807621","Julie Kahn",1850,1942,"Konzentrationslager Theresienstadt","kah"],
@@ -392,5 +388,6 @@
 ["kahnova","wd-Q104812474","Vilemina Kahnová",1903,null,null,"kah"],
 ["kahnstein","wd-Q104808796","Hedwig Kahnstein",null,1943,null,"kah"],
 ["kahriger","wd-Q104807736","Gerd Kahriger",1928,null,null,"kah"],
-["kahriger","wd-Q104807737","Marcell Kahriger",1930,null,null,"kah"]
+["kahriger","wd-Q104807737","Marcell Kahriger",1930,null,null,"kah"],
+["kahriger","wd-Q106470133","Wolfgang Kahriger",1932,null,null,"kah"]
 ]}

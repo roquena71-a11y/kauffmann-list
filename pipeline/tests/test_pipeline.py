@@ -413,6 +413,14 @@ class TestSuppressed(BuildCase):
         self.assertIn("Paul Gebe", blob)
         self.assertEqual(validate(out=out, sources=sources, suppressed={"n5", "Q900000010"})["errors"], [])
 
+    def test_quarantine_removed_by_build(self):
+        tmp, sources = self.env(partner=False)
+        out, res = run_build(sources, tmp, quarantine=["n5", "Q900000010"])
+        blob = "\n".join(read_all(out).values())
+        self.assertNotIn("Max Alt", blob)
+        self.assertNotIn("Q900000010", blob)
+        self.assertIn("Paul Gebe", blob)
+
     def test_suppressed_by_external_id_and_memorial(self):
         tmp, sources = self.env(partner=False)
         out, _ = run_build(sources, tmp, suppressed=["gedenkbuch:333", "n6"])
@@ -745,12 +753,15 @@ class TestLamparasAndOpenSync(unittest.TestCase):
                 self.assertNotIn("lat", pl)
                 self.assertNotIn("lon", pl)
 
+        from pipeline.adapters.lamparas import _load_evidence
+        ev = _load_evidence(srcs["lamparas_cc0"]["input"])
         wd_recs = list(lamp_fetch(srcs["lamparas_cc0"], ctx))
         self.assertEqual(len(wd_recs), 5)
         for r in wd_recs:
             self.assertTrue(r["id"].startswith("wd-Q"))
             self.assertEqual(r["sources"][0]["license"], "CC0-1.0")
-            self.assertEqual(r["fate"], "died_in_persecution")
+            self.assertEqual(r["fate"], "died_in_persecution" if r["id"] in ev else "unknown")
+            self.assertEqual(r["fate_basis"], ev.get(r["id"]))
             self.assertEqual(r["memorials"], [])
             for pl in r["places"]:
                 self.assertNotIn("lat", pl)
@@ -784,6 +795,57 @@ class TestFase0LamparasNoDefaultFate(unittest.TestCase):
         self.assertEqual(fate, "unknown")
         self.assertIsNone(basis)
         self.assertTrue(possibly_living({"birth_date": "1934-03-28", "death_date": None, "fate": fate}, 2026))
+        # v63: ni la fecha sola ni un ID institucional bastan.
         fate2, basis2 = _individual_fate("wd-Q999999999", "1942-05-01", {})
-        self.assertEqual((fate2, basis2), ("died_in_persecution", "death_date"))
+        self.assertEqual((fate2, basis2), ("unknown", None))
         self.assertFalse(possibly_living({"birth_date": "1934-03-28", "death_date": "1942-05-01", "fate": fate2}, 2026))
+        for bad in ("institutional_registry:arolsen", "institutional_registry:holocaust_cz", "death_date", "P9109"):
+            for d in (None, "1942-05-01"):
+                self.assertEqual(_individual_fate("wd-Q1", d, {"wd-Q1": bad}), ("unknown", None))
+
+    def test_explicit_proof_rules(self):
+        from pipeline.adapters.lamparas import _individual_fate
+        role = "wikidata_victim_role:P2868=Q5883980"
+        sig = "death_date+victim_signal:P2868=Q2026714"
+        ok = lambda d, b: _individual_fate("wd-Q1", d, {"wd-Q1": b})  # noqa: E731
+        self.assertEqual(ok(None, role), ("died_in_persecution", role))
+        self.assertEqual(ok("1945-05-08", sig), ("died_in_persecution", sig))
+        self.assertEqual(ok("1945", sig), ("died_in_persecution", sig))
+        for d, b in ((None, sig), ("1945-05-09", role), ("1945-06", sig), ("1932", role),
+                     (None, "wikidata_victim_role:P2868=Q2026714"), ("1942", "death_date+victim_signal:P7571=1")):
+            self.assertEqual(ok(d, b), ("unknown", None), (d, b))
+
+    def test_evidence_file_rejects_institutional_ids(self):
+        import json
+        import tempfile
+        from pipeline.adapters.lamparas import _load_evidence
+        with tempfile.TemporaryDirectory() as tmp:
+            p = os.path.join(tmp, "ev.json")
+            inp = {"evidence_file": p, "evidence_key": "lamparas_cc0"}
+            with self.assertRaises(FileNotFoundError):
+                _load_evidence(inp)
+            with open(p, "w") as fh:
+                json.dump({"lamparas_cc0": {"institutional_registry:ushmm": ["wd-Q1"]}}, fh)
+            with self.assertRaises(ValueError):
+                _load_evidence(inp)
+
+
+class TestQuarantine(unittest.TestCase):
+    def test_quarantine_loaded_and_consistent(self):
+        from pipeline.config import load_suppressed
+        from pipeline.quarantine import blocked_ids, expand, load_quarantine, load_records
+        q = load_quarantine()
+        self.assertIn("Q106475254", q)
+        self.assertIn("wd-Q106475254", blocked_ids())
+        self.assertFalse(q & expand(load_suppressed()))
+        rest = load_json(os.path.join(PIPELINE_DIR, "lamparas_restauradas.json"))
+        self.assertEqual(rest["count"], len(rest["records"]))
+        self.assertFalse({r["id"] for r in rest["records"]} & blocked_ids())
+        self.assertTrue(all(r.get("lamp") for r in load_records()))
+
+    def test_missing_quarantine_fails(self):
+        import tempfile
+        from pipeline.quarantine import load_quarantine
+        with tempfile.TemporaryDirectory() as tmp:
+            with self.assertRaises(FileNotFoundError):
+                load_quarantine(tmp)

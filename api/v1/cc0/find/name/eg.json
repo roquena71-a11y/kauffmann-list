@@ -2,7 +2,6 @@
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"eg",
 "rows":[
-["egbert","wd-Q130336063","Egbert Kipke",1910,null,null,"ki"],
 ["egele","wd-Q105373068","Kamilla Egele Meyer",1895,null,null,"mey"],
 ["eger","wd-Q104448634","Artur Eger",1889,1944,null,"eg"],
 ["eger","wd-Q104446685","Elisabeth Eger",1908,null,null,"eg"],
@@ -196,6 +195,7 @@
 ["egon","wd-Q116171764","Egon Mauler",1924,1942,null,"mau"],
 ["egon","wd-Q105654721","Egon Mayberg",1894,null,null,"may"],
 ["egon","wd-Q105563912","Egon Mayer",1892,1942,"KZ Majdanek","may"],
+["egon","wd-Q106470779","Egon Mayer",1923,null,null,"may"],
 ["egon","wd-Q106821287","Egon Mendl",1894,1942,"Konzentrationslager Neuengamme","men"],
 ["egon","wd-Q105564719","Egon Metzl",1896,null,null,"met"],
 ["egon","wd-Q105565138","Egon Morgenstern",1897,null,null,"mor"],
@@ -225,7 +225,6 @@
 ["egon","wd-Q105578217","Egon Reach",1925,null,null,"rea"],
 ["egon","wd-Q105578961","Egon Reimann",1892,1944,"Kleine Festung Theresienstadt","reim"],
 ["egon","wd-Q111731873","Egon Reis",1912,null,null,"reis"],
-["egon","wd-Q111722043","Egon Reiser",1895,null,null,"reis"],
 ["egon","wd-Q105456797","Egon Reiter",1919,1945,"KZ Flossenbürg","reit"],
 ["egon","wd-Q105472449","Egon Riegler",1923,null,null,"rie"],
 ["egon","wd-Q105579959","Egon Ritter",1901,null,null,"rit"],

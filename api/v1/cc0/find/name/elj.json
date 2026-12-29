@@ -2,7 +2,6 @@
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"elj",
 "rows":[
-["elja","wd-Q106625605","Elja Haifetz",1912,null,null,"hai"],
 ["elja","wd-Q125390225","Szijmon Elja Miller",1910,1945,null,"mi"],
 ["eljakim","wd-Q105655206","Eljakim Ricardo",1911,1945,null,"ric"]
 ]}

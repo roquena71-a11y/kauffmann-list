@@ -126,8 +126,8 @@
 ["ignatz","wd-Q104703411","Ignatz Hajek",1862,1943,"Konzentrationslager Theresienstadt","haj"],
 ["ignatz","wd-Q104705297","Ignatz Hayek",1860,1943,"Konzentrationslager Theresienstadt","hay"],
 ["ignatz","wd-Q104700851","Ignatz Heckscher",1870,1943,"Konzentrationslager Theresienstadt","hec"],
-["ignatz","wd-Q104703669","Ignatz Heller",1867,null,null,"helle"],
-["ignatz","wd-Q116171708","Ignatz Heller",1907,1942,null,"helle"],
+["ignatz","wd-Q104703669","Ignatz Heller",1867,null,null,"hell"],
+["ignatz","wd-Q116171708","Ignatz Heller",1907,1942,null,"hell"],
 ["ignatz","wd-Q106470013","Ignatz Hirsch",1873,null,"Konzentrationslager Theresienstadt","hirsch"],
 ["ignatz","wd-Q104808200","Ignatz Hochwald",1869,null,null,"hoc"],
 ["ignatz","wd-Q104808236","Ignatz Hoffmann",1867,1944,"Konzentrationslager Theresienstadt","hof"],
@@ -251,6 +251,5 @@
 ["igo","wd-Q105522096","Igo König",1937,1942,"Konzentrationslager Theresienstadt","kon"],
 ["igo","wd-Q105604702","Igo Spitz",1923,1943,"KZ Auschwitz","spit"],
 ["igor","wd-Q104448667","Igor Ehrenfest",1925,null,null,"eh"],
-["igor","wd-Q105619719","Igor Weiss",1907,null,null,"weiss_"],
-["igrik","wd-Q104806093","Zdzisław Igrik",1925,1945,"Konzentrationslager Theresienstadt","i"]
+["igor","wd-Q105619719","Igor Weiss",1907,null,null,"weiss_"]
 ]}

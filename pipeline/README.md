@@ -142,6 +142,10 @@ La validación de configuración impide errores de licencia: una fuente de fase 
     públicas e incluyen TODAS las placas; `data/search/` solo lleva nombre de la placa, dirección, coordenadas y año
     (`jg` solo si la placa dice "Jg."), sin enlaces ni destino.
 
+## Prueba de muerte y cuarentena
+
+Las reglas de `died_in_persecution` para lámparas están en `pipeline/PRUEBA-DE-MUERTE.md`. Las personas de `pipeline/quarantine/` quedan fuera del mapa y de api/v1 hasta su revisión.
+
 ## Retiradas (`pipeline/suppressed.json`)
 
 1. Recibir la petición (familiar, error grave, petición de una institución). Plazo objetivo ≤ 14 días.

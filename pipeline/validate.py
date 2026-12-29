@@ -12,6 +12,7 @@ import os
 
 from .config import load_sources, load_suppressed
 from .jsonschema_lite import Validator
+from .quarantine import load_quarantine
 from .util import PIPELINE_DIR, REPO_ROOT, load_json
 
 MAX_BYTES = 1024 * 1024
@@ -22,6 +23,8 @@ def validate(out=None, sources=None, suppressed=None, max_bytes=MAX_BYTES):
     out = out or os.path.join(REPO_ROOT, "api", "v1")
     sources = sources if sources is not None else load_sources()
     suppressed = load_suppressed() if suppressed is None else set(suppressed)
+    if os.path.abspath(out) == os.path.abspath(os.path.join(REPO_ROOT, "api", "v1")):
+        suppressed = suppressed | load_quarantine()  # la cuarentena tampoco puede publicarse
     validator = Validator(load_json(os.path.join(PIPELINE_DIR, "schema", "person.schema.json")))
     blocked = {k for k, v in sources.items() if not v["publish_allowed"]}
     fam_of = {k: v["license_family"] for k, v in sources.items()}
