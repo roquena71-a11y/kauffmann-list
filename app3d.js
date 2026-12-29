@@ -1218,8 +1218,37 @@ const MAP_ONLY_ID_RE = /^(mu-|sde-|abl-|hh-)/;
 let DL_LICENSE = null;
 const isMapOnly = s => MAP_ONLY_SRCS.has(s.src) || s.lic === 'permiso-escrito' || MAP_ONLY_ID_RE.test(String(s.id));
 const downloadable = () => DATA.filter(s => !isMapOnly(s));   // las descargas GeoJSON/KML no incluyen placas de socios
+// v63: respaldo si lite.json no está disponible (como en v62, la carga completa sigue adelante). Las placas de socios se localizan
+// por el índice data/v38/ids/ y se leen de sus teselas en el orden original (ix); nunca se piden sus archivos de origen.
+const MAP_ONLY_NSHARD = 64;   // = NSHARD de tests/v38/split.py (lo comprueba tests/respaldo-lite-check.py)
+async function mapOnlyWithoutLite(){
+  const shards = await Promise.all(Array.from({length: MAP_ONLY_NSHARD}, (_, k) => v38Json('data/v38/ids/' + String(k).padStart(2, '0') + '.json')));
+  const want = new Set(), tileIds = new Set();
+  for (const sh of shards) for (const id of Object.keys(sh)) if (MAP_ONLY_ID_RE.test(id)){ want.add(id); tileIds.add(sh[id]); }
+  if (!want.size) throw new Error('data/v38/ids: sin placas de socios');
+  const tiles = await Promise.all([...tileIds].map(i => v38Json('data/v38/tiles/t' + String(i).padStart(4, '0') + '.json')));
+  const found = new Map();
+  for (const t of tiles){ const k = t.stones.length; t.added.forEach((s, i) => { if (want.has(String(s.id)) && MAP_ONLY_SRCS.has(s.src)) found.set(t.ix[k + i], s); }); }
+  if (found.size !== want.size) throw new Error('data/v38: faltan placas de socios en las teselas');
+  const lists = {};
+  for (const key of MAP_ONLY_SRCS) lists[key] = [];
+  for (const i of [...found.keys()].sort((a, b) => a - b)) lists[found.get(i).src].push(found.get(i));
+  return {ov: null, lists};
+}
+async function mapOnlyFallback(err){
+  console.warn('v38 respaldo', err && err.message);
+  try { return await mapOnlyWithoutLite(); }
+  catch (err2){
+    // sin data/v38 utilizable: el mapa abre con data/stones.json y las listas abiertas en vez de quedarse cargando
+    console.warn('v38 respaldo: sin placas de socios', err2 && err2.message);
+    const lists = {};
+    for (const key of MAP_ONLY_SRCS) lists[key] = [];
+    return {ov: null, lists};
+  }
+}
 async function mapOnlyStones(){
-  const ov = await v38Json('data/v38/lite.json');
+  let ov;
+  try { ov = await v38Json('data/v38/lite.json'); } catch (err) { return mapOnlyFallback(err); }
   const ix = ov && ov.map_only;
   if (!ix || !ix.ranges || !Array.isArray(ix.tiles)) throw new Error('data/v38/lite.json: falta map_only');
   const tiles = await Promise.all(ix.tiles.map(i => v38Json('data/v38/tiles/t' + String(i).padStart(4, '0') + '.json')));
@@ -1290,7 +1319,7 @@ async function loadFull(){
   META = j.meta; DATA = j.stones;
   // misma licencia y atribución de colección mixta que la carga por teselas; la descarga conserva la de data/stones.json
   DL_LICENSE = META.license;
-  META.license = mapOnly.ov.meta.license; META.attribution = mapOnly.ov.meta.attribution;
+  if (mapOnly.ov){ META.license = mapOnly.ov.meta.license; META.attribution = mapOnly.ov.meta.attribution; }
   const odblLen = j.stones.length;
   const addedCounts = {}, addedMeta = {};
   added.forEach((part, idx) => {

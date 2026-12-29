@@ -6,7 +6,7 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), 
 sys.path.insert(0, ROOT)
 from pipeline import agents, sitefacts  # noqa: E402
 from pipeline.config import load_sources  # noqa: E402
-from pipeline.tests.test_licences_llms import licence_lines  # noqa: E402
+from pipeline.tests.test_licences_llms import licence_lines, partner_errors  # noqa: E402
 errors, notes = [], []
 err = errors.append
 rd = lambda rel: open(os.path.join(ROOT, rel), encoding="utf-8").read()
@@ -18,7 +18,9 @@ for sid, cfg in sorted(src.items()):
     m = agents.ADDED_RE.match((cfg.get("input") or {}).get("path") or "")
     if m:
         f = "data/%s-added-*.json" % m.group(1)
-        if got.get(f) != [cfg["license_family"]]:
+        if cfg["license_family"].startswith("partners/"):   # v63: solo dentro de data/v38/, sin citar el archivo no publicado
+            errors.extend(partner_errors(rd("llms.txt"), cfg["license_family"], f, rd("llms-full.txt")))
+        elif got.get(f) != [cfg["license_family"]]:
             err("llms.txt: %s bajo %s, la fuente %s dice %s" % (f, got.get(f), sid, cfg["license_family"]))
 cat = json.loads(rd("api/v1/index.json"))
 for fid, fam in cat["families"].items():

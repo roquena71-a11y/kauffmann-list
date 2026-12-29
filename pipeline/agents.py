@@ -19,6 +19,9 @@ V38_LOAD = ("Carga rápida (v38). `data/v38/` (`lite.json`, `points.json`, `sear
             "es un formato de carga del mapa: un mismo archivo puede mezclar placas de varias familias. Cada placa "
             "conserva su campo `src` y la licencia de su familia (ODbL 1.0 para las de OpenStreetMap; las listas "
             "municipales conservan CC BY, CC BY 4.0, dl-de/zero-2-0, dl-de/by-2-0 o CC0 1.0, y las de las listas de Wikipedia CC BY-SA 4.0, como ya está listado). "
+            "`data/v38/` también contiene filas de socios con permiso escrito (`LicenseRef-permiso-escrito-solo-mapa` en la columna `lic` de "
+            "`search.json`, `permiso-escrito` en las teselas): son solo para verse en este mapa y no tienen permiso de reutilización "
+            "(no es una licencia abierta; no se pueden copiar ni redistribuir sin permiso de su titular). "
             "`data/stones.json` y `data/search/` siguen siendo solo ODbL.")
 DOC_LICENSE = {"name": "CC0-1.0", "url": "https://creativecommons.org/publicdomain/zero/1.0/"}
 
@@ -433,8 +436,9 @@ def llms_txt(fam_indexes, families, generated, sources=None):
     a("- `api/v1/cc-by-sa/`%s: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/), share-alike. Plaque rows (name, address, inscription, birth year, coordinates, laying date, Commons photo name) from Wikipedia's Stolpersteine list articles; each record links the article revision used (authors: its history). Attribution: %s." % (files("cc-by-sa"), att("cc-by-sa")))
     a("- `api/v1/cc-by-sa-odbl/`%s: CC BY-SA 4.0 **and** ODbL 1.0 (both apply). Same Wikipedia Stolpersteine list rows as cc-by-sa but without coordinates in the article: the position was geocoded from the address with Nominatim (© OpenStreetMap contributors, https://www.openstreetmap.org/copyright; only house-level hits, outliers dropped). Each record links the article revision used (authors: its history). Attribution: %s." % (files("cc-by-sa-odbl"), att("cc-by-sa-odbl")))
     for fid in sorted(f for f in added if f.startswith("partners/")):   # v48: fuentes con PERMISO escrito (solo mapa, no en api/v1)
-        a("- `%s` (map only, not in api/v1)%s: shown with the written permission of %s. Not an open licence: do not copy or redistribute these rows without that holder's permission." % (
-            fid, files(fid), att(fid) or fid))
+        # v63: sus data/*-added-*.json no se publican (publicar.yml); las filas solo están dentro de data/v38/
+        a("- `%s` (map only, not in api/v1), rows inside `data/v38/`: shown with the written permission of %s. `data/v38/` contains these partner rows for display on this map only, with no reuse permission. Not an open licence: do not copy or redistribute these rows without that holder's permission." % (
+            fid, att(fid) or fid))
     a("- Wikipedia biography text is never copied (links only; CC BY-SA 4.0).")
     a("- Documentation and catalogues: CC0 1.0. Each data file states its licence in `meta.license`.")
     a("- [Complete ODbL plaque database](%s): transcription of public street memorials from OSM + Wikidata, not person records, and not mixed with the municipal additions." % FULL_DOWNLOAD)

@@ -39,9 +39,9 @@
 <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
-<link rel="stylesheet" href="style.css?v=62">
-<link rel="stylesheet" href="style3d.css?v=62">
-<link rel="stylesheet" href="mapui.css?v=62">
+<link rel="stylesheet" href="style.css?v=63">
+<link rel="stylesheet" href="style3d.css?v=63">
+<link rel="stylesheet" href="mapui.css?v=63">
 <noscript><style>
   /* Sin JavaScript no hay intro ni mapa: se muestra el texto, la cabecera, los enlaces a los datos y el pie */
   .intro,html:not(.intro-skip) body .side,html:not(.intro-skip) body .mapwrap,html:not(.intro-skip) body .topright{display:none!important}
@@ -68,6 +68,8 @@
       window.__klPre = tiled
         ? { 'data/v38/lite.json': fetch('data/v38/lite.json').then(function (r) { if (!r.ok) throw new Error('lite ' + r.status); return r.json(); }) }
         : { 'data/stones.json': fetch('data/stones.json').then(function (r) { if (!r.ok) throw new Error('data/stones.json ' + r.status); return r.json(); }) };
+      // v63: si la precarga falla antes de que app3d.js la espere, no queda como error sin atender (app3d.js la reintenta o usa el respaldo)
+      Object.keys(window.__klPre).forEach(function (k) { window.__klPre[k].catch(function () {}); });
     }
   })();
 </script>
@@ -736,16 +738,16 @@
 }
 </script>
 <script src="vendor/maplibre/maplibre-gl.js"></script>
-<script src="imagery.js?v=62"></script>
-<script src="source-links.js?v=62"></script>
-<script src="dedupe.js?v=62"></script>
-<script src="app3d.js?v=62"></script>
-<script src="columns.js?v=62"></script>
-<script src="lamparas.js?v=62"></script>
-<script src="people.js?v=62"></script>
-<script src="mapui.js?v=62"></script>
-<script src="mejoras.js?v=62"></script>
-<script src="counter.js?v=62"></script>
+<script src="imagery.js?v=63"></script>
+<script src="source-links.js?v=63"></script>
+<script src="dedupe.js?v=63"></script>
+<script src="app3d.js?v=63"></script>
+<script src="columns.js?v=63"></script>
+<script src="lamparas.js?v=63"></script>
+<script src="people.js?v=63"></script>
+<script src="mapui.js?v=63"></script>
+<script src="mejoras.js?v=63"></script>
+<script src="counter.js?v=63"></script>
 <script>
 /* Service worker: la página nueva llega siempre (HTML y datos primero de la red; ver sw.js).
    Si se activa una versión nueva mientras la página está abierta, se recarga una sola vez. */

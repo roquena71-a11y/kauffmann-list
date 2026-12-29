@@ -31,6 +31,8 @@ node tests/update-flow-test.cjs
 # v48: la subida de versión (bump-version.py) se hace SOLO al publicar, con permiso de Carlos. Antes de publicar, KL_PREPUBLICACION=1 deja
 # constancia y omite únicamente esta puerta; sin la variable (valor por defecto) la prueba falla como siempre.
 if [ "${KL_PREPUBLICACION:-0}" = 1 ]; then echo "AVISO: puerta de versión omitida (KL_PREPUBLICACION=1): hay que correr tests/bump-version.py al publicar"; else node tests/version-test.cjs; fi
+# v63 (auditoría B1): si la app cambió respecto de origin/main, la versión tiene que haber subido
+"$PYTHON" tests/version-vs-main-check.py
 # v40: páginas legales y enlace de correcciones (estático; no publica nada).
 "$PYTHON" tests/v40-legal-check.py
 # v48: ciclo de calidad calle por calle (fuentes con permiso): pruebas sin red, deterministas.
@@ -48,6 +50,9 @@ tail -1 /tmp/kl-ciclo.log
 "$PYTHON" tests/suppressed-propagation-check.py
 # Fase 0: las 2.045 placas de socios siguen en 2D y en loadFull() (desde data/v38) sin publicar sus archivos de origen; < 103.614 falla
 "$PYTHON" tests/socios-mapa-check.py
+# v63: actualización desde el service worker de v62 (SW activo) y respaldo del 3D si falta lite.json
+"$PYTHON" tests/sw-actualizacion-check.py
+"$PYTHON" tests/respaldo-lite-check.py
 # Pipeline y puerta para IA (find/, OpenAPI, llms.txt, robots, JSON-LD). Si fallan, el script falla.
 "$PYTHON" -m unittest discover -s pipeline/tests -t . > /tmp/kl-unittest.log 2>&1 || { tail -40 /tmp/kl-unittest.log; exit 1; }
 tail -3 /tmp/kl-unittest.log

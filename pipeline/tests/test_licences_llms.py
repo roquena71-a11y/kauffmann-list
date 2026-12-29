@@ -19,6 +19,29 @@ def licence_lines(txt):
     return out
 
 
+def partner_errors(txt, fid, f, full=None):
+    """v63: una fuente con permiso escrito (partners/) no anuncia su data/*-added-*.json, que no se publica; su línea de
+    «## Licences» y el aviso de data/v38/ dicen que esas filas están en data/v38/ solo para el mapa, sin reutilización."""
+    errs = []
+    sec = txt.split("## Licences", 1)[1].split("\n## ", 1)[0]
+    lines = [l for l in sec.splitlines() if l.startswith("- `%s` (map only, not in api/v1)" % fid)]
+    if len(lines) != 1:
+        errs.append("%s: %d líneas en llms.txt (se esperaba 1)" % (fid, len(lines)))
+    else:
+        for need in ("`data/v38/`", "contains these partner rows", "this map only", "no reuse permission", "do not copy or redistribute"):
+            if need not in lines[0]:
+                errs.append("%s: falta «%s»" % (fid, need))
+    for name, doc in (("llms.txt", txt), ("llms-full.txt", full)):
+        if doc is None:
+            continue
+        if f.split("*")[0] in doc:
+            errs.append("%s cita %s, que no se publica" % (name, f))
+        note = [l for l in doc.splitlines() if l.startswith("Carga rápida (v38).")]
+        if len(note) != 1 or not all(n in note[0] for n in ("filas de socios", "solo para verse en este mapa", "no tienen permiso de reutilización")):
+            errs.append("%s: el aviso de data/v38/ no menciona las filas de socios sin reutilización" % name)
+    return errs
+
+
 class LicencesInLlms(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -35,7 +58,9 @@ class LicencesInLlms(unittest.TestCase):
         expected = {}
         for sid, cfg in self.sources.items():
             m = agents.ADDED_RE.match((cfg.get("input") or {}).get("path") or "")
-            if m:
+            if m and cfg["license_family"].startswith("partners/"):
+                self.assertEqual(partner_errors(self.txt, cfg["license_family"], "data/%s-added-*.json" % m.group(1)), [])
+            elif m:
                 expected["data/%s-added-*.json" % m.group(1)] = cfg["license_family"]
         self.assertTrue(expected)
         for f, fam in expected.items():
