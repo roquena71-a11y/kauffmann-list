@@ -98,7 +98,7 @@
         "string",
         "null"
       ],
-      "description": "How fate was derived: inscription_keywords, wikidata_manner_of_death, wikidata_place_of_death, source_field. For lamps, 'died_in_persecution' requires individual proof: wikidata_victim_role, wikidata_death_event, wikidata_manner_of_death, wikidata_cause_of_death, wikidata_place_of_death (camp or ghetto), wikidata_description_killed, death_date+victim_signal, cdec_non_survivor or wo2_victim_dataset. An institutional id or a death date alone is never proof."
+      "description": "How fate was derived: inscription_keywords, wikidata_manner_of_death, wikidata_place_of_death, source_field. For lamps, 'died_in_persecution' requires individual proof: wikidata_victim_role, wikidata_death_event, wikidata_manner_of_death, wikidata_cause_of_death, wikidata_place_of_death (camp or ghetto), wikidata_description_killed, wikidata_1945_victim_role or wikidata_1945_place_of_death (deaths in 1945 after 8 May), cdec_non_survivor or wo2_victim_dataset. An institutional id or a death date alone is never proof."
     },
     "deportations": {
       "type": "array",

@@ -2,6 +2,7 @@
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"wer",
 "rows":[
+["wera","wd-Q106869885","Wera Arnstein",1925,null,null,"ar"],
 ["wera","wd-Q105390410","Wera Scheidt",1875,1944,"Konzentrationslager Theresienstadt","sche"],
 ["wera","wd-Q17126723","Wera Tubandt",1881,1944,"Berlin","tu"],
 ["werbalowski","wd-Q105461381","Marta Werbalowski",1863,1944,"Konzentrationslager Theresienstadt","wer"],
@@ -127,6 +128,7 @@
 ["werner","wd-Q105654289","Werner Katz",1925,1945,"KZ Bergen-Belsen","katz_"],
 ["werner","wd-Q123238678","Werner Katz",1914,null,null,"katz_"],
 ["werner","wd-Q114707493","Werner Kornfeld",1892,null,null,"korn"],
+["werner","wd-Q123285692","Werner Levy",1923,null,null,"levy"],
 ["werner","wd-Q105367038","Werner Markewitz",1933,null,null,"mark"],
 ["werner","wd-Q105372340","Werner Mendel",1933,null,null,"men"],
 ["werner","wd-Q105654937","Werner Münzer",1920,null,null,"mun"],
@@ -263,6 +265,7 @@
 ["wertheim","wd-Q105461433","Julius Wertheim",1875,1943,"Konzentrationslager Theresienstadt","wer"],
 ["wertheim","wd-Q105461434","Julius Wertheim",1878,null,null,"wer"],
 ["wertheim","wd-Q105461435","Klara Wertheim",1865,null,null,"wer"],
+["wertheim","wd-Q106467175","Krysia Wertheim",null,null,null,"wer"],
 ["wertheim","wd-Q105461436","Leopold Wertheim",1891,null,null,"wer"],
 ["wertheim","wd-Q105461437","Louis Wertheim",1869,null,null,"wer"],
 ["wertheim","wd-Q105509843","Ludwig Wertheim",1873,1943,"Konzentrationslager Theresienstadt","wer"],

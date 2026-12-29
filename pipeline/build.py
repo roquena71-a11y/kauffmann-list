@@ -7,7 +7,8 @@ import sys
 
 from . import agents
 from .adapters import ADAPTERS
-from .adapters.lamparas import after_war
+from .prueba_muerte import reglas
+from .prueba_muerte.generar import drop_stale_deaths, murdered_doubtful
 from .config import load_families, load_sources, load_suppressed
 from .quarantine import load_quarantine
 from .http import HttpError, OfflineCacheMiss
@@ -396,6 +397,8 @@ def run(source_ids=None, limit=None, offline=False, out=None, site_root=None, fi
             if strict:
                 raise
             continue
+        if cfg["id"] == "wikidata_holocaust_victims":
+            drop_stale_deaths(got)
         report["sources"][cfg["id"]] = {"records": len(got)}
         log("  %d registros" % len(got))
         for r in got:
@@ -427,11 +430,10 @@ def run(source_ids=None, limit=None, offline=False, out=None, site_root=None, fi
         persons = suppress(persons, suppressed, report, "person")
         persons = suppress(persons, quarantine, report, "quarantine")
         for p in persons:
-            # Tras el merge la fecha puede venir de otra fuente: una lámpara de Wikidata no afirma muerte en la
-            # persecución con una fecha fuera de 1933 … 1945-05-08.
-            dd = p.get("death_date") or ""
-            if (p.get("fate") == "died_in_persecution" and (p.get("fate_basis") or "").startswith(("wikidata_", "death_date+"))
-                    and dd and (dd < "1933" or after_war(dd))):
+            # Tras el merge la fecha puede venir de otra fuente: se revalida la prueba.
+            dd, b = p.get("death_date") or "", p.get("fate_basis") or ""
+            if (p.get("fate") == "died_in_persecution" and b.startswith("wikidata_") and not reglas.valid("lamparas_cc0", b, dd)) \
+                    or (p.get("fate") == "murdered" and b == "wikidata_manner_of_death" and murdered_doubtful(p["id"], dd)):
                 p["fate"], p["fate_basis"] = "unknown", None
                 (p.get("field_sources") or {}).pop("fate", None)
         dups = possible_duplicates(persons)

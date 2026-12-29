@@ -1,13 +1,10 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":24289,
+"count":24284,
 "kind":"death",
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":5,
 "pages":7,
 "rows":[
-["wd-Q104209138","Marie Alt",1866,1942,"Terezín","alt"],
-["wd-Q104652483","Marie Alvine Fuchs",1875,1942,"Konzentrationslager Theresienstadt","fuc"],
-["wd-Q104805155","Marie Anna Hospodářská",1938,1942,"Konzentrationslager Lety","hos"],
 ["wd-Q105365602","Marie Anna Löwenthal",1865,1942,"Konzentrationslager Theresienstadt","lowent"],
 ["wd-Q105473596","Marie Anna Schäffer",1864,1942,"Konzentrationslager Theresienstadt","scha"],
 ["wd-Q104210475","Marie Asch",1862,1942,"Ghetto Theresienstadt","as"],
@@ -2191,7 +2188,6 @@
 ["wd-Q111985383","Oldřich Špidlen",1910,1942,null,"spid"],
 ["wd-Q7085853","Ole Hermansen",1893,1942,null,"herm"],
 ["wd-Q95110571","Olek Psheborski",1917,1942,"Vilnius","ps"],
-["wd-Q4077247","Oleksandr Bandera",1911,1942,null,"ban"],
 ["wd-Q104209698","Olga Anscherlik",1878,1942,"Terezín","an"],
 ["wd-Q104210348","Olga Aron",1867,1942,"Terezín","ar"],
 ["wd-Q104210255","Olga Babette Arnthal",1873,1942,"Konzentrationslager Theresienstadt","wal"],
@@ -4004,6 +4000,10 @@
 ["wd-Q95128067","Rivka Rozenshein",1925,1942,"Deutschland","roz"],
 ["wd-Q95124487","Rivka Senderovitz",1900,1942,"Ponary","sen"],
 ["wd-Q95129216","Rivka Sheinman",1901,1942,"Warschau","sh"],
-["wd-Q95107897","Rivka Shteinbakh",1913,1942,"Vernichtungslager Belzec","sh"]
+["wd-Q95107897","Rivka Shteinbakh",1913,1942,"Vernichtungslager Belzec","sh"],
+["wd-Q95117572","Rivka Tannenbaum",1890,1942,"Vernichtungslager Kulmhof","tan"],
+["wd-Q94976135","Rivka Veitzman",1904,1942,"KZ Majdanek","ve"],
+["wd-Q94976493","Rivka Zilbershtein",1883,1942,"KZ Majdanek","zi"],
+["wd-Q104208210","Robert Adler",1882,1942,"Terezín","adl"]
 ],
 "year":1942}

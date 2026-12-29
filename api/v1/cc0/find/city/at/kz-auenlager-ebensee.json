@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":23,
+"count":25,
 "country":"AT",
 "label":"KZ-Außenlager Ebensee",
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
@@ -8,6 +8,7 @@
 "rows":[
 ["wd-Q115738160","Adolf Neuhaus",1892,1945,"KZ-Außenlager Ebensee","neuh"],
 ["wd-Q1145244","Curt Mezger",1893,1945,"KZ-Außenlager Ebensee","mez"],
+["wd-Q105527184","Edgar Kraus",1919,1945,"KZ-Außenlager Ebensee","kraus_"],
 ["wd-Q105561513","Egon Lebenhart",1924,1945,"KZ-Außenlager Ebensee","leb"],
 ["wd-Q105655333","Erich Rosendahl",1920,1945,"KZ-Außenlager Ebensee","rosend"],
 ["wd-Q104251999","Ervín Bienenfeld",1906,1945,"KZ-Außenlager Ebensee","bie"],
@@ -22,6 +23,7 @@
 ["wd-Q105566021","Karel Nasch",1909,1945,"KZ-Außenlager Ebensee","na"],
 ["wd-Q105598953","Kurt Schneider",1910,1945,"KZ-Außenlager Ebensee","schn"],
 ["wd-Q105611362","Ladislav Sik",1914,1945,"KZ-Außenlager Ebensee","sik"],
+["wd-Q13749183","Leo Kok",1923,1945,"KZ-Außenlager Ebensee","kok"],
 ["wd-Q104701158","Otto Hansel",1906,1945,"KZ-Außenlager Ebensee","han"],
 ["wd-Q2039110","Otto Heller",1897,1945,"KZ-Außenlager Ebensee","hell"],
 ["wd-Q3426366","René Hirschler",1905,1945,"KZ-Außenlager Ebensee","hirsch"],

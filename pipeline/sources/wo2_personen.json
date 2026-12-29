@@ -24,7 +24,7 @@
   "output_dir": "data/wo2",
   "notes": "Lámparas conmemorativas v61 en data/wo2/ (CC BY-SA 4.0). Solo víctimas fallecidas 1933–1945; excluye colaboradores, militares/bombardeos sin persecución nazi y duplicados. Grafo personen únicamente; nunca collecties (CC BY-NC-SA 4.0).",
   "homepage": "https://data.oorlogsbronnen.nl/datasets",
-  "description": "WO2 Personen Oorlogsbronnen (Stichting WO2Net, CC BY-SA 4.0) — 106.212 lámparas conmemorativas de víctimas de la Shoah y persecución nazi (1933–1945) en data/wo2/, separadas de data/lamparas/ (CC0) y data/cdec/ (CC BY 4.0).",
+  "description": "WO2 Personen Oorlogsbronnen (Stichting WO2Net, CC BY-SA 4.0) — 106.208 lámparas conmemorativas de víctimas de la Shoah y persecución nazi (1933–1945) en data/wo2/, separadas de data/lamparas/ (CC0) y data/cdec/ (CC BY 4.0).",
   "input": {
     "dir": "data/wo2",
     "strip_prefix": "wo2-",

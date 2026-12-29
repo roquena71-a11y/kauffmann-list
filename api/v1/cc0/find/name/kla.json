@@ -36,6 +36,7 @@
 ["klafter","wd-Q116171861","Alfred Klafter",1926,1942,null,"kla"],
 ["klafter","wd-Q105654326","Isak Klafter",1894,1945,null,"kla"],
 ["klafter","wd-Q105655194","Leonie Reichmann-Klafter",1890,null,null,"reic"],
+["klafter","wd-Q105512520","Mojsze Klafter",1930,1945,"Konzentrationslager Theresienstadt","kla"],
 ["klafterova","wd-Q105520439","Pavla Klafterová-Salusová",1900,null,null,"kla"],
 ["klagebrunn","wd-Q105520440","Simon Klagebrunn",1885,null,null,"kla"],
 ["klager","wd-Q105520431","Arnošt Kläger",1933,null,null,"kla"],
@@ -292,7 +293,6 @@
 ["klara","wd-Q104545745","Klára Färberová",1883,null,null,"far"],
 ["klara","wd-Q94976844","Klara Farkash",1910,1944,"KZ Auschwitz","far"],
 ["klara","wd-Q73289280","Klara Feidelberg",1879,null,null,"fei"],
-["klara","wd-Q104542467","Klara Feininger",1879,null,null,"fei"],
 ["klara","wd-Q104542484","Klara Feist",1875,null,null,"fei"],
 ["klara","wd-Q104544801","Klara Feldmann",1866,null,null,"fel"],
 ["klara","wd-Q104546820","Klára Felixová",1884,null,null,"fel"],
@@ -1166,6 +1166,7 @@
 ["klarsfeld","wd-Q105465160","Hersch Klarsfeld",1870,null,null,"kla"],
 ["klarwein","wd-Q105355552","Bronislawa Klarwein",1898,null,null,"kla"],
 ["klas","wd-Q105463587","Samuel Klas",1870,1943,"Konzentrationslager Theresienstadt","kla"],
+["klaska","wd-Q95212255","Karel Klaška",1892,1945,null,"kla"],
 ["klass","wd-Q105355553","Abraham Klass",1864,1942,"Konzentrationslager Theresienstadt","kla"],
 ["klatil","wd-Q115737040","Ladislav Klátil",1902,1942,null,"kla"],
 ["klatscher","wd-Q105520507","Artur Klatscher",1881,null,null,"kla"],
@@ -1353,5 +1354,6 @@
 ["klausova","wd-Q105520622","Mira Klausová",1893,null,null,"kla"],
 ["klausova","wd-Q105520624","Pavla Klausová",1882,null,null,"kla"],
 ["klausova","wd-Q105520628","Terezie Klausová",1911,null,null,"kla"],
+["klawitter","wd-Q116698793","Edward Klawitter",1909,1945,null,"kla"],
 ["klaymann","wd-Q106467943","Ruchla Klaymann",1872,null,null,"kla"]
 ]}

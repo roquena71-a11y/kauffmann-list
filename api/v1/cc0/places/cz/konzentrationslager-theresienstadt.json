@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":30859,
+"count":30870,
 "country":"CZ",
 "label":"Konzentrationslager Theresienstadt",
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
@@ -773,6 +773,7 @@
 ["wd-Q104806766","Agnes Jacoby",1856,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104807101","Agnes Joel",1864,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104807408","Agnes Jungmann",1867,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
+["wd-Q105512506","Agnes Keleti",1929,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105359777","Agnes Krebs",1871,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105466512","Agnes Lederer",1866,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105354192","Agnes Lefébre",1860,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
@@ -2264,7 +2265,6 @@
 ["wd-Q105373398","Anneliese Meyerson",1922,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105355139","Annemarie Kaufmann",1922,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105566498","Annemarie Neumannová",1918,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q105361392","Anni Leuwer",1871,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105364611","Anny Littauer",1866,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104700003","Anschel Hammerschlag",1856,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105391638","Anschel Schwarz",1853,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
@@ -2663,6 +2663,7 @@
 ["wd-Q104806212","Arthur Isay",1885,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104808694","Arthur Jachmann",1874,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104806772","Arthur Jacoby",1871,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
+["wd-Q105353909","Arthur Julius Prinz",1874,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104808714","Arthur Kallmann",1873,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105354879","Arthur Katz",1877,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105464877","Arthur Katz",1874,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
@@ -4004,7 +4005,6 @@
 ["wd-Q105391899","Berta Seckel",1867,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105601315","Berta Sedlaková",1864,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105392017","Berta Seidel",1876,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q105601642","Berta Seinerová",1876,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q105392282","Berta Sichel",1866,"death","Konzentrationslager Theresienstadt",50.51028,14.14972]
+["wd-Q105601642","Berta Seinerová",1876,"death","Konzentrationslager Theresienstadt",50.51028,14.14972]
 ],
 "slug":"konzentrationslager-theresienstadt"}

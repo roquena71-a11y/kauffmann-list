@@ -1,11 +1,12 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":30859,
+"count":30870,
 "country":"CZ",
 "label":"Konzentrationslager Theresienstadt",
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":2,
 "pages":8,
 "rows":[
+["wd-Q105392282","Berta Sichel",1866,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105392687","Berta Simon",1873,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105392688","Berta Simon",1873,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105392689","Berta Simon",1875,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
@@ -1181,6 +1182,7 @@
 ["wd-Q105469404","Chawa Markelewitsch",1871,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105460224","Chawa Uhrmacher",1859,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105469083","Chawe Süssel Loria",1866,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
+["wd-Q104673849","Chil Grocher",1915,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104686706","Chisa Grubinger",1870,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104420912","Chlotilde Deutsch",1882,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105469421","Christian Marschik",1871,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
@@ -3769,7 +3771,6 @@
 ["wd-Q104808771","Erika Johme",null,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105392727","Erika Simon",1908,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105504491","Erika Spielmann",1921,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q113796422","Erna Aufricht",1882,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104450141","Erna Eisenstädt",1861,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104549181","Erna Faber",1900,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104542853","Erna Fränkel",1873,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
@@ -4004,7 +4005,6 @@
 ["wd-Q104423534","Ernst Cohn",1881,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q98709425","Ernst Egger",1866,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104447185","Ernst Ehrenfeld",1866,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q104446813","Ernst Ehrlich",1874,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q104673823","Ernst Eliasar Groedel",1863,"death","Konzentrationslager Theresienstadt",50.51028,14.14972]
+["wd-Q104446813","Ernst Ehrlich",1874,"death","Konzentrationslager Theresienstadt",50.51028,14.14972]
 ],
 "slug":"konzentrationslager-theresienstadt"}

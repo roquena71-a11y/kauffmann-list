@@ -1,11 +1,12 @@
 {"columns":["id","name","birth_year","role","detail","lat","lon"],
-"count":30859,
+"count":30870,
 "country":"CZ",
 "label":"Konzentrationslager Theresienstadt",
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":3,
 "pages":8,
 "rows":[
+["wd-Q104673823","Ernst Eliasar Groedel",1863,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104450230","Ernst Elkan",1869,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104544653","Ernst Epstein",1873,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q104544923","Ernst Fischel",1873,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
@@ -3354,6 +3355,7 @@
 ["wd-Q105565311","Heinrich Mühlstein",1871,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q106470904","Heinrich Nattenheimer",1881,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105470925","Heinrich Neurath",1857,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
+["wd-Q106470935","Heinrich Neustadt",1866,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105454717","Heinrich Noher",1872,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105455056","Heinrich Oppenheimer",1876,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105454906","Heinrich Östreicher",1868,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
@@ -4003,8 +4005,6 @@
 ["wd-Q105374160","Henriette Moser",1866,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105374270","Henriette Moses",1872,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
 ["wd-Q105374271","Henriette Moses",1874,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q105374779","Henriette Münzer",1879,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q105374926","Henriette Nadel",1876,"death","Konzentrationslager Theresienstadt",50.51028,14.14972],
-["wd-Q105454224","Henriette Nellhaus",1862,"death","Konzentrationslager Theresienstadt",50.51028,14.14972]
+["wd-Q105374779","Henriette Münzer",1879,"death","Konzentrationslager Theresienstadt",50.51028,14.14972]
 ],
 "slug":"konzentrationslager-theresienstadt"}

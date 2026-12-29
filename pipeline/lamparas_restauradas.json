@@ -1,18 +1,2091 @@
 {
- "_comment": "Lámparas sacadas de la cuarentena v62 solo con prueba explícita de muerte en la persecución (Wikidata, 2026-12-29). Revisadas: las que tienen ID institucional externo o muerte en la década de 1940.",
- "count": 72,
+ "_comment": "Lámparas devueltas al mapa con prueba (pipeline/prueba_muerte).",
+ "count": 380,
  "records": [
+  {
+   "id": "wd-Q104248405",
+   "qid": "Q104248405",
+   "city_key": "amsterdam",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104248405",
+    "n": "Abraham Beetz",
+    "b": "1929-01-04",
+    "d": "1945-05-31",
+    "la": 52.3660929,
+    "lo": 4.8833925,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104409042",
+   "qid": "Q104409042",
+   "city_key": "den-haag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104409042",
+    "n": "Simon Boekbinder",
+    "b": "1915-08-23",
+    "d": "1945-05-31",
+    "la": 52.0775298,
+    "lo": 4.3173869,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104419723",
+   "qid": "Q104419723",
+   "city_key": "prag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104419723",
+    "n": "Jana Derblichová",
+    "b": "1902-08-10",
+    "d": "1945-06-20",
+    "la": 50.0845571,
+    "lo": 14.4208929,
+    "h": 100.0,
+    "r": "Praha I"
+   }
+  },
+  {
+   "id": "wd-Q104419946",
+   "qid": "Q104419946",
+   "city_key": "neuwied",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104419946",
+    "n": "Walter Cremer",
+    "b": "1923-05-08",
+    "d": "1945-06-04",
+    "la": 50.431497,
+    "lo": 7.4609854,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104446722",
+   "qid": "Q104446722",
+   "city_key": "amsterdam",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104446722",
+    "n": "Marie Emden-Neter",
+    "b": "1917-09-22",
+    "d": "1945-05-31",
+    "la": 52.3674267,
+    "lo": 4.884223,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104450003",
+   "qid": "Q104450003",
+   "city_key": "bedzin",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104450003",
+    "n": "Wolf Ehrlich",
+    "b": "1918-08-28",
+    "d": "1945-06-06",
+    "la": 50.3238432,
+    "lo": 19.1287197,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104546813",
+   "qid": "Q104546813",
+   "city_key": "prag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104546813",
+    "n": "Jiří Felix",
+    "b": "1910-08-25",
+    "d": "1945-05-17",
+    "la": 50.0898191,
+    "lo": 14.4142589,
+    "h": 100.0,
+    "r": "Ďáblice"
+   }
+  },
+  {
+   "id": "wd-Q104547360",
+   "qid": "Q104547360",
+   "city_key": "prag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104547360",
+    "n": "František Fischer",
+    "b": "1903-04-06",
+    "d": "1945-06",
+    "la": 50.0896865,
+    "lo": 14.4230995,
+    "h": 100.0,
+    "r": "Praha XI"
+   }
+  },
+  {
+   "id": "wd-Q104602849",
+   "qid": "Q104602849",
+   "city_key": "prag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q318861",
+   "lamp": {
+    "id": "Q104602849",
+    "n": "Bohumil Kobes",
+    "b": "1910-07-16",
+    "d": "1945-05-12",
+    "la": 50.0820442,
+    "lo": 14.4228414,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104653662",
+   "qid": "Q104653662",
+   "city_key": "amsterdam",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104653662",
+    "n": "Rebecca Fuente",
+    "b": "1915-09-22",
+    "d": "1945-05-09",
+    "la": 52.3666848,
+    "lo": 4.8849808,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104656325",
+   "qid": "Q104656325",
+   "city_key": "bruenn",
+   "group": "restaurada_retirada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104656325",
+    "n": "Ida Frischová",
+    "b": "1875-09-21",
+    "d": "",
+    "la": 49.1921217,
+    "lo": 16.6079362,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104657053",
+   "qid": "Q104657053",
+   "city_key": "prostejov",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104657053",
+    "n": "Kateřina Fuchsová",
+    "b": "1905-01-31",
+    "d": "1945-05-15",
+    "la": 49.4727698,
+    "lo": 17.1075635,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104673503",
+   "qid": "Q104673503",
+   "city_key": "warschau",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104673503",
+    "n": "Józef Gostkorzcewicz",
+    "b": "1929-11-25",
+    "d": "1945-06-30",
+    "la": 52.2291572,
+    "lo": 21.0120082,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104673849",
+   "qid": "Q104673849",
+   "city_key": "ostrowiec-swietokrzyski",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104673849",
+    "n": "Chil Grocher",
+    "b": "1915-08-13",
+    "d": "1945-06-07",
+    "la": 50.9409373,
+    "lo": 21.3900001,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104674149",
+   "qid": "Q104674149",
+   "city_key": "schiedam",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104674149",
+    "n": "Izaak Gokkes",
+    "b": "1918-02-22",
+    "d": "1945-05-31",
+    "la": 51.9185069,
+    "lo": 4.4037332,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104674381",
+   "qid": "Q104674381",
+   "city_key": "amsterdam",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104674381",
+    "n": "Henri Goudstikker",
+    "b": "1927-09-16",
+    "d": "1945-08-17",
+    "la": 52.3660272,
+    "lo": 4.8847546,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104676695",
+   "qid": "Q104676695",
+   "city_key": "prag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104676695",
+    "n": "Kurt Golbach",
+    "b": "1921-04-24",
+    "d": "1945-11-01",
+    "la": 50.0896686,
+    "lo": 14.4123732,
+    "h": 100.0,
+    "r": "Praha VIII"
+   }
+  },
+  {
+   "id": "wd-Q104707111",
+   "qid": "Q104707111",
+   "city_key": "kromeriz",
+   "group": "restaurada_retirada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104707111",
+    "n": "Gustav Herz",
+    "b": "1885-11-07",
+    "d": "",
+    "la": 49.2986226,
+    "lo": 17.3936507,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104805513",
+   "qid": "Q104805513",
+   "city_key": "frankfurt-am-main",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104805513",
+    "n": "Fanny Ichenhäuser",
+    "b": "1923-06-23",
+    "d": "1945-05-31",
+    "la": 50.1117575,
+    "lo": 8.6818267,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104805529",
+   "qid": "Q104805529",
+   "city_key": "amsterdam",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104805529",
+    "n": "Alexander Jacobs",
+    "b": "1917-11-18",
+    "d": "1945-05-31",
+    "la": 52.3678884,
+    "lo": 4.8833333,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104805535",
+   "qid": "Q104805535",
+   "city_key": "amsterdam",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104805535",
+    "n": "Michel Jacobs",
+    "b": "1919-09-10",
+    "d": "1945-05-31",
+    "la": 52.3678798,
+    "lo": 4.88357,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104805591",
+   "qid": "Q104805591",
+   "city_key": "amsterdam",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104805591",
+    "n": "Margaretha Kahlenberg-Kok",
+    "b": "1915-03-24",
+    "d": "1945-05-31",
+    "la": 52.3679358,
+    "lo": 4.883743,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104805618",
+   "qid": "Q104805618",
+   "city_key": "amsterdam",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104805618",
+    "n": "Maurits Kan",
+    "b": "1917-10-06",
+    "d": "1945-05-31",
+    "la": 52.3678767,
+    "lo": 4.8840824,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q104806093",
+   "qid": "Q104806093",
+   "city_key": "lodz",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104806093",
+    "n": "Zdzisław Igrik",
+    "b": "1925-05-23",
+    "d": "1945-06-07",
+    "la": 51.7588866,
+    "lo": 19.4581542,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q104808776",
+   "qid": "Q104808776",
+   "city_key": "lodz",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q104808776",
+    "n": "Mendel Josefowicz",
+    "b": "1923-10-06",
+    "d": "1945-08-20",
+    "la": 51.7589567,
+    "lo": 19.4582118,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105091005",
+   "qid": "Q105091005",
+   "city_key": "mukatschewo",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_place_of_death:P20=Q7341",
+   "lamp": {
+    "id": "Q105091005",
+    "n": "Hermann Garfein",
+    "b": "",
+    "d": "",
+    "la": 48.4423224,
+    "lo": 22.7182059,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105091014",
+   "qid": "Q105091014",
+   "city_key": "mukatschewo",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_place_of_death:P20=Q7341",
+   "lamp": {
+    "id": "Q105091014",
+    "n": "Blanka Garfein",
+    "b": "",
+    "d": "",
+    "la": 48.4423347,
+    "lo": 22.7180972,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105353909",
+   "qid": "Q105353909",
+   "city_key": "breslau",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105353909",
+    "n": "Arthur Julius Prinz",
+    "b": "1874-06-26",
+    "d": "1945-12-16",
+    "la": 51.1085077,
+    "lo": 17.0327864,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105360116",
+   "qid": "Q105360116",
+   "city_key": "berlin",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105360116",
+    "n": "Fanny Krüger",
+    "b": "1873-07-15",
+    "d": "1945-06-07",
+    "la": 52.5171962,
+    "lo": 13.4113473,
+    "h": 100.0,
+    "r": "Bezirk Schöneberg"
+   }
+  },
+  {
+   "id": "wd-Q105460199",
+   "qid": "Q105460199",
+   "city_key": "berlin",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105460199",
+    "n": "Gertrud Tworoger",
+    "b": "1898-04-03",
+    "d": "1945-05-18",
+    "la": 52.5199207,
+    "lo": 13.4125711,
+    "h": 100.0,
+    "r": "Wilmersdorf"
+   }
+  },
+  {
+   "id": "wd-Q105512506",
+   "qid": "Q105512506",
+   "city_key": "budapest",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105512506",
+    "n": "Agnes Keleti",
+    "b": "1929-03-30",
+    "d": "1945-05-09",
+    "la": 47.5053842,
+    "lo": 19.0289284,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105512520",
+   "qid": "Q105512520",
+   "city_key": "krakau",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105512520",
+    "n": "Mojsze Klafter",
+    "b": "1930-01-24",
+    "d": "1945-07-26",
+    "la": 50.0600372,
+    "lo": 19.936896,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q105513196",
+   "qid": "Q105513196",
+   "city_key": "czestochowa",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105513196",
+    "n": "Josef Siegas",
+    "b": "",
+    "d": "1945-05-21",
+    "la": 50.8110061,
+    "lo": 19.1159129,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105513407",
+   "qid": "Q105513407",
+   "city_key": "vreden",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105513407",
+    "n": "Therese Wolff",
+    "b": "1863-05-28",
+    "d": "1945-12-10",
+    "la": 52.0384738,
+    "lo": 6.8254904,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105521276",
+   "qid": "Q105521276",
+   "city_key": "prag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105521276",
+    "n": "Sali Kleinová",
+    "b": "1911-10-31",
+    "d": "1945-05-28",
+    "la": 50.0853753,
+    "lo": 14.4098291,
+    "h": 100.0,
+    "r": "Praha I"
+   }
+  },
+  {
+   "id": "wd-Q105527184",
+   "qid": "Q105527184",
+   "city_key": "prag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105527184",
+    "n": "Edgar Kraus",
+    "b": "1919-03-04",
+    "d": "1945-05-22",
+    "la": 50.0929319,
+    "lo": 14.4220967,
+    "h": 100.0,
+    "r": "Praha XIX"
+   }
+  },
+  {
+   "id": "wd-Q105557201",
+   "qid": "Q105557201",
+   "city_key": "prag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105557201",
+    "n": "Leo Lípa",
+    "b": "1897-04-09",
+    "d": "1945-06-04",
+    "la": 50.0878435,
+    "lo": 14.4084036,
+    "h": 100.0,
+    "r": "Velká Chuchle"
+   }
+  },
+  {
+   "id": "wd-Q105578227",
+   "qid": "Q105578227",
+   "city_key": "prag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105578227",
+    "n": "Kurt Reach",
+    "b": "1911-10-04",
+    "d": "1945-05-09",
+    "la": 50.0838649,
+    "lo": 14.4289743,
+    "h": 100.0,
+    "r": "Praha XIV"
+   }
+  },
+  {
+   "id": "wd-Q105599627",
+   "qid": "Q105599627",
+   "city_key": "prag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105599627",
+    "n": "Anna Schreiberová",
+    "b": "1907-03-06",
+    "d": "1945-05-27",
+    "la": 50.0950628,
+    "lo": 14.4206658,
+    "h": 100.0,
+    "r": "Praha V"
+   }
+  },
+  {
+   "id": "wd-Q105606778",
+   "qid": "Q105606778",
+   "city_key": "prag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105606778",
+    "n": "Josef Stein",
+    "b": "1909-03-29",
+    "d": "1945-05-10",
+    "la": 50.0952623,
+    "lo": 14.4208312,
+    "h": 100.0,
+    "r": "Praha XII"
+   }
+  },
+  {
+   "id": "wd-Q105642900",
+   "qid": "Q105642900",
+   "city_key": "prag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105642900",
+    "n": "Otto Müller",
+    "b": "1911-10-17",
+    "d": "1945-05-14",
+    "la": 50.0940804,
+    "lo": 14.419499,
+    "h": 100.0,
+    "r": "Praha X"
+   }
+  },
+  {
+   "id": "wd-Q105643217",
+   "qid": "Q105643217",
+   "city_key": "prag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105643217",
+    "n": "Josef Türk",
+    "b": "1912-07-25",
+    "d": "1945-05-30",
+    "la": 50.0920619,
+    "lo": 14.4292815,
+    "h": 100.0,
+    "r": "Praha II"
+   }
+  },
+  {
+   "id": "wd-Q105643678",
+   "qid": "Q105643678",
+   "city_key": "prag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105643678",
+    "n": "Leo Stein",
+    "b": "1898-04-19",
+    "d": "1945-05-31",
+    "la": 50.094991,
+    "lo": 14.4224566,
+    "h": 100.0,
+    "r": "Praha XIII"
+   }
+  },
+  {
+   "id": "wd-Q105654473",
+   "qid": "Q105654473",
+   "city_key": "breslau",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105654473",
+    "n": "Hans Leiser",
+    "b": "1922-08-02",
+    "d": "1945-07-07",
+    "la": 51.1100266,
+    "lo": 17.0340114,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105654488",
+   "qid": "Q105654488",
+   "city_key": "groningen",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105654488",
+    "n": "Dineke Leve-Cohen",
+    "b": "1919-10-16",
+    "d": "1945-05-20",
+    "la": 53.2196374,
+    "lo": 6.5674361,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105654543",
+   "qid": "Q105654543",
+   "city_key": "amsterdam",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105654543",
+    "n": "David Limburg",
+    "b": "1927-03-04",
+    "d": "1945-05-31",
+    "la": 52.366293,
+    "lo": 4.8854842,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105654754",
+   "qid": "Q105654754",
+   "city_key": "leiden",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105654754",
+    "n": "Judith Mendes Costa-Palache",
+    "b": "1921-02-25",
+    "d": "1945-05-31",
+    "la": 52.1585446,
+    "lo": 4.491333,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105654803",
+   "qid": "Q105654803",
+   "city_key": "amsterdam",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105654803",
+    "n": "Roza Dina Mok",
+    "b": "1924-09-02",
+    "d": "1945-07-12",
+    "la": 52.3655708,
+    "lo": 4.8848564,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105654944",
+   "qid": "Q105654944",
+   "city_key": "wierden",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105654944",
+    "n": "Isaac Nathans",
+    "b": "1919-01-06",
+    "d": "1945-06-01",
+    "la": 52.3561007,
+    "lo": 6.5929002,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105655196",
+   "qid": "Q105655196",
+   "city_key": "beerfelden",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105655196",
+    "n": "Salomon Reinheimer",
+    "b": "1925-09-27",
+    "d": "1945-05-31",
+    "la": 49.5681266,
+    "lo": 8.973697,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105655560",
+   "qid": "Q105655560",
+   "city_key": "bleicherode",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105655560",
+    "n": "Gerd Selig",
+    "b": "1928-10-27",
+    "d": "1945-06-12",
+    "la": 51.4390312,
+    "lo": 10.5690115,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105655562",
+   "qid": "Q105655562",
+   "city_key": "berlin",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105655562",
+    "n": "Otto Seligsohn",
+    "b": "1899-10-27",
+    "d": "1945-05-29",
+    "la": 52.518863,
+    "lo": 13.4130585,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105655733",
+   "qid": "Q105655733",
+   "city_key": "burghaun",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105655733",
+    "n": "Herta Tombowsky-Stern",
+    "b": "1922-06-01",
+    "d": "1945-05-31",
+    "la": 50.7004296,
+    "lo": 9.7167244,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105655951",
+   "qid": "Q105655951",
+   "city_key": "oswiecim",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105655951",
+    "n": "Benjamin Waldinger",
+    "b": "1914-01-08",
+    "d": "1945-05-31",
+    "la": 50.0390359,
+    "lo": 19.2224624,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105656295",
+   "qid": "Q105656295",
+   "city_key": "amsterdam",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105656295",
+    "n": "Johanna Wolff",
+    "b": "1921-01-16",
+    "d": "1945-06-02",
+    "la": 52.3678569,
+    "lo": 4.8862773,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105656384",
+   "qid": "Q105656384",
+   "city_key": "frankfurt-am-main",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105656384",
+    "n": "Max Zons",
+    "b": "1926-11-10",
+    "d": "1945-05-31",
+    "la": 50.1130353,
+    "lo": 8.6821621,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105657719",
+   "qid": "Q105657719",
+   "city_key": "fuerstenwalde",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105657719",
+    "n": "Jan Krampe",
+    "b": "1880",
+    "d": "1945-05-22",
+    "la": 52.3672832,
+    "lo": 14.0618608,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q105657818",
+   "qid": "Q105657818",
+   "city_key": "litomerice",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q105657818",
+    "n": "Josef Steiner",
+    "b": "1912-10-25",
+    "d": "1945-06-10",
+    "la": 50.5342921,
+    "lo": 14.1315202,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106467018",
+   "qid": "Q106467018",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467018",
+    "n": "Chaja Bandura",
+    "b": "",
+    "d": "",
+    "la": 53.1316838,
+    "lo": 23.1706241,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467019",
+   "qid": "Q106467019",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467019",
+    "n": "Hela Blachar",
+    "b": "",
+    "d": "",
+    "la": 53.1316379,
+    "lo": 23.1697244,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467020",
+   "qid": "Q106467020",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467020",
+    "n": "Perla Blank",
+    "b": "",
+    "d": "",
+    "la": 53.1317562,
+    "lo": 23.1701608,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467021",
+   "qid": "Q106467021",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467021",
+    "n": "Mojzesz Cytron",
+    "b": "",
+    "d": "",
+    "la": 53.1307528,
+    "lo": 23.1702819,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467022",
+   "qid": "Q106467022",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467022",
+    "n": "Chawa Czeladnicka",
+    "b": "",
+    "d": "",
+    "la": 53.1310496,
+    "lo": 23.169382,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467023",
+   "qid": "Q106467023",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467023",
+    "n": "Leja Dojlidzka",
+    "b": "",
+    "d": "",
+    "la": 53.1319371,
+    "lo": 23.1705777,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467026",
+   "qid": "Q106467026",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467026",
+    "n": "Chaim Fiszman",
+    "b": "",
+    "d": "",
+    "la": 53.1305434,
+    "lo": 23.1700423,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467029",
+   "qid": "Q106467029",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467029",
+    "n": "Mira Frydman",
+    "b": "",
+    "d": "",
+    "la": 53.1310619,
+    "lo": 23.1689802,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467030",
+   "qid": "Q106467030",
+   "city_key": "hrodna",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467030",
+    "n": "Izak Geler",
+    "b": "",
+    "d": "",
+    "la": 53.6671701,
+    "lo": 23.816667,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467032",
+   "qid": "Q106467032",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467032",
+    "n": "Chasza Gluch",
+    "b": "",
+    "d": "",
+    "la": 53.1309271,
+    "lo": 23.1714955,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467033",
+   "qid": "Q106467033",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467033",
+    "n": "Lejb Goelman",
+    "b": "",
+    "d": "",
+    "la": 53.1305122,
+    "lo": 23.1706944,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467034",
+   "qid": "Q106467034",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467034",
+    "n": "Rytka Goldenfeld",
+    "b": "",
+    "d": "",
+    "la": 53.1306083,
+    "lo": 23.1694263,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467035",
+   "qid": "Q106467035",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467035",
+    "n": "Judel Gold",
+    "b": "",
+    "d": "",
+    "la": 53.1304672,
+    "lo": 23.1701014,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467036",
+   "qid": "Q106467036",
+   "city_key": "hrodna",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467036",
+    "n": "Izak Goldrej",
+    "b": "",
+    "d": "",
+    "la": 53.6671487,
+    "lo": 23.8169116,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467039",
+   "qid": "Q106467039",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467039",
+    "n": "Symcha Grynberg",
+    "b": "",
+    "d": "",
+    "la": 53.1322608,
+    "lo": 23.1702217,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467040",
+   "qid": "Q106467040",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467040",
+    "n": "Itka Chajet",
+    "b": "",
+    "d": "",
+    "la": 53.1317696,
+    "lo": 23.1708325,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467042",
+   "qid": "Q106467042",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467042",
+    "n": "Gitla Inker",
+    "b": "",
+    "d": "",
+    "la": 53.1324046,
+    "lo": 23.1702217,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467044",
+   "qid": "Q106467044",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467044",
+    "n": "Sonia Jankielewicz",
+    "b": "",
+    "d": "",
+    "la": 53.1323819,
+    "lo": 23.1709828,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467045",
+   "qid": "Q106467045",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467045",
+    "n": "Stefan Jankowski",
+    "b": "",
+    "d": "",
+    "la": 53.1323511,
+    "lo": 23.1710918,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467048",
+   "qid": "Q106467048",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467048",
+    "n": "Mordche Justmann",
+    "b": "",
+    "d": "",
+    "la": 53.1308699,
+    "lo": 23.1719805,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467052",
+   "qid": "Q106467052",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467052",
+    "n": "Mojzesz Kagan",
+    "b": "",
+    "d": "",
+    "la": 53.131852,
+    "lo": 23.17206,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467063",
+   "qid": "Q106467063",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467063",
+    "n": "Choma Kaszman",
+    "b": "",
+    "d": "",
+    "la": 53.1301582,
+    "lo": 23.1708164,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467065",
+   "qid": "Q106467065",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467065",
+    "n": "Chaja Koltun",
+    "b": "",
+    "d": "",
+    "la": 53.1308012,
+    "lo": 23.1683834,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467067",
+   "qid": "Q106467067",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467067",
+    "n": "Wolf Krynski",
+    "b": "",
+    "d": "",
+    "la": 53.1322521,
+    "lo": 23.1688924,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467077",
+   "qid": "Q106467077",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467077",
+    "n": "Fejga Kusznier",
+    "b": "",
+    "d": "",
+    "la": 53.1325462,
+    "lo": 23.1701011,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467081",
+   "qid": "Q106467081",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467081",
+    "n": "Gitla Leszner",
+    "b": "",
+    "d": "",
+    "la": 53.1321779,
+    "lo": 23.172001,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467083",
+   "qid": "Q106467083",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467083",
+    "n": "Szyfra Lew",
+    "b": "",
+    "d": "",
+    "la": 53.1319352,
+    "lo": 23.1722589,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467084",
+   "qid": "Q106467084",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467084",
+    "n": "Rachmiel Liberman",
+    "b": "",
+    "d": "",
+    "la": 53.1305037,
+    "lo": 23.1720378,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467090",
+   "qid": "Q106467090",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467090",
+    "n": "Rywa London",
+    "b": "",
+    "d": "",
+    "la": 53.129973,
+    "lo": 23.1699222,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467091",
+   "qid": "Q106467091",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467091",
+    "n": "Chaim Lubicz",
+    "b": "",
+    "d": "",
+    "la": 53.1299844,
+    "lo": 23.1698035,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467092",
+   "qid": "Q106467092",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467092",
+    "n": "Dwojra Makowska",
+    "b": "",
+    "d": "",
+    "la": 53.1327273,
+    "lo": 23.170759,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467093",
+   "qid": "Q106467093",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467093",
+    "n": "Chaim Mejerson",
+    "b": "",
+    "d": "",
+    "la": 53.1319386,
+    "lo": 23.1723893,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467095",
+   "qid": "Q106467095",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467095",
+    "n": "Mojzesz Méskin",
+    "b": "",
+    "d": "",
+    "la": 53.1307475,
+    "lo": 23.1724142,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467099",
+   "qid": "Q106467099",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467099",
+    "n": "Mejsze Mines",
+    "b": "",
+    "d": "",
+    "la": 53.1298911,
+    "lo": 23.1703421,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467100",
+   "qid": "Q106467100",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467100",
+    "n": "Motek Mines",
+    "b": "",
+    "d": "",
+    "la": 53.1298893,
+    "lo": 23.1702217,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467104",
+   "qid": "Q106467104",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467104",
+    "n": "Jakob Nakdymon",
+    "b": "",
+    "d": "",
+    "la": 53.132834,
+    "lo": 23.1703423,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467107",
+   "qid": "Q106467107",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467107",
+    "n": "Beniamin Okon",
+    "b": "",
+    "d": "",
+    "la": 53.1328389,
+    "lo": 23.1709902,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467108",
+   "qid": "Q106467108",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467108",
+    "n": "Dwejra Oksengorn",
+    "b": "",
+    "d": "",
+    "la": 53.1326958,
+    "lo": 23.1715393,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467112",
+   "qid": "Q106467112",
+   "city_key": "vilnius",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467112",
+    "n": "Roma Pasinska",
+    "b": "",
+    "d": "",
+    "la": 54.679115,
+    "lo": 25.2869587,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467113",
+   "qid": "Q106467113",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467113",
+    "n": "Aron Pawa",
+    "b": "",
+    "d": "",
+    "la": 53.1327927,
+    "lo": 23.1714938,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467114",
+   "qid": "Q106467114",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467114",
+    "n": "Chana Piekar",
+    "b": "",
+    "d": "",
+    "la": 53.1318919,
+    "lo": 23.1728105,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467115",
+   "qid": "Q106467115",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467115",
+    "n": "Szejna Pilocka",
+    "b": "",
+    "d": "",
+    "la": 53.1315423,
+    "lo": 23.172953,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467116",
+   "qid": "Q106467116",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467116",
+    "n": "Berel Pitluk",
+    "b": "",
+    "d": "",
+    "la": 53.1310396,
+    "lo": 23.1729347,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467120",
+   "qid": "Q106467120",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467120",
+    "n": "Zelman Portnoj",
+    "b": "",
+    "d": "",
+    "la": 53.1297734,
+    "lo": 23.1711639,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467123",
+   "qid": "Q106467123",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467123",
+    "n": "Sonia Pruzanska",
+    "b": "",
+    "d": "",
+    "la": 53.1296753,
+    "lo": 23.1701015,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467132",
+   "qid": "Q106467132",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467132",
+    "n": "Saba Raczewska",
+    "b": "",
+    "d": "",
+    "la": 53.1330208,
+    "lo": 23.1707604,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467133",
+   "qid": "Q106467133",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467133",
+    "n": "Aron Rajchman",
+    "b": "",
+    "d": "",
+    "la": 53.1329878,
+    "lo": 23.1709948,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467139",
+   "qid": "Q106467139",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467139",
+    "n": "Sara Rozbonda",
+    "b": "",
+    "d": "",
+    "la": 53.1314709,
+    "lo": 23.1730863,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467140",
+   "qid": "Q106467140",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467140",
+    "n": "Sara Rybalowski",
+    "b": "",
+    "d": "",
+    "la": 53.1299103,
+    "lo": 23.1718623,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467141",
+   "qid": "Q106467141",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467141",
+    "n": "Rafael Siemiatycki",
+    "b": "",
+    "d": "",
+    "la": 53.1324144,
+    "lo": 23.1726049,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467147",
+   "qid": "Q106467147",
+   "city_key": "michalowo",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467147",
+    "n": "Cyla Stokolska",
+    "b": "",
+    "d": "",
+    "la": 53.0370966,
+    "lo": 23.6036718,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467150",
+   "qid": "Q106467150",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467150",
+    "n": "Mirel Sulkes",
+    "b": "",
+    "d": "",
+    "la": 53.1296103,
+    "lo": 23.1711071,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467151",
+   "qid": "Q106467151",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467151",
+    "n": "Julek Sulkies",
+    "b": "",
+    "d": "",
+    "la": 53.1295904,
+    "lo": 23.1709919,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467152",
+   "qid": "Q106467152",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467152",
+    "n": "Wolf Sykarewicz",
+    "b": "",
+    "d": "",
+    "la": 53.1297859,
+    "lo": 23.1686814,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467156",
+   "qid": "Q106467156",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467156",
+    "n": "Ryszka Sztejnberg",
+    "b": "",
+    "d": "",
+    "la": 53.1325778,
+    "lo": 23.1680728,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467158",
+   "qid": "Q106467158",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467158",
+    "n": "Etel Szuster",
+    "b": "",
+    "d": "",
+    "la": 53.1330532,
+    "lo": 23.1693938,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467159",
+   "qid": "Q106467159",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467159",
+    "n": "Mejsze Szuster",
+    "b": "",
+    "d": "",
+    "la": 53.1330717,
+    "lo": 23.1695096,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467164",
+   "qid": "Q106467164",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467164",
+    "n": "Mejszel Szwajcar",
+    "b": "",
+    "d": "",
+    "la": 53.1331003,
+    "lo": 23.1697444,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467169",
+   "qid": "Q106467169",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467169",
+    "n": "Sara Turjanska",
+    "b": "",
+    "d": "",
+    "la": 53.1327548,
+    "lo": 23.1724109,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467170",
+   "qid": "Q106467170",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467170",
+    "n": "Edia Wajnberg",
+    "b": "",
+    "d": "",
+    "la": 53.1334822,
+    "lo": 23.1702817,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467171",
+   "qid": "Q106467171",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467171",
+    "n": "Jula Wajnberg",
+    "b": "",
+    "d": "",
+    "la": 53.1334798,
+    "lo": 23.1704018,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467174",
+   "qid": "Q106467174",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467174",
+    "n": "Fajwel Wejman",
+    "b": "",
+    "d": "",
+    "la": 53.1326908,
+    "lo": 23.1730042,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467175",
+   "qid": "Q106467175",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467175",
+    "n": "Krysia Wertheim",
+    "b": "",
+    "d": "",
+    "la": 53.1322013,
+    "lo": 23.173506,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467176",
+   "qid": "Q106467176",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467176",
+    "n": "Szymon Wilenczyk",
+    "b": "",
+    "d": "",
+    "la": 53.1319309,
+    "lo": 23.173671,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106467183",
+   "qid": "Q106467183",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106467183",
+    "n": "Judes Wrona",
+    "b": "",
+    "d": "",
+    "la": 53.1301363,
+    "lo": 23.1732178,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
   {
    "id": "wd-Q106467871",
    "qid": "Q106467871",
    "city_key": "berlin",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P4130"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106467871",
     "n": "Ruth Hirsch",
@@ -28,11 +2101,8 @@
    "id": "wd-Q106468204",
    "qid": "Q106468204",
    "city_key": "wien",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106468204",
     "n": "Rita Roth",
@@ -45,16 +2115,28 @@
    }
   },
   {
+   "id": "wd-Q106469062",
+   "qid": "Q106469062",
+   "city_key": "prag",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106469062",
+    "n": "Arnošt Basch",
+    "b": "1920-12-28",
+    "d": "",
+    "la": 50.0855359,
+    "lo": 14.4190502,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
    "id": "wd-Q106469069",
    "qid": "Q106469069",
    "city_key": "dortmund",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106469069",
     "n": "Hans Baum",
@@ -69,14 +2151,8 @@
    "id": "wd-Q106469108",
    "qid": "Q106469108",
    "city_key": "koeln",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571",
-     "P4130"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106469108",
     "n": "Edith Berliner",
@@ -91,11 +2167,8 @@
    "id": "wd-Q106469129",
    "qid": "Q106469129",
    "city_key": "wien",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106469129",
     "n": "Edith Bernstein",
@@ -111,13 +2184,8 @@
    "id": "wd-Q106469184",
    "qid": "Q106469184",
    "city_key": "breslau",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106469184",
     "n": "Oskar Boden",
@@ -133,11 +2201,8 @@
    "id": "wd-Q106469190",
    "qid": "Q106469190",
    "city_key": "wien",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106469190",
     "n": "Edith Böhm",
@@ -153,11 +2218,8 @@
    "id": "wd-Q106469249",
    "qid": "Q106469249",
    "city_key": "wien",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106469249",
     "n": "Heinrich Bromberger",
@@ -173,11 +2235,8 @@
    "id": "wd-Q106469277",
    "qid": "Q106469277",
    "city_key": "wien",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106469277",
     "n": "Paul Budlovsky",
@@ -193,11 +2252,8 @@
    "id": "wd-Q106469283",
    "qid": "Q106469283",
    "city_key": "wien",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106469283",
     "n": "Leopold Burstyn",
@@ -213,13 +2269,8 @@
    "id": "wd-Q106469345",
    "qid": "Q106469345",
    "city_key": "czluchow",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106469345",
     "n": "Kurt Danziger",
@@ -235,13 +2286,8 @@
    "id": "wd-Q106469351",
    "qid": "Q106469351",
    "city_key": "berlin",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106469351",
     "n": "Uri Davidsohn",
@@ -254,17 +2300,28 @@
    }
   },
   {
+   "id": "wd-Q106469457",
+   "qid": "Q106469457",
+   "city_key": "budapest",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106469457",
+    "n": "Bela Farkas",
+    "b": "1895-03-21",
+    "d": "1945-05-10",
+    "la": 47.5051713,
+    "lo": 19.0288761,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
    "id": "wd-Q106469571",
    "qid": "Q106469571",
    "city_key": "hamburg",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571",
-     "P4130"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106469571",
     "n": "Gerhard Friedberger",
@@ -276,16 +2333,28 @@
    }
   },
   {
+   "id": "wd-Q106469600",
+   "qid": "Q106469600",
+   "city_key": "reichenberg-q146351",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106469600",
+    "n": "Alžběta Frintová",
+    "b": "1922-07-26",
+    "d": "",
+    "la": 50.7697517,
+    "lo": 15.0591426,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
    "id": "wd-Q106469614",
    "qid": "Q106469614",
    "city_key": "wien",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P4130"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106469614",
     "n": "Edith Frost",
@@ -301,11 +2370,8 @@
    "id": "wd-Q106469742",
    "qid": "Q106469742",
    "city_key": "wien",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106469742",
     "n": "Erika Gottesmann",
@@ -321,13 +2387,8 @@
    "id": "wd-Q106469927",
    "qid": "Q106469927",
    "city_key": "kassel",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106469927",
     "n": "Gerson Heinemann",
@@ -342,13 +2403,8 @@
    "id": "wd-Q106469993",
    "qid": "Q106469993",
    "city_key": "berlin",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106469993",
     "n": "Ina Hildesheim",
@@ -363,13 +2419,8 @@
    "id": "wd-Q106470007",
    "qid": "Q106470007",
    "city_key": "polanow",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106470007",
     "n": "Brigitte Hirsch",
@@ -385,13 +2436,8 @@
    "id": "wd-Q106470070",
    "qid": "Q106470070",
    "city_key": "koeln",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106470070",
     "n": "Rolf Jacobs",
@@ -406,13 +2452,8 @@
    "id": "wd-Q106470133",
    "qid": "Q106470133",
    "city_key": "breslau",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106470133",
     "n": "Wolfgang Kahriger",
@@ -428,11 +2469,8 @@
    "id": "wd-Q106470253",
    "qid": "Q106470253",
    "city_key": "heidelberg",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106470253",
     "n": "Hildegarda Kleinová",
@@ -448,15 +2486,8 @@
    "id": "wd-Q106470270",
    "qid": "Q106470270",
    "city_key": "lezajsk",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7656",
-     "P9155",
-     "P13306"
-    ],
-    "death_in_1940s": false
-   },
    "lamp": {
     "id": "Q106470270",
     "n": "Eliasz Kofman",
@@ -472,11 +2503,8 @@
    "id": "wd-Q106470319",
    "qid": "Q106470319",
    "city_key": "frankfurt-am-main",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106470319",
     "n": "Julius Korn",
@@ -492,11 +2520,8 @@
    "id": "wd-Q106470418",
    "qid": "Q106470418",
    "city_key": "witten",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106470418",
     "n": "Helga Landau",
@@ -509,16 +2534,28 @@
    }
   },
   {
+   "id": "wd-Q106470472",
+   "qid": "Q106470472",
+   "city_key": "nuernberg",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106470472",
+    "n": "Hanna Lauinger",
+    "b": "1923-01-25",
+    "d": "1945-05-31",
+    "la": 49.4563717,
+    "lo": 11.0783157,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
    "id": "wd-Q106470522",
    "qid": "Q106470522",
    "city_key": "gelsenkirchen",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106470522",
     "n": "Gittel Levy",
@@ -534,13 +2571,8 @@
    "id": "wd-Q106470599",
    "qid": "Q106470599",
    "city_key": "berlin",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106470599",
     "n": "Ruth Lewin",
@@ -556,13 +2588,8 @@
    "id": "wd-Q106470611",
    "qid": "Q106470611",
    "city_key": "berlin",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106470611",
     "n": "Reha Liebrecht",
@@ -577,11 +2604,8 @@
    "id": "wd-Q106470660",
    "qid": "Q106470660",
    "city_key": "wien",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106470660",
     "n": "Alfred Loschitz",
@@ -597,13 +2621,8 @@
    "id": "wd-Q106470729",
    "qid": "Q106470729",
    "city_key": "koeln",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106470729",
     "n": "Rolf Mange",
@@ -618,14 +2637,8 @@
    "id": "wd-Q106470779",
    "qid": "Q106470779",
    "city_key": "braunschweig",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571",
-     "P4130"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106470779",
     "n": "Egon Mayer",
@@ -641,14 +2654,8 @@
    "id": "wd-Q106470813",
    "qid": "Q106470813",
    "city_key": "paderborn",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571",
-     "P4130"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106470813",
     "n": "Ellen Meyer",
@@ -664,13 +2671,8 @@
    "id": "wd-Q106470864",
    "qid": "Q106470864",
    "city_key": "frankfurt-am-main",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106470864",
     "n": "Manfred Moses",
@@ -685,13 +2687,8 @@
    "id": "wd-Q106470905",
    "qid": "Q106470905",
    "city_key": "opole",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106470905",
     "n": "Heinz Nebel",
@@ -707,11 +2704,8 @@
    "id": "wd-Q106470926",
    "qid": "Q106470926",
    "city_key": "wien",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106470926",
     "n": "Klaus Neumann",
@@ -724,14 +2718,28 @@
    }
   },
   {
+   "id": "wd-Q106470935",
+   "qid": "Q106470935",
+   "city_key": "berlin",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106470935",
+    "n": "Heinrich Neustadt",
+    "b": "1866-06-02",
+    "d": "1945-12-25",
+    "la": 52.5169001,
+    "lo": 13.4118754,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
    "id": "wd-Q106471016",
    "qid": "Q106471016",
    "city_key": "wien",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106471016",
     "n": "Josef Obselka",
@@ -747,11 +2755,8 @@
    "id": "wd-Q106471096",
    "qid": "Q106471096",
    "city_key": "wien",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106471096",
     "n": "Berta Pimselstein",
@@ -767,11 +2772,8 @@
    "id": "wd-Q106471104",
    "qid": "Q106471104",
    "city_key": "prag",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106471104",
     "n": "Petr Planer",
@@ -786,15 +2788,8 @@
    "id": "wd-Q106471307",
    "qid": "Q106471307",
    "city_key": "duesseldorf",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P4130",
-     "P7656",
-     "P13306"
-    ],
-    "death_in_1940s": false
-   },
    "lamp": {
     "id": "Q106471307",
     "n": "Irmgard Rosenthal",
@@ -810,13 +2805,8 @@
    "id": "wd-Q106471377",
    "qid": "Q106471377",
    "city_key": "plettenberg",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P4130"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106471377",
     "n": "Irma Salomon",
@@ -832,13 +2822,8 @@
    "id": "wd-Q106471412",
    "qid": "Q106471412",
    "city_key": "stettin",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106471412",
     "n": "Lea Senft",
@@ -854,13 +2839,8 @@
    "id": "wd-Q106471476",
    "qid": "Q106471476",
    "city_key": "giessen",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106471476",
     "n": "Ilse Schönfeld",
@@ -876,11 +2856,8 @@
    "id": "wd-Q106471485",
    "qid": "Q106471485",
    "city_key": "wien",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106471485",
     "n": "Hugo Schorr",
@@ -896,11 +2873,8 @@
    "id": "wd-Q106471513",
    "qid": "Q106471513",
    "city_key": "wien",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106471513",
     "n": "Herbert Schwarz",
@@ -916,11 +2890,8 @@
    "id": "wd-Q106471604",
    "qid": "Q106471604",
    "city_key": "wien",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106471604",
     "n": "Frieda Speiser",
@@ -936,13 +2907,8 @@
    "id": "wd-Q106471659",
    "qid": "Q106471659",
    "city_key": "jastrowie",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106471659",
     "n": "Horst Stein",
@@ -955,16 +2921,28 @@
    }
   },
   {
+   "id": "wd-Q106471820",
+   "qid": "Q106471820",
+   "city_key": "berlin",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106471820",
+    "n": "Helmuth Teppich",
+    "b": "1923-03-12",
+    "d": "1945-05-10",
+    "la": 52.5211498,
+    "lo": 13.4096121,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
    "id": "wd-Q106471872",
    "qid": "Q106471872",
    "city_key": "leipzig",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106471872",
     "n": "Doris Voos",
@@ -979,13 +2957,8 @@
    "id": "wd-Q106471891",
    "qid": "Q106471891",
    "city_key": "frankfurt-am-main",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106471891",
     "n": "Ruth Waldeck",
@@ -1001,13 +2974,8 @@
    "id": "wd-Q106593021",
    "qid": "Q106593021",
    "city_key": "berlin",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106593021",
     "n": "Ruth Marianne Altmann",
@@ -1023,13 +2991,8 @@
    "id": "wd-Q106593140",
    "qid": "Q106593140",
    "city_key": "berlin",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106593140",
     "n": "Helga Cohn-Tichauer",
@@ -1045,11 +3008,8 @@
    "id": "wd-Q106593150",
    "qid": "Q106593150",
    "city_key": "wien",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106593150",
     "n": "Julius Deutsch",
@@ -1062,16 +3022,28 @@
    }
   },
   {
+   "id": "wd-Q106593258",
+   "qid": "Q106593258",
+   "city_key": "amsterdam",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106593258",
+    "n": "Greta de la Fuente",
+    "b": "1917-11-27",
+    "d": "1945-05-09",
+    "la": 52.3667574,
+    "lo": 4.8849743,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
    "id": "wd-Q106593317",
    "qid": "Q106593317",
    "city_key": "frankfurt-am-main",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106593317",
     "n": "Paul Heinz Gutenstein",
@@ -1087,13 +3059,8 @@
    "id": "wd-Q106593335",
    "qid": "Q106593335",
    "city_key": "berlin",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106593335",
     "n": "Tom Axel Happ",
@@ -1106,16 +3073,28 @@
    }
   },
   {
+   "id": "wd-Q106593405",
+   "qid": "Q106593405",
+   "city_key": "warschau",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106593405",
+    "n": "Izaak Ipszengarber (Ibsengärber)",
+    "b": "1924-12-06",
+    "d": "1945-07-10",
+    "la": 52.2302949,
+    "lo": 21.0114463,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
    "id": "wd-Q106593472",
    "qid": "Q106593472",
    "city_key": "dinslaken",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106593472",
     "n": "Günther Norbert Katz",
@@ -1128,14 +3107,28 @@
    }
   },
   {
+   "id": "wd-Q106593477",
+   "qid": "Q106593477",
+   "city_key": "aachen",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106593477",
+    "n": "Alfred Kaufmann",
+    "b": "1897-06-30",
+    "d": "1945-05-24",
+    "la": 50.7770249,
+    "lo": 6.0842787,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
    "id": "wd-Q106593681",
    "qid": "Q106593681",
    "city_key": "leipzig",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106593681",
     "n": "Heinz Wolfgang Muscatblatt",
@@ -1151,11 +3144,8 @@
    "id": "wd-Q106593791",
    "qid": "Q106593791",
    "city_key": "wien",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106593791",
     "n": "Gustav Rosenberg",
@@ -1171,13 +3161,8 @@
    "id": "wd-Q106593894",
    "qid": "Q106593894",
    "city_key": "koeln",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106593894",
     "n": "Helmut Julius Stern",
@@ -1192,13 +3177,8 @@
    "id": "wd-Q106593904",
    "qid": "Q106593904",
    "city_key": "wiesbaden",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106593904",
     "n": "Inge-Rosa Strauss",
@@ -1214,13 +3194,8 @@
    "id": "wd-Q106593952",
    "qid": "Q106593952",
    "city_key": "berlin",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106593952",
     "n": "Evelyn Dorit Unger",
@@ -1236,15 +3211,8 @@
    "id": "wd-Q106593956",
    "qid": "Q106593956",
    "city_key": "amsterdam",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P4130",
-     "P7656",
-     "P13306"
-    ],
-    "death_in_1940s": false
-   },
    "lamp": {
     "id": "Q106593956",
     "n": "Eduard Henri Vas Nunes",
@@ -1257,14 +3225,28 @@
    }
   },
   {
+   "id": "wd-Q106594033",
+   "qid": "Q106594033",
+   "city_key": "bialystok",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106594033",
+    "n": "Ewa Zacharia-Grokop",
+    "b": "",
+    "d": "",
+    "la": 53.1335125,
+    "lo": 23.1709387,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
    "id": "wd-Q106717366",
    "qid": "Q106717366",
    "city_key": "somma-lombardo",
+   "group": "restaurada_v62",
    "proof": "wikidata_place_of_death:P20=Q7341",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106717366",
     "n": "Carlo Mossolani",
@@ -1277,14 +3259,145 @@
    }
   },
   {
+   "id": "wd-Q106821184",
+   "qid": "Q106821184",
+   "city_key": "prag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q152802",
+   "lamp": {
+    "id": "Q106821184",
+    "n": "Rudolf Löwenfeld",
+    "b": "1891-10-09",
+    "d": "1945-05-20",
+    "la": 50.0808928,
+    "lo": 14.4210428,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106821968",
+   "qid": "Q106821968",
+   "city_key": "hluboka-nad-vltavou",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q152802",
+   "lamp": {
+    "id": "Q106821968",
+    "n": "Franz Stein",
+    "b": "1909-10-11",
+    "d": "1945-05-14",
+    "la": 49.0522883,
+    "lo": 14.4361592,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106869885",
+   "qid": "Q106869885",
+   "city_key": "prag",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106869885",
+    "n": "Wera Arnstein",
+    "b": "1925-04-08",
+    "d": "",
+    "la": 50.0867051,
+    "lo": 14.4204105,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106869900",
+   "qid": "Q106869900",
+   "city_key": "bruenn",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106869900",
+    "n": "Alex Blassberger",
+    "b": "1933-08-10",
+    "d": "",
+    "la": 49.1941806,
+    "lo": 16.6075041,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106869925",
+   "qid": "Q106869925",
+   "city_key": "tschechisch-teschen",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106869925",
+    "n": "Berta Fischbein",
+    "b": "1928-05-28",
+    "d": "",
+    "la": 49.7466963,
+    "lo": 18.6257173,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106869952",
+   "qid": "Q106869952",
+   "city_key": "ostrava",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106869952",
+    "n": "Syma Gromadzin",
+    "b": "1923-05-06",
+    "d": "",
+    "la": 49.8408514,
+    "lo": 18.293488,
+    "h": 100.0,
+    "r": "Moravská Ostrava",
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106869954",
+   "qid": "Q106869954",
+   "city_key": "prag",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106869954",
+    "n": "Sandor Guttmann",
+    "b": "",
+    "d": "",
+    "la": 50.0913766,
+    "lo": 14.4224291,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q106869967",
+   "qid": "Q106869967",
+   "city_key": "orlova",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106869967",
+    "n": "Regina Ickovits",
+    "b": "1926-05-26",
+    "d": "",
+    "la": 49.8458218,
+    "lo": 18.4302114,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
    "id": "wd-Q106870006",
    "qid": "Q106870006",
    "city_key": "tschechisch-teschen",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q106870006",
     "n": "Berta Luftig",
@@ -1297,16 +3410,61 @@
    }
   },
   {
+   "id": "wd-Q106870015",
+   "qid": "Q106870015",
+   "city_key": "prag",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106870015",
+    "n": "Eva Pick",
+    "b": "1927-06-26",
+    "d": "",
+    "la": 50.0915375,
+    "lo": 14.4094883,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106870022",
+   "qid": "Q106870022",
+   "city_key": "prag",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106870022",
+    "n": "Thomas Rebenfeld",
+    "b": "1928-07-10",
+    "d": "",
+    "la": 50.0821999,
+    "lo": 14.4272236,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q106870043",
+   "qid": "Q106870043",
+   "city_key": "prag",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q106870043",
+    "n": "Jiří Weisz",
+    "b": "",
+    "d": "",
+    "la": 50.0927336,
+    "lo": 14.4078182,
+    "h": 100.0
+   }
+  },
+  {
    "id": "wd-Q107585447",
    "qid": "Q107585447",
    "city_key": "regensburg",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P4130"
-    ],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q107585447",
     "n": "Anneliese Treumann",
@@ -1318,14 +3476,2559 @@
    }
   },
   {
+   "id": "wd-Q109593384",
+   "qid": "Q109593384",
+   "city_key": "berlin",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q109593384",
+    "n": "Selma Wallmann",
+    "b": "1881-04-01",
+    "d": "1945-05-24",
+    "la": 52.5210306,
+    "lo": 13.4111021,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q110305497",
+   "qid": "Q110305497",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q110305497",
+    "n": "Béla Abraham",
+    "b": "1940-04-15",
+    "d": "",
+    "la": 52.3675978,
+    "lo": 9.7373563,
+    "h": 100.0,
+    "r": "Heinemanhof"
+   }
+  },
+  {
+   "id": "wd-Q110305735",
+   "qid": "Q110305735",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q110305735",
+    "n": "Isidor Ahrens",
+    "b": "1924-07-05",
+    "d": "",
+    "la": 52.3673633,
+    "lo": 9.7379081,
+    "h": 100.0,
+    "r": "Dieterichsstraße 28, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q110305743",
+   "qid": "Q110305743",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q110305743",
+    "n": "Táňa Arensberg",
+    "b": "1939-01-28",
+    "d": "",
+    "la": 52.3668957,
+    "lo": 9.7375325,
+    "h": 100.0,
+    "r": "Ohestraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q110305744",
+   "qid": "Q110305744",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q110305744",
+    "n": "Walter Arensberg",
+    "b": "1931-04-30",
+    "d": "",
+    "la": 52.366881,
+    "lo": 9.7374158,
+    "h": 100.0,
+    "r": "Ohestraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q110311574",
+   "qid": "Q110311574",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q110311574",
+    "n": "Kurt Bargeboer",
+    "b": "1921-01-12",
+    "d": "",
+    "la": 52.3673648,
+    "lo": 9.7380315,
+    "h": 100.0,
+    "r": "Herschelstraße 31, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q110311579",
+   "qid": "Q110311579",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q110311579",
+    "n": "Edith Beer",
+    "b": "1921-08-08",
+    "d": "",
+    "la": 52.3671477,
+    "lo": 9.7380466,
+    "h": 100.0,
+    "r": "Dieterichsstraße 28, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q111579908",
+   "qid": "Q111579908",
+   "city_key": "wien",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q111579908",
+    "n": "Herta Maringer",
+    "b": "1921-07-12",
+    "d": "",
+    "la": 48.2072141,
+    "lo": 16.3594734,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111984861",
+   "qid": "Q111984861",
+   "city_key": "prag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q160139",
+   "lamp": {
+    "id": "Q111984861",
+    "n": "Rudolf Marek",
+    "b": "1917-08-12",
+    "d": "1945-06-10",
+    "la": 50.080476,
+    "lo": 14.4191646,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q111985579",
+   "qid": "Q111985579",
+   "city_key": "prag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q160139",
+   "lamp": {
+    "id": "Q111985579",
+    "n": "Antonín Zlatník",
+    "b": "1897-11-16",
+    "d": "1945-05-10",
+    "la": 50.0782482,
+    "lo": 14.4192764,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q112152886",
+   "qid": "Q112152886",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q112152886",
+    "n": "Wolfgang Bick",
+    "b": "1923-12-01",
+    "d": "",
+    "la": 52.3674949,
+    "lo": 9.7367885,
+    "h": 100.0,
+    "r": "Kronenstraße"
+   }
+  },
+  {
+   "id": "wd-Q112152916",
+   "qid": "Q112152916",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q112152916",
+    "n": "Alfred Blanck",
+    "b": "1936-08-21",
+    "d": "",
+    "la": 52.3677202,
+    "lo": 9.7375937,
+    "h": 100.0,
+    "r": "Falkenstraße"
+   }
+  },
+  {
+   "id": "wd-Q112838751",
+   "qid": "Q112838751",
+   "city_key": "pnovany",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q160175",
+   "lamp": {
+    "id": "Q112838751",
+    "n": "Josef Drozda",
+    "b": "1894-03-28",
+    "d": "1945-05-09",
+    "la": 49.7793493,
+    "lo": 13.121809,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q113810404",
+   "qid": "Q113810404",
+   "city_key": "heidelberg",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q113810404",
+    "n": "Gerda Margarethe Oestreicher-Laqueur",
+    "b": "1906-01-09",
+    "d": "1945-05-31",
+    "la": 49.4127897,
+    "lo": 8.7112025,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q114089889",
+   "qid": "Q114089889",
+   "city_key": "swidwin",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q114089889",
+    "n": "Walter Bujakowski",
+    "b": "1928-10-13",
+    "d": "",
+    "la": 53.7741546,
+    "lo": 15.7706877,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q114400036",
+   "qid": "Q114400036",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q114400036",
+    "n": "Margot Schoeps",
+    "b": "1923-06-21",
+    "d": "",
+    "la": 52.3673826,
+    "lo": 9.740053,
+    "h": 100.0,
+    "r": "Ellernstraße 16, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q115752423",
+   "qid": "Q115752423",
+   "city_key": "szamotuly",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q101435285",
+   "lamp": {
+    "id": "Q115752423",
+    "n": "Stanisław Ragan",
+    "b": "1904-04-23",
+    "d": "1945-06-26",
+    "la": 52.6076046,
+    "lo": 16.5824148,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752427",
+   "qid": "Q115752427",
+   "city_key": "warschau",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q681748",
+   "lamp": {
+    "id": "Q115752427",
+    "n": "Henryk Sitarek",
+    "b": "1924-01-01",
+    "d": "1945-05-18",
+    "la": 52.2312178,
+    "lo": 21.0135774,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752430",
+   "qid": "Q115752430",
+   "city_key": "swjahel",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q699561",
+   "lamp": {
+    "id": "Q115752430",
+    "n": "Michał Jakubowski",
+    "b": "1917-07-20",
+    "d": "1945-06-25",
+    "la": 50.5836923,
+    "lo": 27.633333,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752431",
+   "qid": "Q115752431",
+   "city_key": "laznow",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q681748",
+   "lamp": {
+    "id": "Q115752431",
+    "n": "Józef Judasz",
+    "b": "1887-10-08",
+    "d": "1945-06-01",
+    "la": 51.6336593,
+    "lo": 19.8,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752436",
+   "qid": "Q115752436",
+   "city_key": "kielce",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q681748",
+   "lamp": {
+    "id": "Q115752436",
+    "n": "Teodor Stypuła",
+    "b": "1906-02-02",
+    "d": "1945-05-28",
+    "la": 50.8730016,
+    "lo": 20.6309337,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752440",
+   "qid": "Q115752440",
+   "city_key": "lublin",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q681748",
+   "lamp": {
+    "id": "Q115752440",
+    "n": "Czesław Materko",
+    "b": "1918-09-24",
+    "d": "1945-05-31",
+    "la": 51.248702,
+    "lo": 22.5658028,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752444",
+   "qid": "Q115752444",
+   "city_key": "radom",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q681748",
+   "lamp": {
+    "id": "Q115752444",
+    "n": "Zygmunt Plaskota",
+    "b": "1920-01-20",
+    "d": "1945-06-19",
+    "la": 51.4176912,
+    "lo": 21.150837,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752457",
+   "qid": "Q115752457",
+   "city_key": "warschau",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q699561",
+   "lamp": {
+    "id": "Q115752457",
+    "n": "Henryk Miller",
+    "b": "1897-07-02",
+    "d": "1945-05-15",
+    "la": 52.2291042,
+    "lo": 21.013094,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752462",
+   "qid": "Q115752462",
+   "city_key": "prag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q681748",
+   "lamp": {
+    "id": "Q115752462",
+    "n": "František Zahradník",
+    "b": "1919-11-15",
+    "d": "1945-06-20",
+    "la": 50.0961634,
+    "lo": 14.4196675,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752468",
+   "qid": "Q115752468",
+   "city_key": "annobor",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q699561",
+   "lamp": {
+    "id": "Q115752468",
+    "n": "Stanisław Kossowski",
+    "b": "1912-05-07",
+    "d": "1945-06-25",
+    "la": 51.433685,
+    "lo": 22.600116,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752472",
+   "qid": "Q115752472",
+   "city_key": "krakau",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q160139",
+   "lamp": {
+    "id": "Q115752472",
+    "n": "Jan Panek",
+    "b": "1887-10-12",
+    "d": "1945-05-18",
+    "la": 50.0603999,
+    "lo": 19.9368401,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752475",
+   "qid": "Q115752475",
+   "city_key": "konskie",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q681748",
+   "lamp": {
+    "id": "Q115752475",
+    "n": "Antoni Kominek",
+    "b": "1922-02-13",
+    "d": "1945-06-16",
+    "la": 51.1882128,
+    "lo": 20.4152003,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752484",
+   "qid": "Q115752484",
+   "city_key": "radom",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q699561",
+   "lamp": {
+    "id": "Q115752484",
+    "n": "Jerzy Rybicki",
+    "b": "1922-07-03",
+    "d": "1945-06-03",
+    "la": 51.4178798,
+    "lo": 21.1502317,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752494",
+   "qid": "Q115752494",
+   "city_key": "miekisz-stary",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q699561",
+   "lamp": {
+    "id": "Q115752494",
+    "n": "Józef Zaremba",
+    "b": "1908-07-22",
+    "d": "1945-05-23",
+    "la": 50.0170263,
+    "lo": 22.95,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q115752497",
+   "qid": "Q115752497",
+   "city_key": "warschau",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q699561",
+   "lamp": {
+    "id": "Q115752497",
+    "n": "Tadeusz Cieślak",
+    "b": "1909-02-01",
+    "d": "1945-06-04",
+    "la": 52.2300727,
+    "lo": 21.0122784,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116194344",
+   "qid": "Q116194344",
+   "city_key": "bruenn",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q152802",
+   "lamp": {
+    "id": "Q116194344",
+    "n": "Stanislav Porhajm",
+    "b": "1909-04-23",
+    "d": "1945-05-29",
+    "la": 49.1973626,
+    "lo": 16.6075316,
+    "h": 100.0,
+    "r": "Židenice",
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116194879",
+   "qid": "Q116194879",
+   "city_key": "bystrice-pod-hostynem",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q160139",
+   "lamp": {
+    "id": "Q116194879",
+    "n": "Josef Novák",
+    "b": "1911-02-17",
+    "d": "1945-08-08",
+    "la": 49.4007596,
+    "lo": 17.6722226,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698676",
+   "qid": "Q116698676",
+   "city_key": "plock",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q160139",
+   "lamp": {
+    "id": "Q116698676",
+    "n": "Wiktor Chabowski",
+    "b": "1899-03-06",
+    "d": "1945-05-15",
+    "la": 52.5456917,
+    "lo": 19.6845738,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698734",
+   "qid": "Q116698734",
+   "city_key": "warschau",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q101435285",
+   "lamp": {
+    "id": "Q116698734",
+    "n": "Marian Grodecki",
+    "b": "1892-11-30",
+    "d": "1945-05-26",
+    "la": 52.2289965,
+    "lo": 21.0109926,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698793",
+   "qid": "Q116698793",
+   "city_key": "posen",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q160139",
+   "lamp": {
+    "id": "Q116698793",
+    "n": "Edward Klawitter",
+    "b": "1909-10-14",
+    "d": "1945-05-15",
+    "la": 52.4094897,
+    "lo": 16.9349134,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698815",
+   "qid": "Q116698815",
+   "city_key": "amsterdam",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q160139",
+   "lamp": {
+    "id": "Q116698815",
+    "n": "Simon Korper",
+    "b": "1895-01-08",
+    "d": "1945-05-10",
+    "la": 52.365568,
+    "lo": 4.8844515,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698829",
+   "qid": "Q116698829",
+   "city_key": "lwiw",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q160139",
+   "lamp": {
+    "id": "Q116698829",
+    "n": "Jan Krzysztofowicz",
+    "b": "1908-11-22",
+    "d": "1945-05-10",
+    "la": 49.8428804,
+    "lo": 24.0322278,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698834",
+   "qid": "Q116698834",
+   "city_key": "krakau",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q160139",
+   "lamp": {
+    "id": "Q116698834",
+    "n": "Tadeusz Kuśmierkiewicz",
+    "b": "1902-10-17",
+    "d": "1945-05-12",
+    "la": 50.0597056,
+    "lo": 19.9379938,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698841",
+   "qid": "Q116698841",
+   "city_key": "amsterdam",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q160139",
+   "lamp": {
+    "id": "Q116698841",
+    "n": "Mozes Lap",
+    "b": "1918-03-31",
+    "d": "1945-05-10",
+    "la": 52.3678462,
+    "lo": 4.8844599,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698879",
+   "qid": "Q116698879",
+   "city_key": "amsterdam",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q699561",
+   "lamp": {
+    "id": "Q116698879",
+    "n": "Benjamin Mok",
+    "b": "1911-01-07",
+    "d": "1945-05-10",
+    "la": 52.3657786,
+    "lo": 4.8851842,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116698900",
+   "qid": "Q116698900",
+   "city_key": "warschau",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q160139",
+   "lamp": {
+    "id": "Q116698900",
+    "n": "Roman Palmowski",
+    "b": "1904-07-18",
+    "d": "1945-05-10",
+    "la": 52.2315285,
+    "lo": 21.0124157,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116699005",
+   "qid": "Q116699005",
+   "city_key": "zyrardow",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q160139",
+   "lamp": {
+    "id": "Q116699005",
+    "n": "Karol Szymański",
+    "b": "1888-10-30",
+    "d": "1945-05-18",
+    "la": 52.0507612,
+    "lo": 20.4336798,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116699049",
+   "qid": "Q116699049",
+   "city_key": "warschau",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q699561",
+   "lamp": {
+    "id": "Q116699049",
+    "n": "Jan Wróbel",
+    "b": "1925-12-06",
+    "d": "1945-05-11",
+    "la": 52.2293944,
+    "lo": 21.0146114,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116699056",
+   "qid": "Q116699056",
+   "city_key": "warschau",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q699561",
+   "lamp": {
+    "id": "Q116699056",
+    "n": "Eugeniusz Zawadzki",
+    "b": "1906-09-03",
+    "d": "1945-06-08",
+    "la": 52.2321527,
+    "lo": 21.012432,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116699098",
+   "qid": "Q116699098",
+   "city_key": "warschau",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q160139",
+   "lamp": {
+    "id": "Q116699098",
+    "n": "Ryszard Nowak",
+    "b": "1925-05-02",
+    "d": "1945-05-13",
+    "la": 52.2312034,
+    "lo": 21.0127853,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116717848",
+   "qid": "Q116717848",
+   "city_key": "wien",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q699561",
+   "lamp": {
+    "id": "Q116717848",
+    "n": "Georg Alten",
+    "b": "1923-08-06",
+    "d": "1945-05-14",
+    "la": 48.2113459,
+    "lo": 16.3562055,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q116717855",
+   "qid": "Q116717855",
+   "city_key": "wien",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q699561",
+   "lamp": {
+    "id": "Q116717855",
+    "n": "Artur Spielberger",
+    "b": "1887-07-26",
+    "d": "1945-05-18",
+    "la": 48.2110596,
+    "lo": 16.349032,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q12016921",
+   "qid": "Q12016921",
+   "city_key": "podebrady",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q318861",
+   "lamp": {
+    "id": "Q12016921",
+    "n": "František Bláha",
+    "b": "1886-02-26",
+    "d": "1945-05-21",
+    "la": 50.1424805,
+    "lo": 15.1168101,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q123047256",
+   "qid": "Q123047256",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123047256",
+    "n": "Julius Bernd Isenstein",
+    "b": "1926-11-14",
+    "d": "",
+    "la": 52.3681919,
+    "lo": 9.7378824,
+    "h": 100.0,
+    "r": "Yorckstraße 14, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123047440",
+   "qid": "Q123047440",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123047440",
+    "n": "Otto Hans Isenstein",
+    "b": "1928-10-12",
+    "d": "",
+    "la": 52.3681358,
+    "lo": 9.7381017,
+    "h": 100.0,
+    "r": "Yorckstraße 14, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123051222",
+   "qid": "Q123051222",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123051222",
+    "n": "Hanna Blanck",
+    "b": "1937-11-27",
+    "d": "",
+    "la": 52.367658,
+    "lo": 9.7378109,
+    "h": 100.0,
+    "r": "Falkenstraße"
+   }
+  },
+  {
+   "id": "wd-Q123116717",
+   "qid": "Q123116717",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123116717",
+    "n": "Martin Blumenthal",
+    "b": "1927-10-19",
+    "d": "",
+    "la": 52.3667686,
+    "lo": 9.737062,
+    "h": 100.0,
+    "r": "Celler Straße"
+   }
+  },
+  {
+   "id": "wd-Q123124171",
+   "qid": "Q123124171",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123124171",
+    "n": "Esther Brzescie",
+    "b": "1921-05-14",
+    "d": "",
+    "la": 52.3675006,
+    "lo": 9.736653,
+    "h": 100.0,
+    "r": "Rote Reihe"
+   }
+  },
+  {
+   "id": "wd-Q123125562",
+   "qid": "Q123125562",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123125562",
+    "n": "Ilse Cahn",
+    "b": "1926-04-25",
+    "d": "",
+    "la": 52.3678032,
+    "lo": 9.7375327,
+    "h": 100.0,
+    "r": "Erwinstraße"
+   }
+  },
+  {
+   "id": "wd-Q123126026",
+   "qid": "Q123126026",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123126026",
+    "n": "Manfred Cohn",
+    "b": "1928-01-03",
+    "d": "",
+    "la": 52.3673815,
+    "lo": 9.7382683,
+    "h": 100.0,
+    "r": "Ahlem"
+   }
+  },
+  {
+   "id": "wd-Q123126215",
+   "qid": "Q123126215",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123126215",
+    "n": "Bertel Cohnheim",
+    "b": "1926-11-06",
+    "d": "",
+    "la": 52.3671664,
+    "lo": 9.7382904,
+    "h": 100.0,
+    "r": "Lortzingstraße"
+   }
+  },
+  {
+   "id": "wd-Q123126351",
+   "qid": "Q123126351",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123126351",
+    "n": "Isaak Cygiel",
+    "b": "1922-10-08",
+    "d": "",
+    "la": 52.3668449,
+    "lo": 9.7380427,
+    "h": 100.0,
+    "r": "Knochenhauerstraße 61, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123127484",
+   "qid": "Q123127484",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123127484",
+    "n": "Guido Cynamon",
+    "b": "1935-02-27",
+    "d": "",
+    "la": 52.3667955,
+    "lo": 9.7379565,
+    "h": 100.0,
+    "r": "Wagenerstraße"
+   }
+  },
+  {
+   "id": "wd-Q123127502",
+   "qid": "Q123127502",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123127502",
+    "n": "Jutta Cynamon",
+    "b": "1933-06-27",
+    "d": "",
+    "la": 52.3667531,
+    "lo": 9.7378608,
+    "h": 100.0,
+    "r": "Wagenerstraße"
+   }
+  },
+  {
+   "id": "wd-Q123127735",
+   "qid": "Q123127735",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123127735",
+    "n": "Artur David",
+    "b": "1922-04-11",
+    "d": "",
+    "la": 52.3678691,
+    "lo": 9.737592,
+    "h": 100.0,
+    "r": "Arndtstraße"
+   }
+  },
+  {
+   "id": "wd-Q123162809",
+   "qid": "Q123162809",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123162809",
+    "n": "Grete Ehrlich",
+    "b": "1919-11-14",
+    "d": "",
+    "la": 52.3679342,
+    "lo": 9.7376513,
+    "h": 100.0,
+    "r": "Bödekerstraße"
+   }
+  },
+  {
+   "id": "wd-Q123163013",
+   "qid": "Q123163013",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123163013",
+    "n": "Siegfried Ehrlich",
+    "b": "1916-05-01",
+    "d": "",
+    "la": 52.3679124,
+    "lo": 9.7377651,
+    "h": 100.0,
+    "r": "Dieterichsstraße 28, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123163271",
+   "qid": "Q123163271",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123163271",
+    "n": "Yvonne Ehrlich",
+    "b": "1921-03-30",
+    "d": "",
+    "la": 52.3678837,
+    "lo": 9.7378746,
+    "h": 100.0,
+    "r": "Dieterichsstraße 28, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123167381",
+   "qid": "Q123167381",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123167381",
+    "n": "Julchen Frank",
+    "b": "1920-07-05",
+    "d": "",
+    "la": 52.3677233,
+    "lo": 9.7383789,
+    "h": 100.0,
+    "r": "Heinemanhof"
+   }
+  },
+  {
+   "id": "wd-Q123167492",
+   "qid": "Q123167492",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123167492",
+    "n": "Bernhard Frankenstein",
+    "b": "1919-11-06",
+    "d": "",
+    "la": 52.3670426,
+    "lo": 9.7386106,
+    "h": 100.0,
+    "r": "Bergmannstraße"
+   }
+  },
+  {
+   "id": "wd-Q123174684",
+   "qid": "Q123174684",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123174684",
+    "n": "Ruth Iris Freudenthal",
+    "b": "1925-03-27",
+    "d": "",
+    "la": 52.3665134,
+    "lo": 9.7378721,
+    "h": 100.0,
+    "r": "Loebensteinstraße"
+   }
+  },
+  {
+   "id": "wd-Q123174718",
+   "qid": "Q123174718",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123174718",
+    "n": "Sonja Friedenreich",
+    "b": "1931-01-03",
+    "d": "",
+    "la": 52.3664553,
+    "lo": 9.7375326,
+    "h": 100.0,
+    "r": "Israelitische Gartenbauschule Ahlem"
+   }
+  },
+  {
+   "id": "wd-Q123177929",
+   "qid": "Q123177929",
+   "city_key": "berlin",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q154498",
+   "lamp": {
+    "id": "Q123177929",
+    "n": "Hans Freudenberg",
+    "b": "1895-04-23",
+    "d": "1945-05-19",
+    "la": 52.5190682,
+    "lo": 13.4067296,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q123180895",
+   "qid": "Q123180895",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123180895",
+    "n": "Feiga Goldberg",
+    "b": "1938-09-13",
+    "d": "",
+    "la": 52.3677882,
+    "lo": 9.7384445,
+    "h": 100.0,
+    "r": "Ohestraße 9, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123180949",
+   "qid": "Q123180949",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123180949",
+    "n": "Margot-Elli Goldberg",
+    "b": "1935-09-09",
+    "d": "",
+    "la": 52.3676057,
+    "lo": 9.7386342,
+    "h": 100.0,
+    "r": "Ohestraße 9, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123182722",
+   "qid": "Q123182722",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123182722",
+    "n": "Sonja Goldberg",
+    "b": "1932-04-25",
+    "d": "",
+    "la": 52.3674001,
+    "lo": 9.7387436,
+    "h": 100.0,
+    "r": "Ohestraße 9, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123184547",
+   "qid": "Q123184547",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123184547",
+    "n": "Günter Wolfgang Grab",
+    "b": "1923-12-05",
+    "d": "",
+    "la": 52.3664507,
+    "lo": 9.7379308,
+    "h": 100.0,
+    "r": "Eichendorffstraße"
+   }
+  },
+  {
+   "id": "wd-Q123200663",
+   "qid": "Q123200663",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123200663",
+    "n": "Eva Emma Hahn",
+    "b": "1930-08-12",
+    "d": "",
+    "la": 52.3681699,
+    "lo": 9.7374749,
+    "h": 100.0,
+    "r": "Am Klagesmarkt"
+   }
+  },
+  {
+   "id": "wd-Q123202163",
+   "qid": "Q123202163",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123202163",
+    "n": "Gerda Hamburger",
+    "b": "1917-12-27",
+    "d": "",
+    "la": 52.3679542,
+    "lo": 9.7383398,
+    "h": 100.0,
+    "r": "Bergmannstraße"
+   }
+  },
+  {
+   "id": "wd-Q123202213",
+   "qid": "Q123202213",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123202213",
+    "n": "Rahel Hamburger",
+    "b": "1940-01-08",
+    "d": "",
+    "la": 52.3678528,
+    "lo": 9.7385091,
+    "h": 100.0,
+    "r": "Bergmannstraße"
+   }
+  },
+  {
+   "id": "wd-Q123207031",
+   "qid": "Q123207031",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123207031",
+    "n": "Herbert Hanau",
+    "b": "1925-11-15",
+    "d": "",
+    "la": 52.3676739,
+    "lo": 9.73871,
+    "h": 100.0,
+    "r": "Herrenhäuser Straße"
+   }
+  },
+  {
+   "id": "wd-Q123207273",
+   "qid": "Q123207273",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123207273",
+    "n": "Nanni Heine",
+    "b": "1922-04-22",
+    "d": "",
+    "la": 52.3670407,
+    "lo": 9.7388517,
+    "h": 100.0,
+    "r": "Ellernstraße 16, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123207574",
+   "qid": "Q123207574",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123207574",
+    "n": "Mira Heller-Pollack",
+    "b": "1920-06-26",
+    "d": "",
+    "la": 52.366388,
+    "lo": 9.7379894,
+    "h": 100.0,
+    "r": "Heinemanhof"
+   }
+  },
+  {
+   "id": "wd-Q123207611",
+   "qid": "Q123207611",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123207611",
+    "n": "Brigitte Herz",
+    "b": "1932-11-27",
+    "d": "",
+    "la": 52.366305,
+    "lo": 9.737297,
+    "h": 100.0,
+    "r": "Arnswaldtstraße"
+   }
+  },
+  {
+   "id": "wd-Q123207704",
+   "qid": "Q123207704",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123207704",
+    "n": "Karl-Heinz Herz",
+    "b": "1928-12-03",
+    "d": "",
+    "la": 52.3663385,
+    "lo": 9.736946,
+    "h": 100.0,
+    "r": "Arnswaldtstraße"
+   }
+  },
+  {
+   "id": "wd-Q123207755",
+   "qid": "Q123207755",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123207755",
+    "n": "Hans Herzberg",
+    "b": "1919-05-07",
+    "d": "",
+    "la": 52.3663606,
+    "lo": 9.736833,
+    "h": 100.0,
+    "r": "Schiffgraben"
+   }
+  },
+  {
+   "id": "wd-Q123221625",
+   "qid": "Q123221625",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123221625",
+    "n": "Berl-Jonathan Hirschberg",
+    "b": "1938-09-28",
+    "d": "",
+    "la": 52.366652,
+    "lo": 9.7361654,
+    "h": 100.0,
+    "r": "Sedanstraße"
+   }
+  },
+  {
+   "id": "wd-Q123221652",
+   "qid": "Q123221652",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123221652",
+    "n": "Danny Hirschberg",
+    "b": "1941-08-02",
+    "d": "",
+    "la": 52.3667101,
+    "lo": 9.7360945,
+    "h": 100.0,
+    "r": "Sedanstraße"
+   }
+  },
+  {
+   "id": "wd-Q123223050",
+   "qid": "Q123223050",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123223050",
+    "n": "Günther Horn",
+    "b": "1930-09-30",
+    "d": "",
+    "la": 52.3676085,
+    "lo": 9.7359514,
+    "h": 100.0,
+    "r": "Ahlem"
+   }
+  },
+  {
+   "id": "wd-Q123223127",
+   "qid": "Q123223127",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123223127",
+    "n": "Ruth Horn",
+    "b": "1923-04-20",
+    "d": "",
+    "la": 52.3678528,
+    "lo": 9.7362035,
+    "h": 100.0,
+    "r": "Lützowstraße 3, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123223141",
+   "qid": "Q123223141",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123223141",
+    "n": "Karl-Heinz Horwitz",
+    "b": "1919-01-02",
+    "d": "",
+    "la": 52.3679542,
+    "lo": 9.7363728,
+    "h": 100.0,
+    "r": "Herschelstraße 31, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123223168",
+   "qid": "Q123223168",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123223168",
+    "n": "Elly Isaak",
+    "b": "1923-05-24",
+    "d": "",
+    "la": 52.368244,
+    "lo": 9.7374158,
+    "h": 100.0,
+    "r": "Wunstorfer Straße 16A, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123223214",
+   "qid": "Q123223214",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123223214",
+    "n": "Liselotte Isaak",
+    "b": "1928-02-25",
+    "d": "",
+    "la": 52.3682283,
+    "lo": 9.7376522,
+    "h": 100.0,
+    "r": "Wunstorfer Straße 16A, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123225413",
+   "qid": "Q123225413",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123225413",
+    "n": "Rachel Israel",
+    "b": "1938-11-08",
+    "d": "",
+    "la": 52.3679171,
+    "lo": 9.7385728,
+    "h": 100.0,
+    "r": "Ahlem"
+   }
+  },
+  {
+   "id": "wd-Q123225779",
+   "qid": "Q123225779",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123225779",
+    "n": "Helga Jacobs",
+    "b": "1929-11-26",
+    "d": "",
+    "la": 52.3682949,
+    "lo": 9.737708,
+    "h": 100.0,
+    "r": "Ahlem"
+   }
+  },
+  {
+   "id": "wd-Q123235932",
+   "qid": "Q123235932",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123235932",
+    "n": "Senta Kamiel",
+    "b": "1924-10-12",
+    "d": "",
+    "la": 52.3683878,
+    "lo": 9.7374155,
+    "h": 100.0,
+    "r": "Ahlem"
+   }
+  },
+  {
+   "id": "wd-Q123235957",
+   "qid": "Q123235957",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123235957",
+    "n": "Hanna Kanner",
+    "b": "1935-01-31",
+    "d": "",
+    "la": 52.3683742,
+    "lo": 9.7376509,
+    "h": 100.0,
+    "r": "Wunstorfer Straße 16A, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123236016",
+   "qid": "Q123236016",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123236016",
+    "n": "Hella Kasztan",
+    "b": "1924-08-10",
+    "d": "",
+    "la": 52.3682938,
+    "lo": 9.7381042,
+    "h": 100.0,
+    "r": "Josephstraße 22, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123236076",
+   "qid": "Q123236076",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123236076",
+    "n": "Adolf Katz",
+    "b": "1931-11-10",
+    "d": "",
+    "la": 52.368263,
+    "lo": 9.7382112,
+    "h": 100.0,
+    "r": "Ohestraße 9, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123238521",
+   "qid": "Q123238521",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123238521",
+    "n": "Harry Katz",
+    "b": "1938-06-04",
+    "d": "",
+    "la": 52.3679989,
+    "lo": 9.7387689,
+    "h": 100.0,
+    "r": "Herschelstraße 31, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123254662",
+   "qid": "Q123254662",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123254662",
+    "n": "Gertrud Kessler",
+    "b": "1924-12-29",
+    "d": "",
+    "la": 52.3666532,
+    "lo": 9.7389772,
+    "h": 100.0,
+    "r": "Ellernstraße 16, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123258155",
+   "qid": "Q123258155",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123258155",
+    "n": "Gerd Konoppka",
+    "b": "1928-05-14",
+    "d": "",
+    "la": 52.3663299,
+    "lo": 9.7385105,
+    "h": 100.0,
+    "r": "Ahlem"
+   }
+  },
+  {
+   "id": "wd-Q123258243",
+   "qid": "Q123258243",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123258243",
+    "n": "Karl Korn",
+    "b": "1920-01-26",
+    "d": "",
+    "la": 52.3662875,
+    "lo": 9.7384148,
+    "h": 100.0,
+    "r": "Kötnerholzweg"
+   }
+  },
+  {
+   "id": "wd-Q123258429",
+   "qid": "Q123258429",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123258429",
+    "n": "Jakob-Kurt Krakauer",
+    "b": "1936-05-20",
+    "d": "",
+    "la": 52.3661566,
+    "lo": 9.7379942,
+    "h": 100.0,
+    "r": "Ohestraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123258467",
+   "qid": "Q123258467",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123258467",
+    "n": "Lotte Krakauer",
+    "b": "1937-04-08",
+    "d": "",
+    "la": 52.3661164,
+    "lo": 9.7377671,
+    "h": 100.0,
+    "r": "Ohestraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123258535",
+   "qid": "Q123258535",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123258535",
+    "n": "Auguste Kratzer",
+    "b": "1917-07-06",
+    "d": "",
+    "la": 52.3660938,
+    "lo": 9.7375335,
+    "h": 100.0,
+    "r": "Knochenhauerstraße 61, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123258551",
+   "qid": "Q123258551",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123258551",
+    "n": "Dan Kratzer",
+    "b": "1939-07-19",
+    "d": "",
+    "la": 52.3660892,
+    "lo": 9.7374155,
+    "h": 100.0,
+    "r": "Knochenhauerstraße 61, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123260144",
+   "qid": "Q123260144",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123260144",
+    "n": "Dieter Kreuzer",
+    "b": "1927-03-10",
+    "d": "",
+    "la": 52.3661164,
+    "lo": 9.7369455,
+    "h": 100.0,
+    "r": "Ohestraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123260153",
+   "qid": "Q123260153",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123260153",
+    "n": "Egon Ernst Kreuzer",
+    "b": "1920-04-23",
+    "d": "",
+    "la": 52.3661343,
+    "lo": 9.7368309,
+    "h": 100.0,
+    "r": "Ohestraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123260211",
+   "qid": "Q123260211",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123260211",
+    "n": "Sigrid Kreuzer",
+    "b": "1922-12-12",
+    "d": "",
+    "la": 52.3661832,
+    "lo": 9.7366084,
+    "h": 100.0,
+    "r": "Ohestraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123280235",
+   "qid": "Q123280235",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123280235",
+    "n": "Sigrid Lang",
+    "b": "1931-05-26",
+    "d": "",
+    "la": 52.3684069,
+    "lo": 9.7379407,
+    "h": 100.0,
+    "r": "Herschelstraße 31, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123285692",
+   "qid": "Q123285692",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123285692",
+    "n": "Werner Levy",
+    "b": "1923-04-29",
+    "d": "",
+    "la": 52.3669869,
+    "lo": 9.7393142,
+    "h": 100.0,
+    "r": "Josephstraße 22, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123292551",
+   "qid": "Q123292551",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123292551",
+    "n": "Erwin Löffler",
+    "b": "1918-05-13",
+    "d": "",
+    "la": 52.3660361,
+    "lo": 9.7377102,
+    "h": 100.0,
+    "r": "Körnerstraße 24, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123292809",
+   "qid": "Q123292809",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123292809",
+    "n": "Karl-Heinz Löwenberg",
+    "b": "1937-05-01",
+    "d": "",
+    "la": 52.3660361,
+    "lo": 9.7370024,
+    "h": 100.0,
+    "r": "Knochenhauerstraße 61, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123294070",
+   "qid": "Q123294070",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123294070",
+    "n": "Jonas Loewy",
+    "b": "1940-06-25",
+    "d": "",
+    "la": 52.3660933,
+    "lo": 9.738053,
+    "h": 100.0,
+    "r": "Ahlem"
+   }
+  },
+  {
+   "id": "wd-Q123298663",
+   "qid": "Q123298663",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123298663",
+    "n": "Dieter Meier",
+    "b": "1934-02-21",
+    "d": "",
+    "la": 52.3681339,
+    "lo": 9.7388852,
+    "h": 100.0,
+    "r": "Auf dem Emmerberge 31, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123312519",
+   "qid": "Q123312519",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123312519",
+    "n": "Erna Meyer",
+    "b": "1916-05-31",
+    "d": "",
+    "la": 52.3672205,
+    "lo": 9.7394746,
+    "h": 100.0,
+    "r": "Ahlem"
+   }
+  },
+  {
+   "id": "wd-Q123312620",
+   "qid": "Q123312620",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123312620",
+    "n": "Herta Meyer",
+    "b": "1929-02-11",
+    "d": "",
+    "la": 52.3669356,
+    "lo": 9.7394159,
+    "h": 100.0,
+    "r": "Herschelstraße 31, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123328405",
+   "qid": "Q123328405",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123328405",
+    "n": "Carla Mindus",
+    "b": "1926-11-29",
+    "d": "",
+    "la": 52.3661036,
+    "lo": 9.7383728,
+    "h": 100.0,
+    "r": "Ohestraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123328422",
+   "qid": "Q123328422",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123328422",
+    "n": "Erich Mindus",
+    "b": "1928-12-28",
+    "d": "",
+    "la": 52.3660708,
+    "lo": 9.7382679,
+    "h": 100.0,
+    "r": "Scholvinstraße 12, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123328616",
+   "qid": "Q123328616",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123328616",
+    "n": "Manfred Moritz",
+    "b": "1921-01-06",
+    "d": "",
+    "la": 52.3659529,
+    "lo": 9.7375914,
+    "h": 100.0,
+    "r": "Bergstraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123335302",
+   "qid": "Q123335302",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123335302",
+    "n": "Hans-Felix Münzer",
+    "b": "1926-02-25",
+    "d": "",
+    "la": 52.3659946,
+    "lo": 9.7367749,
+    "h": 100.0,
+    "r": "Ellernstraße 16, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123335339",
+   "qid": "Q123335339",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123335339",
+    "n": "Bela Nachenstein",
+    "b": "1941-07-17",
+    "d": "",
+    "la": 52.3686039,
+    "lo": 9.7373563,
+    "h": 100.0,
+    "r": "Körnerstraße 24, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123377086",
+   "qid": "Q123377086",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123377086",
+    "n": "Margot Plass",
+    "b": "1928-12-27",
+    "d": "",
+    "la": 52.367437,
+    "lo": 9.7398064,
+    "h": 100.0,
+    "r": "Bergstraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123377131",
+   "qid": "Q123377131",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123377131",
+    "n": "Margot Plaut",
+    "b": "1916-01-16",
+    "d": "",
+    "la": 52.3672204,
+    "lo": 9.7398277,
+    "h": 100.0,
+    "r": "Bergstraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123400091",
+   "qid": "Q123400091",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123400091",
+    "n": "Paula Rosenhoff",
+    "b": "1919-09-30",
+    "d": "",
+    "la": 52.3666086,
+    "lo": 9.7397312,
+    "h": 100.0,
+    "r": "Ohestraße 9, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123401520",
+   "qid": "Q123401520",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123401520",
+    "n": "Dieter Rosen",
+    "b": "1938-03-01",
+    "d": "",
+    "la": 52.3678017,
+    "lo": 9.7397757,
+    "h": 100.0,
+    "r": "Ohestraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123401618",
+   "qid": "Q123401618",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123401618",
+    "n": "Helmut Rosenberg",
+    "b": "1917-04-06",
+    "d": "",
+    "la": 52.3672385,
+    "lo": 9.7399456,
+    "h": 100.0,
+    "r": "Scholvinstraße 12, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123412231",
+   "qid": "Q123412231",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123412231",
+    "n": "Hans Rosenstock",
+    "b": "1925-02-15",
+    "d": "",
+    "la": 52.366417,
+    "lo": 9.7395687,
+    "h": 100.0,
+    "r": "Ahlem"
+   }
+  },
+  {
+   "id": "wd-Q123412397",
+   "qid": "Q123412397",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123412397",
+    "n": "Denny Rosswald",
+    "b": "1939-07-29",
+    "d": "",
+    "la": 52.3659897,
+    "lo": 9.7389442,
+    "h": 100.0,
+    "r": "Knochenhauerstraße 61, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123412442",
+   "qid": "Q123412442",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123412442",
+    "n": "Lotte Rothenberg",
+    "b": "1919-11-03",
+    "d": "",
+    "la": 52.3657744,
+    "lo": 9.7383336,
+    "h": 100.0,
+    "r": "Ellernstraße 16, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123413808",
+   "qid": "Q123413808",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123413808",
+    "n": "Miriam Salomon",
+    "b": "1939-05-11",
+    "d": "",
+    "la": 52.3684073,
+    "lo": 9.7392704,
+    "h": 100.0,
+    "r": "Knochenhauerstraße 61, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123474924",
+   "qid": "Q123474924",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123474924",
+    "n": "Friedrich Schuermann",
+    "b": "1921-05-23",
+    "d": "",
+    "la": 52.3668807,
+    "lo": 9.7399991,
+    "h": 100.0,
+    "r": "Stockmannstraße"
+   }
+  },
+  {
+   "id": "wd-Q123561183",
+   "qid": "Q123561183",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123561183",
+    "n": "Kurt Sommerfeld",
+    "b": "1922-02-21",
+    "d": "",
+    "la": 52.3655872,
+    "lo": 9.7372382,
+    "h": 100.0,
+    "r": "Bergstraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123561304",
+   "qid": "Q123561304",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123561304",
+    "n": "Horst Speyer",
+    "b": "1924-10-13",
+    "d": "",
+    "la": 52.3656419,
+    "lo": 9.7366557,
+    "h": 100.0,
+    "r": "Körnerstraße 24, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123578572",
+   "qid": "Q123578572",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123578572",
+    "n": "Rita Speyer",
+    "b": "1921-05-26",
+    "d": "",
+    "la": 52.3656621,
+    "lo": 9.7365423,
+    "h": 100.0,
+    "r": "Körnerstraße 24, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123578582",
+   "qid": "Q123578582",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123578582",
+    "n": "Hans Spiegel",
+    "b": "1934-03-19",
+    "d": "",
+    "la": 52.3657114,
+    "lo": 9.7363204,
+    "h": 100.0,
+    "r": "Ohestraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123578585",
+   "qid": "Q123578585",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123578585",
+    "n": "Kurt Spiegel",
+    "b": "1929-02-27",
+    "d": "",
+    "la": 52.3657405,
+    "lo": 9.7362123,
+    "h": 100.0,
+    "r": "Ohestraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123579333",
+   "qid": "Q123579333",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123579333",
+    "n": "Hilde Stein",
+    "b": "1920-10-03",
+    "d": "",
+    "la": 52.3660697,
+    "lo": 9.7354422,
+    "h": 100.0,
+    "r": "Körnerstraße 24, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123631808",
+   "qid": "Q123631808",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123631808",
+    "n": "Hans Raphael Sundheimer",
+    "b": "1937-02-09",
+    "d": "",
+    "la": 52.3680649,
+    "lo": 9.735012,
+    "h": 100.0,
+    "r": "Körnerstraße 24, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123632328",
+   "qid": "Q123632328",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123632328",
+    "n": "Ursula Tasse",
+    "b": "1923-03-31",
+    "d": "",
+    "la": 52.3684708,
+    "lo": 9.7393326,
+    "h": 100.0,
+    "r": "Ohestraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123685393",
+   "qid": "Q123685393",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123685393",
+    "n": "Levy Visser",
+    "b": "1939-08-20",
+    "d": "",
+    "la": 52.3686035,
+    "lo": 9.7394459,
+    "h": 100.0,
+    "r": "Scholvinstraße 12, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123685411",
+   "qid": "Q123685411",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123685411",
+    "n": "Rebecka Visser",
+    "b": "1939-08-20",
+    "d": "",
+    "la": 52.3685533,
+    "lo": 9.7395305,
+    "h": 100.0,
+    "r": "Scholvinstraße 12, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123722113",
+   "qid": "Q123722113",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123722113",
+    "n": "Edith Wildau",
+    "b": "1936-04-06",
+    "d": "",
+    "la": 52.3678927,
+    "lo": 9.740348,
+    "h": 100.0,
+    "r": "Bergstraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123722274",
+   "qid": "Q123722274",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123722274",
+    "n": "Günther Wildau",
+    "b": "1926-11-08",
+    "d": "",
+    "la": 52.3678244,
+    "lo": 9.7403858,
+    "h": 100.0,
+    "r": "Bergstraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123722377",
+   "qid": "Q123722377",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123722377",
+    "n": "Irmgard Wildau",
+    "b": "1933-08-16",
+    "d": "",
+    "la": 52.3677552,
+    "lo": 9.7404193,
+    "h": 100.0,
+    "r": "Bergstraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123722644",
+   "qid": "Q123722644",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123722644",
+    "n": "Kurt Wildau",
+    "b": "1931-08-04",
+    "d": "",
+    "la": 52.3676148,
+    "lo": 9.7404737,
+    "h": 100.0,
+    "r": "Bergstraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123722801",
+   "qid": "Q123722801",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123722801",
+    "n": "Lisbeth Wildau",
+    "b": "1925-03-12",
+    "d": "",
+    "la": 52.3675438,
+    "lo": 9.7404945,
+    "h": 100.0,
+    "r": "Bergstraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123723086",
+   "qid": "Q123723086",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123723086",
+    "n": "Walter Wildau",
+    "b": "1929-01-11",
+    "d": "",
+    "la": 52.3674724,
+    "lo": 9.7405109,
+    "h": 100.0,
+    "r": "Bergstraße 8, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q123746719",
+   "qid": "Q123746719",
+   "city_key": "hannover",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q123746719",
+    "n": "Heinz Pels",
+    "b": "1917-09-09",
+    "d": "",
+    "la": 52.3687459,
+    "lo": 9.7374748,
+    "h": 100.0,
+    "r": "Josephstraße 22, Hannover"
+   }
+  },
+  {
+   "id": "wd-Q136089158",
+   "qid": "Q136089158",
+   "city_key": "jever",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q136089158",
+    "n": "Wolf Weinberg",
+    "b": "1933-01-24",
+    "d": "",
+    "la": 53.573937,
+    "lo": 7.9014984,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q1365479",
+   "qid": "Q1365479",
+   "city_key": "bonn",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q154498",
+   "lamp": {
+    "id": "Q1365479",
+    "n": "Randolph von Breidbach-Bürresheim",
+    "b": "1912-08-10",
+    "d": "1945-06-13",
+    "la": 50.7354497,
+    "lo": 7.103383,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q13749183",
+   "qid": "Q13749183",
+   "city_key": "antwerpen",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q13749183",
+    "n": "Leo Kok",
+    "b": "1923-01-07",
+    "d": "1945-05-12",
+    "la": 51.2220258,
+    "lo": 4.3992139,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q1375019",
+   "qid": "Q1375019",
+   "city_key": "wien",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q7332",
+   "lamp": {
+    "id": "Q1375019",
+    "n": "Otto Abeles",
+    "b": "1879-05-01",
+    "d": "1945-05-25",
+    "la": 48.2108805,
+    "lo": 16.3572146,
+    "h": 100.0
+   }
+  },
+  {
    "id": "wd-Q137922482",
    "qid": "Q137922482",
    "city_key": "rostock",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q137922482",
     "n": "Chaja Nowak",
@@ -1340,11 +6043,8 @@
    "id": "wd-Q137922483",
    "qid": "Q137922483",
    "city_key": "rostock",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q137922483",
     "n": "Leib Nowak",
@@ -1359,11 +6059,8 @@
    "id": "wd-Q137922484",
    "qid": "Q137922484",
    "city_key": "rostock",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q137922484",
     "n": "Fanni Nowak",
@@ -1378,11 +6075,8 @@
    "id": "wd-Q137922485",
    "qid": "Q137922485",
    "city_key": "rostock",
+   "group": "restaurada_v62",
    "proof": "wikidata_victim_role:P2868=Q5883980",
-   "reviewed_for": {
-    "institutional_ids": [],
-    "death_in_1940s": true
-   },
    "lamp": {
     "id": "Q137922485",
     "n": "Isaak Nowak",
@@ -1394,17 +6088,179 @@
    }
   },
   {
+   "id": "wd-Q138547380",
+   "qid": "Q138547380",
+   "city_key": "amsterdam",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q7332",
+   "lamp": {
+    "id": "Q138547380",
+    "n": "Max Lissauer",
+    "b": "1926-10-27",
+    "d": "1945-05-31",
+    "la": 52.3659632,
+    "lo": 4.88525,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q141180710",
+   "qid": "Q141180710",
+   "city_key": "charente-maritime",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q151198",
+   "lamp": {
+    "id": "Q141180710",
+    "n": "Adrien Boudard",
+    "b": "1920-05-09",
+    "d": "1945-05-16",
+    "la": 45.9503593,
+    "lo": -0.9666667,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q141863235",
+   "qid": "Q141863235",
+   "city_key": "prag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q141863235",
+    "n": "Josef Götz",
+    "b": "1904-08-18",
+    "d": "1945-05-16",
+    "la": 50.089855,
+    "lo": 14.4124301,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q142267610",
+   "qid": "Q142267610",
+   "city_key": "amsterdam",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q7332",
+   "lamp": {
+    "id": "Q142267610",
+    "n": "Jacob Bertus de Leeuw",
+    "b": "1912-08-28",
+    "d": "1945-05-31",
+    "la": 52.3674007,
+    "lo": 4.8852189,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q142267787",
+   "qid": "Q142267787",
+   "city_key": "amsterdam",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q160175",
+   "lamp": {
+    "id": "Q142267787",
+    "n": "Mozes Gajim de Miranda",
+    "b": "1875-03-12",
+    "d": "1945-06-07",
+    "la": 52.3660222,
+    "lo": 4.8854373,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q27094441",
+   "qid": "Q27094441",
+   "city_key": "izmir",
+   "group": "restaurada_v62_corroborada",
+   "proof": "wikidata_place_of_death:P20=Q7341",
+   "lamp": {
+    "id": "Q27094441",
+    "n": "René Carasso",
+    "b": "1922-01-13",
+    "d": "",
+    "la": 38.4130893,
+    "lo": 27.13838,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q3157569",
+   "qid": "Q3157569",
+   "city_key": "lodz",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q699561",
+   "lamp": {
+    "id": "Q3157569",
+    "n": "Jacob Macznik",
+    "b": "1905-12-04",
+    "d": "1945-05-10",
+    "la": 51.7591742,
+    "lo": 19.4581536,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q4653696",
+   "qid": "Q4653696",
+   "city_key": "rotterdam",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q4653696",
+    "n": "Peter Schiff",
+    "b": "1926-09-09",
+    "d": "1945-05-31",
+    "la": 51.9241346,
+    "lo": 4.4797817,
+    "h": 100.0
+   }
+  },
+  {
+   "id": "wd-Q48880042",
+   "qid": "Q48880042",
+   "city_key": "slavicin",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q318861",
+   "lamp": {
+    "id": "Q48880042",
+    "n": "Alois Bučánek",
+    "b": "1897-09-06",
+    "d": "1945-05-09",
+    "la": 49.0890438,
+    "lo": 17.8788824,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q59284980",
+   "qid": "Q59284980",
+   "city_key": "berlin",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_victim_role:P2868=Q5883980",
+   "lamp": {
+    "id": "Q59284980",
+    "n": "Charlotte Gutmann",
+    "b": "1908-03-06",
+    "d": "1945-08-17",
+    "la": 52.5167264,
+    "lo": 13.4080267,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
    "id": "wd-Q85656555",
    "qid": "Q85656555",
    "city_key": "berlin",
+   "group": "restaurada_v62",
    "proof": "wikidata_manner_of_death:P1196=Q149086+P793=Q2763",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7571",
-     "P7624"
-    ],
-    "death_in_1940s": false
-   },
    "lamp": {
     "id": "Q85656555",
     "n": "Norbert Winter",
@@ -1419,13 +6275,8 @@
    "id": "wd-Q85656556",
    "qid": "Q85656556",
    "city_key": "berlin",
+   "group": "restaurada_v62",
    "proof": "wikidata_manner_of_death:P1196=Q149086+P793=Q2763",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7624"
-    ],
-    "death_in_1940s": false
-   },
    "lamp": {
     "id": "Q85656556",
     "n": "Rudolf Winter",
@@ -1440,13 +6291,8 @@
    "id": "wd-Q85656586",
    "qid": "Q85656586",
    "city_key": "berlin",
+   "group": "restaurada_v62",
    "proof": "wikidata_manner_of_death:P1196=Q149086+P793=Q2763",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7624"
-    ],
-    "death_in_1940s": false
-   },
    "lamp": {
     "id": "Q85656586",
     "n": "Johanna Winterfeld",
@@ -1461,13 +6307,8 @@
    "id": "wd-Q85656589",
    "qid": "Q85656589",
    "city_key": "berlin",
+   "group": "restaurada_v62",
    "proof": "wikidata_manner_of_death:P1196=Q149086+P793=Q2763",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7624"
-    ],
-    "death_in_1940s": false
-   },
    "lamp": {
     "id": "Q85656589",
     "n": "Erika Winterfeldt",
@@ -1482,13 +6323,8 @@
    "id": "wd-Q85656590",
    "qid": "Q85656590",
    "city_key": "berlin",
+   "group": "restaurada_v62",
    "proof": "wikidata_manner_of_death:P1196=Q149086+P793=Q2763",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7624"
-    ],
-    "death_in_1940s": false
-   },
    "lamp": {
     "id": "Q85656590",
     "n": "Walter Winterfeldt",
@@ -1503,13 +6339,8 @@
    "id": "wd-Q85656601",
    "qid": "Q85656601",
    "city_key": "berlin",
+   "group": "restaurada_v62",
    "proof": "wikidata_manner_of_death:P1196=Q149086+P793=Q2763",
-   "reviewed_for": {
-    "institutional_ids": [
-     "P7624"
-    ],
-    "death_in_1940s": false
-   },
    "lamp": {
     "id": "Q85656601",
     "n": "Klaus Winterfeldt",
@@ -1519,103 +6350,101 @@
     "lo": 13.4082597,
     "h": 100.0
    }
+  },
+  {
+   "id": "wd-Q900031",
+   "qid": "Q900031",
+   "city_key": "budapest",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q7341",
+   "lamp": {
+    "id": "Q900031",
+    "n": "Miklós Czinczár",
+    "b": "1893-05-04",
+    "d": "1945-05-09",
+    "la": 47.5050438,
+    "lo": 19.028663,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q95098162",
+   "qid": "Q95098162",
+   "city_key": "prag",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q318861",
+   "lamp": {
+    "id": "Q95098162",
+    "n": "Rudolf Buchtela",
+    "b": "1895-06-02",
+    "d": "1945-05-16",
+    "la": 50.089754,
+    "lo": 14.4163353,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q95212255",
+   "qid": "Q95212255",
+   "city_key": "kardasova-recice",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q318861",
+   "lamp": {
+    "id": "Q95212255",
+    "n": "Karel Klaška",
+    "b": "1892-06-26",
+    "d": "1945-05-12",
+    "la": 49.1838055,
+    "lo": 14.8507676,
+    "h": 100.0,
+    "t": "n"
+   }
+  },
+  {
+   "id": "wd-Q95389671",
+   "qid": "Q95389671",
+   "city_key": "liban",
+   "group": "restaurada_1945",
+   "proof": "wikidata_1945_place_of_death:P20=Q318861",
+   "lamp": {
+    "id": "Q95389671",
+    "n": "Josef Nájemník",
+    "b": "1890-12-06",
+    "d": "1945-05-11",
+    "la": 50.3862295,
+    "lo": 15.2138235,
+    "h": 100.0,
+    "t": "n"
+   }
   }
  ],
  "cities": {
-  "plettenberg": {
+  "charente-maritime": {
    "index": {
-    "k": "plettenberg",
-    "q": "Q5542",
-    "c": "Plettenberg",
-    "la": 51.2120597,
-    "lo": 7.8774078,
-    "n": 1,
-    "r": 40.0,
-    "a": "osm",
-    "nn": 1
-   },
-   "after": "loef",
-   "meta": {
-    "ciudad": "Plettenberg",
-    "ciudad_en": "Plettenberg",
-    "ciudad_qid": "Q5542",
-    "lat": 51.2120597,
-    "lon": 7.8774078,
-    "ancla": {
-     "osm": "way/33138661",
-     "name": "Rathaus Plettenberg",
-     "amenity": "townhall",
-     "addr": "Grünestraße 12",
-     "coord_fuente": "OSM way/33138661 (amenity=townhall), © OpenStreetMap contributors (ODbL 1.0); a 418 m de la coordenada de Wikidata"
-    },
-    "fuente": "Wikidata (CC0 1.0): personas sin placa en el mapa, con residencia (P551) = Plettenberg (Q5542) o un barrio o distrito suyo (P131); y 1 personas sin ninguna residencia en Wikidata cuyo lugar de nacimiento (P19) es Plettenberg o un barrio suyo (lámparas «Nació en», t = n). Solo nombre, fechas y Q-id.",
-    "licencia": {
-     "personas": "CC0 1.0 (Wikidata)",
-     "ancla": "© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"
-    },
-    "posicion": "La lámpara marca la ciudad, no la casa: Wikidata no da la calle. 1 anillos cada 8 m alrededor del ayuntamiento, de 40 a 40 m, a 100 m de altura; por apellido; ningún hueco a menos de 60 m de una placa.",
-    "modo": "todos",
-    "sp": 8.0,
-    "h": 100.0,
-    "r_in": 40.0,
-    "r_max": 40.0,
-    "rings": 1,
-    "clear": 60.0,
-    "letras": [
-     {
-      "k": "S",
-      "ring": 0,
-      "r": 40.0
-     }
-    ],
-    "generado": "2026-12-21",
-    "version": 59,
-    "n": 1,
-    "nv": 0,
-    "nn": 1,
-    "key": "plettenberg"
-   },
-   "informe": {
-    "qid": "Q5542",
-    "ciudad": "Plettenberg",
-    "lamparas": 1,
-    "residencia": 0,
-    "nacimiento": 1,
-    "ids_unicos": 1,
-    "huecos_saltados": 0,
-    "min_a_placa_m": 188.3,
-    "r_max_m": 40.0,
-    "anillos": 1,
-    "ancla": "osm",
-    "wikidata_residencia": 1,
-    "wikidata_nacimiento": 1,
-    "excl_dup_placa": 1
-   }
-  },
-  "somma-lombardo": {
-   "index": {
-    "k": "somma-lombardo",
-    "q": "Q40588",
-    "c": "Somma Lombardo",
-    "la": 45.683333,
-    "lo": 8.7,
+    "k": "charente-maritime",
+    "q": "Q3278",
+    "c": "Charente-Maritime",
+    "la": 45.95,
+    "lo": -0.96666666666667,
     "n": 1,
     "r": 40.0,
     "a": "wikidata",
     "nn": 1
    },
-   "after": "schwaebisch-gmuend",
+   "after": "zelezna-ruda",
    "meta": {
-    "ciudad": "Somma Lombardo",
-    "ciudad_en": "Somma Lombardo",
-    "ciudad_qid": "Q40588",
-    "lat": 45.683333,
-    "lon": 8.7,
+    "ciudad": "Charente-Maritime",
+    "ciudad_en": "Charente-Maritime",
+    "ciudad_qid": "Q3278",
+    "lat": 45.95,
+    "lon": -0.96666666666667,
     "ancla": {
-     "wikidata_coord": "Q40588",
-     "coord_fuente": "Wikidata P625 de Q40588 (CC0): no hay ayuntamiento en OSM a menos de 1500 m"
+     "wikidata_coord": "Q3278",
+     "coord_fuente": "Wikidata P625 de Q3278 (CC0): no hay ayuntamiento en OSM a menos de 1500 m"
     },
-    "fuente": "Wikidata (CC0 1.0): personas sin placa en el mapa, con residencia (P551) = Somma Lombardo (Q40588) o un barrio o distrito suyo (P131); y 1 personas sin ninguna residencia en Wikidata cuyo lugar de nacimiento (P19) es Somma Lombardo o un barrio suyo (lámparas «Nació en», t = n). Solo nombre, fechas y Q-id.",
+    "fuente": "Wikidata (CC0 1.0): personas sin placa en el mapa, con residencia (P551) = Charente-Maritime (Q3278) o un barrio o distrito suyo (P131); y 1 personas sin ninguna residencia en Wikidata cuyo lugar de nacimiento (P19) es Charente-Maritime o un barrio suyo (lámparas «Nació en», t = n). Solo nombre, fechas y Q-id.",
     "licencia": {
      "personas": "CC0 1.0 (Wikidata)",
      "ancla": "Wikidata P625 (CC0 1.0): sin ayuntamiento en OSM cerca"
@@ -1630,7 +6459,7 @@
     "clear": 60.0,
     "letras": [
      {
-      "k": "M",
+      "k": "B",
       "ring": 0,
       "r": 40.0
      }
@@ -1640,11 +6469,418 @@
     "n": 1,
     "nv": 0,
     "nn": 1,
-    "key": "somma-lombardo"
+    "key": "charente-maritime"
    },
    "informe": {
-    "qid": "Q40588",
-    "ciudad": "Somma Lombardo",
+    "qid": "Q3278",
+    "ciudad": "Charente-Maritime",
+    "lamparas": 1,
+    "residencia": 0,
+    "nacimiento": 1,
+    "ids_unicos": 1,
+    "huecos_saltados": 0,
+    "min_a_placa_m": 1000000000.0,
+    "r_max_m": 40.0,
+    "anillos": 1,
+    "ancla": "wikidata",
+    "wikidata_residencia": 0,
+    "wikidata_nacimiento": 1,
+    "excl_dup_placa": 0
+   }
+  },
+  "fuerstenwalde": {
+   "index": {
+    "k": "fuerstenwalde",
+    "q": "Q16064",
+    "c": "Fürstenwalde",
+    "la": 52.3669239,
+    "lo": 14.0618608,
+    "n": 1,
+    "r": 40.0,
+    "a": "osm",
+    "nn": 1
+   },
+   "after": "niedermerz",
+   "meta": {
+    "ciudad": "Fürstenwalde",
+    "ciudad_en": "Fürstenwalde",
+    "ciudad_qid": "Q16064",
+    "lat": 52.3669239,
+    "lon": 14.0618608,
+    "ancla": {
+     "osm": "way/179609567",
+     "name": "Stadtverwaltung",
+     "amenity": "townhall",
+     "addr": "Am Nordstern 1",
+     "coord_fuente": "OSM way/179609567 (amenity=townhall), © OpenStreetMap contributors (ODbL 1.0); a 328 m de la coordenada de Wikidata"
+    },
+    "fuente": "Wikidata (CC0 1.0): personas sin placa en el mapa, con residencia (P551) = Fürstenwalde (Q16064) o un barrio o distrito suyo (P131); y 1 personas sin ninguna residencia en Wikidata cuyo lugar de nacimiento (P19) es Fürstenwalde o un barrio suyo (lámparas «Nació en», t = n). Solo nombre, fechas y Q-id.",
+    "licencia": {
+     "personas": "CC0 1.0 (Wikidata)",
+     "ancla": "© OpenStreetMap contributors, ODbL 1.0 (https://www.openstreetmap.org/copyright)"
+    },
+    "posicion": "La lámpara marca la ciudad, no la casa: Wikidata no da la calle. 1 anillos cada 8 m alrededor del ayuntamiento, de 40 a 40 m, a 100 m de altura; por apellido; ningún hueco a menos de 60 m de una placa.",
+    "modo": "todos",
+    "sp": 8.0,
+    "h": 100.0,
+    "r_in": 40.0,
+    "r_max": 40.0,
+    "rings": 1,
+    "clear": 60.0,
+    "letras": [
+     {
+      "k": "K",
+      "ring": 0,
+      "r": 40.0
+     }
+    ],
+    "generado": "2026-12-21",
+    "version": 59,
+    "n": 1,
+    "nv": 0,
+    "nn": 1,
+    "key": "fuerstenwalde"
+   },
+   "informe": {
+    "qid": "Q16064",
+    "ciudad": "Fürstenwalde",
+    "lamparas": 1,
+    "residencia": 0,
+    "nacimiento": 1,
+    "ids_unicos": 1,
+    "huecos_saltados": 0,
+    "min_a_placa_m": 490.32,
+    "r_max_m": 40.0,
+    "anillos": 1,
+    "ancla": "osm",
+    "wikidata_residencia": 0,
+    "wikidata_nacimiento": 1,
+    "excl_dup_placa": 0
+   }
+  },
+  "izmir": {
+   "index": {
+    "k": "izmir",
+    "q": "Q35997",
+    "c": "Izmir",
+    "en": "İzmir",
+    "la": 38.41273,
+    "lo": 27.13838,
+    "n": 1,
+    "r": 40.0,
+    "a": "wikidata",
+    "nn": 1
+   },
+   "after": "wilhelmow",
+   "meta": {
+    "ciudad": "Izmir",
+    "ciudad_en": "İzmir",
+    "ciudad_qid": "Q35997",
+    "lat": 38.41273,
+    "lon": 27.13838,
+    "ancla": {
+     "wikidata_coord": "Q35997",
+     "coord_fuente": "Wikidata P625 de Q35997 (CC0): no hay ayuntamiento en OSM a menos de 1500 m"
+    },
+    "fuente": "Wikidata (CC0 1.0): personas sin placa en el mapa, con residencia (P551) = Izmir (Q35997) o un barrio o distrito suyo (P131); y 1 personas sin ninguna residencia en Wikidata cuyo lugar de nacimiento (P19) es Izmir o un barrio suyo (lámparas «Nació en», t = n). Solo nombre, fechas y Q-id.",
+    "licencia": {
+     "personas": "CC0 1.0 (Wikidata)",
+     "ancla": "Wikidata P625 (CC0 1.0): sin ayuntamiento en OSM cerca"
+    },
+    "posicion": "La lámpara marca la ciudad, no la casa: Wikidata no da la calle. 1 anillos cada 8 m alrededor del ayuntamiento, de 40 a 40 m, a 100 m de altura; por apellido; ningún hueco a menos de 60 m de una placa.",
+    "modo": "todos",
+    "sp": 8.0,
+    "h": 100.0,
+    "r_in": 40.0,
+    "r_max": 40.0,
+    "rings": 1,
+    "clear": 60.0,
+    "letras": [
+     {
+      "k": "C",
+      "ring": 0,
+      "r": 40.0
+     }
+    ],
+    "generado": "2026-12-21",
+    "version": 59,
+    "n": 1,
+    "nv": 0,
+    "nn": 1,
+    "key": "izmir"
+   },
+   "informe": {
+    "qid": "Q35997",
+    "ciudad": "Izmir",
+    "lamparas": 1,
+    "residencia": 0,
+    "nacimiento": 1,
+    "ids_unicos": 1,
+    "huecos_saltados": 0,
+    "min_a_placa_m": 1000000000.0,
+    "r_max_m": 40.0,
+    "anillos": 1,
+    "ancla": "wikidata",
+    "wikidata_residencia": 0,
+    "wikidata_nacimiento": 1,
+    "excl_dup_placa": 0
+   }
+  },
+  "laznow": {
+   "index": {
+    "k": "laznow",
+    "q": "Q8080570",
+    "c": "Łaznów",
+    "la": 51.6333,
+    "lo": 19.8,
+    "n": 1,
+    "r": 40.0,
+    "a": "wikidata",
+    "nn": 1
+   },
+   "after": "bardo",
+   "meta": {
+    "ciudad": "Łaznów",
+    "ciudad_en": "Łaznów",
+    "ciudad_qid": "Q8080570",
+    "lat": 51.6333,
+    "lon": 19.8,
+    "ancla": {
+     "wikidata_coord": "Q8080570",
+     "coord_fuente": "Wikidata P625 de Q8080570 (CC0): no hay ayuntamiento en OSM a menos de 1500 m"
+    },
+    "fuente": "Wikidata (CC0 1.0): personas sin placa en el mapa, con residencia (P551) = Łaznów (Q8080570) o un barrio o distrito suyo (P131); y 1 personas sin ninguna residencia en Wikidata cuyo lugar de nacimiento (P19) es Łaznów o un barrio suyo (lámparas «Nació en», t = n). Solo nombre, fechas y Q-id.",
+    "licencia": {
+     "personas": "CC0 1.0 (Wikidata)",
+     "ancla": "Wikidata P625 (CC0 1.0): sin ayuntamiento en OSM cerca"
+    },
+    "posicion": "La lámpara marca la ciudad, no la casa: Wikidata no da la calle. 1 anillos cada 8 m alrededor del ayuntamiento, de 40 a 40 m, a 100 m de altura; por apellido; ningún hueco a menos de 60 m de una placa.",
+    "modo": "todos",
+    "sp": 8.0,
+    "h": 100.0,
+    "r_in": 40.0,
+    "r_max": 40.0,
+    "rings": 1,
+    "clear": 60.0,
+    "letras": [
+     {
+      "k": "J",
+      "ring": 0,
+      "r": 40.0
+     }
+    ],
+    "generado": "2026-12-21",
+    "version": 59,
+    "n": 1,
+    "nv": 0,
+    "nn": 1,
+    "key": "laznow"
+   },
+   "informe": {
+    "qid": "Q8080570",
+    "ciudad": "Łaznów",
+    "lamparas": 1,
+    "residencia": 0,
+    "nacimiento": 1,
+    "ids_unicos": 1,
+    "huecos_saltados": 0,
+    "min_a_placa_m": 1000000000.0,
+    "r_max_m": 40.0,
+    "anillos": 1,
+    "ancla": "wikidata",
+    "wikidata_residencia": 0,
+    "wikidata_nacimiento": 1,
+    "excl_dup_placa": 0
+   }
+  },
+  "miekisz-stary": {
+   "index": {
+    "k": "miekisz-stary",
+    "q": "Q11783970",
+    "c": "Miękisz Stary",
+    "la": 50.016667,
+    "lo": 22.95,
+    "n": 1,
+    "r": 40.0,
+    "a": "wikidata",
+    "nn": 1
+   },
+   "after": "maliszow",
+   "meta": {
+    "ciudad": "Miękisz Stary",
+    "ciudad_en": "Miękisz Stary",
+    "ciudad_qid": "Q11783970",
+    "lat": 50.016667,
+    "lon": 22.95,
+    "ancla": {
+     "wikidata_coord": "Q11783970",
+     "coord_fuente": "Wikidata P625 de Q11783970 (CC0): no hay ayuntamiento en OSM a menos de 1500 m"
+    },
+    "fuente": "Wikidata (CC0 1.0): personas sin placa en el mapa, con residencia (P551) = Miękisz Stary (Q11783970) o un barrio o distrito suyo (P131); y 1 personas sin ninguna residencia en Wikidata cuyo lugar de nacimiento (P19) es Miękisz Stary o un barrio suyo (lámparas «Nació en», t = n). Solo nombre, fechas y Q-id.",
+    "licencia": {
+     "personas": "CC0 1.0 (Wikidata)",
+     "ancla": "Wikidata P625 (CC0 1.0): sin ayuntamiento en OSM cerca"
+    },
+    "posicion": "La lámpara marca la ciudad, no la casa: Wikidata no da la calle. 1 anillos cada 8 m alrededor del ayuntamiento, de 40 a 40 m, a 100 m de altura; por apellido; ningún hueco a menos de 60 m de una placa.",
+    "modo": "todos",
+    "sp": 8.0,
+    "h": 100.0,
+    "r_in": 40.0,
+    "r_max": 40.0,
+    "rings": 1,
+    "clear": 60.0,
+    "letras": [
+     {
+      "k": "Z",
+      "ring": 0,
+      "r": 40.0
+     }
+    ],
+    "generado": "2026-12-21",
+    "version": 59,
+    "n": 1,
+    "nv": 0,
+    "nn": 1,
+    "key": "miekisz-stary"
+   },
+   "informe": {
+    "qid": "Q11783970",
+    "ciudad": "Miękisz Stary",
+    "lamparas": 1,
+    "residencia": 0,
+    "nacimiento": 1,
+    "ids_unicos": 1,
+    "huecos_saltados": 0,
+    "min_a_placa_m": 1000000000.0,
+    "r_max_m": 40.0,
+    "anillos": 1,
+    "ancla": "wikidata",
+    "wikidata_residencia": 0,
+    "wikidata_nacimiento": 1,
+    "excl_dup_placa": 0
+   }
+  },
+  "pnovany": {
+   "index": {
+    "k": "pnovany",
+    "q": "Q2184581",
+    "c": "Pňovany",
+    "la": 49.77899,
+    "lo": 13.121809,
+    "n": 1,
+    "r": 40.0,
+    "a": "wikidata",
+    "nn": 1
+   },
+   "after": "kdousov",
+   "meta": {
+    "ciudad": "Pňovany",
+    "ciudad_en": "Pňovany",
+    "ciudad_qid": "Q2184581",
+    "lat": 49.77899,
+    "lon": 13.121809,
+    "ancla": {
+     "wikidata_coord": "Q2184581",
+     "coord_fuente": "Wikidata P625 de Q2184581 (CC0): no hay ayuntamiento en OSM a menos de 1500 m"
+    },
+    "fuente": "Wikidata (CC0 1.0): personas sin placa en el mapa, con residencia (P551) = Pňovany (Q2184581) o un barrio o distrito suyo (P131); y 1 personas sin ninguna residencia en Wikidata cuyo lugar de nacimiento (P19) es Pňovany o un barrio suyo (lámparas «Nació en», t = n). Solo nombre, fechas y Q-id.",
+    "licencia": {
+     "personas": "CC0 1.0 (Wikidata)",
+     "ancla": "Wikidata P625 (CC0 1.0): sin ayuntamiento en OSM cerca"
+    },
+    "posicion": "La lámpara marca la ciudad, no la casa: Wikidata no da la calle. 1 anillos cada 8 m alrededor del ayuntamiento, de 40 a 40 m, a 100 m de altura; por apellido; ningún hueco a menos de 60 m de una placa.",
+    "modo": "todos",
+    "sp": 8.0,
+    "h": 100.0,
+    "r_in": 40.0,
+    "r_max": 40.0,
+    "rings": 1,
+    "clear": 60.0,
+    "letras": [
+     {
+      "k": "D",
+      "ring": 0,
+      "r": 40.0
+     }
+    ],
+    "generado": "2026-12-21",
+    "version": 59,
+    "n": 1,
+    "nv": 0,
+    "nn": 1,
+    "key": "pnovany"
+   },
+   "informe": {
+    "qid": "Q2184581",
+    "ciudad": "Pňovany",
+    "lamparas": 1,
+    "residencia": 0,
+    "nacimiento": 1,
+    "ids_unicos": 1,
+    "huecos_saltados": 0,
+    "min_a_placa_m": 1000000000.0,
+    "r_max_m": 40.0,
+    "anillos": 1,
+    "ancla": "wikidata",
+    "wikidata_residencia": 0,
+    "wikidata_nacimiento": 1,
+    "excl_dup_placa": 0
+   }
+  },
+  "swjahel": {
+   "index": {
+    "k": "swjahel",
+    "q": "Q149024",
+    "c": "Swjahel",
+    "en": "Zviahel",
+    "la": 50.583333,
+    "lo": 27.633333,
+    "n": 1,
+    "r": 40.0,
+    "a": "wikidata",
+    "nn": 1
+   },
+   "after": "poreba",
+   "meta": {
+    "ciudad": "Swjahel",
+    "ciudad_en": "Zviahel",
+    "ciudad_qid": "Q149024",
+    "lat": 50.583333,
+    "lon": 27.633333,
+    "ancla": {
+     "wikidata_coord": "Q149024",
+     "coord_fuente": "Wikidata P625 de Q149024 (CC0): no hay ayuntamiento en OSM a menos de 1500 m"
+    },
+    "fuente": "Wikidata (CC0 1.0): personas sin placa en el mapa, con residencia (P551) = Swjahel (Q149024) o un barrio o distrito suyo (P131); y 1 personas sin ninguna residencia en Wikidata cuyo lugar de nacimiento (P19) es Swjahel o un barrio suyo (lámparas «Nació en», t = n). Solo nombre, fechas y Q-id.",
+    "licencia": {
+     "personas": "CC0 1.0 (Wikidata)",
+     "ancla": "Wikidata P625 (CC0 1.0): sin ayuntamiento en OSM cerca"
+    },
+    "posicion": "La lámpara marca la ciudad, no la casa: Wikidata no da la calle. 1 anillos cada 8 m alrededor del ayuntamiento, de 40 a 40 m, a 100 m de altura; por apellido; ningún hueco a menos de 60 m de una placa.",
+    "modo": "todos",
+    "sp": 8.0,
+    "h": 100.0,
+    "r_in": 40.0,
+    "r_max": 40.0,
+    "rings": 1,
+    "clear": 60.0,
+    "letras": [
+     {
+      "k": "J",
+      "ring": 0,
+      "r": 40.0
+     }
+    ],
+    "generado": "2026-12-21",
+    "version": 59,
+    "n": 1,
+    "nv": 0,
+    "nn": 1,
+    "key": "swjahel"
+   },
+   "informe": {
+    "qid": "Q149024",
+    "ciudad": "Swjahel",
     "lamparas": 1,
     "residencia": 0,
     "nacimiento": 1,

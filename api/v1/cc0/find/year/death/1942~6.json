@@ -1,14 +1,10 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":24289,
+"count":24284,
 "kind":"death",
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":6,
 "pages":7,
 "rows":[
-["wd-Q95117572","Rivka Tannenbaum",1890,1942,"Vernichtungslager Kulmhof","tan"],
-["wd-Q94976135","Rivka Veitzman",1904,1942,"KZ Majdanek","ve"],
-["wd-Q94976493","Rivka Zilbershtein",1883,1942,"KZ Majdanek","zi"],
-["wd-Q104208210","Robert Adler",1882,1942,"Terezín","adl"],
 ["wd-Q104209485","Robert Altschul",1884,1942,"Łódź","alt"],
 ["wd-Q106819510","Robert Arnold",1882,1942,null,"ar"],
 ["wd-Q104210480","Robert Asch",1864,1942,"Terezín","as"],
@@ -3556,7 +3552,6 @@
 ["wd-Q106822277","Walter Weltsch",1901,1942,null,"wel"],
 ["wd-Q104545259","Wanda Flatow",1879,1942,"Konzentrationslager Theresienstadt","fla"],
 ["wd-Q104699925","Wanda Hamburger",1860,1942,"Ghetto Theresienstadt","ham"],
-["wd-Q2344364","Wassyl Bandera",1915,1942,null,"ban"],
 ["wd-Q104446334","Werner Eichbaum",1907,1942,"Łódź","eic"],
 ["wd-Q136709671","Werner Paul Robert Dalen",1879,1942,"Łódź","da"],
 ["wd-Q9372070","Werner Rosenthal",1870,1942,null,"rosent"],
@@ -4004,6 +3999,11 @@
 ["wd-Q95124625","Yoel Rutenberg",1895,1942,"KZ Majdanek","ru"],
 ["wd-Q95109794","Yona Mandeltort",1880,1942,"KZ Majdanek","man"],
 ["wd-Q95126877","Yona Peltzman",1901,1942,"Kopytschynzi","pel"],
-["wd-Q95125831","Yosef Bergavir",1914,1942,"Vernichtungslager Treblinka","berga"]
+["wd-Q95125831","Yosef Bergavir",1914,1942,"Vernichtungslager Treblinka","berga"],
+["wd-Q95115450","Yosef Donenfeld",1880,1942,"Transnistrien","do"],
+["wd-Q95108913","Yosef Fales",1921,1942,"Vernichtungslager Treblinka","fal"],
+["wd-Q95114758","Yosef Farbshtein",null,1942,"Warschau","far"],
+["wd-Q94976932","Yosef Fas",1924,1942,"Krakau","fas"],
+["wd-Q94976549","Yosef Fein",1903,1942,"Pinsk","fei"]
 ],
 "year":1942}

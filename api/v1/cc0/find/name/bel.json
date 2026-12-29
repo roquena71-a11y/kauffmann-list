@@ -2,6 +2,7 @@
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "prefix":"bel",
 "rows":[
+["bela","wd-Q110305497","Béla Abraham",1940,null,null,"ab"],
 ["bela","wd-Q105465178","Bela Adalbert Klein",1893,null,null,"klein_"],
 ["bela","wd-Q19702917","Béla Ágai",1871,1944,null,"ag"],
 ["bela","wd-Q104657789","Bela Albert Gerber",1884,null,null,"ger"],
@@ -15,6 +16,7 @@
 ["bela","wd-Q104447950","Bela Drechslerová",1875,null,null,"dr"],
 ["bela","wd-Q104544626","Bela Engler",1871,1942,"Konzentrationslager Theresienstadt","en"],
 ["bela","wd-Q104545711","Béla Fabian",1879,null,null,"fab"],
+["bela","wd-Q106469457","Bela Farkas",1895,1945,"KZ Dachau","far"],
 ["bela","wd-Q94976376","Bela Federman",1899,1942,"Vernichtungslager Treblinka","fed"],
 ["bela","wd-Q94976078","Bela Fogel",1912,1941,"Lwiw","fo"],
 ["bela","wd-Q104548509","Béla Folkmann",1895,null,null,"fo"],
@@ -38,6 +40,7 @@
 ["bela","wd-Q104806464","Bela Mathel Jachnow",1939,null,null,"jac"],
 ["bela","wd-Q18715179","Béla Mészöly Munkás",1889,1942,null,"mun"],
 ["bela","wd-Q95115167","Bela Mitelis",1907,1943,"KZ Auschwitz","mi"],
+["bela","wd-Q123335339","Bela Nachenstein",1941,null,null,"na"],
 ["bela","wd-Q106475625","Bela Neumann",1896,null,null,"neuman"],
 ["bela","wd-Q95123868","Bela Nirnberg",1908,1941,"Ghetto Litzmannstadt","ni"],
 ["bela","wd-Q104181254","Béla Ormos",1899,1945,"KZ Mauthausen","or"],

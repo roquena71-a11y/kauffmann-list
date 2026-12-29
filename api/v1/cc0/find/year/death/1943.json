@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":16014,
+"count":16011,
 "kind":"death",
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
@@ -852,7 +852,6 @@
 ["wd-Q105638474","Anastasie Wertheimerová",1854,1943,"Konzentrationslager Theresienstadt","wer"],
 ["wd-Q95122319","Anchel Preshov",1881,1943,"KZ Auschwitz","pre"],
 ["wd-Q104806625","Anděla Jeitelesová",1920,1943,"KZ Auschwitz","je"],
-["wd-Q2847231","André Baur",1904,1943,null,"baur"],
 ["wd-Q133264916","André Lévy",1921,1943,null,"levy"],
 ["wd-Q138357156","André Menist",1884,1943,null,"men"],
 ["wd-Q104219702","Andrea Bauerová",1932,1943,"Terezín","baur"],
@@ -1114,7 +1113,6 @@
 ["wd-Q142199854","Anne Riffaud",1898,1943,null,"rif"],
 ["wd-Q105355139","Annemarie Kaufmann",1922,1943,"Konzentrationslager Theresienstadt","kau"],
 ["wd-Q105566498","Annemarie Neumannová",1918,1943,"Konzentrationslager Theresienstadt","neuman"],
-["wd-Q105361392","Anni Leuwer",1871,1943,"Konzentrationslager Theresienstadt","leu"],
 ["wd-Q136469535","Annie Biegel",1889,1943,"Durchgangslager Westerbork","bie"],
 ["wd-Q138510911","Annie Fanny, Dahl",1890,1943,"KZ Auschwitz","da"],
 ["wd-Q142272087","Annie Gerzon",1934,1943,null,"ger"],
@@ -4004,6 +4002,8 @@
 ["wd-Q105520011","Ernst Kellner",1866,1943,"Konzentrationslager Theresienstadt","ke"],
 ["wd-Q105523802","Ernst Kohn",1902,1943,"Kleine Festung Theresienstadt","kohn_"],
 ["wd-Q105356263","Ernst Kraft",1888,1943,"Konzentrationslager Theresienstadt","kraf"],
-["wd-Q105527127","Ernst Kraus",1915,1943,"KZ Auschwitz","kraus_"]
+["wd-Q105527127","Ernst Kraus",1915,1943,"KZ Auschwitz","kraus_"],
+["wd-Q105464197","Ernst Levy",1885,1943,"Konzentrationslager Theresienstadt","levy"],
+["wd-Q105466713","Ernst Lieser",1873,1943,"Konzentrationslager Theresienstadt","lie"]
 ],
 "year":1943}

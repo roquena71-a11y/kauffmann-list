@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":24289,
+"count":24284,
 "kind":"death",
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":2,
@@ -305,7 +305,6 @@
 ["wd-Q106821516","Dinah Pollak",1936,1942,null,"pollak"],
 ["wd-Q105503740","Dine Schwager",1860,1942,"Konzentrationslager Theresienstadt","schwag"],
 ["wd-Q105366964","Dittmar Maretzki",1870,1942,"Konzentrationslager Theresienstadt","mare"],
-["wd-Q9208010","Dmytro Jaciw",1907,1942,null,"jac"],
 ["wd-Q95109053","Doba Falatitzki",1895,1942,"KZ Auschwitz","fal"],
 ["wd-Q94976165","Doba Futerman",1890,1942,"Pinsk","fut"],
 ["wd-Q1233246","Dobiesław Doborzyński",1904,1942,null,"do"],
@@ -4004,6 +4003,7 @@
 ["wd-Q95110968","Gitel Pshezhetzki",1890,1942,"Sokołów Podlaski","ps"],
 ["wd-Q95109947","Gitil Fas",1924,1942,"Krakau","fas"],
 ["wd-Q95107627","Gitil Guterman",1924,1942,"Vernichtungslager Treblinka","gute"],
-["wd-Q94975618","Gitlya Gibershtein",1920,1942,"Vernichtungslager Treblinka","gi"]
+["wd-Q94975618","Gitlya Gibershtein",1920,1942,"Vernichtungslager Treblinka","gi"],
+["wd-Q104410075","Gitta Braun",1873,1942,"Konzentrationslager Theresienstadt","brau"]
 ],
 "year":1942}

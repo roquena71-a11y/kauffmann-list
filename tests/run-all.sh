@@ -51,6 +51,8 @@ tail -1 /tmp/kl-ciclo.log
 "$PYTHON" tests/suppressed-mutation-check.py
 # Fase 0 B1/B2: nadie figura como muerto en la persecución solo por un ID institucional o solo por una fecha
 "$PYTHON" tests/prueba-muerte-check.py
+"$PYTHON" tests/prueba-muerte-mutation-check.py
+"$PYTHON" -m pipeline.prueba_muerte.generar --check
 # Fase 0: las 2.045 placas de socios siguen en 2D y en loadFull() (desde data/v38) sin publicar sus archivos de origen; < 103.614 falla
 "$PYTHON" tests/socios-mapa-check.py
 # v63: actualización desde el service worker de v62 (SW activo) y respaldo del 3D si falta lite.json

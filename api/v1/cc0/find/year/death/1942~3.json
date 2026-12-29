@@ -1,11 +1,10 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":24289,
+"count":24284,
 "kind":"death",
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":3,
 "pages":7,
 "rows":[
-["wd-Q104410075","Gitta Braun",1873,1942,"Konzentrationslager Theresienstadt","brau"],
 ["wd-Q104651738","Gitta Freudenthal",1874,1942,"Konzentrationslager Theresienstadt","freud"],
 ["wd-Q105455061","Gitta Oppenheimer",1858,1942,"Konzentrationslager Theresienstadt","op"],
 ["wd-Q105459337","Gitta Strauss",1859,1942,"Konzentrationslager Theresienstadt","strau"],
@@ -2756,7 +2755,6 @@
 ["wd-Q105471986","Jakob Rappaport",1866,1942,"Konzentrationslager Theresienstadt","rap"],
 ["wd-Q105472099","Jakob Reich",1862,1942,"Konzentrationslager Theresienstadt","reic"],
 ["wd-Q105457051","Jakob Robert",1876,1942,"Konzentrationslager Theresienstadt","rob"],
-["wd-Q105512425","Jakob Robert",1858,1942,"Konzentrationslager Theresienstadt","rob"],
 ["wd-Q105387872","Jakob Rosenberg",1862,1942,"Konzentrationslager Theresienstadt","rosenb"],
 ["wd-Q105472894","Jakob Rosenheck",1873,1942,"Konzentrationslager Theresienstadt","rosenh"],
 ["wd-Q105388278","Jakob Rosenstiel",1860,1942,"Konzentrationslager Theresienstadt","rosens"],
@@ -4004,6 +4002,8 @@
 ["wd-Q104252709","Josef Black",1896,1942,"Łódź","bla"],
 ["wd-Q104252853","Josef Blass",1874,1942,"Konzentrationslager Theresienstadt","bla"],
 ["wd-Q104404523","Josef Blau",1857,1942,"Konzentrationslager Theresienstadt","bla"],
-["wd-Q116171626","Josef Blau",1914,1942,null,"bla"]
+["wd-Q116171626","Josef Blau",1914,1942,null,"bla"],
+["wd-Q115737193","Josef Borecký",1920,1942,null,"bor"],
+["wd-Q115737369","Josef Brabec",1889,1942,null,"brab"]
 ],
 "year":1942}

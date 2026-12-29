@@ -243,7 +243,46 @@ def place_ring_fast(la0, lo0, n, near_plaques, near_lamps):
     return pts
 
 
+def depurar():
+    """Quita retiradas y cuarentena de data/wo2 sin mover el resto de lámparas."""
+    sys.path.append(REPO)
+    from pipeline.quarantine import blocked_ids
+    blocked = blocked_ids()
+    ip = os.path.join(OUTD, "index.json")
+    idx = json.load(open(ip, encoding="utf-8"))
+    for e in idx["ciudades"]:
+        p = os.path.join(OUTD, "c", e["k"] + ".json")
+        d = json.load(open(p, encoding="utf-8"))
+        keep = [x for x in d["lamps"] if x["id"] not in blocked]
+        if len(keep) == len(d["lamps"]):
+            continue
+        if not keep:
+            raise SystemExit(e["k"] + ": la ciudad quedaría vacía; regenera data/wo2")
+        nn = sum(1 for x in keep if x.get("t") == "n")
+        d["lamps"] = keep
+        d["meta"].update(n=len(keep), nn=nn)
+        e["n"] = len(keep)
+        if nn:
+            e["nn"] = nn
+        else:
+            e.pop("nn", None)
+        json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    for ch in idx["buscar"]:
+        p = os.path.join(OUTD, "buscar", ch + ".json")
+        d = json.load(open(p, encoding="utf-8"))
+        rows = [r for r in d["p"] if r[0] not in blocked]
+        if len(rows) != len(d["p"]):
+            d["p"] = rows
+            json.dump(d, open(p, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    idx["n"] = sum(e["n"] for e in idx["ciudades"])
+    idx["nn"] = sum(e.get("nn", 0) for e in idx["ciudades"])
+    json.dump(idx, open(ip, "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+    print(idx["n"], "lámparas WO2")
+
+
 def main():
+    if "--depurar" in sys.argv:
+        return depurar()
     t0 = time.time()
     wd_to_jm = json.load(open(P9155_PATH, encoding="utf-8"))
     wd_to_ob = json.load(open(P13306_PATH, encoding="utf-8"))

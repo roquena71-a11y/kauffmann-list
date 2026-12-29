@@ -1,12 +1,10 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":24289,
+"count":24284,
 "kind":"death",
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":4,
 "pages":7,
 "rows":[
-["wd-Q115737193","Josef Borecký",1920,1942,null,"bor"],
-["wd-Q115737369","Josef Brabec",1889,1942,null,"brab"],
 ["wd-Q115737403","Josef Bruche",1892,1942,null,"bru"],
 ["wd-Q105464672","Josef Bruck",1851,1942,"Konzentrationslager Theresienstadt","bru"],
 ["wd-Q105650242","Josef Bruck",1896,1942,null,"bru"],
@@ -1447,7 +1445,6 @@
 ["wd-Q104408848","Karl Bock",1878,1942,"KZ Mauthausen","boc"],
 ["wd-Q104409616","Karl Bogen",1861,1942,"Konzentrationslager Theresienstadt","bog"],
 ["wd-Q51744769","Karl Bornstein",1863,1942,"Konzentrationslager Theresienstadt","bor"],
-["wd-Q106819707","Karl Brady-Metzl",1898,1942,null,"brad"],
 ["wd-Q106819729","Karl Breitenfeld",1912,1942,null,"bre"],
 ["wd-Q105516817","Karl Bruck",1880,1942,"Konzentrationslager Theresienstadt","bru"],
 ["wd-Q116171933","Karl Buhr",1897,1942,null,"buh"],
@@ -4004,6 +4001,9 @@
 ["wd-Q105459707","Marianne Strauss",1863,1942,"Konzentrationslager Theresienstadt","strau"],
 ["wd-Q105509764","Marianne Wengraf",1865,1942,"Konzentrationslager Theresienstadt","wen"],
 ["wd-Q105461981","Marianne Wolf",1871,1942,"Konzentrationslager Theresienstadt","wolf_"],
-["wd-Q106822162","Marianne Zitta Vojtechovsky",null,1942,null,"vo"]
+["wd-Q106822162","Marianne Zitta Vojtechovsky",null,1942,null,"vo"],
+["wd-Q104209138","Marie Alt",1866,1942,"Terezín","alt"],
+["wd-Q104652483","Marie Alvine Fuchs",1875,1942,"Konzentrationslager Theresienstadt","fuc"],
+["wd-Q104805155","Marie Anna Hospodářská",1938,1942,"Konzentrationslager Lety","hos"]
 ],
 "year":1942}

@@ -21,7 +21,10 @@ import sys
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 sys.path.insert(0, ROOT)
 from pipeline.policy import record_keys  # noqa: E402
-from pipeline.quarantine import load_quarantine  # noqa: E402
+from pipeline.quarantine import REQUIRED_FILES, load_quarantine  # noqa: E402
+
+FAMILIES = ("cc-by", "cc-by-4", "cc-by-4-odbl", "cc-by-sa", "cc-by-sa-4", "cc-by-sa-odbl", "cc0", "cc0-opendata", "dl-de-zero", "odbl")
+LAMP_SOURCES = {"lamparas_cc0": "", "cdec_italia": "cdec-", "wo2_personen": "wo2-"}
 
 ID_COLS = ("id", "person_id", "stone_id", "memorial_id")
 STONE_ID_FIELDS = ("id", "p", "wd", "wdx")
@@ -40,6 +43,10 @@ def expand_suppressed(raw_ids):
             continue
         s = x.strip()
         out.add(s)
+        src, _, rid = s.partition(":")
+        if src in LAMP_SOURCES and rid:
+            s = LAMP_SOURCES[src] + rid
+            out.add(s)
         m = re.fullmatch(r"(?:wd-|st-|wikidata:)?(Q\d+)", s)
         if m:
             q = m.group(1)
@@ -176,6 +183,12 @@ class Scan:
                         self.test(rel, ["%s:%s" % tuple(k)])
 
 
+def missing_families(root):
+    return [f"falta la familia api/v1/{f}" for f in FAMILIES
+            if not glob.glob(os.path.join(root, "api", "v1", f, "people", "by-surname", "*.json"))
+            or not glob.glob(os.path.join(root, "api", "v1", f, "person", "*.json"))]
+
+
 def check_all(root=ROOT, require_trees=True):
     supp_path = os.path.join(root, "pipeline", "suppressed.json")
     if not os.path.exists(supp_path):
@@ -183,11 +196,12 @@ def check_all(root=ROOT, require_trees=True):
     with open(supp_path, encoding="utf-8") as fh:
         supp = expand_suppressed(json.load(fh).get("ids") or [])
     try:
-        supp |= load_quarantine(os.path.join(root, "pipeline", "quarantine"))
+        supp |= load_quarantine(os.path.join(root, "pipeline", "quarantine"), REQUIRED_FILES if require_trees else ())
     except (OSError, ValueError, KeyError) as e:
         return [f"cuarentena ilegible: {e}"]
     sc = Scan(root, supp)
     if require_trees:
+        sc.hits += missing_families(root)
         sc.hits += [f"falta el árbol de datos {t}" for t in REQUIRED if not glob.glob(os.path.join(root, t))]
         sc.hits += [f"falta {f}" for f in ("data/stones.json", "data/v38/search.json") if not os.path.exists(os.path.join(root, f))]
     if supp:

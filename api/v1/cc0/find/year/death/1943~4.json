@@ -1,12 +1,10 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":16014,
+"count":16011,
 "kind":"death",
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":4,
 "pages":5,
 "rows":[
-["wd-Q105458325","Moses Stein",1861,1943,"Konzentrationslager Theresienstadt","stein_"],
-["wd-Q105504817","Moses Stein",1872,1943,"Konzentrationslager Theresienstadt","stein_"],
 ["wd-Q105458932","Moses Stern",1863,1943,"Konzentrationslager Theresienstadt","stern_"],
 ["wd-Q105459444","Moses Strauss",1868,1943,"Konzentrationslager Theresienstadt","strau"],
 ["wd-Q105505796","Moses Striks",1869,1943,"Konzentrationslager Theresienstadt","stri"],
@@ -3737,7 +3735,6 @@
 ["wd-Q142267766","Willy Deborah Bierman",1921,1943,null,"bie"],
 ["wd-Q104446851","Willy Deutschland",1874,1943,"Konzentrationslager Theresienstadt","de"],
 ["wd-Q104446857","Willy Eichelbaum",1892,1943,"Konzentrationslager Theresienstadt","eic"],
-["wd-Q106820901","Willy Erich Koch",1919,1943,"KZ Auschwitz","koc"],
 ["wd-Q135782519","Willy Feblowicz-Hiegentlich",1919,1943,null,"feb"],
 ["wd-Q104547834","Willy Fischer",1888,1943,null,"fische"],
 ["wd-Q104652528","Willy Fürst",1874,1943,"Konzentrationslager Theresienstadt","fur"],
@@ -4004,6 +4001,9 @@
 ["wd-Q105618614","Žofie Weilová",1864,1943,"Konzentrationslager Theresienstadt","weil"],
 ["wd-Q105637662","Žofie Weissová",1865,1943,"Konzentrationslager Theresienstadt","weisso"],
 ["wd-Q105639742","Žofie Wodaková",1862,1943,"Konzentrationslager Theresienstadt","wod"],
-["wd-Q105640046","Žofie Wolfová",1870,1943,"Konzentrationslager Theresienstadt","wolfo"]
+["wd-Q105640046","Žofie Wolfová",1870,1943,"Konzentrationslager Theresienstadt","wolfo"],
+["wd-Q105641435","Žofie Zweigová",1854,1943,"Konzentrationslager Theresienstadt","zw"],
+["wd-Q105611323","Zora Šapšovičová",1929,1943,"Konzentrationslager Theresienstadt","sap"],
+["wd-Q136469618","Zunia Erlichman",1926,1943,"KZ Auschwitz","er"]
 ],
 "year":1943}

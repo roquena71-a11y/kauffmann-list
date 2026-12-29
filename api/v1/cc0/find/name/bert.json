@@ -364,6 +364,7 @@
 ["berta","wd-Q104542611","Berta Finke",1875,null,null,"fin"],
 ["berta","wd-Q104547102","Berta Finkelsteinová",1892,null,null,"fin"],
 ["berta","wd-Q104547043","Berta Finková",1889,null,null,"fin"],
+["berta","wd-Q106869925","Berta Fischbein",1928,null,null,"fischb"],
 ["berta","wd-Q104547149","Berta Fischelová",1867,null,null,"fische"],
 ["berta","wd-Q104547150","Berta Fischelová",1884,null,null,"fische"],
 ["berta","wd-Q104547151","Berta Fischelová",1891,null,null,"fische"],
@@ -1990,6 +1991,7 @@
 ["berta","wd-Q104248388","Sophie Berta Becker",1863,1944,"Konzentrationslager Theresienstadt","bec"],
 ["bertalan","wd-Q18487944","Bertalan Göndör",1908,1945,null,"gon"],
 ["bertalan","wd-Q1242552","Bertalan Pásztor",1874,1944,null,"pas"],
+["bertel","wd-Q123126215","Bertel Cohnheim",1926,null,null,"cohn"],
 ["bertel","wd-Q104673996","Bertel Goldstein",1928,null,null,"goldst"],
 ["berth","wd-Q105557233","Berth. Lipschitz",1872,1943,"Konzentrationslager Theresienstadt","lip"],
 ["bertha","wd-Q105755925","Alice Bertha Szpic",1906,null,null,"sz"],
@@ -2827,5 +2829,6 @@
 ["bertold","wd-Q105639871","Bertold Wolf",1882,null,null,"wolf_"],
 ["bertold","wd-Q105641521","Bertold Zwillinger",1894,null,null,"zw"],
 ["bertram","wd-Q105455954","Bertram Poisson",1876,1943,"Konzentrationslager Theresienstadt","poi"],
+["bertus","wd-Q142267610","Jacob Bertus de Leeuw",1912,1945,null,"lee"],
 ["berty","wd-Q105373465","Agnes Berty Michaelis",1862,1943,"Konzentrationslager Theresienstadt","mi"]
 ]}

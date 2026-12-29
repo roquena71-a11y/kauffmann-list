@@ -1,6 +1,6 @@
 {
- "_comment": "Motivos de las retiradas añadidas en v63 (revisión de descripciones y afirmaciones de Wikidata, 2026-12-29). Archivo interno: pipeline/suppressed.json solo guarda ids.",
- "count": 285,
+ "_comment": "Motivos de las retiradas añadidas en v63 (pipeline/prueba_muerte). Archivo interno: pipeline/suppressed.json solo guarda ids.",
+ "count": 289,
  "reasons": {
   "wd-Q102074871": "Superviviente: descripción: «Polish Holocaust survivor»",
   "wd-Q102076070": "Superviviente: P2868=Q12409870 (Holocaust survivor)",
@@ -22,6 +22,7 @@
   "wd-Q104732575": "Superviviente: P2868=Q12409870 (Holocaust survivor)",
   "wd-Q104732928": "Superviviente: P2868=Q12409870 (Holocaust survivor)",
   "wd-Q104779376": "Superviviente: P2868=Q12409870 (Holocaust survivor)",
+  "wd-Q105655153": "Superviviente: redirige a Q22582359, P2868=Q12409870 y muerte en 2007",
   "wd-Q105716621": "Superviviente: P2868=Q12409870 (Holocaust survivor)",
   "wd-Q106470829": "Superviviente: descripción: «U.S. American concentration camp survivor»",
   "wd-Q106471138": "Superviviente: descripción: «Bulgarian-born Holocaust survivor (born 1929)»",
@@ -286,6 +287,9 @@
   "wd-Q95387477": "Superviviente: P2868=Q12409870 (Holocaust survivor)",
   "wd-Q95389206": "Superviviente: P2868=Q12409870 (Holocaust survivor)",
   "wd-Q95484186": "Superviviente: P2868=Q12409870 (Holocaust survivor)",
-  "wd-Q96654543": "Colaborador nazi: «Nederlands collaborateur»"
+  "wo2-5731f1de-ba3a-4f3f-9e24-8a8f07e6641e": "No es víctima: escritor mencionado en el diario (anne_frank_stichting)",
+  "wo2-77c74667-2dc7-4fc2-a84e-acf4533ad4f4": "No es víctima: ayudante, murió de enfermedad (anne_frank_stichting)",
+  "wo2-98c18d0d-3f23-4fdd-9a77-138b34508470": "No es víctima: propietario del edificio (anne_frank_stichting)",
+  "wo2-a85b6bda-f1fc-4291-8fad-1c69f7dbe393": "No es víctima: madre de una ayudante (anne_frank_stichting)"
  }
 }

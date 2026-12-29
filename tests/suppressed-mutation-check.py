@@ -48,6 +48,8 @@ CASES = [
     ("api/v1/odbl/quality/possible-duplicates.json", lambda j: j["groups"][0]["ids"].append(PID)),
     ("data/lamparas/c/*.json", lambda j: j["lamps"][0].update(id="Q999999992")),   # en cuarentena
     ("api/v1/cc0/person/*.json", col("id", "wd-Q999999992")),
+    ("data/lamparas/c/*.json", lambda j: j["lamps"][0].update(id="Q999999993")),
+    ("data/wo2/c/*.json", lambda j: j["lamps"][0].update(id="wo2-mut2")),
     ("api/v1/cc0/person/*.json", lambda j: j.update(people=j.pop("rows"))),   # estructura desconocida
 ]
 
@@ -58,7 +60,7 @@ def main():
     try:
         os.makedirs(os.path.join(tmp, "pipeline"))
         with open(os.path.join(tmp, "pipeline", "suppressed.json"), "w") as fh:
-            json.dump({"ids": [PID, "cdec-mut", "wo2-mut", "st-n999999999991", "gedenkbuch:mut1"]}, fh)
+            json.dump({"ids": [PID, "cdec-mut", "wo2-mut", "st-n999999999991", "gedenkbuch:mut1", "lamparas_cc0:Q999999993", "wo2_personen:mut2"]}, fh)
         os.makedirs(os.path.join(tmp, "pipeline", "quarantine"))
         with open(os.path.join(tmp, "pipeline", "quarantine", "q.json"), "w") as fh:
             json.dump({"count": 1, "records": [{"id": "wd-Q999999992"}]}, fh)
@@ -85,6 +87,20 @@ def main():
             if not any(h.startswith(rel + ":") for h in hits):
                 fails.append(f"{rel}: la mutación no se detectó")
             os.remove(dst)
+        os.remove(os.path.join(tmp, "pipeline", "quarantine", "q.json"))
+        shutil.copy(os.path.join(ROOT, "pipeline", "quarantine", spc.REQUIRED_FILES[0]), os.path.join(tmp, "pipeline", "quarantine"))
+        if not any(spc.REQUIRED_FILES[1] in h for h in spc.check_all(tmp)):
+            fails.append("no detecta que falta un archivo de cuarentena")
+        fam = os.path.join(tmp, "fam")
+        os.makedirs(os.path.join(fam, "api", "v1"))
+        for f in spc.FAMILIES[1:]:
+            os.symlink(os.path.join(ROOT, "api", "v1", f), os.path.join(fam, "api", "v1", f))
+        if spc.missing_families(fam) != [f"falta la familia api/v1/{spc.FAMILIES[0]}"]:
+            fails.append("no detecta que falta una familia de la API")
+        os.symlink(os.path.join(ROOT, "api", "v1", spc.FAMILIES[0]), os.path.join(fam, "api", "v1", spc.FAMILIES[0]))
+        if spc.missing_families(fam):
+            fails.append("falso positivo con todas las familias de la API")
+        shutil.rmtree(fam)
         r = subprocess.run([sys.executable, CHK, "--root", tmp], capture_output=True)
         if r.returncode == 0:
             fails.append("el programa salió con 0 ante un fallo")

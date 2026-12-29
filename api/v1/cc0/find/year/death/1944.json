@@ -1,5 +1,5 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":8334,
+"count":8329,
 "kind":"death",
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":1,
@@ -1977,7 +1977,6 @@
 ["wd-Q94777777","Erika Taube",1913,1944,"Oświęcim","steig"],
 ["wd-Q14627299","Erna Abramowitz",1903,1944,"KZ Auschwitz","ab"],
 ["wd-Q104208346","Erna Adlerová",1895,1944,"Łódź","adl"],
-["wd-Q113796422","Erna Aufricht",1882,1944,"Konzentrationslager Theresienstadt","au"],
 ["wd-Q82985700","Erna B. Bacharach",1899,1944,"KZ Auschwitz","bac"],
 ["wd-Q104218565","Erna Baer",1899,1944,null,"bar"],
 ["wd-Q104218940","Erna Bär",1940,1944,"KZ Auschwitz","bar"],
@@ -3771,7 +3770,6 @@
 ["wd-Q105509494","Itte Perl Weissbrod",1872,1944,"Konzentrationslager Theresienstadt","weissb"],
 ["wd-Q105464596","Itzek Rapoport",1865,1944,"Konzentrationslager Theresienstadt","rap"],
 ["wd-Q95115665","Iudl Furer",1905,1944,"Włodawa","fur"],
-["wd-Q4352153","Ivan Habrusevych",1902,1944,null,"hab"],
 ["wd-Q94976686","Ivan Pun",1926,1944,"KZ Auschwitz","pu"],
 ["wd-Q105580354","Ivo Rosenbaum",1934,1944,null,"rosenb"],
 ["wd-Q106821108","Ivone Levit",1911,1944,null,"levi"],
@@ -4004,6 +4002,8 @@
 ["wd-Q11724501","Jerzy Czerwiński",1904,1944,null,"cz"],
 ["wd-Q115737790","Jerzy Gerszke",1914,1944,null,"ger"],
 ["wd-Q95472104","Jerzy Lis",1907,1944,null,"lis"],
-["wd-Q115745022","Jerzy Marwicz",1920,1944,null,"marw"]
+["wd-Q115745022","Jerzy Marwicz",1920,1944,null,"marw"],
+["wd-Q115737629","Jerzy Szkot",1924,1944,null,"sz"],
+["wd-Q105654801","Jesaias Mok",1902,1944,"KZ Dachau","mok"]
 ],
 "year":1944}

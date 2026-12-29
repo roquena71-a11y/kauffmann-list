@@ -27,16 +27,16 @@
     "wikidata_nuevos": 4269,
     "wikidata_v59": 31396,
     "ciudades_fusionadas": 30,
-    "excl_retirada_cuarentena": 591
+    "excl_retirada_cuarentena": 501
   },
   "ciudades": {
     "prag": {
       "qid": "Q1085",
       "ciudad": "Praha (Prag)",
-      "lamparas": 35709,
-      "residencia": 35093,
-      "nacimiento": 616,
-      "ids_unicos": 35709,
+      "lamparas": 35735,
+      "residencia": 35109,
+      "nacimiento": 626,
+      "ids_unicos": 35735,
       "huecos_saltados": 5710,
       "min_a_placa_m": 60.51,
       "r_max_m": 1000.0,
@@ -49,10 +49,10 @@
     "wien": {
       "qid": "Q1741",
       "ciudad": "Wien",
-      "lamparas": 13725,
-      "residencia": 12519,
-      "nacimiento": 1206,
-      "ids_unicos": 13725,
+      "lamparas": 13729,
+      "residencia": 12520,
+      "nacimiento": 1209,
+      "ids_unicos": 13729,
       "huecos_saltados": 1771,
       "min_a_placa_m": 60.51,
       "r_max_m": 632.0,
@@ -65,10 +65,10 @@
     "bruenn": {
       "qid": "Q14960",
       "ciudad": "Brno (Brünn)",
-      "lamparas": 8000,
-      "residencia": 7845,
-      "nacimiento": 155,
-      "ids_unicos": 8000,
+      "lamparas": 8003,
+      "residencia": 7846,
+      "nacimiento": 157,
+      "ids_unicos": 8003,
       "huecos_saltados": 1895,
       "min_a_placa_m": 60.52,
       "r_max_m": 520.0,
@@ -81,10 +81,10 @@
     "berlin": {
       "qid": "Q64",
       "ciudad": "Berlin",
-      "lamparas": 3339,
-      "residencia": 2454,
-      "nacimiento": 885,
-      "ids_unicos": 3339,
+      "lamparas": 3345,
+      "residencia": 2457,
+      "nacimiento": 888,
+      "ids_unicos": 3345,
       "huecos_saltados": 484,
       "min_a_placa_m": 60.5,
       "r_max_m": 360.0,
@@ -97,10 +97,10 @@
     "ostrava": {
       "qid": "Q8385",
       "ciudad": "Ostrava",
-      "lamparas": 2984,
+      "lamparas": 2985,
       "residencia": 2838,
-      "nacimiento": 146,
-      "ids_unicos": 2984,
+      "nacimiento": 147,
+      "ids_unicos": 2985,
       "huecos_saltados": 0,
       "min_a_placa_m": 171.01,
       "r_max_m": 336.0,
@@ -129,10 +129,10 @@
     "breslau": {
       "qid": "Q1799",
       "ciudad": "Wrocław (Breslau)",
-      "lamparas": 1674,
+      "lamparas": 1675,
       "residencia": 1502,
-      "nacimiento": 172,
-      "ids_unicos": 1674,
+      "nacimiento": 173,
+      "ids_unicos": 1675,
       "huecos_saltados": 87,
       "min_a_placa_m": 60.7,
       "r_max_m": 280.0,
@@ -145,10 +145,10 @@
     "frankfurt-am-main": {
       "qid": "Q1794",
       "ciudad": "Frankfurt am Main",
-      "lamparas": 1493,
+      "lamparas": 1495,
       "residencia": 1370,
-      "nacimiento": 123,
-      "ids_unicos": 1493,
+      "nacimiento": 125,
+      "ids_unicos": 1495,
       "huecos_saltados": 618,
       "min_a_placa_m": 60.56,
       "r_max_m": 288.0,
@@ -161,10 +161,10 @@
     "prostejov": {
       "qid": "Q470445",
       "ciudad": "Prostějov",
-      "lamparas": 1156,
-      "residencia": 1111,
+      "lamparas": 1157,
+      "residencia": 1112,
       "nacimiento": 45,
-      "ids_unicos": 1156,
+      "ids_unicos": 1157,
       "huecos_saltados": 967,
       "min_a_placa_m": 60.53,
       "r_max_m": 296.0,
@@ -177,10 +177,10 @@
     "bialystok": {
       "qid": "Q761",
       "ciudad": "Białystok",
-      "lamparas": 1057,
+      "lamparas": 1119,
       "residencia": 1,
-      "nacimiento": 1056,
-      "ids_unicos": 1057,
+      "nacimiento": 1118,
+      "ids_unicos": 1119,
       "huecos_saltados": 8,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 248.0,
@@ -209,10 +209,10 @@
     "warschau": {
       "qid": "Q270",
       "ciudad": "Warszawa (Warschau)",
-      "lamparas": 937,
-      "residencia": 4,
-      "nacimiento": 933,
-      "ids_unicos": 937,
+      "lamparas": 947,
+      "residencia": 5,
+      "nacimiento": 942,
+      "ids_unicos": 947,
       "huecos_saltados": 26,
       "min_a_placa_m": 165.41,
       "r_max_m": 256.0,
@@ -241,10 +241,10 @@
     "amsterdam": {
       "qid": "Q727",
       "ciudad": "Amsterdam",
-      "lamparas": 921,
+      "lamparas": 937,
       "residencia": 58,
-      "nacimiento": 863,
-      "ids_unicos": 921,
+      "nacimiento": 879,
+      "ids_unicos": 937,
       "huecos_saltados": 0,
       "min_a_placa_m": 82.14,
       "r_max_m": 248.0,
@@ -273,10 +273,10 @@
     "hannover": {
       "qid": "Q1715",
       "ciudad": "Hannover",
-      "lamparas": 740,
-      "residencia": 718,
+      "lamparas": 845,
+      "residencia": 823,
       "nacimiento": 22,
-      "ids_unicos": 740,
+      "ids_unicos": 845,
       "huecos_saltados": 96,
       "min_a_placa_m": 61.6,
       "r_max_m": 224.0,
@@ -321,10 +321,10 @@
     "nuernberg": {
       "qid": "Q2090",
       "ciudad": "Nürnberg",
-      "lamparas": 616,
+      "lamparas": 617,
       "residencia": 596,
-      "nacimiento": 20,
-      "ids_unicos": 616,
+      "nacimiento": 21,
+      "ids_unicos": 617,
       "huecos_saltados": 33,
       "min_a_placa_m": 60.86,
       "r_max_m": 224.0,
@@ -481,10 +481,10 @@
     "kromeriz": {
       "qid": "Q158239",
       "ciudad": "Kroměříž",
-      "lamparas": 274,
-      "residencia": 251,
+      "lamparas": 275,
+      "residencia": 252,
       "nacimiento": 23,
-      "ids_unicos": 274,
+      "ids_unicos": 275,
       "huecos_saltados": 76,
       "min_a_placa_m": 60.52,
       "r_max_m": 192.0,
@@ -529,10 +529,10 @@
     "duesseldorf": {
       "qid": "Q1718",
       "ciudad": "Düsseldorf",
-      "lamparas": 266,
-      "residencia": 244,
+      "lamparas": 265,
+      "residencia": 243,
       "nacimiento": 22,
-      "ids_unicos": 266,
+      "ids_unicos": 265,
       "huecos_saltados": 29,
       "min_a_placa_m": 60.51,
       "r_max_m": 208.0,
@@ -593,10 +593,10 @@
     "lodz": {
       "qid": "Q580",
       "ciudad": "Łódź",
-      "lamparas": 231,
-      "residencia": 8,
-      "nacimiento": 223,
-      "ids_unicos": 231,
+      "lamparas": 234,
+      "residencia": 10,
+      "nacimiento": 224,
+      "ids_unicos": 234,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 224.0,
@@ -641,10 +641,10 @@
     "podebrady": {
       "qid": "Q683165",
       "ciudad": "Poděbrady",
-      "lamparas": 215,
+      "lamparas": 216,
       "residencia": 207,
-      "nacimiento": 8,
-      "ids_unicos": 215,
+      "nacimiento": 9,
+      "ids_unicos": 216,
       "huecos_saltados": 93,
       "min_a_placa_m": 60.62,
       "r_max_m": 200.0,
@@ -865,10 +865,10 @@
     "posen": {
       "qid": "Q268",
       "ciudad": "Poznań (Posen)",
-      "lamparas": 151,
+      "lamparas": 152,
       "residencia": 0,
-      "nacimiento": 151,
-      "ids_unicos": 151,
+      "nacimiento": 152,
+      "ids_unicos": 152,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 192.0,
@@ -897,10 +897,10 @@
     "krakau": {
       "qid": "Q31487",
       "ciudad": "Kraków (Krakau)",
-      "lamparas": 143,
-      "residencia": 1,
-      "nacimiento": 142,
-      "ids_unicos": 143,
+      "lamparas": 146,
+      "residencia": 2,
+      "nacimiento": 144,
+      "ids_unicos": 146,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 224.0,
@@ -929,10 +929,10 @@
     "aachen": {
       "qid": "Q1017",
       "ciudad": "Aachen",
-      "lamparas": 130,
+      "lamparas": 131,
       "residencia": 119,
-      "nacimiento": 11,
-      "ids_unicos": 130,
+      "nacimiento": 12,
+      "ids_unicos": 131,
       "huecos_saltados": 0,
       "min_a_placa_m": 139.24,
       "r_max_m": 176.0,
@@ -1009,10 +1009,10 @@
     "lwiw": {
       "qid": "Q36036",
       "ciudad": "Lwiw",
-      "lamparas": 114,
+      "lamparas": 115,
       "residencia": 0,
-      "nacimiento": 114,
-      "ids_unicos": 114,
+      "nacimiento": 115,
+      "ids_unicos": 115,
       "huecos_saltados": 5,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 216.0,
@@ -1041,10 +1041,10 @@
     "den-haag": {
       "qid": "Q36600",
       "ciudad": "Den Haag",
-      "lamparas": 115,
+      "lamparas": 116,
       "residencia": 8,
-      "nacimiento": 107,
-      "ids_unicos": 115,
+      "nacimiento": 108,
+      "ids_unicos": 116,
       "huecos_saltados": 39,
       "min_a_placa_m": 62.88,
       "r_max_m": 192.0,
@@ -1105,10 +1105,10 @@
     "rotterdam": {
       "qid": "Q34370",
       "ciudad": "Rotterdam",
-      "lamparas": 111,
-      "residencia": 0,
+      "lamparas": 112,
+      "residencia": 1,
       "nacimiento": 111,
-      "ids_unicos": 111,
+      "ids_unicos": 112,
       "huecos_saltados": 0,
       "min_a_placa_m": 264.54,
       "r_max_m": 184.0,
@@ -1121,10 +1121,10 @@
     "budapest": {
       "qid": "Q1781",
       "ciudad": "Budapest",
-      "lamparas": 103,
-      "residencia": 21,
-      "nacimiento": 82,
-      "ids_unicos": 103,
+      "lamparas": 106,
+      "residencia": 22,
+      "nacimiento": 84,
+      "ids_unicos": 106,
       "huecos_saltados": 0,
       "min_a_placa_m": 124.71,
       "r_max_m": 184.0,
@@ -1441,10 +1441,10 @@
     "groningen": {
       "qid": "Q749",
       "ciudad": "Groningen",
-      "lamparas": 88,
+      "lamparas": 89,
       "residencia": 1,
-      "nacimiento": 87,
-      "ids_unicos": 88,
+      "nacimiento": 88,
+      "ids_unicos": 89,
       "huecos_saltados": 0,
       "min_a_placa_m": 176.55,
       "r_max_m": 176.0,
@@ -1633,10 +1633,10 @@
     "paris": {
       "qid": "Q90",
       "ciudad": "Paris",
-      "lamparas": 74,
+      "lamparas": 73,
       "residencia": 14,
-      "nacimiento": 60,
-      "ids_unicos": 74,
+      "nacimiento": 59,
+      "ids_unicos": 73,
       "huecos_saltados": 8,
       "min_a_placa_m": 290.85,
       "r_max_m": 200.0,
@@ -2017,10 +2017,10 @@
     "bremen": {
       "qid": "Q24879",
       "ciudad": "Bremen",
-      "lamparas": 55,
-      "residencia": 53,
+      "lamparas": 54,
+      "residencia": 52,
       "nacimiento": 2,
-      "ids_unicos": 55,
+      "ids_unicos": 54,
       "huecos_saltados": 15,
       "min_a_placa_m": 60.84,
       "r_max_m": 152.0,
@@ -2177,10 +2177,10 @@
     "radom": {
       "qid": "Q104740",
       "ciudad": "Radom",
-      "lamparas": 49,
+      "lamparas": 51,
       "residencia": 1,
-      "nacimiento": 48,
-      "ids_unicos": 49,
+      "nacimiento": 50,
+      "ids_unicos": 51,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 176.0,
@@ -2193,10 +2193,10 @@
     "bonn": {
       "qid": "Q586",
       "ciudad": "Bonn",
-      "lamparas": 52,
+      "lamparas": 53,
       "residencia": 43,
-      "nacimiento": 9,
-      "ids_unicos": 52,
+      "nacimiento": 10,
+      "ids_unicos": 53,
       "huecos_saltados": 112,
       "min_a_placa_m": 60.9,
       "r_max_m": 160.0,
@@ -2689,10 +2689,10 @@
     "lublin": {
       "qid": "Q37333",
       "ciudad": "Lublin",
-      "lamparas": 41,
+      "lamparas": 42,
       "residencia": 0,
-      "nacimiento": 41,
-      "ids_unicos": 41,
+      "nacimiento": 42,
+      "ids_unicos": 42,
       "huecos_saltados": 69,
       "min_a_placa_m": 60.55,
       "r_max_m": 160.0,
@@ -2705,10 +2705,10 @@
     "tarnow": {
       "qid": "Q106281",
       "ciudad": "Tarnów",
-      "lamparas": 43,
+      "lamparas": 42,
       "residencia": 2,
-      "nacimiento": 41,
-      "ids_unicos": 43,
+      "nacimiento": 40,
+      "ids_unicos": 42,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 176.0,
@@ -3089,10 +3089,10 @@
     "hluboka-nad-vltavou": {
       "qid": "Q1010144",
       "ciudad": "Hluboká nad Vltavou",
-      "lamparas": 35,
-      "residencia": 29,
+      "lamparas": 36,
+      "residencia": 30,
       "nacimiento": 6,
-      "ids_unicos": 35,
+      "ids_unicos": 36,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 104.0,
@@ -3425,10 +3425,10 @@
     "liban": {
       "qid": "Q388235",
       "ciudad": "Libáň",
-      "lamparas": 32,
+      "lamparas": 33,
       "residencia": 29,
-      "nacimiento": 3,
-      "ids_unicos": 32,
+      "nacimiento": 4,
+      "ids_unicos": 33,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 136.0,
@@ -3617,10 +3617,10 @@
     "trebon": {
       "qid": "Q773312",
       "ciudad": "Třeboň",
-      "lamparas": 32,
+      "lamparas": 31,
       "residencia": 20,
-      "nacimiento": 12,
-      "ids_unicos": 32,
+      "nacimiento": 11,
+      "ids_unicos": 31,
       "huecos_saltados": 0,
       "min_a_placa_m": 496.84,
       "r_max_m": 128.0,
@@ -3649,10 +3649,10 @@
     "bystrice-pod-hostynem": {
       "qid": "Q941061",
       "ciudad": "Bystřice pod Hostýnem",
-      "lamparas": 31,
+      "lamparas": 32,
       "residencia": 28,
-      "nacimiento": 3,
-      "ids_unicos": 31,
+      "nacimiento": 4,
+      "ids_unicos": 32,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 120.0,
@@ -4017,10 +4017,10 @@
     "czestochowa": {
       "qid": "Q103217",
       "ciudad": "Częstochowa",
-      "lamparas": 24,
+      "lamparas": 25,
       "residencia": 1,
-      "nacimiento": 23,
-      "ids_unicos": 24,
+      "nacimiento": 24,
+      "ids_unicos": 25,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 176.0,
@@ -4049,10 +4049,10 @@
     "hrodna": {
       "qid": "Q181376",
       "ciudad": "Hrodna",
-      "lamparas": 25,
+      "lamparas": 27,
       "residencia": 0,
-      "nacimiento": 25,
-      "ids_unicos": 25,
+      "nacimiento": 27,
+      "ids_unicos": 27,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 104.0,
@@ -4577,10 +4577,10 @@
     "vilnius": {
       "qid": "Q216",
       "ciudad": "Vilnius",
-      "lamparas": 22,
+      "lamparas": 23,
       "residencia": 1,
-      "nacimiento": 21,
-      "ids_unicos": 22,
+      "nacimiento": 22,
+      "ids_unicos": 23,
       "huecos_saltados": 0,
       "min_a_placa_m": 164.55,
       "r_max_m": 136.0,
@@ -4705,10 +4705,10 @@
     "neuwied": {
       "qid": "Q3967",
       "ciudad": "Neuwied",
-      "lamparas": 21,
+      "lamparas": 22,
       "residencia": 20,
-      "nacimiento": 1,
-      "ids_unicos": 21,
+      "nacimiento": 2,
+      "ids_unicos": 22,
       "huecos_saltados": 0,
       "min_a_placa_m": 83.94,
       "r_max_m": 128.0,
@@ -4833,10 +4833,10 @@
     "reichenberg-q146351": {
       "qid": "Q146351",
       "ciudad": "Liberec (Reichenberg)",
-      "lamparas": 18,
+      "lamparas": 19,
       "residencia": 0,
-      "nacimiento": 18,
-      "ids_unicos": 18,
+      "nacimiento": 19,
+      "ids_unicos": 19,
       "huecos_saltados": 118,
       "min_a_placa_m": 60.99,
       "r_max_m": 128.0,
@@ -4961,10 +4961,10 @@
     "grudziadz": {
       "qid": "Q123511",
       "ciudad": "Grudziądz",
-      "lamparas": 20,
+      "lamparas": 19,
       "residencia": 0,
-      "nacimiento": 20,
-      "ids_unicos": 20,
+      "nacimiento": 19,
+      "ids_unicos": 19,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 120.0,
@@ -5025,10 +5025,10 @@
     "zyrardow": {
       "qid": "Q393251",
       "ciudad": "Żyrardów",
-      "lamparas": 18,
+      "lamparas": 19,
       "residencia": 0,
-      "nacimiento": 18,
-      "ids_unicos": 18,
+      "nacimiento": 19,
+      "ids_unicos": 19,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 96.0,
@@ -5249,10 +5249,10 @@
     "kardasova-recice": {
       "qid": "Q1729076",
       "ciudad": "Kardašova Řečice",
-      "lamparas": 18,
+      "lamparas": 19,
       "residencia": 18,
-      "nacimiento": 0,
-      "ids_unicos": 18,
+      "nacimiento": 1,
+      "ids_unicos": 19,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 88.0,
@@ -6001,10 +6001,10 @@
     "kielce": {
       "qid": "Q102317",
       "ciudad": "Kielce",
-      "lamparas": 12,
+      "lamparas": 13,
       "residencia": 0,
-      "nacimiento": 12,
-      "ids_unicos": 12,
+      "nacimiento": 13,
+      "ids_unicos": 13,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 136.0,
@@ -6433,10 +6433,10 @@
     "tschechisch-teschen": {
       "qid": "Q278877",
       "ciudad": "Český Těšín (Tschechisch-Teschen)",
-      "lamparas": 8,
-      "residencia": 1,
+      "lamparas": 9,
+      "residencia": 2,
       "nacimiento": 7,
-      "ids_unicos": 8,
+      "ids_unicos": 9,
       "huecos_saltados": 0,
       "min_a_placa_m": 263.27,
       "r_max_m": 80.0,
@@ -6529,10 +6529,10 @@
     "szamotuly": {
       "qid": "Q51427",
       "ciudad": "Szamotuły",
-      "lamparas": 14,
+      "lamparas": 15,
       "residencia": 0,
-      "nacimiento": 14,
-      "ids_unicos": 14,
+      "nacimiento": 15,
+      "ids_unicos": 15,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 96.0,
@@ -6737,13 +6737,13 @@
     "jever": {
       "qid": "Q31084",
       "ciudad": "Jever",
-      "lamparas": 12,
-      "residencia": 8,
+      "lamparas": 13,
+      "residencia": 9,
       "nacimiento": 4,
-      "ids_unicos": 12,
+      "ids_unicos": 13,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
-      "r_max_m": 88.0,
+      "r_max_m": 96.0,
       "anillos": 8,
       "ancla": "osm",
       "wikidata_residencia": 10,
@@ -7169,10 +7169,10 @@
     "heidelberg": {
       "qid": "Q2966",
       "ciudad": "Heidelberg",
-      "lamparas": 12,
+      "lamparas": 13,
       "residencia": 10,
-      "nacimiento": 2,
-      "ids_unicos": 12,
+      "nacimiento": 3,
+      "ids_unicos": 13,
       "huecos_saltados": 25,
       "min_a_placa_m": 61.12,
       "r_max_m": 88.0,
@@ -7457,10 +7457,10 @@
     "plock": {
       "qid": "Q104725",
       "ciudad": "Płock",
-      "lamparas": 10,
+      "lamparas": 11,
       "residencia": 0,
-      "nacimiento": 10,
-      "ids_unicos": 10,
+      "nacimiento": 11,
+      "ids_unicos": 11,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 104.0,
@@ -7505,10 +7505,10 @@
     "antwerpen": {
       "qid": "Q12892",
       "ciudad": "Antwerpen",
-      "lamparas": 10,
+      "lamparas": 11,
       "residencia": 2,
-      "nacimiento": 8,
-      "ids_unicos": 10,
+      "nacimiento": 9,
+      "ids_unicos": 11,
       "huecos_saltados": 0,
       "min_a_placa_m": 233.16,
       "r_max_m": 104.0,
@@ -8433,10 +8433,10 @@
     "bedzin": {
       "qid": "Q461513",
       "ciudad": "Będzin",
-      "lamparas": 10,
+      "lamparas": 11,
       "residencia": 1,
-      "nacimiento": 9,
-      "ids_unicos": 10,
+      "nacimiento": 10,
+      "ids_unicos": 11,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 88.0,
@@ -8481,10 +8481,10 @@
     "bleicherode": {
       "qid": "Q517311",
       "ciudad": "Bleicherode",
-      "lamparas": 10,
+      "lamparas": 11,
       "residencia": 9,
-      "nacimiento": 1,
-      "ids_unicos": 10,
+      "nacimiento": 2,
+      "ids_unicos": 11,
       "huecos_saltados": 0,
       "min_a_placa_m": 325.46,
       "r_max_m": 88.0,
@@ -8945,10 +8945,10 @@
     "mukatschewo": {
       "qid": "Q146456",
       "ciudad": "Mukatschewo",
-      "lamparas": 4,
-      "residencia": 1,
+      "lamparas": 6,
+      "residencia": 3,
       "nacimiento": 3,
-      "ids_unicos": 4,
+      "ids_unicos": 6,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 72.0,
@@ -10049,10 +10049,10 @@
     "litomerice": {
       "qid": "Q384403",
       "ciudad": "Litoměřice",
-      "lamparas": 7,
-      "residencia": 0,
+      "lamparas": 8,
+      "residencia": 1,
       "nacimiento": 7,
-      "ids_unicos": 7,
+      "ids_unicos": 8,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 96.0,
@@ -10065,10 +10065,10 @@
     "orlova": {
       "qid": "Q386026",
       "ciudad": "Orlová",
-      "lamparas": 7,
+      "lamparas": 8,
       "residencia": 0,
-      "nacimiento": 7,
-      "ids_unicos": 7,
+      "nacimiento": 8,
+      "ids_unicos": 8,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 104.0,
@@ -13985,10 +13985,10 @@
     "swidwin": {
       "qid": "Q387406",
       "ciudad": "Świdwin",
-      "lamparas": 5,
+      "lamparas": 6,
       "residencia": 1,
-      "nacimiento": 4,
-      "ids_unicos": 5,
+      "nacimiento": 5,
+      "ids_unicos": 6,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 72.0,
@@ -14273,10 +14273,10 @@
     "beerfelden": {
       "qid": "Q552508",
       "ciudad": "Beerfelden",
-      "lamparas": 5,
+      "lamparas": 6,
       "residencia": 5,
-      "nacimiento": 0,
-      "ids_unicos": 5,
+      "nacimiento": 1,
+      "ids_unicos": 6,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 56.0,
@@ -14513,10 +14513,10 @@
     "oswiecim": {
       "qid": "Q7342",
       "ciudad": "Oświęcim",
-      "lamparas": 5,
+      "lamparas": 6,
       "residencia": 0,
-      "nacimiento": 5,
-      "ids_unicos": 5,
+      "nacimiento": 6,
+      "ids_unicos": 6,
       "huecos_saltados": 0,
       "min_a_placa_m": 261.84,
       "r_max_m": 64.0,
@@ -15425,10 +15425,10 @@
     "slavicin": {
       "qid": "Q1641705",
       "ciudad": "Slavičín",
-      "lamparas": 4,
+      "lamparas": 5,
       "residencia": 3,
-      "nacimiento": 1,
-      "ids_unicos": 4,
+      "nacimiento": 2,
+      "ids_unicos": 5,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 48.0,
@@ -18945,10 +18945,10 @@
     "vreden": {
       "qid": "Q200528",
       "ciudad": "Vreden",
-      "lamparas": 3,
+      "lamparas": 4,
       "residencia": 1,
-      "nacimiento": 2,
-      "ids_unicos": 3,
+      "nacimiento": 3,
+      "ids_unicos": 4,
       "huecos_saltados": 0,
       "min_a_placa_m": 98.52,
       "r_max_m": 56.0,
@@ -20225,10 +20225,10 @@
     "leiden": {
       "qid": "Q43631",
       "ciudad": "Leiden",
-      "lamparas": 3,
+      "lamparas": 4,
       "residencia": 0,
-      "nacimiento": 3,
-      "ids_unicos": 3,
+      "nacimiento": 4,
+      "ids_unicos": 4,
       "huecos_saltados": 0,
       "min_a_placa_m": 212.59,
       "r_max_m": 56.0,
@@ -21281,10 +21281,10 @@
     "ostrowiec-swietokrzyski": {
       "qid": "Q730929",
       "ciudad": "Ostrowiec Świętokrzyski",
-      "lamparas": 3,
-      "residencia": 0,
+      "lamparas": 4,
+      "residencia": 1,
       "nacimiento": 3,
-      "ids_unicos": 3,
+      "ids_unicos": 4,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 64.0,
@@ -22225,10 +22225,10 @@
     "schytomyr": {
       "qid": "Q156713",
       "ciudad": "Schytomyr",
-      "lamparas": 3,
+      "lamparas": 2,
       "residencia": 0,
-      "nacimiento": 3,
-      "ids_unicos": 3,
+      "nacimiento": 2,
+      "ids_unicos": 2,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 56.0,
@@ -23329,10 +23329,10 @@
     "schiedam": {
       "qid": "Q204709",
       "ciudad": "Schiedam",
-      "lamparas": 1,
+      "lamparas": 2,
       "residencia": 0,
-      "nacimiento": 1,
-      "ids_unicos": 1,
+      "nacimiento": 2,
+      "ids_unicos": 2,
       "huecos_saltados": 0,
       "min_a_placa_m": 245.14,
       "r_max_m": 48.0,
@@ -26225,10 +26225,10 @@
     "konskie": {
       "qid": "Q776499",
       "ciudad": "Końskie",
-      "lamparas": 2,
+      "lamparas": 3,
       "residencia": 0,
-      "nacimiento": 2,
-      "ids_unicos": 2,
+      "nacimiento": 3,
+      "ids_unicos": 3,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 56.0,
@@ -29598,22 +29598,6 @@
       "wikidata_nacimiento": 2,
       "excl_dup_placa": 0
     },
-    "staryj-uhryniw": {
-      "qid": "Q2034030",
-      "ciudad": "Staryj Uhryniw",
-      "lamparas": 2,
-      "residencia": 0,
-      "nacimiento": 2,
-      "ids_unicos": 2,
-      "huecos_saltados": 0,
-      "min_a_placa_m": 1000000000.0,
-      "r_max_m": 40.0,
-      "anillos": 1,
-      "ancla": "wikidata",
-      "wikidata_residencia": 0,
-      "wikidata_nacimiento": 2,
-      "excl_dup_placa": 0
-    },
     "stara-paka": {
       "qid": "Q2034240",
       "ciudad": "Stará Paka",
@@ -30353,10 +30337,10 @@
     "michalowo": {
       "qid": "Q2364639",
       "ciudad": "Michałowo",
-      "lamparas": 1,
+      "lamparas": 2,
       "residencia": 0,
-      "nacimiento": 1,
-      "ids_unicos": 1,
+      "nacimiento": 2,
+      "ids_unicos": 2,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 48.0,
@@ -31457,10 +31441,10 @@
     "wierden": {
       "qid": "Q33516342",
       "ciudad": "Wierden",
-      "lamparas": 1,
+      "lamparas": 2,
       "residencia": 0,
-      "nacimiento": 1,
-      "ids_unicos": 1,
+      "nacimiento": 2,
+      "ids_unicos": 2,
       "huecos_saltados": 0,
       "min_a_placa_m": 246.53,
       "r_max_m": 48.0,
@@ -32145,10 +32129,10 @@
     "annobor": {
       "qid": "Q4769585",
       "ciudad": "Annobór",
-      "lamparas": 1,
+      "lamparas": 2,
       "residencia": 0,
-      "nacimiento": 1,
-      "ids_unicos": 1,
+      "nacimiento": 2,
+      "ids_unicos": 2,
       "huecos_saltados": 0,
       "min_a_placa_m": 1000000000.0,
       "r_max_m": 40.0,
@@ -32753,10 +32737,10 @@
     "burghaun": {
       "qid": "Q519974",
       "ciudad": "Burghaun",
-      "lamparas": 1,
+      "lamparas": 2,
       "residencia": 1,
-      "nacimiento": 0,
-      "ids_unicos": 1,
+      "nacimiento": 1,
+      "ids_unicos": 2,
       "huecos_saltados": 0,
       "min_a_placa_m": 700.58,
       "r_max_m": 48.0,
@@ -34481,10 +34465,10 @@
     "stendal": {
       "qid": "Q7082",
       "ciudad": "Stendal",
-      "lamparas": 2,
-      "residencia": 1,
+      "lamparas": 1,
+      "residencia": 0,
       "nacimiento": 1,
-      "ids_unicos": 2,
+      "ids_unicos": 1,
       "huecos_saltados": 0,
       "min_a_placa_m": 133.04,
       "r_max_m": 48.0,
@@ -52654,22 +52638,6 @@
       "wikidata_nacimiento": 1,
       "excl_dup_placa": 0
     },
-    "verchani": {
-      "qid": "Q4109226",
-      "ciudad": "Verchani",
-      "lamparas": 1,
-      "residencia": 0,
-      "nacimiento": 1,
-      "ids_unicos": 1,
-      "huecos_saltados": 0,
-      "min_a_placa_m": 1000000000.0,
-      "r_max_m": 40.0,
-      "anillos": 1,
-      "ancla": "wikidata",
-      "wikidata_residencia": 0,
-      "wikidata_nacimiento": 1,
-      "excl_dup_placa": 0
-    },
     "wisniowczyk": {
       "qid": "Q4112760",
       "ciudad": "Wiśniowczyk",
@@ -53009,22 +52977,6 @@
     "alt-ujest": {
       "qid": "Q433376",
       "ciudad": "Stary Ujazd (Alt Ujest)",
-      "lamparas": 1,
-      "residencia": 0,
-      "nacimiento": 1,
-      "ids_unicos": 1,
-      "huecos_saltados": 0,
-      "min_a_placa_m": 1000000000.0,
-      "r_max_m": 40.0,
-      "anillos": 1,
-      "ancla": "wikidata",
-      "wikidata_residencia": 0,
-      "wikidata_nacimiento": 1,
-      "excl_dup_placa": 0
-    },
-    "olchowiec": {
-      "qid": "Q4334240",
-      "ciudad": "Olchowiec",
       "lamparas": 1,
       "residencia": 0,
       "nacimiento": 1,
@@ -59950,22 +59902,6 @@
       "wikidata_nacimiento": 1,
       "excl_dup_placa": 0
     },
-    "strass-im-attergau": {
-      "qid": "Q678589",
-      "ciudad": "Straß im Attergau",
-      "lamparas": 1,
-      "residencia": 0,
-      "nacimiento": 1,
-      "ids_unicos": 1,
-      "huecos_saltados": 0,
-      "min_a_placa_m": 1000000000.0,
-      "r_max_m": 40.0,
-      "anillos": 1,
-      "ancla": "wikidata",
-      "wikidata_residencia": 0,
-      "wikidata_nacimiento": 1,
-      "excl_dup_placa": 0
-    },
     "sien": {
       "qid": "Q678790",
       "ciudad": "Sien",
@@ -62001,22 +61937,6 @@
     "dretovice": {
       "qid": "Q751525",
       "ciudad": "Dřetovice",
-      "lamparas": 1,
-      "residencia": 0,
-      "nacimiento": 1,
-      "ids_unicos": 1,
-      "huecos_saltados": 0,
-      "min_a_placa_m": 1000000000.0,
-      "r_max_m": 40.0,
-      "anillos": 1,
-      "ancla": "wikidata",
-      "wikidata_residencia": 0,
-      "wikidata_nacimiento": 1,
-      "excl_dup_placa": 0
-    },
-    "kamesznica": {
-      "qid": "Q751812",
-      "ciudad": "Kamesznica",
       "lamparas": 1,
       "residencia": 0,
       "nacimiento": 1,
@@ -64638,22 +64558,6 @@
       "wikidata_nacimiento": 1,
       "excl_dup_placa": 0
     },
-    "oiartzun": {
-      "qid": "Q911092",
-      "ciudad": "Oiartzun",
-      "lamparas": 1,
-      "residencia": 0,
-      "nacimiento": 1,
-      "ids_unicos": 1,
-      "huecos_saltados": 0,
-      "min_a_placa_m": 1000000000.0,
-      "r_max_m": 40.0,
-      "anillos": 1,
-      "ancla": "wikidata",
-      "wikidata_residencia": 0,
-      "wikidata_nacimiento": 1,
-      "excl_dup_placa": 0
-    },
     "dunafoeldvar": {
       "qid": "Q911301",
       "ciudad": "Dunaföldvár",
@@ -66573,10 +66477,122 @@
       "wikidata_residencia": 0,
       "wikidata_nacimiento": 1,
       "excl_dup_placa": 0
+    },
+    "charente-maritime": {
+      "qid": "Q3278",
+      "ciudad": "Charente-Maritime",
+      "lamparas": 1,
+      "residencia": 0,
+      "nacimiento": 1,
+      "ids_unicos": 1,
+      "huecos_saltados": 0,
+      "min_a_placa_m": 1000000000.0,
+      "r_max_m": 40.0,
+      "anillos": 1,
+      "ancla": "wikidata",
+      "wikidata_residencia": 0,
+      "wikidata_nacimiento": 1,
+      "excl_dup_placa": 0
+    },
+    "fuerstenwalde": {
+      "qid": "Q16064",
+      "ciudad": "Fürstenwalde",
+      "lamparas": 1,
+      "residencia": 0,
+      "nacimiento": 1,
+      "ids_unicos": 1,
+      "huecos_saltados": 0,
+      "min_a_placa_m": 490.32,
+      "r_max_m": 40.0,
+      "anillos": 1,
+      "ancla": "osm",
+      "wikidata_residencia": 0,
+      "wikidata_nacimiento": 1,
+      "excl_dup_placa": 0
+    },
+    "izmir": {
+      "qid": "Q35997",
+      "ciudad": "Izmir",
+      "lamparas": 1,
+      "residencia": 0,
+      "nacimiento": 1,
+      "ids_unicos": 1,
+      "huecos_saltados": 0,
+      "min_a_placa_m": 1000000000.0,
+      "r_max_m": 40.0,
+      "anillos": 1,
+      "ancla": "wikidata",
+      "wikidata_residencia": 0,
+      "wikidata_nacimiento": 1,
+      "excl_dup_placa": 0
+    },
+    "laznow": {
+      "qid": "Q8080570",
+      "ciudad": "Łaznów",
+      "lamparas": 1,
+      "residencia": 0,
+      "nacimiento": 1,
+      "ids_unicos": 1,
+      "huecos_saltados": 0,
+      "min_a_placa_m": 1000000000.0,
+      "r_max_m": 40.0,
+      "anillos": 1,
+      "ancla": "wikidata",
+      "wikidata_residencia": 0,
+      "wikidata_nacimiento": 1,
+      "excl_dup_placa": 0
+    },
+    "miekisz-stary": {
+      "qid": "Q11783970",
+      "ciudad": "Miękisz Stary",
+      "lamparas": 1,
+      "residencia": 0,
+      "nacimiento": 1,
+      "ids_unicos": 1,
+      "huecos_saltados": 0,
+      "min_a_placa_m": 1000000000.0,
+      "r_max_m": 40.0,
+      "anillos": 1,
+      "ancla": "wikidata",
+      "wikidata_residencia": 0,
+      "wikidata_nacimiento": 1,
+      "excl_dup_placa": 0
+    },
+    "pnovany": {
+      "qid": "Q2184581",
+      "ciudad": "Pňovany",
+      "lamparas": 1,
+      "residencia": 0,
+      "nacimiento": 1,
+      "ids_unicos": 1,
+      "huecos_saltados": 0,
+      "min_a_placa_m": 1000000000.0,
+      "r_max_m": 40.0,
+      "anillos": 1,
+      "ancla": "wikidata",
+      "wikidata_residencia": 0,
+      "wikidata_nacimiento": 1,
+      "excl_dup_placa": 0
+    },
+    "swjahel": {
+      "qid": "Q149024",
+      "ciudad": "Swjahel",
+      "lamparas": 1,
+      "residencia": 0,
+      "nacimiento": 1,
+      "ids_unicos": 1,
+      "huecos_saltados": 0,
+      "min_a_placa_m": 1000000000.0,
+      "r_max_m": 40.0,
+      "anillos": 1,
+      "ancla": "wikidata",
+      "wikidata_residencia": 0,
+      "wikidata_nacimiento": 1,
+      "excl_dup_placa": 0
     }
   },
-  "total_lamparas": 111828,
-  "ciudades_n": 4159,
+  "total_lamparas": 112116,
+  "ciudades_n": 4160,
   "detalle": {
     "excl_campo": [
       [
@@ -168891,10 +168907,6 @@
         "ostrava"
       ],
       [
-        "Q104248405",
-        "amsterdam"
-      ],
-      [
         "Q104249475",
         "wien"
       ],
@@ -168905,10 +168917,6 @@
       [
         "Q104252209",
         "wien"
-      ],
-      [
-        "Q104409042",
-        "den-haag"
       ],
       [
         "Q104409068",
@@ -168927,16 +168935,8 @@
         "lodz"
       ],
       [
-        "Q104419723",
-        "prag"
-      ],
-      [
         "Q104419800",
         "prag"
-      ],
-      [
-        "Q104419946",
-        "neuwied"
       ],
       [
         "Q104420026",
@@ -168959,10 +168959,6 @@
         "prag"
       ],
       [
-        "Q104446722",
-        "amsterdam"
-      ],
-      [
         "Q104446826",
         "berlin"
       ],
@@ -168979,27 +168975,15 @@
         "rakovnik"
       ],
       [
-        "Q104450003",
-        "bedzin"
+        "Q104542467",
+        "berlin"
       ],
       [
         "Q104543800",
         "prag"
       ],
       [
-        "Q104546813",
-        "prag"
-      ],
-      [
-        "Q104547360",
-        "prag"
-      ],
-      [
         "Q104548601",
-        "prag"
-      ],
-      [
-        "Q104602849",
         "prag"
       ],
       [
@@ -169019,35 +169003,7 @@
         "moenchengladbach"
       ],
       [
-        "Q104653662",
-        "amsterdam"
-      ],
-      [
-        "Q104657053",
-        "prostejov"
-      ],
-      [
         "Q104658252",
-        "prag"
-      ],
-      [
-        "Q104673503",
-        "warschau"
-      ],
-      [
-        "Q104673849",
-        "ostrowiec-swietokrzyski"
-      ],
-      [
-        "Q104674149",
-        "schiedam"
-      ],
-      [
-        "Q104674381",
-        "amsterdam"
-      ],
-      [
-        "Q104676695",
         "prag"
       ],
       [
@@ -169199,19 +169155,7 @@
         "dortmund"
       ],
       [
-        "Q104805513",
-        "frankfurt-am-main"
-      ],
-      [
-        "Q104805529",
-        "amsterdam"
-      ],
-      [
-        "Q104805535",
-        "amsterdam"
-      ],
-      [
-        "Q104805591",
+        "Q104805562",
         "amsterdam"
       ],
       [
@@ -169219,24 +169163,12 @@
         "gorinchem"
       ],
       [
-        "Q104805618",
-        "amsterdam"
-      ],
-      [
         "Q104806050",
         "budapest"
       ],
       [
-        "Q104806093",
-        "lodz"
-      ],
-      [
         "Q104807517",
         "mukatschewo"
-      ],
-      [
-        "Q104808776",
-        "lodz"
       ],
       [
         "Q104809805",
@@ -169247,12 +169179,8 @@
         "prag"
       ],
       [
-        "Q105353909",
-        "breslau"
-      ],
-      [
-        "Q105360116",
-        "berlin"
+        "Q105361392",
+        "bremen"
       ],
       [
         "Q105387741",
@@ -169275,10 +169203,6 @@
         "hamburg"
       ],
       [
-        "Q105460199",
-        "berlin"
-      ],
-      [
         "Q105461707",
         "dortmund"
       ],
@@ -169299,32 +169223,16 @@
         "wien"
       ],
       [
-        "Q105512506",
-        "budapest"
+        "Q105512425",
+        "grudziadz"
       ],
       [
-        "Q105512520",
-        "krakau"
-      ],
-      [
-        "Q105513196",
-        "czestochowa"
-      ],
-      [
-        "Q105513407",
-        "vreden"
+        "Q105513150",
+        "breslau"
       ],
       [
         "Q105513409",
         "bremen"
-      ],
-      [
-        "Q105521276",
-        "prag"
-      ],
-      [
-        "Q105527184",
-        "prag"
       ],
       [
         "Q105527497",
@@ -169336,10 +169244,6 @@
       ],
       [
         "Q105557032",
-        "prag"
-      ],
-      [
-        "Q105557201",
         "prag"
       ],
       [
@@ -169383,10 +169287,6 @@
         "louny"
       ],
       [
-        "Q105578227",
-        "prag"
-      ],
-      [
         "Q105579307",
         "bruenn"
       ],
@@ -169403,19 +169303,11 @@
         "prag"
       ],
       [
-        "Q105599627",
-        "prag"
-      ],
-      [
         "Q105602751",
         "prag"
       ],
       [
         "Q105603684",
-        "prag"
-      ],
-      [
-        "Q105606778",
         "prag"
       ],
       [
@@ -169491,24 +169383,12 @@
         "strakonice"
       ],
       [
-        "Q105642900",
-        "prag"
-      ],
-      [
         "Q105643089",
-        "prag"
-      ],
-      [
-        "Q105643217",
         "prag"
       ],
       [
         "Q105643666",
         "roztoky"
-      ],
-      [
-        "Q105643678",
-        "prag"
       ],
       [
         "Q105652854",
@@ -169523,19 +169403,7 @@
         "rotterdam"
       ],
       [
-        "Q105654473",
-        "breslau"
-      ],
-      [
-        "Q105654488",
-        "groningen"
-      ],
-      [
         "Q105654514",
-        "amsterdam"
-      ],
-      [
-        "Q105654543",
         "amsterdam"
       ],
       [
@@ -169543,19 +169411,11 @@
         "berlin"
       ],
       [
-        "Q105654754",
-        "leiden"
-      ],
-      [
-        "Q105654803",
+        "Q105655016",
         "amsterdam"
       ],
       [
-        "Q105654944",
-        "wierden"
-      ],
-      [
-        "Q105655016",
+        "Q105655153",
         "amsterdam"
       ],
       [
@@ -169563,76 +169423,24 @@
         "amsterdam"
       ],
       [
-        "Q105655196",
-        "beerfelden"
-      ],
-      [
         "Q105655338",
         "czluchow"
-      ],
-      [
-        "Q105655560",
-        "bleicherode"
-      ],
-      [
-        "Q105655562",
-        "berlin"
       ],
       [
         "Q105655598",
         "amsterdam"
       ],
       [
-        "Q105655733",
-        "burghaun"
-      ],
-      [
-        "Q105655951",
-        "oswiecim"
-      ],
-      [
-        "Q105656295",
-        "amsterdam"
-      ],
-      [
-        "Q105656384",
-        "frankfurt-am-main"
-      ],
-      [
         "Q105656403",
         "hoogeveen"
-      ],
-      [
-        "Q105657719",
-        "fuerstenwalde"
-      ],
-      [
-        "Q105657818",
-        "litomerice"
       ],
       [
         "Q106037910",
         "prag"
       ],
       [
-        "Q106469457",
-        "budapest"
-      ],
-      [
-        "Q106470472",
-        "nuernberg"
-      ],
-      [
         "Q106470829",
         "paris"
-      ],
-      [
-        "Q106470935",
-        "berlin"
-      ],
-      [
-        "Q106471820",
-        "berlin"
       ],
       [
         "Q106472038",
@@ -169643,16 +169451,8 @@
         "jedomelice"
       ],
       [
-        "Q106593258",
-        "amsterdam"
-      ],
-      [
-        "Q106593405",
-        "warschau"
-      ],
-      [
-        "Q106593477",
-        "aachen"
+        "Q106593285",
+        "bialystok"
       ],
       [
         "Q106625605",
@@ -169667,12 +169467,16 @@
         "wien"
       ],
       [
+        "Q106819707",
+        "trebon"
+      ],
+      [
         "Q106820522",
         "zdounky"
       ],
       [
-        "Q106821184",
-        "prag"
+        "Q106820901",
+        "stendal"
       ],
       [
         "Q106821830",
@@ -169683,12 +169487,12 @@
         "koeln"
       ],
       [
-        "Q106821968",
-        "hluboka-nad-vltavou"
-      ],
-      [
         "Q106855909",
         "den-haag"
+      ],
+      [
+        "Q106869888",
+        "prag"
       ],
       [
         "Q106870258",
@@ -169843,16 +169647,16 @@
         "prerov"
       ],
       [
-        "Q109593384",
-        "berlin"
-      ],
-      [
         "Q110081747",
         "amsterdam"
       ],
       [
         "Q110083569",
         "amsterdam"
+      ],
+      [
+        "Q110305733",
+        "hannover"
       ],
       [
         "Q110395379",
@@ -170423,20 +170227,12 @@
         "uhersky-brod"
       ],
       [
-        "Q111984861",
-        "prag"
-      ],
-      [
         "Q111985137",
         "kutna-hora"
       ],
       [
         "Q111985156",
         "pilsen"
-      ],
-      [
-        "Q111985579",
-        "prag"
       ],
       [
         "Q111986179",
@@ -170475,10 +170271,6 @@
         "opava"
       ],
       [
-        "Q112838751",
-        "pnovany"
-      ],
-      [
         "Q112860549",
         "brandys-nad-orlici"
       ],
@@ -170499,6 +170291,10 @@
         "mukatschewo"
       ],
       [
+        "Q113796422",
+        "duesseldorf"
+      ],
+      [
         "Q113802363",
         "wien"
       ],
@@ -170507,84 +170303,28 @@
         "karlsbad"
       ],
       [
-        "Q113810404",
-        "heidelberg"
+        "Q114261490",
+        "quakenbrueck"
+      ],
+      [
+        "Q114399528",
+        "osnabrueck"
+      ],
+      [
+        "Q114435563",
+        "osnabrueck"
+      ],
+      [
+        "Q115495016",
+        "oiartzun"
       ],
       [
         "Q115738518",
         "wien"
       ],
       [
-        "Q115752423",
-        "szamotuly"
-      ],
-      [
-        "Q115752427",
-        "warschau"
-      ],
-      [
-        "Q115752430",
-        "swjahel"
-      ],
-      [
-        "Q115752431",
-        "laznow"
-      ],
-      [
-        "Q115752436",
-        "kielce"
-      ],
-      [
-        "Q115752440",
-        "lublin"
-      ],
-      [
-        "Q115752444",
-        "radom"
-      ],
-      [
-        "Q115752457",
-        "warschau"
-      ],
-      [
-        "Q115752462",
-        "prag"
-      ],
-      [
-        "Q115752468",
-        "annobor"
-      ],
-      [
-        "Q115752472",
-        "krakau"
-      ],
-      [
-        "Q115752475",
-        "konskie"
-      ],
-      [
-        "Q115752484",
-        "radom"
-      ],
-      [
-        "Q115752494",
-        "miekisz-stary"
-      ],
-      [
-        "Q115752497",
-        "warschau"
-      ],
-      [
         "Q116171704",
         "wien"
-      ],
-      [
-        "Q116194344",
-        "bruenn"
-      ],
-      [
-        "Q116194879",
-        "bystrice-pod-hostynem"
       ],
       [
         "Q116200000",
@@ -170599,44 +170339,16 @@
         "celakovice"
       ],
       [
-        "Q116698676",
-        "plock"
-      ],
-      [
         "Q116698678",
         "kozenin"
-      ],
-      [
-        "Q116698734",
-        "warschau"
       ],
       [
         "Q116698789",
         "warschau"
       ],
       [
-        "Q116698793",
-        "posen"
-      ],
-      [
-        "Q116698815",
-        "amsterdam"
-      ],
-      [
         "Q116698827",
         "warschau"
-      ],
-      [
-        "Q116698829",
-        "lwiw"
-      ],
-      [
-        "Q116698834",
-        "krakau"
-      ],
-      [
-        "Q116698841",
-        "amsterdam"
       ],
       [
         "Q116698858",
@@ -170645,14 +170357,6 @@
       [
         "Q116698878",
         "kanczuga"
-      ],
-      [
-        "Q116698879",
-        "amsterdam"
-      ],
-      [
-        "Q116698900",
-        "warschau"
       ],
       [
         "Q116698916",
@@ -170667,10 +170371,6 @@
         "warschau"
       ],
       [
-        "Q116699005",
-        "zyrardow"
-      ],
-      [
         "Q116699022",
         "warschau"
       ],
@@ -170683,28 +170383,8 @@
         "warschau"
       ],
       [
-        "Q116699049",
-        "warschau"
-      ],
-      [
-        "Q116699056",
-        "warschau"
-      ],
-      [
-        "Q116699098",
-        "warschau"
-      ],
-      [
         "Q116701986",
         "hustopece"
-      ],
-      [
-        "Q116717848",
-        "wien"
-      ],
-      [
-        "Q116717855",
-        "wien"
       ],
       [
         "Q117231365",
@@ -170731,10 +170411,6 @@
         "prag"
       ],
       [
-        "Q12016921",
-        "podebrady"
-      ],
-      [
         "Q12017371",
         "chrast-q1088954"
       ],
@@ -170753,10 +170429,6 @@
       [
         "Q123034745",
         "linz"
-      ],
-      [
-        "Q123177929",
-        "berlin"
       ],
       [
         "Q124970026",
@@ -170803,6 +170475,10 @@
         "dresden"
       ],
       [
+        "Q130383132",
+        "berlin"
+      ],
+      [
         "Q130383195",
         "willich"
       ],
@@ -170831,12 +170507,24 @@
         "amsterdam"
       ],
       [
+        "Q1326928",
+        "strass-im-attergau"
+      ],
+      [
         "Q1334727",
         "amsterdam"
       ],
       [
+        "Q134587641",
+        "goettingen"
+      ],
+      [
         "Q135594943",
         "slavosov"
+      ],
+      [
+        "Q135720251",
+        "rust"
       ],
       [
         "Q136028598",
@@ -170845,30 +170533,6 @@
       [
         "Q136376280",
         "halle-westf"
-      ],
-      [
-        "Q1365479",
-        "bonn"
-      ],
-      [
-        "Q13749183",
-        "antwerpen"
-      ],
-      [
-        "Q1375019",
-        "wien"
-      ],
-      [
-        "Q138547380",
-        "amsterdam"
-      ],
-      [
-        "Q141180710",
-        "charente-maritime"
-      ],
-      [
-        "Q141863235",
-        "prag"
       ],
       [
         "Q141913138",
@@ -170909,14 +170573,6 @@
       [
         "Q142182268",
         "lodz"
-      ],
-      [
-        "Q142267610",
-        "amsterdam"
-      ],
-      [
-        "Q142267787",
-        "amsterdam"
       ],
       [
         "Q142271931",
@@ -170963,6 +170619,10 @@
         "schweinfurt"
       ],
       [
+        "Q2344364",
+        "staryj-uhryniw"
+      ],
+      [
         "Q25465752",
         "budapest"
       ],
@@ -170971,8 +170631,8 @@
         "hannover"
       ],
       [
-        "Q3157569",
-        "lodz"
+        "Q2847231",
+        "paris"
       ],
       [
         "Q315805",
@@ -170987,16 +170647,16 @@
         "stare-zukowice"
       ],
       [
+        "Q4077247",
+        "staryj-uhryniw"
+      ],
+      [
         "Q42844775",
         "amsterdam"
       ],
       [
-        "Q4653696",
-        "rotterdam"
-      ],
-      [
-        "Q48880042",
-        "slavicin"
+        "Q4352153",
+        "olchowiec"
       ],
       [
         "Q55065987",
@@ -171011,16 +170671,16 @@
         "prag"
       ],
       [
+        "Q557855",
+        "schytomyr"
+      ],
+      [
         "Q55847832",
         "berlin"
       ],
       [
         "Q58213328",
         "bremen"
-      ],
-      [
-        "Q59284980",
-        "berlin"
       ],
       [
         "Q60252405",
@@ -171083,8 +170743,16 @@
         "duesseldorf"
       ],
       [
-        "Q900031",
-        "budapest"
+        "Q9208010",
+        "verchani"
+      ],
+      [
+        "Q92467161",
+        "tarnow"
+      ],
+      [
+        "Q9263106",
+        "kamesznica"
       ],
       [
         "Q94760958",
@@ -171113,10 +170781,6 @@
       [
         "Q95097224",
         "cerekvice-nad-loucnou"
-      ],
-      [
-        "Q95098162",
-        "prag"
       ],
       [
         "Q95099516",
@@ -171159,10 +170823,6 @@
         "prelouc"
       ],
       [
-        "Q95212255",
-        "kardasova-recice"
-      ],
-      [
         "Q95215551",
         "wien"
       ],
@@ -171197,10 +170857,6 @@
       [
         "Q95389206",
         "bolesiny"
-      ],
-      [
-        "Q95389671",
-        "liban"
       ],
       [
         "Q95389946",

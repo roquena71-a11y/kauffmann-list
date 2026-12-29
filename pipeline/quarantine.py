@@ -11,8 +11,14 @@ QUARANTINE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "quara
 SUPPRESSED = os.path.join(os.path.dirname(os.path.abspath(__file__)), "suppressed.json")
 
 
-def load_records(path=None):
+REQUIRED_FILES = ("lamparas-sin-respaldo-v62.json", "lamparas-revision-v63.json")
+
+
+def load_records(path=None, required=None):
     files = sorted(glob.glob(os.path.join(path or QUARANTINE_DIR, "*.json")))
+    for name in (REQUIRED_FILES if required is None and path is None else required or ()):
+        if not os.path.exists(os.path.join(path or QUARANTINE_DIR, name)):
+            raise FileNotFoundError("falta el archivo de cuarentena %s" % name)
     if not files:
         raise FileNotFoundError("falta la cuarentena en %s" % (path or QUARANTINE_DIR))
     out, seen = [], set()
@@ -41,8 +47,8 @@ def expand(ids):
     return out
 
 
-def load_quarantine(path=None):
-    return expand(r["id"] for r in load_records(path))
+def load_quarantine(path=None, required=None):
+    return expand(r["id"] for r in load_records(path, required))
 
 
 def blocked_ids():

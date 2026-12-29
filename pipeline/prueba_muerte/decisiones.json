@@ -1,0 +1,44 @@
+{
+ "retirar": {
+  "Q102388": "Perpetrador: médico SS en Auschwitz, Waffen-SS, condenado por crímenes de guerra",
+  "Q112710192": "Perpetrador: SS-Obersturmbannführer y mayor de la Schutzpolizei, miembro del NSDAP",
+  "Q11728354": "Perpetrador: SS-Hauptscharführer, miembro del NSDAP, condenado por crímenes de guerra",
+  "Q136376280": "Perpetrador: SS-Obersturmführer, miembro de las SS (P463), jefe de un hogar Lebensborn",
+  "Q3372177": "Militar alemán: Generalleutnant de la Wehrmacht, Cruz de Caballero",
+  "Q76257": "Perpetrador: guardia de Auschwitz, SS-Oberscharführer, condenado por crímenes de guerra",
+  "Q87040": "Nazi: político nacionalsocialista, miembro del NSDAP y de las SS, diputado del Reichstag nazi",
+  "Q105655153": "Superviviente: redirige a Q22582359, P2868=Q12409870 y muerte en 2007",
+  "wo2-98c18d0d-3f23-4fdd-9a77-138b34508470": "No es víctima: propietario del edificio (anne_frank_stichting)",
+  "wo2-a85b6bda-f1fc-4291-8fad-1c69f7dbe393": "No es víctima: madre de una ayudante (anne_frank_stichting)",
+  "wo2-5731f1de-ba3a-4f3f-9e24-8a8f07e6641e": "No es víctima: escritor mencionado en el diario (anne_frank_stichting)",
+  "wo2-77c74667-2dc7-4fc2-a84e-acf4533ad4f4": "No es víctima: ayudante, murió de enfermedad (anne_frank_stichting)"
+ },
+ "no_superviviente": [
+  "Q137439912",
+  "Q95182404"
+ ],
+ "manual": {
+  "Q95097224": "presidente de un comité nacional 1945-1949",
+  "Q106871093": "testigo en el proceso Globke (1963)",
+  "Q107505734": "resistencia contra el comunismo (posguerra)",
+  "Q107506164": "resistencia contra el comunismo (posguerra)",
+  "Q88966": "descripción: muerto en 2000",
+  "Q1120847": "descripción: muerta en 1970",
+  "Q123034745": "preso en Mauthausen 1939-45"
+ },
+ "wo2_unknown": {
+  "wo2-7b248e8c-09a1-4bb2-9ee8-811d0b8e2390": "solo anne_frank_stichting como prueba anterior",
+  "wo2-7d073416-276a-49f3-83af-eb39f1ecd7c9": "solo anne_frank_stichting como prueba anterior",
+  "wo2-a3b522f2-a1d1-4b3c-b0fe-8f899d45d983": "solo anne_frank_stichting como prueba anterior",
+  "wo2-cff1bf4a-4cd3-408f-bc11-e07e5639a999": "solo anne_frank_stichting como prueba anterior",
+  "wo2-ff0b4d0b-01a3-46cb-99e4-0dc5b7153530": "solo anne_frank_stichting como prueba anterior",
+  "wo2-59810309-1ab0-43c5-91ba-ed333b48680e": "muerte en Londres el 1945-09-12"
+ },
+ "fecha_muerte_obsoleta_en_cache": {
+  "wd-Q104656325": "1932",
+  "wd-Q104707111": "1918-05-03"
+ },
+ "cc0_murdered_con_rol_superviviente": [
+  "wd-Q94977151"
+ ]
+}

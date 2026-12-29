@@ -806,12 +806,14 @@ class TestFase0LamparasNoDefaultFate(unittest.TestCase):
     def test_explicit_proof_rules(self):
         from pipeline.adapters.lamparas import _individual_fate
         role = "wikidata_victim_role:P2868=Q5883980"
-        sig = "death_date+victim_signal:P2868=Q2026714"
+        sig = "wikidata_place_of_death:P20=Q7341"
         ok = lambda d, b: _individual_fate("wd-Q1", d, {"wd-Q1": b})  # noqa: E731
         self.assertEqual(ok(None, role), ("died_in_persecution", role))
         self.assertEqual(ok("1945-05-08", sig), ("died_in_persecution", sig))
         self.assertEqual(ok("1945", sig), ("died_in_persecution", sig))
-        for d, b in ((None, sig), ("1945-05-09", role), ("1945-06", sig), ("1932", role),
+        for d, b in (("1942", "death_date+victim_signal:P2868=Q2026714"), ("1942", "wikidata_place_of_death:P20=Q60"),
+                     ("1942", "wikidata_manner_of_death:P1196=Q3739104"), ("1942", "wikidata_1945_victim_role:P2868=Q5883980"),
+                     ("1945-05-09", role), ("1945-06", sig), ("1932", role),
                      (None, "wikidata_victim_role:P2868=Q2026714"), ("1942", "death_date+victim_signal:P7571=1")):
             self.assertEqual(ok(d, b), ("unknown", None), (d, b))
 

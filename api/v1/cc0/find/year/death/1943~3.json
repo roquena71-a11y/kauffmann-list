@@ -1,12 +1,10 @@
 {"columns":["id","name","birth_year","death_year","place","people_prefix"],
-"count":16014,
+"count":16011,
 "kind":"death",
 "meta":{"attribution":["Wikidata (CC0 1.0, https://www.wikidata.org)"],"catalog":"https://roquena71-a11y.github.io/kauffmann-list/api/v1/cc0/index.json","family":"cc0","generated":"2026-12-27","license":"CC0-1.0","license_url":"https://creativecommons.org/publicdomain/zero/1.0/","source_url":"https://www.wikidata.org/wiki/Wikidata:Licensing"},
 "page":3,
 "pages":5,
 "rows":[
-["wd-Q105388461","Johanna Rosenthal",1862,1943,"Konzentrationslager Theresienstadt","rosent"],
-["wd-Q105388466","Johanna Rosenthal",1875,1943,"Konzentrationslager Theresienstadt","rosent"],
 ["wd-Q105390198","Johanna Rosenzweig",1870,1943,"Konzentrationslager Theresienstadt","rosenz"],
 ["wd-Q105388720","Johanna Rothmann",1859,1943,"Konzentrationslager Theresienstadt","rot"],
 ["wd-Q105388797","Johanna Rothschild",1866,1943,"Konzentrationslager Theresienstadt","rot"],
@@ -4004,6 +4002,8 @@
 ["wd-Q104703975","Moses Simon Hirschl",1870,1943,"Konzentrationslager Theresienstadt","hirsch"],
 ["wd-Q105504236","Moses Singer",1863,1943,"Konzentrationslager Theresienstadt","sin"],
 ["wd-Q105504237","Moses Singer",1871,1943,"Konzentrationslager Theresienstadt","sin"],
-["wd-Q105457827","Moses Speyer",1876,1943,"Konzentrationslager Theresienstadt","spe"]
+["wd-Q105457827","Moses Speyer",1876,1943,"Konzentrationslager Theresienstadt","spe"],
+["wd-Q105458325","Moses Stein",1861,1943,"Konzentrationslager Theresienstadt","stein_"],
+["wd-Q105504817","Moses Stein",1872,1943,"Konzentrationslager Theresienstadt","stein_"]
 ],
 "year":1943}
